@@ -41,13 +41,13 @@ Berlin > Vienna > Berlin by train on 2026-12-05`,
 // ---- Trip state
 let legs = [], history = [], trip = null;   // legs: {from, to, mode, date} exactly as typed; date is '' or yyyy-mm-dd
 let time = 0, playing = !still, speed = 1, follow = true, morph = 0, morphGoal = 0;
-const look = { map: false, whole: { globe: false, map: true }, osm: false, year: false };  // remembered between visits
-try { const s = JSON.parse(localStorage.getItem('travelviz.view')); if (s) for (const k of ['map', 'osm', 'year']) look[k] = !!s[k]; if (s?.whole) look.whole = { globe: !!s.whole.globe, map: !!s.whole.map }; } catch { /* storage unavailable */ }
+const look = { map: false, whole: { globe: false, map: true }, style: 'drawn', year: false };  // remembered between visits
+try { const s = JSON.parse(localStorage.getItem('travelviz.view')); if (s) for (const k of ['map', 'year']) look[k] = !!s[k]; if (STYLES[s?.style]) look.style = s.style; if (s?.whole) look.whole = { globe: !!s.whole.globe, map: !!s.whole.map }; } catch { /* storage unavailable */ }
 const keepLook = () => { try { localStorage.setItem('travelviz.view', JSON.stringify(look)); } catch { /* storage unavailable */ } };
 const wholeTrip = () => look.whole[look.map ? 'map' : 'globe'];
 try { const s = JSON.parse(localStorage.getItem('travelviz.trip')); if (Array.isArray(s) && s.length) legs = s.filter(l => l && MODES.includes(l.mode)).map(l => ({ from: String(l.from), to: String(l.to), mode: l.mode, date: /^\d{4}-\d\d-\d\d$/.test(l.date) ? l.date : '' })); } catch { /* storage unavailable */ }
 if (!legs.length) legs = parseTrip(EXAMPLES['Around the world']).legs;
-const stage = createScene($('gl'));
+const stage = createScene($('gl')), drawNames = createNames($('names'), stage.countries);
 const TAN = Math.tan(stage.fov / 2);
 
 // ---- Great circles
@@ -221,15 +221,16 @@ function frame(now) {
   if (!moved && !dirty) return;
   dirty = false;
   cam.morph = smooth(morph);
-  if (stage.render(cam, m.head, m.vehicle)) dirty = true;  // map tiles still arriving cam.morph = morph;
-  placeLabels(m); showStatus(m);
+  if (stage.render(cam, m.head, m.vehicle)) dirty = true;  // map pieces still arriving cam.morph = morph;
+  const taken = placeLabels(m); if (drawNames(STYLES[look.style], { ...cam, morph: smooth(morph) }, stage, taken, dt)) dirty = true;
+  showStatus(m);
 }
 
 // ---- Labels: current places first, the rest where there is room
 let tags = [];
 function makeLabels() { $('labels').replaceChildren(...(tags = trip.stops.map(s => { const el = document.createElement('span'); el.textContent = s.p.name; return { s, el }; })).map(t => t.el)); for (const t of tags) { t.w = t.el.offsetWidth; t.h = t.el.offsetHeight; } }
 function placeLabels(m) {
-  const leg = m.seg && trip.legs[m.seg.leg], kept = [], H = stage.view.h;
+  const leg = m.seg && trip.legs[m.seg.leg], kept = [], spots = [], H = stage.view.h;
   const rank = t => !leg ? 0 : m.seg.type === 'intro' ? t.s.p === leg.a ? 2 : 0 : t.s.lat === leg.b.lat * DEG && t.s.lon === leg.b.lon * DEG ? 2 : t.s.lat === leg.a.lat * DEG && t.s.lon === leg.a.lon * DEG ? 1 : 0;
   for (const t of tags.map(t => ({ t, r: rank(t) })).sort((a, b) => b.r - a.r)) {
     const { s, el } = t.t, xy = stage.toScreen(s.lon, s.lat);
@@ -237,8 +238,9 @@ function placeLabels(m) {
     const { w, h } = t.t, box = xy && [xy[0] - w / 2, xy[1] + 14, xy[0] + w / 2, xy[1] + 14 + h];
     const ok = box && box[3] < H - 84 && kept.every(b => box[0] > b[2] + 4 || box[2] < b[0] - 4 || box[1] > b[3] + 2 || box[3] < b[1] - 2);
     el.style.visibility = ok ? '' : 'hidden';
-    if (ok) { kept.push(box); el.style.transform = `translate(${box[0].toFixed(1)}px,${box[1].toFixed(1)}px)`; }
+    if (ok) { kept.push(box); el.style.transform = `translate(${box[0].toFixed(1)}px,${box[1].toFixed(1)}px)`; const dot = [xy[0] - 12, xy[1] - 12, xy[0] + 12, xy[1] + 14]; spots.push(box, dot); }
   }
+  return spots;
 }
 
 // ---- Headline and timeline strip
@@ -318,7 +320,7 @@ addEventListener('keydown', e => {
 const press = (id, v) => $(id).setAttribute('aria-pressed', !!v);
 function showLook() {
   press('asGlobe', !look.map); press('asMap', look.map); press('camFollow', !wholeTrip()); press('camWhole', wholeTrip());
-  press('drawn', !look.osm); press('osm', look.osm); press('year', !!trip?.cal); dirty = true;
+  $('style').value = look.style; press('year', !!trip?.cal); dirty = true;
 }
 function backToTrip() { follow = true; Object.assign(user, { zoom: 1, tilt: 0, bearing: 0 }); $('follow').hidden = true; }
 const setView = v => { look.map = !!v; morphGoal = v; if (still) morph = v; backToTrip(); keepLook(); showLook(); };
@@ -334,21 +336,29 @@ function say2(text) { $('notice').textContent = text; $('notice').hidden = false
 
 // Tiles come through server.py, which knows where to get them and whether it may cache them
 let tileConfig = null;
-async function setOsm(v) {
-  if (v && !tileConfig) {
-    try { const r = await fetch('tiles/config.json'); if (!r.ok) throw 0; const c = await r.json(); if (!c.url) throw 0; tileConfig = c; }
-    catch { say2('OpenStreetMap needs the local server. Run ./start.sh and open the address it prints.'); look.osm = false; keepLook(); showLook(); return; }
-  }
-  look.osm = v; keepLook();
-  stage.setTiles(v, tileConfig, () => {
-    const none = !stage.tiles.counts().ready; if (none) setOsm(false);
-    say2(`The map tiles aren’t loading${none ? ', so this is the drawn map' : ''}. Check the connection, or try again in a few minutes.`);
+async function startTiles() {
+  if (!tileConfig) { const r = await fetch('tiles/config.json'); if (!r.ok) throw new Error('config'); const c = await r.json(); if (!c.url) throw new Error('config'); tileConfig = c; }
+  stage.setTiles(true, tileConfig, () => {
+    const none = !stage.tiles.counts().ready; if (none) setStyle('drawn');
+    say2(`The map tiles aren’t loading${none ? ', so this is the simple map' : ''}. Check the connection, or try again in a few minutes.`);
   });
-  $('credit').hidden = !v;
-  if (v) { const link = (t, href) => Object.assign(document.createElement('a'), { textContent: t, href, target: '_blank', rel: 'noopener' }); $('credit').replaceChildren(...(tileConfig.credit ? [tileConfig.credit] : ['© ', link('OpenStreetMap contributors', 'https://www.openstreetmap.org/copyright'), ' · ', link('Report a map issue', 'https://www.openstreetmap.org/fixthemap')])); }
-  showLook();
+  const link = (t, href) => Object.assign(document.createElement('a'), { textContent: t, href, target: '_blank', rel: 'noopener' });
+  $('credit').replaceChildren(...(tileConfig.credit ? [tileConfig.credit] : ['© ', link('OpenStreetMap contributors', 'https://www.openstreetmap.org/copyright'), ' · ', link('Report a map issue', 'https://www.openstreetmap.org/fixthemap')]));
 }
-$('drawn').onclick = () => setOsm(false); $('osm').onclick = () => setOsm(true);
+let styleRun = 0;
+async function setStyle(name) {
+  const s = STYLES[name], run = ++styleRun;
+  $('style').value = name; if (s.lines) say2(`Loading the ${s.label.toLowerCase()} map…`);
+  try {
+    if (s.tiles) await startTiles(); else await stage.setStyle(s);
+    if (run !== styleRun) return;
+    if (s.tiles) await stage.setStyle(STYLES.drawn); else stage.setTiles(false);
+    look.style = name; $('notice').hidden = true;
+  } catch { if (run !== styleRun) return; say2(s.tiles || (s.picture && location.protocol === 'file:') ? `The ${s.label} map needs the local server. Run ./start.sh and open the address it prints.` : `The files for the ${s.label} map aren’t here yet. Run ./get-maps.sh once, then reload.`); if (look.style === name) { look.style = 'drawn'; stage.setTiles(false); stage.setStyle(STYLES.drawn); } }
+  $('credit').hidden = look.style !== 'osm'; keepLook(); showLook();
+}
+$('style').innerHTML = Object.entries(STYLES).map(([k, v]) => `<option value="${k}">${v.label}</option>`).join('');
+$('style').onchange = () => setStyle($('style').value);
 $('asGlobe').onclick = () => setView(0); $('asMap').onclick = () => setView(1);
 const zoomBy = f => { if (follow) user.zoom = clamp(user.zoom * f, 0.25, 6); else cam.d = clamp(cam.d * f, 0.035, maxD()); dirty = true; };
 $('zoomIn').onclick = () => zoomBy(0.7); $('zoomOut').onclick = () => zoomBy(1 / 0.7);
@@ -468,7 +478,7 @@ function attachHints(input, commit) {
 }
 
 morph = morphGoal = look.map ? 1 : 0;
-build(); drawLegs(); setPlaying(playing); showLook(); if (look.osm) setOsm(true);
+build(); drawLegs(); setPlaying(playing); showLook(); if (look.style !== 'drawn') setStyle(look.style);
 requestAnimationFrame(frame);
-window.travelviz = { seek, setView, setWhole, setOsm, setYear, look, stage, setPlaying, get trip() { return trip; }, get time() { return time; }, cam };
+window.travelviz = { seek, setView, setWhole, setStyle, setYear, look, stage, setPlaying, get trip() { return trip; }, get time() { return time; }, cam };
 }

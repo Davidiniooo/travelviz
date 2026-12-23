@@ -152,5 +152,5 @@ function guessMode(from, to) {
 }
 const formatTrip = legs => legs.map(l => `${l.from} > ${l.to} by ${l.mode}${l.date ? ` on ${l.date}` : ''}`).join('\n');
 
-window.Places = { parseDiary, resolve, suggest, distance, parseTrip, formatTrip, guessMode, EARTH_KM, DEG };
+window.Places = { cities, parseDiary, resolve, suggest, distance, parseTrip, formatTrip, guessMode, EARTH_KM, DEG };
 }

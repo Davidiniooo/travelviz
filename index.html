@@ -38,6 +38,7 @@
 </aside>
 <main id="stage">
   <canvas id="gl" aria-label="Animated map of the trip"></canvas>
+  <canvas id="names" aria-hidden="true"></canvas>
   <div id="labels" aria-hidden="true"></div>
   <div id="now">
     <h2 id="nowTitle">Loading the map…</h2>
@@ -53,10 +54,7 @@
       <button id="camFollow" type="button" aria-pressed="true">Follow</button>
       <button id="camWhole" type="button" aria-pressed="false">Whole trip</button>
     </div>
-    <div class="tabs" role="group" aria-label="Map style">
-      <button id="drawn" type="button" aria-pressed="true">Drawn</button>
-      <button id="osm" type="button" aria-pressed="false">OpenStreetMap</button>
-    </div>
+    <select id="style" aria-label="Map style"></select>
     <div class="stack">
       <button id="zoomIn" type="button" aria-label="Zoom in">+</button>
       <button id="zoomOut" type="button" aria-label="Zoom out">−</button>
@@ -77,6 +75,7 @@
 <script src="data/cities.js"></script>
 <script src="data/airports.js"></script>
 <script src="js/places.js"></script>
+<script src="js/styles.js"></script>
 <script src="js/tiles.js"></script>
 <script src="js/scene.js"></script>
 <script src="js/app.js"></script>

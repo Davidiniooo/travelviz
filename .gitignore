@@ -2,3 +2,9 @@ __pycache__/
 .DS_Store
 *.md
 .osm-contact
+
+# map data, fetched by get-maps.sh
+.maps-download/
+data/lines.js
+data/relief/
+data/satellite/

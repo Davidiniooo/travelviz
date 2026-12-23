@@ -16,7 +16,7 @@ import email.utils, json, os, pathlib, re, sys, tempfile, threading, time, urlli
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 
 ROOT = pathlib.Path(__file__).resolve().parent
-PUBLIC = re.compile(r'^/(index\.html|style\.css|(js|data|vendor)/[\w.-]+)?$')
+PUBLIC = re.compile(r'^/(index\.html|style\.css|(js|data|vendor)/[\w.-]+|data/(relief|satellite)/[\w-]+\.jpg)?$')
 TILE = re.compile(r'^/tiles/(\d{1,2})/(\d{1,6})/(\d{1,6})\.png$')
 MAX_ZOOM, WEEK, CACHE_LIMIT = 12, 7 * 86400, 500 * 2**20
 TILE_URL = os.environ.get('TILE_URL', 'https://tile.openstreetmap.org/{z}/{x}/{y}.png')

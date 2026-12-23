@@ -31,5 +31,8 @@ echo "Travel animator on this computer: http://localhost:$port"
 for ip in $(hostname -I 2>/dev/null || true); do
   case "$ip" in *:*|172.1[7-9].*) ;; *) echo "From other devices:               http://$ip:$port" ;; esac
 done
+if [ ! -f data/lines.js ] || [ ! -f data/relief/world.jpg ] || [ ! -f data/satellite/world.jpg ]; then
+  echo "Some map styles are missing. To add Atlas, Relief and Satellite: ./get-maps.sh"
+fi
 echo "Press Ctrl+C to stop."
 exec python3 server.py "$port"

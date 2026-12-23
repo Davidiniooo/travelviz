@@ -1,0 +1,101 @@
+// Place lookup and trip-text parsing. No DOM, no three.js.
+{
+const DEG = Math.PI / 180, EARTH_KM = 6371;
+const norm = s => s.toLowerCase().normalize('NFKD').replace(/[^\p{L}\p{N}]/gu, '');
+const regionName = (() => {
+  let names; try { names = new Intl.DisplayNames(['en'], { type: 'region' }); } catch { /* old browser */ }
+  return cc => { try { return names ? names.of(cc) : cc; } catch { return cc; } };
+})();
+
+const cities = window.CITIES.split('\n').map(line => {
+  const [name, cc, adm, lat, lon, pop, alt] = line.split('|');
+  return { name, cc, adm, lat: +lat, lon: +lon, pop: +pop, key: norm(name), alts: alt ? alt.split(';').map(norm) : [] };
+});
+const airports = new Map(window.AIRPORTS.split('\n').map(line => {
+  const [iata, name, cc, lat, lon, large, full] = line.split('|');
+  return [iata, { name, cc, iata, full, lat: +lat, lon: +lon, large: large === '1' }];
+}));
+
+const canonical = c => c.iata || [c.name, c.adm, c.cc].filter(Boolean).join(', ');
+const detail = c => c.iata ? `${c.iata}, ${c.full}` : [c.adm, regionName(c.cc)].filter(Boolean).join(', ');
+const place = (c, label) => ({ name: label || c.name, detail: c.cc ? detail(c) : '', country: c.cc ? regionName(c.cc) : '', lat: c.lat, lon: c.lon });
+
+const cache = new Map();
+// Accepts "Paris", "Paris, TX", "Paris, France", "CDG", "48.1, 11.5" and "Cabin @ 48.1, 11.5".
+function resolve(text) {
+  const q = text.trim();
+  if (!q) return null;
+  if (!cache.has(q)) cache.set(q, lookup(q));
+  return cache.get(q);
+}
+function lookup(q) {
+  const xy = q.match(/^(?:(.+?)\s*@\s*)?(-?\d+(?:\.\d+)?)\s*[, ]\s*(-?\d+(?:\.\d+)?)$/);
+  if (xy) {
+    const lat = +xy[2], lon = +xy[3];
+    if (Math.abs(lat) > 90 || Math.abs(lon) > 180) return null;
+    return place({ lat, lon }, xy[1] || `${lat.toFixed(2)}, ${lon.toFixed(2)}`);
+  }
+  if (/^[A-Z]{3}$/.test(q) && airports.has(q)) return place(airports.get(q));
+  const [head, ...rest] = q.split(',').map(norm);
+  const quals = rest.filter(Boolean);
+  let best = null, score = -1;
+  for (const c of cities) {
+    const exact = c.key === head;
+    if (!exact && !c.alts.includes(head)) continue;
+    if (!quals.every(k => k === c.cc.toLowerCase() || k === c.adm.toLowerCase() || k === norm(regionName(c.cc)))) continue;
+    const s = (c.pop + 1) * (exact ? 100 : 1);
+    if (s > score) { best = c; score = s; }
+  }
+  if (!best) return null;
+  const typed = q.split(',')[0].trim();  // keep the traveller's own name for it: Cologne, not Köln
+  return place(best, best.key === head ? best.name : typed.length < 4 ? typed.toUpperCase() : typed.replace(/(^|[\s-])\p{Ll}/gu, m => m.toUpperCase()));
+}
+
+function suggest(text, limit = 7) {
+  const q = norm(text.split(',')[0]);
+  if (!q) return [];
+  const hits = [];
+  for (const c of cities) {  // sorted by population, so early hits are the big ones
+    const s = c.key === q ? 4 : c.key.startsWith(q) ? 3 : c.alts.includes(q) ? 2.5 : q.length > 2 && c.alts.some(a => a.startsWith(q)) ? 1 : 0;
+    if (s) hits.push([s * 2 + Math.log10(c.pop + 1), c]);
+  }
+  const code = q.toUpperCase();
+  if (airports.has(code)) hits.push([9.5, airports.get(code)]);
+  if (q.length > 2) for (const a of airports.values()) if (a.large && a.iata !== code && norm(a.name).startsWith(q)) hits.push([4, a]);
+  return hits.sort((a, b) => b[0] - a[0]).slice(0, limit).map(([, c]) => ({ value: canonical(c), name: c.name, detail: detail(c) }));
+}
+
+function distance(a, b) {  // radians on the unit sphere
+  const s = Math.sin((b.lat - a.lat) * DEG / 2) ** 2 + Math.cos(a.lat * DEG) * Math.cos(b.lat * DEG) * Math.sin((b.lon - a.lon) * DEG / 2) ** 2;
+  return 2 * Math.asin(Math.min(1, Math.sqrt(s)));
+}
+
+const WORDS = { plane: 'plane', flight: 'plane', fly: 'plane', air: 'plane', train: 'train', rail: 'train', car: 'car', drive: 'car', road: 'car', bus: 'car', ship: 'ship', boat: 'ship', ferry: 'ship', sea: 'ship' };
+const MODE_RE = new RegExp(`(?:,|\\(|\\bby\\b)\\s*(${Object.keys(WORDS).join('|')})\\s*\\)?\\s*$`, 'i');
+
+// One travel per line: "Berlin > Paris > New York by train". Returns { legs, errors }.
+function parseTrip(text) {
+  const legs = [], errors = [];
+  text.split('\n').forEach((raw, i) => {
+    let line = raw.trim();
+    if (!line || line.startsWith('#')) return;
+    let mode = null;
+    const m = line.match(MODE_RE);
+    if (m) { mode = WORDS[m[1].toLowerCase()]; line = line.slice(0, m.index).trim(); }
+    let stops = line.split(/\s*(?:[-–—=]*>|→)\s*/);
+    if (stops.length < 2) stops = line.split(/\s+to\s+/i);
+    stops = stops.map(s => s.trim());
+    if (stops.length < 2 || stops.some(s => !s)) { errors.push(`Line ${i + 1}: write it as “From > To”`); return; }
+    for (const s of new Set(stops)) if (!resolve(s)) errors.push(`Line ${i + 1}: can’t find “${s}”`);
+    for (let k = 1; k < stops.length; k++) legs.push({ from: stops[k - 1], to: stops[k], mode: mode || guessMode(stops[k - 1], stops[k]) });
+  });
+  return { legs, errors };
+}
+function guessMode(from, to) {
+  const a = resolve(from), b = resolve(to);
+  return a && b && distance(a, b) * EARTH_KM < 500 ? 'train' : 'plane';
+}
+const formatTrip = legs => legs.map(l => `${l.from} > ${l.to} by ${l.mode}`).join('\n');
+
+window.Places = { resolve, suggest, distance, parseTrip, formatTrip, guessMode, EARTH_KM, DEG };
+}

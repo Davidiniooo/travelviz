@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Travel animator</title>
+<meta name="description" content="Animate your trips on a 3D globe that unrolls into a flat map.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside id="panel" aria-label="Trip editor">
+  <header>
+    <h1>Travel animator</h1>
+    <button id="closePanel" class="quiet" type="button">Done</button>
+  </header>
+  <div class="tools">
+    <div class="tabs" role="group" aria-label="Editor">
+      <button id="tabList" type="button" aria-pressed="true">List</button>
+      <button id="tabText" type="button" aria-pressed="false">Text</button>
+    </div>
+    <button id="undo" class="quiet" type="button" disabled>Undo</button>
+    <select id="examples" aria-label="Load an example trip"></select>
+  </div>
+  <div id="listView">
+    <ol id="legs"></ol>
+    <button id="add" type="button">Add travel</button>
+  </div>
+  <div id="textView" hidden>
+    <textarea id="text" spellcheck="false" aria-label="Trip as text"></textarea>
+    <p id="errors" role="status"></p>
+    <p class="help">One travel per line, for example <b>Berlin &gt; Paris &gt; New York by train</b>. Places can be cities (<b>Portland, ME</b>), airport codes (<b>MUC</b>) or coordinates (<b>Cabin @ 48.1, 11.5</b>). Travel by plane, train, car or ship.</p>
+  </div>
+  <footer>Maps by Natural Earth, cities by GeoNames (CC BY 4.0), airports by OurAirports.</footer>
+</aside>
+<main id="stage">
+  <canvas id="gl" aria-label="Animated map of the trip"></canvas>
+  <div id="labels" aria-hidden="true"></div>
+  <div id="now">
+    <h2 id="nowTitle">Loading the map…</h2>
+    <p id="nowSub"></p>
+  </div>
+  <div class="corner">
+    <button id="edit" type="button">Edit trip</button>
+    <div class="tabs" role="group" aria-label="View">
+      <button id="asGlobe" type="button" aria-pressed="true">Globe</button>
+      <button id="asMap" type="button" aria-pressed="false">Map</button>
+    </div>
+    <div class="stack">
+      <button id="zoomIn" type="button" aria-label="Zoom in">+</button>
+      <button id="zoomOut" type="button" aria-label="Zoom out">−</button>
+    </div>
+  </div>
+  <button id="follow" type="button" hidden>Follow the trip again</button>
+  <div id="player">
+    <button id="play" type="button" aria-label="Play"></button>
+    <div id="strip" role="slider" tabindex="0" aria-label="Position in the trip" aria-valuemin="0" aria-valuemax="100"><div id="segs"></div><i id="headMark"></i></div>
+    <button id="speed" type="button" aria-label="Playback speed">1×</button>
+  </div>
+</main>
+<script src="vendor/three-0.160.0.min.js"></script>
+<script src="data/world.js"></script>
+<script src="data/cities.js"></script>
+<script src="data/airports.js"></script>
+<script src="js/places.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

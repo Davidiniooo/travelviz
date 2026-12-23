@@ -16,7 +16,7 @@ for line in io.TextIOWrapper(zipfile.ZipFile(raw / 'cities15000.zip').open('citi
     name, ascii_, alts, lat, lon, code, cc, adm, pop = f[1], f[2], f[3], f[4], f[5], f[7], f[8], f[10], int(f[14])
     if code == 'PPLX': continue  # city districts
     keep, seen = [], {norm(name)}
-    big = pop > 400000 or code == 'PPLC'
+    big = pop > 100000 or code == 'PPLC'
     for a in [ascii_] + (alts.split(',') if big else []):
         n = norm(a)
         if len(n) > 2 and n not in seen and latin(a) and len(a) < 24:

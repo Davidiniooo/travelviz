@@ -73,21 +73,39 @@ function distance(a, b) {  // radians on the unit sphere
 const WORDS = { plane: 'plane', flight: 'plane', fly: 'plane', air: 'plane', train: 'train', rail: 'train', car: 'car', drive: 'car', road: 'car', bus: 'car', ship: 'ship', boat: 'ship', ferry: 'ship', sea: 'ship' };
 const MODE_RE = new RegExp(`(?:,|\\(|\\bby\\b)\\s*(${Object.keys(WORDS).join('|')})\\s*\\)?\\s*$`, 'i');
 
-// One travel per line: "Berlin > Paris > New York by train". Returns { legs, errors }.
+const MONTHS = 'jan feb mar apr may jun jul aug sep oct nov dec'.split(' ');
+const MON = '(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\\b\\.?';
+const DATE_RE = new RegExp(`(?:,|\\(|\\bon\\b|\\bin\\b)\\s*(\\d{4}-\\d{1,2}-\\d{1,2}|\\d{1,2}\\.\\d{1,2}\\.(?:\\d{4})?|\\d{1,2}\\.?\\s+${MON}(?:\\s+\\d{4})?|${MON}(?:\\s+\\d{1,2}(?!\\d))?(?:,?\\s+\\d{4})?)\\s*\\)?\\s*$`, 'i');
+// "2026-03-12", "12.3.2026", "12 Mar", "March 12, 2026" or just "March" (its middle) → "2026-03-12"; '' when impossible
+function parseDate(text) {
+  const s = text.toLowerCase(), nums = (s.match(/\d+/g) || []).map(Number), word = s.match(/[a-z]+/);
+  let y, m, d;
+  if (/^\d{4}-/.test(s)) [y, m, d] = nums;
+  else if (!word) [d, m, y] = nums;
+  else { m = MONTHS.indexOf(word[0].slice(0, 3)) + 1; y = nums.find(n => n > 31); d = nums.find(n => n <= 31) ?? 15; }
+  y ??= new Date().getFullYear();
+  const t = new Date(Date.UTC(y, m - 1, d));
+  return t.getUTCMonth() === m - 1 && t.getUTCDate() === d ? t.toISOString().slice(0, 10) : '';
+}
+
+// One travel per line: "Berlin > Paris > New York by train on 2026-03-12". Returns { legs, errors }.
 function parseTrip(text) {
   const legs = [], errors = [];
   text.split('\n').forEach((raw, i) => {
     let line = raw.trim();
     if (!line || line.startsWith('#')) return;
-    let mode = null;
-    const m = line.match(MODE_RE);
-    if (m) { mode = WORDS[m[1].toLowerCase()]; line = line.slice(0, m.index).trim(); }
+    let mode = null, date = '';
+    for (let pass = 0; pass < 2; pass++) {  // mode and date come in either order
+      const m = !mode && line.match(MODE_RE), d = !date && line.match(DATE_RE);
+      if (m) { mode = WORDS[m[1].toLowerCase()]; line = line.slice(0, m.index).trim(); }
+      else if (d) { date = parseDate(d[1]); if (!date) errors.push(`Line ${i + 1}: “${d[1]}” isn’t a date`); line = line.slice(0, d.index).trim(); }
+    }
     let stops = line.split(/\s*(?:[-–—=]*>|→)\s*/);
     if (stops.length < 2) stops = line.split(/\s+to\s+/i);
     stops = stops.map(s => s.trim());
     if (stops.length < 2 || stops.some(s => !s)) { errors.push(`Line ${i + 1}: write it as “From > To”`); return; }
     for (const s of new Set(stops)) if (!resolve(s)) errors.push(`Line ${i + 1}: can’t find “${s}”`);
-    for (let k = 1; k < stops.length; k++) legs.push({ from: stops[k - 1], to: stops[k], mode: mode || guessMode(stops[k - 1], stops[k]) });
+    for (let k = 1; k < stops.length; k++) legs.push({ from: stops[k - 1], to: stops[k], mode: mode || guessMode(stops[k - 1], stops[k]), date });
   });
   return { legs, errors };
 }
@@ -95,7 +113,7 @@ function guessMode(from, to) {
   const a = resolve(from), b = resolve(to);
   return a && b && distance(a, b) * EARTH_KM < 500 ? 'train' : 'plane';
 }
-const formatTrip = legs => legs.map(l => `${l.from} > ${l.to} by ${l.mode}`).join('\n');
+const formatTrip = legs => legs.map(l => `${l.from} > ${l.to} by ${l.mode}${l.date ? ` on ${l.date}` : ''}`).join('\n');
 
 window.Places = { resolve, suggest, distance, parseTrip, formatTrip, guessMode, EARTH_KM, DEG };
 }

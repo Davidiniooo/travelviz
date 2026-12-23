@@ -32,4 +32,4 @@ for ip in $(hostname -I 2>/dev/null || true); do
   case "$ip" in *:*|172.1[7-9].*) ;; *) echo "From other devices:               http://$ip:$port" ;; esac
 done
 echo "Press Ctrl+C to stop."
-exec python3 -m http.server "$port" --bind 0.0.0.0
+exec python3 server.py "$port"

@@ -1469,4400 +1469,4400 @@ Antofagasta|CL||-23.651|-70.398|401|ANF;Antafagasta;Antofagast;Antofagasto;Antof
 Bhāgalpur|IN||25.244|86.972|400|Bkhagalpur;pakalpur
 Agartala|IN||23.836|91.279|400|Agratala;Ajarthala;Ankartala;Aqartala;IXA;a jia er ta la;agaleutalla;agaratala;agarutara;agrtla;akartala
 Bida|NG||9.080|6.010|400|
-Bunia|CD||1.559|30.252|399|
-Antakya|TR||36.207|36.157|399|
-Quận Mười|VN||10.768|106.666|399|
-Sunshine Coast|AU||-26.657|153.080|399|
-Kisumu|KE||-0.102|34.762|398|
-Luhansk|UA||48.568|39.306|398|
-Bengkulu|ID||-3.800|102.266|397|
-Barinas|VE||8.621|-70.231|397|
-Hancheng|CN||35.460|110.429|397|
-Vitória da Conquista|BR||-14.866|-40.839|397|
-Wichita|US|KS|37.692|-97.338|396|
-Al Hoceïma|MA||35.252|-3.937|396|
-Szczecin|PL||53.429|14.553|396|
-Delmas|HT||18.545|-72.300|395|
-Liaozhong|CN||41.506|122.724|395|
-Vila Velha|BR||-20.330|-40.292|395|
-Bologna|IT||44.494|11.339|395|
-Sejong|KR||36.592|127.292|395|
-Cazenga|AO||-8.838|13.284|394|
-Samsun|TR||41.280|36.336|394|
+Bunia|CD||1.559|30.252|399|BUX;Bunija;Bunya;bu ni ya;bwnya
+Antakya|TR||36.207|36.157|399|Antak'ja;Antakija;Antakiya;Antakiyah;Antakiyyah;Antioch;Antioche;Antiocheia;Antiochia;Antiochia am Orontes;Antiochia di Siria;Antiochia vid Orontes;Antiochie;Antiohija;Antiokheia;Antiokhija;Antiokia;Antioquia;Antıoch;Hatay;Teopolis;an tiao ke;antakyh;antakyt;antiokeia;ataki'a;ntakyt
+Quận Mười|VN||10.768|106.666|399|Kuan Muoi;Q10;Quan 10
+Sunshine Coast|AU||-26.657|153.080|399|MCY;Sokhili Oftob;sahl aftaby;sahl alshms;sanasa'ina kosata;sanasa'ina kosta;sanshainkosuto;sn shayn sahl
+Kisumu|KE||-0.102|34.762|398|KIS;Kisumo;Lady Whitehouse;Port Florence;Winam;ji su mu;kyswmw  knya;kyzymw
+Luhansk|UA||48.568|39.306|398|Loehansk;Louchansk;Louhansk;Lugan'sk;Luganskaj;Luhanska;Luhanskas;Luhansko;Luhanszk;Lukhansk;Luqansk;VSG;Voroshilovgrad;Woroschilowgrad;lu gan si ke;luhansikeu;luugaanitat;lwhansk;lwhnsq;ruhanshiku;Ługańsk;Łuhańsk
+Bengkulu|ID||-3.800|102.266|397|BKS;Bangkahulu;Bengkoeloe;Benkoelen;Benkulen;Benkulu;Kota Bengkulu;Kutha Bengkulu;beungkullu;bngkwlw;bngkwlw  andwnzy;bnjkwlw;ming gu lu shi
+Barinas|VE||8.621|-70.231|397|BNS;Barina;Barinas llaqta;Barinasas;Ijoloti Barinas;ba li na si;balinaseu;barinasi;baryna;barynas;barynas  barynas
+Hancheng|CN||35.460|110.429|397|Han-ch'eng-hsien;Khan'chehn;Khanchen
+Vitória da Conquista|BR||-14.866|-40.839|397|Conquista;VDC;Vitorija da Konkista
+Wichita|US|KS|37.692|-97.338|396|Camp Beecher;Camp Davidson;Doo-Dah;ICT;Ouitsita;Uichita;Uichito;Uichyta;Vichita;Vicita;Vicito;wei qi tuo;wi chi thx;wichito;wychyta  kanzas;wychyta  knsas;wytshyta;wyzyth
+Al Hoceïma|MA||35.252|-3.937|396|AHU;Al Huceima;Al Husaymat;Al-Husajma;Alhacemas;Alhucemas;Ehl'-Khosejma;Villa Alhucemas;Villa Sanjurjo;alhsymt;hsymh
+Szczecin|PL||53.429|14.553|396|Estetino;Estettin;SZZ;Scecin;Scecina;Scecinas;Scetsin;Shchechin;Shchekin;Shchetsin;Shhechin;Shhecin;Stetin;Stettin;Stettino;Stettinum;Stsetsin;Szczetno;Sztetin;sacecina;shchchyn;shchetsini;shchysyn;shen qie qing;shshychn;shttyn;shuchechin;sicecini;stacecina;stecina;syuchechin;sz'z'yn
+Delmas|HT||18.545|-72.300|395|Delma
+Liaozhong|CN||41.506|122.724|395|A-shih-niu-lu;A-ssu-niu;A-ssu-niu-lu;Chiu-liao-chung;Liao-chung;Liao-chung-chen;Liao-chung-hsien;Ljaochzhun;Lyaochzhun
+Vila Velha|BR||-20.330|-40.292|395|Vila Vela;Vila Velja;bhila bhelaha;billabellya;wei li ya zhen;wylh wlyh
+Bologna|IT||44.494|11.339|395|BLQ;Baljon'ja;Bologne;Bolon'ja;Bolona;Bolonha;Bolonia;Bolonija;Bolonjo;Bolonya;Bononia;Bulaggna;Bulogna;bo luo ni ya;bollonya;boronya;bwlwnya;bwlwnyh
+Sejong|KR||36.592|127.292|395|Sedzong;Sezhon;Yeongi;sejam;sejonga;shi zong;syjwng;syjwngh
+Cazenga|AO||-8.838|13.284|394|Kazenga
+Samsun|TR||41.280|36.336|394|Amisos;Amisus;Djanik;Janik;SSX;SZF;Sampsounta;Sams;Samsoun;Samsuna;Samsunas;sa mu song;samasuna;samsuni;samswn;samusun;smswn;symsn
 Tallinn|EE||59.437|24.754|394|Castrum Danorum;Kallinn;Kolyvan;Lindanaes;Lindanäs;Raeaeveli;Reval;Revel;Rääveli;TLL;Taillinn;Talin;Talinas;Talini;Talino;Talins;Tallidn;Tallin;Tallin osh;Tallina;Tallinna;Tallinna linn;talina;tallyn;talyn;tarin;thallin n
-Tanga|TZ||-5.069|39.099|393|
-El Obeid|SD||13.184|30.217|393|
-Lobito|AO||-12.364|13.536|393|
-Saurimo|AO||-9.661|20.392|393|
-Bauru|BR||-22.315|-49.061|393|
-Bello|CO||6.337|-75.558|393|
-Pasto|CO||1.215|-77.278|393|
-Gaomi|CN||36.383|119.753|392|
-Santa Fe|AR||-31.649|-60.709|391|
-San-Pédro|CI||4.749|-6.636|391|
-Gauriganj|IN||26.208|81.693|390|
-Makurdi|NG||7.734|8.521|390|
-Palu|ID||-0.908|119.871|390|
-Takoradi|GH||4.898|-1.760|389|
-Samut Prakan|TH||13.598|100.597|389|
-Arlington|US|TX|32.736|-97.108|388|
-Khamis Mushait|SA||18.300|42.733|388|
-Ambato|EC||-1.249|-78.617|387|
-Carapicuíba|BR||-23.523|-46.835|387|
-Ojo de Agua|MX||19.680|-99.010|386|
+Tanga|TZ||-5.069|39.099|393|Longa;TGT;Tan'nka;tang-ga;tanga  tanzanya;taniga;tnja
+El Obeid|SD||13.184|30.217|393|Al Obayyid;Al Ubayd;Al Ubayyid;Al-'Obed;EBD;Ehl'-Obejd;El Ubeiyad;'Ubed;ala obeda;alaby;alabyd;ela obe'ida;ela obeda;eruobeido
+Lobito|AO||-12.364|13.536|393|LLT;Labitu;Llobin;Lobita;Lobitas;Lobitu;Lompito;Lubitu;labito;lbytw  angwla;lbytw  anqwla;lopitu;luo bi tuo;lwbytw;robito;wbytw
+Saurimo|AO||-9.661|20.392|393|Henrique de Carvalho;Saurimu;VHC;sawrymw;swrmw
+Bauru|BR||-22.315|-49.061|393|JTC;Yvauru;ba wu lu
+Bello|CO||6.337|-75.558|393|Begio;Bejo;Bel'o;Beljas;Bella;bei yue;belio;byyw;byyw  antywkya
+Pasto|CO||1.215|-77.278|393|PSO;Pastas;San Juan de Pasto;bastw;pasato;pastw;pasuto
+Gaomi|CN||36.383|119.753|392|Kao-mi;Kao-mi-hsien
+Santa Fe|AR||-31.649|-60.709|391|Ciudad de Santa Fe;SFN;santa fyh;santa phe;santaf
+San-Pédro|CI||4.749|-6.636|391|SPY;San Pedras;saina-pedro;san bydrw;san pdrw;san pydrw;san=pedoro;sana-pedro;sangpedeulo;sheng pei de luo
+Gauriganj|IN||26.208|81.693|390|Gaurigandzh;gao li gan ni;gauligeoji;gauriganja;gouriganji
+Makurdi|NG||7.734|8.521|390|MDI;Makurdu;ma ku er di;makuleudi;makuradi;makuridi;makurudi;makwrdy
+Palu|ID||-0.908|119.871|390|Kabupaten Poso;Kota Palu;PLW;Pal;Paloe
+Takoradi|GH||4.898|-1.760|389|TKD;Takoradze
+Samut Prakan|TH||13.598|100.597|389|Ban Pak Nam;Mueang Samut Prakan;Paakunamu;Pakham;Paknam;Samudh Prakarn;Samut;Samutpraken;Smutprakan;samt brakan;samt prakan;samuta prakana;samuttopurakan;samuttopurakan xian;sha mei ba gan fu;smt prakan;smuthrprakar
+Arlington|US|TX|32.736|-97.108|388|Arlin'nkton;Arlingtn;Arlingtan;Arlingtona;Arlingtonas;Arlinqton;a ling dun;allingteon;arinton;arlingtana;arlintana;arlynghtwn;arlyngtwn  tgzas;arlyngtwn  tygzas;xar ling tan
+Khamis Mushait|SA||18.300|42.733|388|Chamis Musaitas;Chamis Muschait;Chamis Muszajt;Hamis Musajt;Hamis Musayt;KMX;Khamis Mushayt;Khamis-Mushajt;h'mys mwsyyt;hai mi si mu xie te;hamiseumusyaiteu;kamicu mucait;khamis musaitt;khamisa musa'ita;khamisa-musaitha;khmys mshyt
+Ambato|EC||-1.249|-78.617|387|ATF;Ambata;Ambatas;Ampatu llaqta;San Juan de Ambato;ambatw;ambatw  akwadwr;an ba tuo;anbato
+Carapicuíba|BR||-23.523|-46.835|387|Karapikuiba
+Ojo de Agua|MX||19.680|-99.010|386|Okho De Agua
 Windhoek|NA||-22.559|17.083|386|Gouintchouk;Vindguk;Vindhuk;Vindhuka;Vindhukas;Vindhuko;Vindkhuk;Vinduque;Vindxuk;Vintchouk;WDH;Windhuk;Windoek;Wynhoeke;binteuhukeu;uintofukku;vatahuka;vindahoka;vintok;wen de he ke;wen he ke;wwynthwq;wyndhwk;wyndhwq
-Abomey-Calavi|BJ||6.449|2.356|386|
-Bochum|DE||51.482|7.216|386|
-Suita|JP||34.761|135.516|386|
-Chak Jhumra|PK||31.568|73.183|385|
-Kahramanmaraş|TR||37.585|36.926|385|
-Chongzuo|CN||22.382|107.368|385|
-Okazaki|JP||34.950|137.167|385|
-Xico|MX||19.279|-98.943|384|
-Iztacalco|MX||19.395|-99.098|384|
-Kākināda|IN||16.960|82.238|384|
-Betim|BR||-19.968|-44.198|384|
-Las Palmas de Gran Canaria|ES||28.102|-15.416|384|
-Cotabato|PH||7.224|124.246|383|
-Bawshar|OM||23.578|58.400|383|
-Latur|IN||18.397|76.568|383|
-Tanzhou|CN||22.255|113.467|382|
+Abomey-Calavi|BJ||6.449|2.356|386|Abome Calavi;Abomei Kalavi;Abomei Kalavis;Abomej-Kalavi;Kalavi
+Bochum|DE||51.482|7.216|386|Baukem;Bochoum;Bochumas;Bohuma;Bokhem;Bokhum;QBO;bo hong;bofumu;bohum;bokhuma;bokhumi;bwkhm;bwkhwm;bwkwm
+Suita|JP||34.761|135.516|386|Suika;Suita-chhi;Sujta;chui tian;chui tian shi;seu-ita si;suxi ta;swyta  awsaka;swyyta  awsaka
+Chak Jhumra|PK||31.568|73.183|385|Chak Jumra;Jhumra;Kkhak Dzhkhumra
+Kahramanmaraş|TR||37.585|36.926|385|Caesarea Germanicia;Germanicea Marqasi;Gurgum;KCM;Kachramanmaras;Kachramanmarasas;Kahromanmaros;Kakhramanmarash;Kuag'ramanmarash;Maraache;Marache;Maraix;Maras;Marasch;Marash;Marasion;Meres;ka he la man ma la shen;kafuramanmarashu;kaharamanamarasa;kahiramanimarasi;kahramanamarasa;kahramanmarashi;kalamanmalasyu;qhrman mrash
+Chongzuo|CN||22.382|107.368|385|Chunzuo
+Okazaki|JP||34.950|137.167|385|Aichi;Okadzaki;Okasaki;Okazaki-chhi;awkazaky;awkazaky  aychy;gang qi;gang qi shi;okajaki si;xoa ka saki
+Xico|MX||19.279|-98.943|384|Khiko;San Miguel Xico;San Miguel Xico Viejo
+Iztacalco|MX||19.395|-99.098|384|Delegacion de Ixtacalco;Ixtacalco;Iztakalko
+Kākināda|IN||16.960|82.238|384|Cocanada;Coconada;East Godavari;Godavari
+Betim|BR||-19.968|-44.198|384|Betin;QBK;bechin;bei ting;betima
+Las Palmas de Gran Canaria|ES||28.102|-15.416|384|LPA;Las Palmas;Las Palmas de G.C.;Laspalmasa;Laspalmaso;Palmas;Palmas de Gran Canaria;la si pa er ma si
+Cotabato|PH||7.224|124.246|383|CBO;Catabate;Catabato;Cotabato City;Cottabato;Dakbayan sa Cotabato;Kota-Bato;kwetabato;kwtabatw;kwtabaytw
+Bawshar|OM||23.578|58.400|383|Baushar;bwshr
+Latur|IN||18.397|76.568|383|LTU;la du er;latr;latura;latwr;ratouru
+Tanzhou|CN||22.255|113.467|382|Tanzhou Zhen
 Wellington|NZ||-41.287|174.776|382|Hie-ling-dong;Ouellin'nkton;Ouellinkton;Te Whanga-nui-a-Tara;Ueligitone;Uelingtun;Velingtan;Velington;Velingtona;Velingtonas;Velingtono;Vellington;Vellingtonia;Vellinqton;WLG;Welinton;Wellinton;Weolingtun;Whanga-nui-a-Tara;hui ling dun;oyelintana;raelintana;uerinton;vailigatana;velingatana;velingtana;velingtoni;velintan;vellingtan;wei ling dun;wellingtan;wellingteon;wlyngtwn;wylynghtwn;wylynjtwn
-Mazatlán|MX||23.222|-106.419|382|
-Nizhny Tagil|RU||57.919|59.965|381|
-Irapuato|MX||20.671|-101.356|381|
-Ichinomiya|JP||35.300|136.800|380|
-Aswān|EG||24.091|32.899|380|
-Savar|BD||23.849|90.250|379|
-Iaşi|RO||47.167|27.600|379|
-Krugersdorp|ZA||-26.086|27.775|379|
-Pānihāti|IN||22.691|88.374|379|
-Shibganj|BD||25.001|89.323|379|
-Caucaia|BR||-3.736|-38.653|378|
-Iquitos|PE||-3.748|-73.253|378|
-Toyohashi|JP||34.767|137.383|377|
-Hechuan|CN||29.992|106.265|377|
-Pétionville|HT||18.512|-72.285|377|
-Utrecht|NL||52.091|5.122|376|
-Rajamahendravaram|IN||17.005|81.778|376|
-Cariacica|BR||-20.264|-40.420|376|
-Yogyakarta|ID||-7.801|110.365|376|
-Dhule|IN||20.901|74.777|376|
-Yanzhou|CN||35.553|116.829|376|
-Minato|JP||34.215|135.150|375|
-Puchong|MY||3.000|101.617|375|
+Mazatlán|MX||23.222|-106.419|382|Ciudad Mazatlan;MZT;Macatlan;Masatlan;Masatlanas;ma sa te lan;masateullan;masatoran;mzatlan  synalwa
+Nizhny Tagil|RU||57.919|59.965|381|Nizhne-Tagil'skiy;Nizhni Tagil;Nizhnii Tagil;Nizhnij Tagil;Nizhniy Tagil;Nizjnij Tagil;Niznji Tagil
+Irapuato|MX||20.671|-101.356|381|Irapuatas;Iraputa;ayrabwatw;ayrapwatw;ayrpwatw  gwankhwatw;yi la pu a tuo
+Ichinomiya|JP||35.300|136.800|380|Ichinomija;Itinomija;Itinomiya;Itinomiya-chhi;Owari-ichinomiya;achynwmya  aychy;aychynwmya  aychy;aytshynwmya;ichinomiya si;xi chi noa mi ya;yi gong;yi gong shi
+Aswān|EG||24.091|32.899|380|ASW;Assouan;Assuan;Assuao;Asszuan;Asuan;Asuanas;Asuano;Asvan;Es-Suan;Eswan;Syena;Syene;Syeue;a si wang;aseuwan;asuani;asuwan;asvana
+Savar|BD||23.849|90.250|379|Sabhar;Savar Upazila;cavar ul mavattam;sabhara upajela;sabhara upajila
+Iaşi|RO||47.167|27.600|379|Copou;Copou-Targ;Eas;Galata;IAS;Iasio;Iassium;Ilasi;Jas;Jasai;Jash;Jasi;Jassenmarkt;Jassi;Jassy;Jasy;Jaszvasar;Jaßenmarkt;Munteni;Pacurari;Pacuret;Podgoria;Socol;Socola;Yas;Yashi;Yasi;Yassi;Yassy;Yassı;ayashy;iyasi;ya xi;yach;yasa;yash;yashy
+Krugersdorp|ZA||-26.086|27.775|379|Krjugersdorp;Krjugersdorpa;Krugersdorpas;ke lu ge si duo pu
+Pānihāti|IN||22.691|88.374|379|Panikhati
+Shibganj|BD||25.001|89.323|379|Shibgandzh;Sibganj
+Caucaia|BR||-3.736|-38.653|378|Kaukaia;Soure
+Iquitos|PE||-3.748|-73.253|378|IQT;Ikitas;Ikitos;Ikitosas;Ikitus;Iquitum;akytws;aykytws;ikitosa;ikitoseu;ikitosu;xiki tos;yi ji tuo si
+Toyohashi|JP||34.767|137.383|377|Toekhasi;Tojohashi;Tojokhashi;Tojokhasi;Toyohashi-shi;Toyohasi;Toyohasi-chhi;Toyohasyi;doyohasi si;feng qiao shi;li qiao;li qiao shi;thoa yoa ha chi;twywhashy  aychy;twywhashy  aytshy
+Hechuan|CN||29.992|106.265|377|Heyang;Ho-ch'uan;Ho-ch'uan-hsien;Ho-ch'uan-shih;Ho-chou;Hochow;Hochwan;Hochwan-hsien;Khehchuan'
+Pétionville|HT||18.512|-72.285|377|Petyon-Vil;Ville de Petion-Ville
+Utrecht|NL||52.091|5.122|376|Magaalada Utrecht;Outrechte;Owtrext;Traiectum ad Rhenum;UTC;Utert;Utrech;Utrechtas;Utrehkht;Utreht;Utrehta;Utrehto;Utrei;Utrekht;Utrekht khot;Utreque;Utrext;awtrkht;utrekhata;utrekhta;witeuleheuteu;wu de lei zhi;yu the rkt;yutirekiti;yutorehito;yutrekhata;yutrekhta;ywtrkht;ywtrykht
+Rajamahendravaram|IN||17.005|81.778|376|RJA;Radzhamandri;Rajahmondry;Rajahmundri;Rajahmundry;Rajamahendri;Rajamandri
+Cariacica|BR||-20.264|-40.420|376|Kariakika;QRJ
+Yogyakarta|ID||-7.801|110.365|376|DI Yogyakarta;DIY;Djogjakarta;Djokja;Djokjakarta;Dzhodzhakarta;Dzhok'jakarta;Dzogdzakarta;Dzogjakarta;Gionkiakarta;JOG;Jogjakarta;Jogjakarto;Jogyakarta;Jokjakarta;Jokyakarta;Kota Yogyakarta;Kuta Yogyakarta;Kutha Ngayogyakarta;jogujakaruta shi;ri re;yog-yakaleuta;ywgyakarta;ywjyakrta;yxk ya kar ta
+Dhule|IN||20.901|74.777|376|Dhulia;Dkhule;Dule;dwlh;tu lai
+Yanzhou|CN||35.553|116.829|376|Ch'ie-fou;Jan'chzhou;Tzeyang;Tzu-yang;Tzu-yang-ch'eng;Tzu-yang-hsien;Yen-chou;Yenchow;Yenchow-fu;Yenzhou
+Minato|JP||34.215|135.150|375|Shimminatocho;Shinkomachi;cou
+Puchong|MY||3.000|101.617|375|Puchong New Village
 Ondo|NG||7.093|4.835|375|
-Pingyin|CN||36.283|116.445|375|
-Rohtak|IN||28.894|76.589|374|
-Bhawana|PK||31.569|72.649|374|
-Rustenburg|ZA||-25.668|27.242|374|
-Bakersfield|US|CA|35.373|-119.019|374|
-Xuanhua|CN||40.612|115.065|373|
-Emalahleni|ZA||-25.871|29.233|373|
-Bafoussam|CM||5.478|10.418|373|
-Thủ Dầu Một|VN||10.980|106.652|373|
-Takasaki|JP||36.333|139.017|373|
-Seremban|MY||2.730|101.938|373|
-Miguel Hidalgo|MX||19.434|-99.200|373|
-Nagano|JP||36.650|138.183|373|
-Tawau|MY||4.245|117.891|373|
-Cardiff|GB||51.480|-3.180|372|
-Dachang|CN||31.309|121.415|372|
-Đống Đa|VN||21.013|105.825|372|GJong GJa
-Chitungwiza|ZW||-18.013|31.076|371|
-Fenghuang|CN||27.936|109.600|370|
-Umuahia|NG||5.525|7.495|370|
-Puerto La Cruz|VE||10.214|-64.633|370|
-Uşak|TR||38.674|29.406|369|
-Bharatpur|NP||27.680|84.436|369|
-Itaquaquecetuba|BR||-23.486|-46.348|369|
-Natore|BD||24.411|88.987|369|
-6th of October City|EG||29.817|31.050|369|
-Leicester|GB||52.639|-1.132|369|
-Cascavel|BR||-24.956|-53.455|368|
+Pingyin|CN||36.283|116.445|375|P'ing-yin-hsien;Pinuin'
+Rohtak|IN||28.894|76.589|374|Rokhtak;luo he ta ke;rohataka;rwhtak;rwtk
+Bhawana|PK||31.569|72.649|374|Banava;Bawana;Bchavana;Bhanawa;Bhavana;Bhowana;Bkhavana;ba'oyana;bahwaa;bhawna;bhwanh;pavana
+Rustenburg|ZA||-25.668|27.242|374|Restenberha;Rjustenburg;Rustemburg;Rustemburgo;Rustenburgas;lei si teng bao;luseutenbeogeu;rastnbrg;rstnbwrg;rus then beirk;rustenabarga;rusutenburuku;rwstnbrgh
+Bakersfield|US|CA|35.373|-119.019|374|Alkali City;BFL;Beikersfilda;Beikersfildas;Beikersfilnt;Bejkersfild;Bejkursfijld;Beykersfild;Kern Island;bei ke si fei er de;beikeojeupildeu;bekarsaphilda;bekazufirudo;bykrsfyld;bykrzfyld  kalyfrnya;byyqrspyld
+Xuanhua|CN||40.612|115.065|373|Ch'ang-chia-k'ou-shih;Hsuan-hua;Hsuan-hua-ch'eng;Hsuan-hua-hsien;Hsuan-hua-shih;Suan'khua;Suanhwa
+Emalahleni|ZA||-25.871|29.233|373|Ehmalakhleni;Vitbank;Vitbankas;Witbank;wei te ban ke
+Bafoussam|CM||5.478|10.418|373|BFX;Bafousam;Bafusam;Bafusama;Bafusamas;Bafussam;Bafussama;Befoussam;ba fu sa mu;bafwsam;baphausama;baphusama;bapusam
+Thủ Dầu Một|VN||10.980|106.652|373|Phu Cuong;Thu Dau Mot City;Tkhu Dau Mot;Tkhuzaumot;thu da'u mata;thu da'u mota;thu seiwhmt;thw daw mwt;touzaumotto;tu long mu shi she;tujeoumos;tw daw mwt;tw dayw mwt
+Takasaki|JP||36.333|139.017|373|Takasaki-chhi;dakasaki si;gao qi;gao qi shi;takasaky;takasaky  gwnma;tha ka saki
+Seremban|MY||2.730|101.938|373|Cirampan;Fu-yung-su;Serehmban;Shuang Xi Wu Rong;Soghomban;Sungai Ujong;fu rong shi;hua cheng;sarembana;seremabana;serembana;seuleumban;srem ban;srmban;surenban
+Miguel Hidalgo|MX||19.434|-99.200|373|Migel Khidalgo
+Nagano|JP||36.650|138.183|373|Nagano-shi;zhang ye;zhang ye shi
+Tawau|MY||4.245|117.891|373|TWU;Tavau;Tawao;dou hu;tavav;tawaw
+Cardiff|GB||51.480|-3.180|372|CWL;Caerdydd;Cairdiff;Cardiffa;Cayr Deeth;Kadif;Kardif;Kardifa;Kardifas;Kardiff;Kardip;Kardydh;Kardyf;Karntif;Kerdiz;jia de fu;kadifu;kadipeu;karadifa;kardipha;kartihp;khardif f
+Dachang|CN||31.309|121.415|372|Dachan;Ta-ch'ang;Ta-ch'ang-chen
+Đống Đa|VN||21.013|105.825|372|GJong GJa;Dong Da
+Chitungwiza|ZW||-18.013|31.076|371|Chitungviza;Chytungviza;Citungviza;chytwngwyza
+Fenghuang|CN||27.936|109.600|370|Fenkhuan'
+Umuahia|NG||5.525|7.495|370|Umuahia-Ibeku;Umuakhia;Umuakhija;amwahya;amwhya;awmwahya;umu'ahiya;wu mu a xi ya
+Puerto La Cruz|VE||10.214|-64.633|370|Puehrto La Kruz;Puehrto-la-Krus;Puerto Cruz;Puerto La Krus;Puerto de La Cruz;Puerto la Krusas;bwyrtw la krwz;la ke lu si gang
+Uşak|TR||38.674|29.406|369|Flaviopolis;Ouchak;Ousak;Temenothyrae;USQ;Usakas;Uschak;Usha;Ushak;Ushaq;awshak;usaka;ushaki;ushaku;usyakeu;wu sha ke
+Bharatpur|NP||27.680|84.436|369|BHR;Baratpura;Baratpuras;Bcharatpour;Bkharatpur;balaspuleu;baratopuru;baratpwr  npal;bharatapura;bharatapura mahanagara;bharatapura  nepala;bhrtpwr;paretpur;po luo duo bu er
+Itaquaquecetuba|BR||-23.486|-46.348|369|Itakakeketuba;Itaquaquicetuba
+Natore|BD||24.411|88.987|369|Nator
+6th of October City|EG||29.817|31.050|369|6 October City;Gorod im. 6 Oktjabrja;Madinat Sittah Uktubar;October 6
+Leicester|GB||52.639|-1.132|369|Caerlyr;Lecestro;Leicestria;Leiscester;Lestehr;Lester;Lestera;Lesteris;Lestur;Leysester;QEW;lai si te;laystr;les texr;leseuteo;lstr;resuta
+Cascavel|BR||-24.956|-53.455|368|CAC;Kaskavel;Kaskavelas;Krotalias;Naer-ourouler;Ular derik;bang-ulbaem;ka si ka wei er;kasakabhela;mar zngy;ngu hang krading
 Canberra|AU||-35.283|149.128|368|CBR;Camberra;Canberrah;Kamberra;Kambra;Kampera;Kanapera;Kanbera;Kanbero;Kanberr;Kanberra;Kanberrae;Kanberre;Kham-phi-la;kaenbeola;kainabara;kainberra;kan pei la;kanabera;kanbra;kanpara;kenabera;kyanabara;kyanabera;kyanbera;kynbra;qnbrh
-Avellaneda|AR||-34.660|-58.367|368|
-Praia Grande|BR||-24.006|-46.403|367|
-Nara-shi|JP||34.685|135.805|367|
-Florence|IT||43.779|11.246|367|
-Ahilyanagar|IN||19.095|74.738|367|
-Kollam|IN||8.881|76.585|367|
-Huanggang|CN||30.451|114.870|367|
-Bradford|GB||53.794|-1.752|366|
-Sukabumi|ID||-6.918|106.927|366|
-Bilāspur|IN||22.080|82.155|366|
-Malabon|PH||14.673|120.940|366|
-Franca|BR||-20.539|-47.401|365|
-Cleveland|US|OH|41.499|-81.695|365|
-Iseyin|NG||7.970|3.596|365|
-Etobicoke|CA||43.644|-79.570|365|
-Yenagoa|NG||4.927|6.268|365|
+Avellaneda|AR||-34.660|-58.367|368|Avel'janeda;Avelaneda;a wei ya nei da;abejaneda;abeyaneda;afyanyda;avelianeda;awyanda;awylanyda;ebhelaneda;evelaneda
+Praia Grande|BR||-24.006|-46.403|367|Praja Grande;Praja-Grandi;Prajja-Grandi;da pu la ya;pra'iya grande
+Nara-shi|JP||34.685|135.805|367|Nara;nai liang;nai liang shi;nala si
+Florence|IT||43.779|11.246|367|FLR;Fflorens;Firenca;Firence;Firense;Firenz;Firenze;Firenzi;Flarehncyja;Florans;Floransa;Florenc;Florenca;Florenceje;Florenci;Florencia;Florencie;Florencij;Florencija;Florencja;Florenco;Florens;Florensa;Florensiya;Florensya;Florenta;Florentia;Florentzia;Florenz;Lungsod ng Florencia;Sciorenza;fei leng cui;firentsue;flwrans;flwrns;flwrnsa;flxrens;fu luo lun sa;peullolenseu;phlorens;phlorensa;pilenche;plorentsia;pyrnzh
+Ahilyanagar|IN||19.095|74.738|367|Ahmednagar;Akhmednagar;ahamedanagara;ahilyanagara;ahmd nghr;ahmd ngr;ahmd njr;ahmdnajar;ahmdnqr;akamatnakar
+Kollam|IN||8.881|76.585|367|Coilum;Coulao;Desinganadu;Kolam;Kolamo;Kullamalai;Kvilon;Quilon;keallam;kollama;korramu;kui long;kwlam;kwlm
+Huanggang|CN||30.451|114.870|367|Chuang-kang;Hoang Cuong;Huanggang Shi;Hwang Chau;Hwang Chow;Khuangan;Khuangang;Ng-kng-chhi;Uong-gong;Wangchau;Wangchou;hwang-gang si;hwangang
+Bradford|GB||53.794|-1.752|366|BRF;Bradanford;Bradfordas;Brantfornt;Bredford;Bredforda;Brehdfard;Brehdford;ba la fu te;beulaedeupeodeu;bradfwrd;brdpwrd;bredpordi;bu la de fu de;buraddofodo
+Sukabumi|ID||-6.918|106.927|366|Kota Sukabumi;Kutha Sukabumi;Soekaboemi;su jia wu mei;swkabwmy
+Bilāspur|IN||22.080|82.155|366|Bilaspura;PAB
+Malabon|PH||14.673|120.940|366|Tanong
+Franca|BR||-20.539|-47.401|365|FRC;Franka;Franko;fu lang ka;furanka;phranka
+Cleveland|US|OH|41.499|-81.695|365|CLE;Cleaveland;Forest City;Klevalehnd;Kliulend;Klivelant;Klivland;Klivlandas;Klivlando;Klivlend;Klivlenda;ka fu lan;ke li fu lan;keullibeullaendeu;kilivlant;klebhilyanda;klivhalanda;klyfland;klywlnd;kuriburando;qlyblnd
+Iseyin|NG||7.970|3.596|365|Isejin
+Etobicoke|CA||43.644|-79.570|365|Etobikoke
+Yenagoa|NG||4.927|6.268|365|Jenagoa;Yenaqoa;Yenegoa;ienagoa;iyenagoya;yenagwa;ynagwa
 Gboko|NG||7.323|9.001|365|
-Samba|AO||-8.880|13.196|365|
-Olinda|BR||-8.009|-34.855|365|
-Pyeongtaek|KR||36.995|127.089|365|
-Petare|VE||10.477|-66.808|365|
-Bến Cát|VN||11.150|106.600|365|
-Anqiu|CN||36.434|119.192|364|
-Alanya|TR||36.544|32.000|364|
-Larkana|PK||27.559|68.212|364|
-Al Qadarif|SD||14.035|35.383|364|
-Hrodna|BY||53.676|23.829|364|
-Cibinong|ID||-6.482|106.854|363|
-Nawabshah|PK||26.239|68.404|363|
-New Orleans|US|LA|29.955|-90.075|363|
-Keelung|TW||25.131|121.741|362|
-Malmö|SE||55.606|13.001|362|Malmoe
-Jizhou|CN||37.551|115.569|362|
-Manukau City|NZ||-36.993|174.880|362|
-Maradi|NE||13.500|7.102|362|
-Burewala|PK||30.167|72.650|362|
-Ataşehir|TR||40.983|29.117|362|
-Blumenau|BR||-26.919|-49.066|361|
-Nanqiao|CN||30.916|121.449|361|
-Mingora|PK||34.779|72.363|361|
-Santarém|BR||-2.443|-54.708|361|
-Wuppertal|DE||51.256|7.148|361|
-Ulan-Ude|RU||51.826|107.600|360|
-Huocheng|CN||44.053|80.872|360|
-Ijebu Ode|NG||6.819|3.917|360|
+Samba|AO||-8.880|13.196|365|Szamba;sanba
+Olinda|BR||-8.009|-34.855|365|ao lin da;ollinda;orinda;xo ling da
+Pyeongtaek|KR||36.995|127.089|365|Heitaku;Heitaku-ri;P'yongt'aek;P'yongt'aeng-ni;Peongtaek;Phyeng-thaik;Pyeongtaeg;Pyeongtaek-si;Pyongtak;pyeongtaegsi
+Petare|VE||10.477|-66.808|365|pei ta lei;petale
+Bến Cát|VN||11.150|106.600|365|Ben Kat
+Anqiu|CN||36.434|119.192|364|An-ch'iu;An-ch'iu-hsien;An-kiu;Anciu;Ankiuhsien
+Alanya|TR||36.544|32.000|364|Alaia;Alaiye;Alan'ja;Alanija;Alaya;Coracesium;a la ni ya;alania;alanyh;allania;aran'ya
+Larkana|PK||27.559|68.212|364|Larkane
+Al Qadarif|SD||14.035|35.383|364|Al Kadarif;Ehl'-Kadarif;El Gedaref;El Kadarif;El-Gadarif;GSU;Gadaref;Gadarif;Gedaref;ala kadaripha;alqdarf;arukadarifu;jia da li fu
+Hrodna|BY||53.676|23.829|364|GNA;Gardinas;Garodnja;Goradnia;Grodna;Grodno;furodona;ge luo de nuo;ghrwdnw;grodano;grwdna;grwdnw;heulodeuna;hwrdnh;krxd no
+Cibinong|ID||-6.482|106.854|363|Chibinong;Chibinung;Sibinonge;Tjibinong
+Nawabshah|PK||26.239|68.404|363|Navabshakh;WNS
+New Orleans|US|LA|29.955|-90.075|363|Bagong Orleans;Big Easy;Cene Orlean;Crescent City;La Nouvelle-Orleans;MSY;N'ju-Orlean;N'ju-Orleans;NOLA;Naujasis Orleanas;Nawlins;Nea Orleani;Neu Orleans;Neuva Orleans;Nieuw Orleans;Nju Orliuns;Nog Orlean;Nor Orlean;Nouvelle Orleans;Nov-Orleano;Nov-Orleans;Nova Aurelia;Nova Orleaes;Nova Orleans;Novij Orlean;Novy Arlean;Novyj Orlean;Nowy Orlean;Nowy Uorlean;Nueva Orleans;Nuoba Orleanes;Nuorleana;Nyu-Orlean;Orleans Parish;The Big Easy;U Orlean;Uz Orlean;Yancuic Orleans;Yengi Orlean;akhali orleani;awrlynz parsh;n'yu orlins;n'yu orlinsa;n'yu orliyansa;new orleans louisiana;ni wx xr lins;ni'u aralinsa;niu ao liang;niyu orlens;nyuollieonseu;nyuorinzu;nyw awrlynz;nywawrlyan  lwyyzyana;oralensa parisa;xin ao er liang
+Keelung|TW||25.131|121.741|362|Chi-lung;Chi-lung-shih;Co Long;Czilun;Gie-leng;Jilong;Jilongshi;Jilongshih;Ke-lang-chhi;Ki-lung-su;Kota Keelung;Shi-lun;Ti-lung;jilung si;ky lngh
+Malmö|SE||55.606|13.001|362|Malmoe;MMA;Mal'mjo;Malme;Malmey;Malmogia;Malmø;ma er mo;malamo;malmw;marume;myalamo
+Jizhou|CN||37.551|115.569|362|Chi;Chi-chou;Chi-hsien;Chi-hsien-ch'eng-kuan;Czichzhou;Jixian;Kichownan;Kihsien
+Manukau City|NZ||-36.993|174.880|362|Manukau
+Maradi|NE||13.500|7.102|362|MFQ;Maradis;maladi;marady  nayjr;mrady
+Burewala|PK||30.167|72.650|362|Bur'juala
+Ataşehir|TR||40.983|29.117|362|Atasekhijr
+Blumenau|BR||-26.919|-49.066|361|BNU;balumena'u;beullumenau;blwmynaw;bu lu mei nao;burumenau
+Nanqiao|CN||30.916|121.449|361|Feng-hsien;Feng-hsien-ch'eng;Feng-hsien-hsien;Fengsien;Fengxian;Nan-ch'iao;Nan-ch'iao-chen;Nanciao;Nankiao
+Mingora|PK||34.779|72.363|361|Min'nkaora;Mingaora;Minqora;migora;min ko ra;minangora;ming ge la;ming jiao la;ming-gola;mngwra;myngwra;myngwrh;mynjwra
+Santarém|BR||-2.443|-54.708|361|STM;Santarem i Brasil;Santaren;Santarenas;sang ta rey;santaleng;santary  para;sheng ta lun;sntrm
+Wuppertal|DE||51.256|7.148|361|Boupertal;UWP;Vupertal;Vupertale;Vupertalis;Vuppertal;Wupperdaal;bupeotal;fwbrtal;vupartala;vuppataru;wu po ta er;wuph phe xrthal;wwprtal;wwprtl
+Ulan-Ude|RU||51.826|107.600|360|Oelan-Oede;Oulan Ounte;Oulan-Oude;UUD;Ulaan-Udeh;Ulan-Udeh;Ułan-Ude;Verkhne-Udinsk;awlan awda;awlan awdh;ulana-ude;ullan-ude;wu lan wu de
+Huocheng|CN||44.053|80.872|360|Huocheng County;Khuochehn;huo cheng xian
+Ijebu Ode|NG||6.819|3.917|360|Idzhebu-Ode
 Maseru|LS||-29.317|27.483|360|MSU;Maserou;Maseruo;Mazerou;ma sai lu;ma xie lu;maceru;maselu;masrw;masyrw;msrw
-Bhilwara|IN||25.347|74.641|359|
-Aurora|US|CO|39.729|-104.832|359|
-Viciebsk|BY||55.190|30.205|359|
-Sultanbeyli|TR||40.961|29.271|358|
-Taraz|KZ||42.898|71.373|358|
-Yangsan|KR||35.342|129.034|358|
-San Jose del Monte|PH||14.814|121.045|358|
-Abū al-Kahṣīb|IQ||30.443|47.878|358|
-Gwangmyeong|KR||37.477|126.866|358|
-Zanjan|IR||36.676|48.496|357|
-Neiva|CO||2.930|-75.280|357|
-Iwaki|JP||37.050|140.883|357|
-Vladimir|RU||56.139|40.400|357|
-Tete|MZ||-16.156|33.587|357|
-Bacoor|PH||14.459|120.939|357|
-Uberaba|BR||-19.748|-47.932|357|
-Wakayama|JP||34.233|135.167|357|
-Brahmapur|IN||19.312|84.793|357|
-Fengshan|TW||22.627|120.361|356|
-Fatih|TR||41.023|28.941|356|
-Misratah|LY||32.375|15.093|356|
-Cuíto|AO||-12.383|16.933|355|
-Benito Juarez|MX||19.398|-99.158|355|
-Qyzylorda|KZ||44.853|65.509|355|
-Sinjhoro|PK||26.030|68.809|355|
-Kawagoe|JP||35.909|139.485|355|
-Takatsuki|JP||34.848|135.617|354|
-Muzaffarpur|IN||26.123|85.391|354|
-Tapachula de Córdova y Ordóñez|MX||14.911|-92.265|354|
-Lhoka|CN||29.243|91.772|354|
-Villahermosa|MX||17.986|-92.939|354|
+Bhilwara|IN||25.347|74.641|359|Bkhilvara
+Aurora|US|CO|39.729|-104.832|359|Avrora;Fletcher;Orora;ao luo la;arwra  klradw;awrwra;olola
+Viciebsk|BY||55.190|30.205|359|VTB;Vicebsk;Vicebsko;Vicebszk;Vit'b'sku;Vitebs'k;Vitebscum;Vitebska;Vitebskas;Vitepsk;Vitsebsk;Vitsemp'sk;Vitsiebsk;Vitsyebsk;Witebsk;Wizebsk;bhitebaska;bichebseukeu;fytybsk;vitebasaka;vitebaska;vitebisiki;vuitsuepusuku;wei jie bu si ke;wi tebskh;wtybsk;wytbsk;wytbsq
+Sultanbeyli|TR||40.961|29.271|358|Sultanbejlij
+Taraz|KZ||42.898|71.373|358|Aulie-Ata;Auliye-Ata;DMB;Dzhambul;Jambul;Talas;Taras;Taraza;Tarazas;Toraz;Zhambyl;ta la ci;talajeu;taraja;tarazu;traz
+Yangsan|KR||35.342|129.034|358|Jangsan;Jansan;Ryosan;Ryozan;liang shan shi;yangsansi
+San Jose del Monte|PH||14.814|121.045|358|Kota San Jose del Monte;San Jose del Monte City;San-Joseo de la Monto;San-Khose-del'-Monte;sanhosedelmonte
+Abū al-Kahṣīb|IQ||30.443|47.878|358|Abu Al-Kakhsib
+Gwangmyeong|KR||37.477|126.866|358|Gvangmeong;Kwangmyong;guang ming shi;gwangmyeongsi
+Zanjan|IR||36.676|48.496|357|JWN;Zandschan;Zandzan;Zendzhan;Zenjan;znjan
+Neiva|CO||2.930|-75.280|357|NVA;Nejva;ne'ibha;neiba;neyiva;nyfa;nywa
+Iwaki|JP||37.050|140.883|357|Banjsingz Si;Iuaki;Ivaki;Iwaki-chhi;aywaky  fwkwshyma;iwaki shi;iwaki si;lwaky;pan cheng;pan cheng shi;xi waki
+Vladimir|RU||56.139|40.400|357|Blantimir;Uladzimir;Ulatimer;Vladimir khot;Vladimir shaary;Vladimira;Vladimiras;Vlagyimir;Volodimir;Volodimiria;Wladimir;Wladymir;Wlodzimierz;Władymir;Włodzimierz;beulladimileu;fladymyr;fu la ji mi er;urajimiru;vladimiri;wladymyr;wldymyr
+Tete|MZ||-16.156|33.587|357|TET;Vila-de-Santiago-Maior;tai te;teteu;tth;tyth;tyty
+Bacoor|PH||14.459|120.939|357|Bacoor Lakanbalen;Bakoor;Lungsod ng Bacoor;bakwwr
+Uberaba|BR||-19.748|-47.932|357|UBA;wu bei la ba
+Wakayama|JP||34.233|135.167|357|Vakajama;Wakayama-shi;he ge shan;he ge shan shi
+Brahmapur|IN||19.312|84.793|357|Berhampore;Berhampur;Berkhampur;Brahmapuramu;Brahmapuras;Bramapur;Ganjam;barampuram;brahmapura;brahmapuram;brhmapwr;bu la he ma pu er
+Fengshan|TW||22.627|120.361|356|Fehnshan';Feng-san;Feng-shan-chieh;Fengsanas;Fongshan;Fongshan District;Fung-san-khi;Kao-hsiung;Kao-hsiung-hsien;Phuong Son;feng shan qu;peongsan gu
+Fatih|TR||41.023|28.941|356|Fatijkh
+Misratah|LY||32.375|15.093|356|Al Misratah;MRA;Madinat Misratah;Misrata;Misrataa;Misurata;misarata;misarataha;misiratahi;msrath;msratt;myswrth
+Cuíto|AO||-12.383|16.933|355|Bie;Bihe;Kuito;SVP;Silva Porto;Vila Salva Porto;kuyito;kwytw
+Benito Juarez|MX||19.398|-99.158|355|Benito-Khuares
+Qyzylorda|KZ||44.853|65.509|355|Ak-Mechet;Fort Perovskij;Fort Perovsky;KZO;Khizilorda;Kizilorda;Kizilornta;Kozolorda;Kuzulorda;Kyzylarda;Kyzylorda;Kyzyłorda;Kzyl-Orda;Kızılorda;Perovsk;Qizilo'rda;Qysylorda;Qızılorda;ke zi lei ao er da;khuy si lxx r da;kijilloleuda;kijilorada;kijilorda;kuzuroruda;kyzylwrda;qyzyl arda;qyzylwrda;qzl awrda
+Sinjhoro|PK||26.030|68.809|355|Sinijkhoro;Sinjihoro
+Kawagoe|JP||35.909|139.485|355|Kavagoe;Kavagoeh;Kawagoe-chhi;chuan yue;chuan yue shi;gawago-e si;kawaghwyh;kawagwyh  saytama;kha wa ngoa xea
+Takatsuki|JP||34.848|135.617|354|Takacuki;Takatuki;gao gui;gao gui shi
+Muzaffarpur|IN||26.123|85.391|354|MZU;Mouzafarpour;Muzafarpur;Muzafarpura;Muzafarpuras;Tirhoot;majahpharapura;mu saffa phex;mu zha fu fa er pu er;mucaparpur;mucapparpur;mujapaleupuleu;mujaphar pur;mujaphpharapura;mujhaphpharapura;muphajjarapura;muzaffarupuru;mzfr pwr;mzfrbwr
+Tapachula de Córdova y Ordóñez|MX||14.911|-92.265|354|TAP;Tapachula;Tapachule;Tapacula;ta pa qiu la;tapachwla
+Lhoka|CN||29.243|91.772|354|Chethang;Lkhoka;Nedong;Shannan;Zetang;shan nan shi
+Villahermosa|MX||17.986|-92.939|354|Cualnezcaltepec;VSA;Vil'jaehrmosa;Vil'jakhermosa;Vilaermosa;Viljaermosa;Viljahermosa;bhilaharmosa;bi ya ai er mo sa;biya-eleumosa;biyaerumosa;byayrmwsa;fylahyrmwsa;vilaharamosa;vilaharmosa;vilaherimosa;viliaermosa;wylahrmsa  tabaskw;wylahrmwsa
 Setapak|MY||3.207|101.727|353|
-Mahilioŭ|BY||53.909|30.340|353|
-Bandar Abbas|IR||27.186|56.281|352|
-Ras Al Khaimah|AE||25.790|55.943|352|
-Cabimas|VE||10.399|-71.452|352|
-Kendari|ID||-3.978|122.515|351|
-Honolulu|US|HI|21.307|-157.858|351|
-Anaheim|US|CA|33.835|-117.915|351|
-Tarsus|TR||36.918|34.893|351|
-Pengze|CN||29.899|116.546|350|
-Bahir Dar|ET||11.594|37.391|350|
+Mahilioŭ|BY||53.909|30.340|353|MVQ;Magiljou;Maguilov;Mahileu;Mahiljou;Mahiljov;Mahiljow;Mahilou;Mahilyow;Mogil'ov;Mogilev;Mogileva;Mogilew;Mogiliavas;Mogiliovas;Mogiljov;Mogiljow;Moguilev;Mohylew;mogilebha;mogiliva;mogiryofu;mwghylyf;mwgylb;mwgylf;mwgylyf;mwhylb
+Bandar Abbas|IR||27.186|56.281|352|BND;Bandar Abas;Bandar 'Abbasi;Bandar-Abbasz;Bandar-Abbos;Bandar-e Abbas;Bandare Abasas;Bander Abbas;Bantar Ampas;Bendehr-Abas;Bender Abas;Bender Abbas;Bender Ebbas;Cambarao;Gombroon;Gumrun;Port Comorao;a ba si gang;ban dar xab bas;bandaleuabaseu;bandara abbasa;bandara-e-abbasa;bender-abasi;gumbrun
+Ras Al Khaimah|AE||25.790|55.943|352|Julfa;Khaimah;RAK City;RKT;Ra's al Khaymah;Ra's al-Chaima;Ras Al Khaimah City;Ras al Hajma;Ras al-Chajma;Ras el Khaimah;Ras el Khajma;Ras el-Kheima;Ras Əl-Xayma;Ras-al'-Khajma;Ras-ehl'-Khajma;Resue'l-Hayme;Resü'l-Hayme;ras alkhymh;ras alkhymt;rasa ala kha'imaha;rasa ala khaima
+Cabimas|VE||10.399|-71.452|352|CBS;Caramas;Kabimas;Kabimasas;ka wei ma si;kabymas
+Kendari|ID||-3.978|122.515|351|KDI;Kendaris;Kota Kendari;Kutha Kendhari;ken da li;keundali;kndary;kndry  andwnzy
+Honolulu|US|HI|21.307|-157.858|351|Anorourou;Big Pineapple;Chonoloulou;Gana-Rura;Gana-ruru;Ganalulu;Ganaruro;Gonolulu;HNL;Hana-Rura;Hana-ruru;Honoloulou;Honolulo;Honoruru;Khonolulu;Than-hiong-san;The Big Pineapple;hanalulu;hanululu;honalulu;honollullu;hwnwlwlw;tan xiang shan
+Anaheim|US|CA|33.835|-117.915|351|ANA;Anachaim;Anahaima;Anahaym;Anaheimas;Anakhajm;Campo Aleman;a na hai mu;aeneohaim;an na han;anahaimi;anahaym  kalyfrnya;enaha'ima
+Tarsus|TR||36.918|34.893|351|Antiochia ad Cydnum;Tars;Tarsas;Tarse;Tarso;Tarson;Tarsos;Tarsous;Tarsus i Mersin;Tersus;da shu;taleususeu;tarsusi;tarsws;tarususu;trsws;trsws  mrsyn
+Pengze|CN||29.899|116.546|350|P'eng-tse;P'eng-tse-hsien;P'eng-tse-hsien-ch'eng;Pang-tsis Hien;Pehnczeh;Pengtsch;Pengtseh;Pengtseh-hsien
+Bahir Dar|ET||11.594|37.391|350|BJR;Babardur Georgis;Bachr-Ntar;Bahar;Bahar Dar;Bahar Dar Ghiorghis;Baher Dar;Baherdar-Giyorgis;Bahr Dar;Bahrdar Giyergio;Bahrdar Giyorgis;Bahyr Dar;Bakhir Dar;Bakhr-Dar;ba he da er;bahileudaleu;bahr-dari;bhr dar;bhr dr
 Punāsa|IN||22.235|76.393|350|
-Xilinhot|CN||43.939|116.070|350|
-São José dos Pinhais|BR||-25.530|-49.208|350|
-Quelimane|MZ||-17.879|36.888|350|
-Arkhangel’sk|RU||64.546|40.552|350|
-Muzaffarnagar|IN||29.471|77.703|350|
-Hulunbuir|CN||49.211|119.756|349|
-Dumai|ID||1.667|101.443|349|
-Sikasso|ML||11.318|-5.667|349|
-Sanandaj|IR||35.315|46.999|349|
-Chita|RU||52.043|113.492|349|
+Xilinhot|CN||43.939|116.070|350|Silinkhot;Xilinhaote Shi;Xiritala;Xiritala Jiedao;xi lin hao te
+São José dos Pinhais|BR||-25.530|-49.208|350|San-Zhoze-dus-Pin'jajs;Sao Jose dos Pinhaes;Sao Zhose dos Pinajs;saw khwzh dws pynhays
+Quelimane|MZ||-17.879|36.888|350|Kelimane;Kelimaneh;UEL;kavelimana;ke li ma nei;kelimena;kellimaneu;kerimane;klyman;kuwilimane;kuyelimena;kwylyman;kylymany
+Arkhangel’sk|RU||64.546|40.552|350|ARH;Arcangel;Arcangelo;Archangel;Archangelsk;Arhangeljsk;Arhankeli;Arkangeli;Arxanqelsk;Novo-Kholmogory;Novyye Kholmogory;arakhanjalasaka;arkahenjelska;arkhanglsk;arkhanjelaska;arkhanjlsk;aruhangerisuku
+Muzaffarnagar|IN||29.471|77.703|350|Muzafarnagar;mu zha fa er na jia er;mujapharanagara;mujaphpharanagara;mujaphpharanagaram;mujhaphpharanagara;muzaffara nagara;muzaffarunagaru;mzfr ngr
+Hulunbuir|CN||49.211|119.756|349|Khoeloenbuir;Khulunbujr;Khölönbuir;hu lun bei er;hu lun bei er shi
+Dumai|ID||1.667|101.443|349|DUM;Doemai;Dumaj;Kota Dumai
+Sikasso|ML||11.318|-5.667|349|KSS;Sikasas;Sikaso;shikaso;sykasw;xi ka suo
+Sanandaj|IR||35.315|46.999|349|SDG;Sanandadsch;Sanandadz;Sanandago;Sanandij;Senendec;Senendedzas;Senendedzh;Senendehdzh;Senna;Senneh;Sinandij;Sine;Sinneh;sa nan da ji;sanandaja;sina;sinih;snndj
+Chita|RU||52.043|113.492|349|Cita;HTA;Tchita;Tschita;Tsita;Tsjita;chyta;tshyta
 San Pedro|PH||14.360|121.047|349|
-Alicante|ES||38.345|-0.481|349|
-Bimbo|CF||4.257|18.416|349|
-Kalemyo|MM||23.190|94.064|349|
-Belfast|GB||54.597|-5.925|348|
+Alicante|ES||38.345|-0.481|349|A-li-kham-thit;ALC;Akra Leuke;Alacant;Alacante;Alacanti;Alakanto;Alicant;Alikante;Alikanteh;Lucentum;alalaqant;allikante;alykant;alykanth;arikante;xa li kan te
+Bimbo|CF||4.257|18.416|349|Bimo;bimabo;binbo;bmbw;bymbw
+Kalemyo|MM||23.190|94.064|349|KMV;Kalay;Kalaymyo;Kale;Kalem'o
+Belfast|GB||54.597|-5.925|348|BFS;Beal Feirste;Beeal Feirshtey;Belfast City;Belfasta;Belfastas;Belfasto;Belfastum;Belffast;Belpas;Beul-Feirste;Mpelphast;baelpaseuteu;bei er fa si te;belaphasta;belpaseuteu;berufasuto;blfast;pelpast
 Long Bien|VN||21.033|105.900|348|
-Camagüey|CU||21.381|-77.917|348|Camagueey
-Bilbao|ES||43.263|-2.925|347|
-Ambon|ID||-3.696|128.183|347|
-Brest|BY||52.109|23.717|347|
-Ribeirão das Neves|BR||-19.767|-44.087|347|
-Chifeng|CN||42.268|118.964|347|
-Central Coast|AU||-33.430|151.371|347|
-Corrientes|AR||-27.468|-58.834|346|
-Hŭngnam|KP||39.842|127.632|346|
-Gwagwalada|NG||8.943|7.082|346|
+Camagüey|CU||21.381|-77.917|348|Camagueey;CMW;Kamaguehj;Kamaguej;Kamaguey;Puerto Principe;kamagawe;kamaghwyh;kamagu'e;kamagu'eya;kamaguei;kamagwyh;kyamaguye
+Bilbao|ES||43.263|-2.925|347|BIO;Bil'baa;Bilbau;Bilbaum;Bilbaw;Bilbo;Bilbo / Bilbao;Bilmpao;El Bocho;bi er ba e;bil ba xo;birubao;blbaw;bylbaw;bylbayw
+Ambon|ID||-3.696|128.183|347|AMQ;Amboina;Ambon City;Ambonas;Amboyna;Ambun;Kota Ambon;Kutha Ambon;ambn;ambwn;ambwn  malwkw;an wen;anbon
+Brest|BY||52.109|23.717|347|BQT;Beras'ce;Berasc';Berestja;Brehst;Bressicia;Brest Litovsk;Brest i Kviterussland;Brest nad Bugem;Brest-Litowsk;Bresta;Brestas;Bresto;Breszt;Brzesc;Brzesc nad Bugiem;Brzesc-Litewsk;Brzesc-Litewski;Byeras'tsye;be rst;beuleseuteu;biresiti;braisata;brst;brst  blarws;brysq;bu lie si te;buresuto
+Ribeirão das Neves|BR||-19.767|-44.087|347|Neves;Nevez
+Chifeng|CN||42.268|118.964|347|CIF;Cch'-feng;Ch'ih-feng;Ch'ih-feng-chou;Ch'ih-feng-hsien;Ch'ih-feng-shih;Chhak-fung-su;Chhek-hong-chhi;Chiah-hung;Chifehn;Chifeng Shi;Ha-ta;Hongshan Qu;Tschifoeng;Tschiföng;Ulaan Hada;Ulaankhad;Ulanhad;Wu-lan-ha-ta;Xich Phong;cheupeong si;chyfng;chyfyng
+Central Coast|AU||-33.430|151.371|347|Costa Central;Sentral Koast
+Corrientes|AR||-27.468|-58.834|346|CNQ;Ciudad de Corrientes;Karyentehs;Korientes;Korijentes;Korjentesas;Korrientes;Taragui;ke lian te si;kolienteseu;kori'aintasa;korientesu;koriyentesa;kweriyenitesi;kwrynts;kwryynts;qwryynts
+Hŭngnam|KP||39.842|127.632|346|Hungbong-ni;Hungdogi-dong;Hungdogil-tong;Hungdok-2-dong;Hungdok-tong;Hungdoki-dong;Hungdong-ni;Hungnam-dong;Hungnam-ni;Hungyam;Khynnam;Konan;heunglam
+Gwagwalada|NG||8.943|7.082|346|Gwagwaldda
 Avadi|IN||13.115|80.110|346|
-Yunlong|CN||34.253|117.252|345|
-Koshigaya|JP||35.890|139.789|345|
-Coventry|GB||52.407|-1.512|345|
-Belgorod|RU||50.603|36.581|345|
-Toamasina|MG||-18.149|49.402|345|
-Logan City|AU||-27.639|153.109|345|
-Ōtsu|JP||35.000|135.867|345|
-Kosti|SD||13.163|32.663|345|
-Qitaihe|CN||45.768|130.995|345|
+Yunlong|CN||34.253|117.252|345|Junlun
+Koshigaya|JP||35.890|139.789|345|Koshigaja;Kosigaja;Kosigaya-chhi;Kosyigaya;gosigaya si;khoa chi nga ya;kwshygaya  saytama;kwshygaya  sayytama;kwshyghaya;yue gu;yue gu shi
+Coventry|GB||52.407|-1.512|345|CVT;Coventria;Koventri;Koventrija;Koventrio;Koventris;Koventry;Kovuntri;kao wen chui;kawntry;khx wen thri;kobeonteuli;kovhentri;kovuentori;kwfntry;qwbntry
+Belgorod|RU||50.603|36.581|345|Belgarad;Belgorod shaary;Belgoroda;Belgorodas;Belgorodo;Belnkoront;Belqorod;Bielgorod;Bielogroda;Biełgorod;Bilgorod;Bilhorod;Bilhorod-Dnistrovskyi;Bjelgorod;EGO;belagoroda;belgolodeu;berugorodo;bie er ge luo de;blgwrwd;bylghwrwd;bylgwrd
+Toamasina|MG||-18.149|49.402|345|TMM;Tamatave;Tuamasina;touamashina;tu a ma xi na;twamasyna;twamsyna;twmasyna
+Logan City|AU||-27.639|153.109|345|Citta di Logan;Logan;logani;luo gen shi;lwghan syty
+Ōtsu|JP||35.000|135.867|345|Ocu;Otsu-shi;Otu;Otu-chhi;atsw  shyga;awtsw;da jin;da jin shi;ootsu;ootsushi;osseu si;xosu
+Kosti|SD||13.163|32.663|345|Costi;KST;Kusti;rbk
+Qitaihe|CN||45.768|130.995|345|Ch'i-ho-ho;Ch'i-t'ai-ho;Citajkheh;Taihe;Taihecun;qi tai he shi
 Doha|QA||25.285|51.531|345|Ad Dawha;Ad Dawhah;Ad Doha;Ad Dowhah;Ad-Dauha;DOH;Daeuha;Dauha;Dawha;Dawhat al Qatar;Dewhe;Doho;Dokha;Dokhae;Dokho;Dooxa;Duoha;Ntocha;aaldawhat;aldwhh;aldwht;deaha;dohara;dwhh;toka
-Kadapa|IN||14.480|78.823|345|
-Nakano|JP||35.704|139.669|345|
-Cirebon|ID||-6.706|108.557|345|
-Turmero|VE||10.229|-67.474|345|
-Tokorozawa|JP||35.799|139.469|344|
-Cabanatuan City|PH||15.486|120.966|344|
-Pizhou|CN||34.311|117.950|343|
-Dire Dawa|ET||9.593|41.866|343|
-Annaba|DZ||36.900|7.767|343|
-Nice|FR||43.703|7.266|343|
-Iligan|PH||8.229|124.243|343|
+Kadapa|IN||14.480|78.823|345|CDP;Cuddapah;Kurpah;katappa
+Nakano|JP||35.704|139.669|345|Kvartalo Nakano;Nakanas;Nakano City;Nakano-khu;Rajon Nakano;na ka noa;nakano gu;nakanw;nakanw  twkyw;zhong ye;zhong ye qu
+Cirebon|ID||-6.706|108.557|345|CBN;Cheribon;Chirebon;Cirebon kutha;Kota Cirebon;Kutha Cirebon;Tjerebon;Tjeribon;Tjirebon;chileubon;chireboni;chirubon;jing li wen;syrybwn
+Turmero|VE||10.229|-67.474|345|Turmeras;trmrw;tu er mei luo
+Tokorozawa|JP||35.799|139.469|344|Tokorodzava;Tokorosawa;Tokorozaua;Tokorozava;Tokorozawa-chhi;dokolojawa si;suo ze;suo ze shi;thoa koa roa sa wa;twkwrwzawa;twkwrwzawa  saytama;twkwrwzawa  sayytama
+Cabanatuan City|PH||15.486|120.966|344|Cabanatuan;Ciudad ti Cabanatuan;Kabanatuan;Lungsod ng Cabanatuan;Siudad ti Cabanatuan;Siyudad na Cabanatuan
+Pizhou|CN||34.311|117.950|343|P'ei-hsien;Peixian;Pichzhou;Yun-ho;Yun-ho-ch'e-chan;Yun-ho-chen;Yunhe
+Dire Dawa|ET||9.593|41.866|343|D'ire Daua;DIR;Daredawa;Dirdabo;Dire Daba;Dire Dewa;Dire-Daoua;Direaoua;Diredavy;Dirediua;dile dawa;dyrt dawa
+Annaba|DZ||36.900|7.767|343|AAE;Aanavaen;Anaba;Annaba - syaht;Bona;Bone;Hippo;Hippo Regius
+Nice|FR||43.703|7.266|343|NCE;Nica;Nicaea;Nicc;Nicca;Niccae;Nicea;Nico;Nikaia;Nis;Nisa;Nissa;Nissa Maritima;Nitza;Niza;Nizza;ni si;niseu;nisu;nitsa;nys
+Iligan|PH||8.229|124.243|343|Dakbayan sa Iligan;IGN;Iligan City;Iligan Lakanbalen;Lungsod ng Iligan;illigan;irigan;yi li gan
 Soledad|CO||10.918|-74.765|343|
-Temara|MA||33.929|-6.907|342|
+Temara|MA||33.929|-6.907|342|Kasba Temara
 Paulista|BR||-7.941|-34.873|342|
 Obalende|NG||6.447|3.415|342|
-Kukatpally|IN||17.485|78.414|342|
-Laixi|CN||36.859|120.527|341|
-Dihok|IQ||36.866|42.988|341|
-Kaluga|RU||54.531|36.270|341|
-Bắc Từ Liêm|VN||21.065|105.747|341|
-Celaya|MX||20.522|-100.814|340|
-Serekunda|GM||13.438|-16.678|340|
+Kukatpally|IN||17.485|78.414|342|Kukatpalle;Kukatpalli;ku ka te pa er lai;kukatapalle;kukatapalli;kukkatapalli;kukkatpalli;kwkatpalh
+Laixi|CN||36.859|120.527|341|Lai-hsi;Laixi Shi;Lajsi;Shui-chi;Shui-kou-t'ou;Shuiji;Shuikowtow
+Dihok|IQ||36.866|42.988|341|Dahuk;Dakhuk;Dihuk;Dohuk;Duhok;Duhuk;Ntochouk;da huo ke;dhwk;dhwq;dwhwk
+Kaluga|RU||54.531|36.270|341|Caluga;KLF;Kaloega;Kalouga;Kalug;Kalugae;Kalugo;Kaluqa;Kalyga;Kaługa;ka lu jia;kalluga;kalwga;kalwgha;karuga;klwga;qlwgh
+Bắc Từ Liêm|VN||21.065|105.747|341|Bak Tu Liem
+Celaya|MX||20.522|-100.814|340|CYW;Selaja;sai la ya;se la ya;selaia;seraya;slaya;sylaya;sylayya
+Serekunda|GM||13.438|-16.678|340|Jeswang;Serrekunda;syrykwnda
 Kafrul|BD||23.788|90.374|340|
-Karşıyaka|TR||38.458|27.114|340|Karsiyaka
-Port-Vladimir|RU||69.415|33.115|339|
-Makiyivka|UA||48.048|37.926|339|
-Cuernavaca|MX||18.926|-99.231|339|
-Markham|CA||43.867|-79.266|339|
-São Vicente|BR||-23.963|-46.392|338|
-Kaesŏng|KP||37.971|126.554|338|
-Tungi|BD||23.892|90.402|338|
-Randburg|ZA||-26.094|28.001|337|
-Safi|MA||32.299|-9.237|337|
-Simferopol|UA||44.957|34.111|336|
-Lublin|PL||51.251|22.570|336|
-Pelotas|BR||-31.770|-52.341|336|
+Karşıyaka|TR||38.458|27.114|340|Karsiyaka;Cordaleo;Cordelio;Karshijaka;Karshyjaka;Kordelio
+Port-Vladimir|RU||69.415|33.115|339|Vladimir;Vladimirinsatama
+Makiyivka|UA||48.048|37.926|339|Dmitriyevsk;Makayevka;Makeevka;Makejevka;Makejewka;Makeyevka;Makiejewka;Makigivka;Makiivka;Makijivka;Makyeevka;Makyevka;ma ke ye fu ka;makiifuka
+Cuernavaca|MX||18.926|-99.231|339|CVJ;Cuauhnahuac;Kuehrnavaka;Kuernavaka;ku ai na wa ka;ku'eranavaka;kueleunabaka;kuerunabaka;kuwerinavaka;kuyernabhaka;kwrnawak;kwyrnafaka;kwyrnawaka;kwyrnawka
+Markham|CA||43.867|-79.266|339|Markam;Markem;Markhamo;Markum;makamu;markam  antaryw;wan jin shi
+São Vicente|BR||-23.963|-46.392|338|San Visente;San-Visenti;Sao Visente;Sao Visenti;sangbisenchi;sheng wei sen te shi
+Kaesŏng|KP||37.971|126.554|338|Gaeseong;Kai-seng;Kaijo;Kaisong;Kaizyo;Kehson;Kesongas;Shoto;Songdo;gaeseongsi;gaeseongteuggeubsi;ka'isonga;kai cheng;kai cheng shi;kai cheng te ji shi;kayasam;kayasonga;kayswng;kayswngh
+Tungi|BD||23.892|90.402|338|Tangi;Tongi
+Randburg|ZA||-26.094|28.001|337|Randburga;Randburgas;Rantmpournk;Rendburg;laendeubeogeu;lan de bao;ra de bur k;raindabarga;ramdaburga;randbarg;randbwrgh;randbwrj;randobagu;rendabarga;rentpark
+Safi|MA||32.299|-9.237|337|Asafi;Asfi;SFI;Safim;asfy;asfy  mraksh;sa fei;sapi
+Simferopol|UA||44.957|34.111|336|Ak-Mechit;Akmescit;Aq Mecit;Aqmescit;Oqmasjid;SIP;Simferepol';Simferopal';Simferopole;Simferopoli;Simferopolis;Simferopolj;Simferopolo;Sinferopol;Sinferopoli;Symferopol;Symferopoli;Sympheropolis;Szimferopol;cimhperoppol;shinferopori;simpelopol;simpheropola;smfrwpwl;symfrbwl;symfrwbwl;symfrwpwl;symprwpwl;xin fei luo bo er
+Lublin|PL||51.251|22.570|336|LUZ;Lioblens;Liublinas;Ljublin;Ljublin osh;Ljublin shaary;Loumplin;Lu-pu-lim;Lubblinu;Lubliin;Lublina;Lublino;Lublinum;Lueblin;Luplin;Lyublin;lbln;lu bu lin;lubalina;lubeullin;lubilini;lublini;lwblyn;ruburin
+Pelotas|BR||-31.770|-52.341|336|PET;Pelotasas;Sao Francisco de Paula;pei luo ta si;pellotaseu;pelotasa
 San José|CR||9.934|-84.085|335|SJO;San Chose;San Hose;San Jose de Costa Rica;San Jose i Costa Rica;San Joze;San Jusiy;San Khose;San Khoze;San Xose;San-Joseo;San-Khaseh;can hoce;san jwz;san khwsyh;san khwzh;sana hoje;sana hose;sana hoze;sheng he xi;sn hwsh;syana hose
-Orlando|US|FL|28.538|-81.379|335|
-Viña del Mar|CL||-33.025|-71.552|334|
-Qazvin|IR||36.269|50.004|334|
-Asahikawa|JP||43.771|142.365|334|
-Kāmārhāti|IN||22.671|88.375|333|
-Tepic|MX||21.507|-104.893|333|
-Wŏnju|KR||37.351|127.945|333|
-Wad Medani|SD||14.401|33.520|333|
-Quận Mười Một|VN||10.764|106.644|333|
-Nukus|UZ||42.459|59.606|332|
+Orlando|US|FL|28.538|-81.379|335|ORL;Orlandas;Orlanto;ao lan duo;aralyando;awrlandw;awrlndw  flwryda;ollaendo;oralamdo;orando
+Viña del Mar|CL||-33.025|-71.552|334|KNA;Vin'ja-del'-Mar;Vinea Maris;Vinja del Maras;Vinja-del-Maro;Vinya del Mar;bi ni ya de er ma;binyadelmaleu;fynya dyl mar;wynya dl mar
+Qazvin|IR||36.269|50.004|334|Dakbayan sa Qazvin;GZW;Gazvin;Kazvin;Kazvinas;Kazwin;Kuazvin;Qazwen;gazuvuin;jia ci wen;kajeubin;kazvina;kxs win;qzwyn
+Asahikawa|JP||43.771|142.365|334|AKJ;Asahikava;Asahikawa-chhi;Asakhikava;asahikawa si;asahykawa;asahykawa  hwkaydw;xa sa hi kawa;xu chuan;xu chuan shi
+Kāmārhāti|IN||22.671|88.375|333|Kamarhatty;Kamarkhati
+Tepic|MX||21.507|-104.893|333|Nayarit;TPQ;Tepik;Tepikas;te pi ke;tepig;tepika;tepiku;tpyk;tpyq;tybyk
+Wŏnju|KR||37.351|127.945|333|Genshu;Vondzhu;WJU;Wonju-si;yuan zhou shi
+Wad Medani|SD||14.401|33.520|333|DNI;Medani;Vad Madani;Vad Medani;Vad Medeni;Wad Madani;oyada madani;vada madani;wad mdny;wadomedani;wd mdny;wedi medani
+Quận Mười Một|VN||10.764|106.644|333|Kuan Muoi Mot;Q11;Quan 11
+Nukus|UZ||42.459|59.606|332|NCU;Noekis;Nokis;Noukous;Nukusas;nu ku si;nukusa;nukuseu;nukusu;nwkath;nwks;nwkys;nwqws
 Konak|TR||38.400|27.100|332|
-Maebashi|JP||36.400|139.083|332|
-Kita|JP||35.753|139.733|332|
-Ciudad Victoria|MX||23.741|-99.144|332|
-Soledad de Graciano Sánchez|MX||22.189|-100.938|332|
-Kochi|JP||33.550|133.533|332|
-Bielefeld|DE||52.033|8.533|332|
-Blida|DZ||36.470|2.828|332|
-Kwai Chung|HK||22.368|114.139|332|
-Mandaue City|PH||10.324|123.922|331|
-Ganja|AZ||40.682|46.361|331|
-Khorramshahr|IR||30.441|48.184|331|
-Bonn|DE||50.734|7.095|331|
-Mathura|IN||27.503|77.672|331|
-Hechi|CN||24.693|108.084|330|
-Bydgoszcz|PL||53.123|18.008|330|
-Smolensk|RU||54.778|32.051|330|
-Oral|KZ||51.246|51.426|330|
-Khorramabad|IR||33.488|48.356|330|
-Soyapango|SV||13.710|-89.140|330|
-Tongshan|CN||34.180|117.157|330|
-Guédiawaye|SN||14.774|-17.402|330|
-Plovdiv|BG||42.154|24.750|329|
-Ciudad Obregón|MX||27.486|-109.941|329|
-Wŏnsan|KP||39.153|127.444|329|
-Pavlodar|KZ||52.276|76.969|329|
-Chānda|IN||19.951|79.295|328|
-Canoas|BR||-29.918|-51.184|328|
-Kōriyama|JP||37.400|140.383|328|
-Sochi|RU||43.597|39.725|328|
-Aksaray|TR||38.373|34.025|328|
-Vijayapura|IN||16.824|75.715|327|
-Chipata|ZM||-13.633|32.650|327|
-Chongjin|KP||41.796|129.776|327|
-Yanji|CN||42.888|129.502|327|
-Roodepoort|ZA||-26.163|27.872|326|
-Pucallpa|PE||-8.379|-74.554|326|
-Mogi das Cruzes|BR||-23.523|-46.188|326|
-Córdoba|ES||37.892|-4.773|326|
-Birkenhead|GB||53.393|-3.015|325|
-Nantes|FR||47.217|-1.553|325|
-Ilesa|NG||7.628|4.742|325|
-Pekalongan|ID||-6.889|109.675|325|
-Bhatara|BD||23.800|90.450|324|
-Espoo|FI||60.205|24.652|324|
-Kikuyu|KE||-1.246|36.663|324|
-Kluang|MY||2.030|103.317|324|
-Lincang|CN||23.880|100.095|324|
-Nottingham|GB||52.954|-1.150|324|
+Maebashi|JP||36.400|139.083|332|Maebashi-shi;Maebasi;Maehbasi;ma-ebasi si;qian qiao;qian qiao shi
+Kita|JP||35.753|139.733|332|Kita City;Kita-ku;bei;bei qu
+Ciudad Victoria|MX||23.741|-99.144|332|Altepetl Victoria;CVM;Cd. Victoria;Lungsod ng Victoria;S'judad-Viktorija;Sijudad Viktorija;Siudad Viktorija;Victoria;Victoria llaqta;shiudabikutoria;si'udada bhiktoriya;si'udada vikatori'a;si'udada viktoriya;siudadeubigtolia;siw dad wik to reiy;sywdad fyktwrya;sywdad wyktwrya;sywdd wyqtwryh;wei duo li ya cheng
+Soledad de Graciano Sánchez|MX||22.189|-100.938|332|Diaz Gutierrez;Diez Gutierrez;Soledad Diaz Gutierrez;Soledad Diez Gutierrez
+Kochi|JP||33.550|133.533|332|KCZ;Kochi-shi;Kochin;Koci;Koti;gao zhi;gao zhi shi;kouchi;kouchishi
+Bielefeld|DE||52.033|8.533|332|BFE;Bilefel'd;Bilefelde;Bilifeld;Bilivelda;Builefeld;Bylefeldas;Mpilephelnt;bi lei fei er de;bilephelda;bilepildi;billepelteu;bireferuto;bylyfyld
+Blida|DZ||36.470|2.828|332|Al-Bulajda;Bilda;Buleyde;Dilida;El Bouleida;QLD;alblydh;alblydt;balida;beullida;bo li da;burida
+Kwai Chung|HK||22.368|114.139|332|Chung Kwai Chung;Kuichong;Kvai Chung;kui yong
+Mandaue City|PH||10.324|123.922|331|Dakbayan sa Mandaue;Lungsod ng Mandaue;Mandaue;Mandaueh
+Ganja|AZ||40.682|46.361|331|Abbasabad;Abbasapat;Elisavetpol;Elizavetpol;Gaencae;Gaendz;Gaendzjae;Ganca;Gandja;Gandza;Gandzak;Gandzha;Gandzhe;Ganga;Ganjak;Ganjay;Ganzha;Gence;Gendzakh;Gendze;Gjandzha;Gjanzha;Gyandzha;Gändzjä;Gändž;Gǝncǝ;KVD;Kirovabad;Kirowabad;Nkantza;Yelizavetpol';gaja;ganija;gngh;gnjh;gyanja;jnja;knjh;zhan gu
+Khorramshahr|IR||30.441|48.184|331|Al-Muhammarah;Choremsehras;Chorramsahr;Chorramschahr;Chorramszahr;Horamsaher;Huerremsehr;Hürremşehr;Jorramchar;Khoramshahr;Khorram Shahr Abadan;Khorramchahre;Khorramxahr;Khorremshekhr;Khunin Shahr;Khurramshahr;Koramshar;Koramsjar;Mohammerah;Muhammerah;alkhrmshhr;bndr khrmshhr;horramushafuru;huo la mu sha he er;khrmshhr;khurramasahara
+Bonn|DE||50.734|7.095|331|BNJ;Bon;Bona;Boni;Bonna;Bono;Vonni;bo en;bwn;bxnn
+Mathura|IN||27.503|77.672|331|Madhura;Mandura;Matkhura;Matura;Muttra;ma tu la;matoura;matwra
+Hechi|CN||24.693|108.084|330|Khechi;he chi shi
+Bydgoszcz|PL||53.123|18.008|330|BZG;Bedgoszcza;Bidgosc;Bidgosca;Bidgoshch;Bidgoshh;Bidqos;Bintnkos;Brombarg;Bromberch;Bromberg;Bydgashch;Bydgoscius;Bydgoshch;Bydgoshh;Bydgostia;Bydhost;Bıdgoşç;Bıdqoş;bi de ge shen;bidagosaca;bidagoscaza;bideugosyuchi;bidgashch;bidgoshchi;bidigoshici;buidogoshuchu;bydghwshtsh;bydgwshch;bydgwsz
+Smolensk|RU||54.778|32.051|330|LNX;Smalensk;Smol'n'sku;Smolenscum;Smolenska;Smolenskaj;Smolenskas;Smulen;Szmolenszk;asmwlnsk;s mo len skh;samolensaka;seumollenseukeu;si mo leng si ke;simolenisiki;smwlnsk;smwlnsq;smwlynsk;sumorensuku
+Oral|KZ||51.246|51.426|330|Orala;Oralas;Oural;URA;Ural's'k;awral;awral  kazakhstan;awral  qazqstan;awral  qzaqstan;olal;oraru;wu la er
+Khorramabad|IR||33.488|48.356|330|KHD;Khur Ramabad;Khurramobod;khrm abad
+Soyapango|SV||13.710|-89.140|330|Sojapangas;Sojapango;Soyopango;Zoyapanco;suo ya pan ge;swyapangw
+Tongshan|CN||34.180|117.157|330|Hsu-chou;Hsu-chou-shih;Sjujchzhou;Suchow;Suchow-fu;T'ung-shan;Xuzhou;swijeou si;xu zhou shi
+Guédiawaye|SN||14.774|-17.402|330|Gediavaj
+Plovdiv|BG||42.154|24.750|329|Eumolpias;Filiba;Filibe;Filipe;Filipopol;Filipopul;Filippopol;Filippopoli;Flavia;Julia;PDV;Philippopel;Philippopoli;Philippopolis;Philippoupole;Pinople;Plodin;Ploudin;Plovdin;Plovdiva;Plovdivas;Plowdiw;Poulpoudeva;Płowdiw;Sinople;Trimontium;Ulpia;Vinipoppolis;blwfdyf;peullobeudipeu;phlx fdif;plobhadibha;plovadiva;plovhadivha;plwbdyb;plwdyw;plwwdyf;plwwdyw;pu luo fu di fu;purovudifu
+Ciudad Obregón|MX||27.486|-109.941|329|Altepetl Obregon;CEN;Cajeme;Cd Obregon;Lungsod ng Obregon;Obregon;S'judad Obregon;Sijudad Obregon;Siudad Obregon;Siudad Obregonas;ao fu lei gong cheng;siudad-obregoni;siudadeuobeulegon;sywdad awbrgn;sywdad awbrygwn
+Wŏnsan|KP||39.153|127.444|329|Gensan;Genzan;Genzan Hu;Onsan;Vonsan;Vonsanas;WOS;Wensen;Yuenchan;Yuensan;onasana;vanasana;vonasana;wnsan;wonisani;wonsansi;yuan shan shi
+Pavlodar|KZ||52.276|76.969|329|Kereku;PWQ;Pauladar;Pavlodara;Pavlodaras;Pavlontar;Pawlodar;Pawłodar;ba fu luo da er;baflwdar;pabeullodaleu;pabhalodara;paf lod ar;pavalodara;pavurodaru;pawlwdar;pawlwdar  qzaqstan;pawlwdr;pblwdr
+Chānda|IN||19.951|79.295|328|Candrapur;Candrapura;Candrapuras;Chandrapur;Tsantrapour;candrapuram;canthra pu ra;cantirappur;chandapuleu;chandorapuru;chandrapwr;chndrapwr;chndrpwr;qian de la bu er;shandrabwr
+Canoas|BR||-29.918|-51.184|328|Kanoas;Kanoasas;QNS;ka nuo a si;kanoasu;kanoyasa
+Kōriyama|JP||37.400|140.383|328|Ginqsan Si;Korijama;Koriyama-chhi;goliyama si;jun shan;jun shan shi;kho ri ya ma;kwryama;kwryama  fwkwshyma;kwryyama  fwkwshyma
+Sochi|RU||43.597|39.725|328|AER;Sochi - Soci;Soci;Soczi;Sotchi;Sotji;Sotschi;Sotsi;Sotsji;Ssotschi;suo qi
+Aksaray|TR||38.373|34.025|328|Aksarai;Aksaraj;Aksarajus;Akusaraj;Aqserayiye;a ke sa lai;agsalai;akasara'e;aksaraya;akusarai;aq sray
+Vijayapura|IN||16.824|75.715|327|Bidzapur;Bidzapuras;Bidzhapur;Bidzsapur;Bijapur;Districte de Bijapur;Vijapura;Vijayapur;Visiapur;bi gu bu er;bi jia bu er;bijapuleu;bijapura;bijapuram;bijapuru;byjapwr;pijappur
+Chipata|ZM||-13.633|32.650|327|CIP;Cipata;Fort Jameson;Tsipata;chpata;chypata;qi pa ta;tshybata
+Chongjin|KP||41.796|129.776|327|Cchongdzin;Cheongjin;Chkhonchzhine;Chkhondzhin;Chkhundzhin;Chonjin;Chonzhin';Condzinas;Congjin;Cshongdzsin;RGO;Seishin;Seisin;Tschiun-tschan;canjina;ch xng cin;cheongjinsi;chwngjn;chwngjyn;congajina;congjina;qing jin shi;tshwnghjyn
+Yanji|CN||42.888|129.502|327|Chu-tzu-chieh;Chu-tzu-kai;Dien Cat;Jan'czi;YNJ;Yang-chi-t'eng;Yen-chi;Yen-chi-shih;yan ji shi;yangzhy;yanjy;yenji si;yeongil
+Roodepoort|ZA||-26.163|27.872|326|Rodeportas;Rodipoto;Roodeport-Maraisburg;Rounterport;Rudehpurt;Rudeporta;Rudepurt;lodepoleuteu;lu de pu te;ro dex por t;ro'edapoorta;rodopoto;rud port;rudeport;rudepurta;rutipurt;rwdpwrt;rwdybwrt;rwdypwrt
+Pucallpa|PE||-8.379|-74.554|326|Callaria;PCL;Pucalpa;Pukal'pa;Pukal'pae;Pukallpa;Pulcalla;bwkalba;pu ka er pa;pu ki pa;pu lan er pa;pukaipa;pukalapa;pukaruba;pwkaaypa;pwkalpa;pwkaypa
+Mogi das Cruzes|BR||-23.523|-46.188|326|Mogi Das Kruzes;Mogy das Cruzes;Moji das Cruzes
+Córdoba|ES||37.892|-4.773|326|Cardoue;Cordoa;Cordoba i Spania;Cordoue;Cordova;Corduba;Kordava;Kordoba;Kordova;Kordovo;Kordowa;ODB;ge duo hua;ke er duo wa;koleudoba;korudoba;kurtupa;kwrdwba;kxr do ba;qrtbh;qrtbt;qwrdwbh
+Birkenhead|GB||53.393|-3.015|325|Berkenged;Berkenhedas;Berkenkhed;Birkenkhed;Kione Beih;Penbedw;bakenheddo;beokeonhedeu;bexr khen hed
+Nantes|FR||47.217|-1.553|325|NTE;Nant;Nante;Nanti;Nanto;Naoned;Portus Namnetus;nanta
+Ilesa|NG||7.628|4.742|325|Ilesha
+Pekalongan|ID||-6.889|109.675|325|Kota Pekalongan
+Bhatara|BD||23.800|90.450|324|Bkhatara
+Espoo|FI||60.205|24.652|324|Ehspoo;Esbo;Espo;ai si bo;esupo
+Kikuyu|KE||-1.246|36.663|324|Gikuyu;Kikuju;kykwyw  kynya
+Kluang|MY||2.030|103.317|324|Keluang
+Lincang|CN||23.880|100.095|324|LNJ;Lin-ts'ang;Linkan;Maning;Mien-ning;Mien-ning-hsien;Mienningting;lin cang shi
+Nottingham|GB||52.954|-1.150|324|NQT;Notinghamo;Nottigham;Nottingem;nottingamu;nuo ding han;nuo ding xian;nwtnghham
 Ramiros|AO||-9.063|13.046|324|
-Al ‘Amārah|IQ||31.836|47.145|323|
-Volzhsky|RU||48.786|44.780|323|
-Vaughan|CA||43.836|-79.498|323|
-Xingyi|CN||25.096|104.906|323|
-Shivamogga|IN||13.932|75.568|323|
-Alwar|IN||27.562|76.625|323|
-Uíge|AO||-7.609|15.061|323|
-Taubaté|BR||-23.026|-45.555|322|
-Ixtapaluca|MX||19.313|-98.884|322|
-Osh|KG||40.528|72.799|322|
-Portoviejo|EC||-1.058|-80.451|322|
-Villavicencio|CO||4.132|-73.626|322|
-Man’gyŏngdae-ri|KP||38.992|125.659|322|
-Camaçari|BR||-12.697|-38.324|322|
-San Miguelito|PA||9.050|-79.471|322|
-Shāhjānpur|IN||27.882|79.909|320|
-Lexington|US|KY|37.989|-84.478|320|
+Al ‘Amārah|IQ||31.836|47.145|323|Amara;Amarah;Amare;El'-Amara
+Volzhsky|RU||48.786|44.780|323|Volzhskij;Volzhskiy;Volzjskij;Volzski;Wolschski
+Vaughan|CA||43.836|-79.498|323|Vauno;Von;bon;fawjan;vuon;wan;wang shi
+Xingyi|CN||25.096|104.906|323|ACX;Hing-i-hsien;Hing-yi;Hingi;Hingyin;Hingyinhsien;Hsing-i;Hsing-i-hsien;Huang-ts'ao-pa;Huangcaoba;Hwangtsaopa;Hwantsaopa;Sinui;xing yi shi
+Shivamogga|IN||13.932|75.568|323|RQY;Shimoga;Shimogga;Shivamoggi;cimakka;shymwga;shywamwga;simeaga;simoga;sivamogga;xi mo jia
+Alwar|IN||27.562|76.625|323|Aluaro;Alvar;Alvara;Alvaras;Alwar City;a er wa er;al-wa;alaraara;alavara;aloyara;alvari;alwr;aruwaru
+Uíge|AO||-7.609|15.061|323|Carmona;UGO;Uije;Uizhe;Vila Marchel Carmona;wayige;wyg;wygh;yu'ija
+Taubaté|BR||-23.026|-45.555|322|Taubatea;Tava yvate;tao ba te;tea ba te
+Ixtapaluca|MX||19.313|-98.884|322|Istapaluka;Iztapaluca
+Osh|KG||40.528|72.799|322|OSS;Och;Oix;Osa;Osas;Osch;Osj;Osz;ao shen;awsh;oshi;osi;xxch
+Portoviejo|EC||-1.058|-80.451|322|PVO;Partauekha;Portov'ekho;Portovjechas;bo tuo wei ye huo;bwrtwfyykhw;poleutobieho;poratovi'ejo;portobhiyejo;porutobieho;pwrtw wyyjw;pwrtwbykhw;pwrtwwyjw
+Villavicencio|CO||4.132|-73.626|322|Cantarrana;Caserio Villavicencio;VVC;Vijavisensio;Vil'javisensio;Viljavisensijas;bhillabhisenasi'o;bi ya wei sen xi ao;biryabisenshio;biyabisensio;fyllafysynsyw;vilavisenasi'o;vilavisenisiyo;viliavisensio;villavisensiyo;wlawyknsyw;wylawysnsyw;wylawysynsyw
+Man’gyŏngdae-ri|KP||38.992|125.659|322|Man'gyongdae;Mangjondeh;Mangyeongdaeri;Mangyondae;Mankeidai;mangyeongdaeli
+Camaçari|BR||-12.697|-38.324|322|Camacary;Camassari;Camassary;Kamasari;QCC;ka ma sa li;kamakari
+San Miguelito|PA||9.050|-79.471|322|San Miguel;San-Migelito
+Shāhjānpur|IN||27.882|79.909|320|Shahjahanpur;Shakhdzhakhanpur
+Lexington|US|KY|37.989|-84.478|320|LEX;Leksington;Leksingtona;Leksingtonas;Leksingtono;Leksingtun;Leksinqton;Lexington-Fayette;Lexintonia;legsingteon;leksingtana;lie ke xing dui;lksyngtwn  kntaky;lqsyngtwn;lyksynghtwn;rekishinton
 Tantou|CN||22.751|113.835|320|
-Suzano|BR||-23.543|-46.311|320|
-Anápolis|BR||-16.327|-48.953|320|
-Kaech’ŏn|KP||39.701|125.893|320|
-Jūnāgadh|IN||21.520|70.460|319|
-Islington|GB||51.536|-0.103|319|
-Hoa Lư|VN||20.258|105.980|319|
-Holguín|CU||20.887|-76.263|319|
-Öskemen|KZ||49.971|82.606|319|OEskemen
-Tsuen Wan|HK||22.371|114.113|319|
-Zinder|NE||13.807|8.988|319|
-Saransk|RU||54.185|45.172|319|
-Al Diwaniyah|IQ||31.993|44.926|319|
-Varna|BG||43.219|27.910|319|
-Hafizabad|PK||32.071|73.688|319|
+Suzano|BR||-23.543|-46.311|320|Susano;Suzanu;su zha nuo;sujano
+Anápolis|BR||-16.327|-48.953|320|APS;a na bo li si;anapolisa;anaporisu
+Kaech’ŏn|KP||39.701|125.893|320|Kaech'on-up;Kaisen;Kehchkhon;gaecheon
+Jūnāgadh|IN||21.520|70.460|319|Dzhunagadkh;Junagad;Junagarh;Junaghur
+Islington|GB||51.536|-0.103|319|Islingtono;Islinqton;Izlingtan;ayzlyntn;ijeullingteon;izurinton;yi si ling dun
+Hoa Lư|VN||20.258|105.980|319|Nin Bin;Ninbinh;Ninh Binh;Thanh Pho Ninh Binh;nina bina;ninaha binaha;ninha binha;ninihi binihi;nynh bynh
+Holguín|CU||20.887|-76.263|319|HOG;Holginas;Holgun;Holquin;Ol'gin;ao er jin;halagu'ina;holagu'ina;hwlghwyn;hwlgwyn;hwlgwyyn;olgini;orugin
+Öskemen|KZ||49.971|82.606|319|OEskemen;UKK;Ust'-Kamenogorsk;Ust-Kamienogorsk;awst-kamnwgwrsk;awst-kamynwghwrsk;oeseukemen;usata-kamenogorasaka;usta-kamenogorska
+Tsuen Wan|HK||22.371|114.113|319|Ch'uan-wan;Cuen Van;Tsun Wan;Tsun Wan Wai;quan wan
+Zinder|NE||13.807|8.988|319|Sinder;ZND;Zindehr;Zinderis;jandeleu;jin de er;jindara;sinde xr;zanderu;zidara;zindara;zinideri;zndr;zyndr
+Saransk|RU||54.185|45.172|319|SKX;Saran;Saran osh;Saranska;Saranskas;Saransko;Szaranszk;sa lan si ke;sa ran skh;salanseukeu;saranasaka;saranisiki;saransuku;sransk;srnsq
+Al Diwaniyah|IQ||31.993|44.926|319|Ad Diwaniyah;Divanija;Diwaniya;Diwaniye;Diwaniyya;Ed-Divanija;Ed-Divaniye;Ehd-Divanija;Hiska;aldywanyt
+Varna|BG||43.219|27.910|319|Barna;Odessos;Odessus;Stalin;VAR;Varna khot;Varnae;Warna;baleuna;bharna;farna;varana;varina;vharna;vuaruna;wa er na
+Hafizabad|PK||32.071|73.688|319|Khafizabad
 Marne La Vallée|FR||48.836|2.642|318|
-Palangkaraya|ID||-2.208|113.917|318|
-Damanhur|EG||31.034|30.468|318|
-Chiniot|PK||31.721|72.978|318|
-Popayán|CO||2.438|-76.613|318|
-Reading|GB||51.456|-0.971|318|
-Geita|TZ||-2.873|32.233|318|
-Constanţa|RO||44.181|28.634|318|
+Palangkaraya|ID||-2.208|113.917|318|Kota Palangka Raya;PKY;Pahandoet;Pahandut;Palangkaraja;Palankaraja;Plangkaraja;pa lang ka la ya
+Damanhur|EG||31.034|30.468|318|Bandar Damanhur;Damanhour;Damankhur;Hermopolis Parva;Hermupolis Parva;dmnhwr
+Chiniot|PK||31.721|72.978|318|Chaniot;Chinot;chnywt  pakstan;ji ni ao de
+Popayán|CO||2.438|-76.613|318|PPN;Popajan;Popajanas;bo pa yang;bwbayan;papayana;popayana;pwpayan
+Reading|GB||51.456|-0.971|318|Reding;Redingo;XRE
+Geita|TZ||-2.873|32.233|318|GIT;Gejta;geyita;gyta;jyta
+Constanţa|RO||44.181|28.634|318|CND;Constanca;Constancia;Constantia;Constantza;Constanza;Costansa;Costanza;Kanstanca;Kjustendzha;Koestence;Konstanca;Konstancae;Konstanco;Konstansa;Konstanta;Konstantsa;Konstantza;Konstanza;Kuestence;Kustenja;Kustenje;Kustenji;Kyustendja;Köstence;Küstence;Tomis;kanastanta;kang si tan cha;kaunasatata;khxn s tan sa;konseutancha;konsutantsua;kwenisitanita;kwnstansa;kwnstantsa;qstntt;qwnstnzh
 New Delhi|IN||28.621|77.215|318|Dellium Novum;Dilli;N'ju-Deli;Neo Delchi;Neu-Delhi;Nev Deli;New Dilli;Niu Deli;Niw Telhi;Nju Delkhi;Nov-Delhio;Nova Delhi;Nova Deli;Nova Deli - na'i dilli;Nove Dilli;Nueba Deli;Nueva Delhi;Nuova Delhi;Nyja Deli;Nyu Deli;Yeni Delhi;dlhy aljdydt;na'i dilli;naya dilli;niwde li;nyudelli;nyuderi;nyw dlhy;putu tilli;xin de li
-Thessaloníki|GR||40.641|22.935|318|
-Thiès|SN||14.789|-16.926|318|
-Naha|JP||26.213|127.679|318|
-Riverside|US|CA|33.953|-117.396|317|
-Baicheng|CN||45.618|122.833|317|
-Chimbote|PE||-9.075|-78.594|317|
-Bari|IT||41.121|16.870|316|
-Barueri|BR||-23.511|-46.876|316|
-Corpus Christi|US|TX|27.801|-97.396|316|
-Thrissur|IN||10.517|76.217|316|
-Cherepovets|RU||59.133|37.900|316|
-Eloy Alfaro|EC||-2.169|-79.840|316|
-Al-Kut|IQ||32.513|45.818|315|
-Muar|MY||2.044|102.569|315|
-Şişli|TR||41.060|28.987|315|
-Lexington-Fayette|US|KY|38.050|-84.459|314|
-Maroua|CM||10.591|14.316|314|
-Kingston upon Hull|GB||53.745|-0.335|314|
-Preston|GB||53.763|-2.705|313|
-Lianshan|CN||40.764|120.853|313|
-Denizli|TR||37.774|29.087|313|
-Ikeja|NG||6.597|3.342|313|
-New Cairo|EG||30.030|31.470|313|
-Vitória|BR||-20.319|-40.338|313|
+Thessaloníki|GR||40.641|22.935|318|Ftohomana;SKG;Salonic;Salonica;Salonicco;Salonik;Salonika;Salonikai;Salonike;Saloniki;Salonique;Saluniccu;Saruna;Selanik;Solun;THessalonika;Tesalonica;Tesaloniki;Tessalonica;Thessalonica;Thessalonike;Thessalonique;sai sa luo ni ji;salwnyk;slwnyqh;slwnyqy;tessaroniki;Þessalóníka
+Thiès|SN||14.789|-16.926|318|DSS;Ties
+Naha|JP||26.213|127.679|318|Nafa;Naha-shi;Nakha;Nawa;na ba;na ba shi;naha si;nhh
+Riverside|US|CA|33.953|-117.396|317|Jurupa;RAL;Riversaida;Riversaint;Riversajd;Riversayd;Rivursajd;li fu sai de;libeosaideu;ribasaido;ribharasa'ida;riversaidi;rybrsyyd;ryfrsayd;rywrsayd  kalyfrnya
+Baicheng|CN||45.618|122.833|317|Bach Thanh;Bah-siang;Baicheng Shi;Bajchehn;Bajchen;Bajcheng;DBC;Pai-ch'eng;Pai-ch'eng-shih;Pai-ch'eng-tzu;Paichengtze;Paj-ccheng;T'ao-an;T'ao-an-hsien;T'ao-yen;baicheong si;baychng;baychyng
+Chimbote|PE||-9.075|-78.594|317|CHM;Chimputi;Cimbote;Cimboto;chinbote;chymbwth;qin bo te
+Bari|IT||41.121|16.870|316|BRI;Bario;Baris;Barium;Bary;Mpari;ba li
+Barueri|BR||-23.511|-46.876|316|Baruehri;Tambore;ba lu ai li;baruyeri
+Corpus Christi|US|TX|27.801|-97.396|316|CRP;Korpous Kristi;Korpus Kristi;Korpus-Krysty;ke po si ke li si di;khxrpaskh ri sti;kopasukurisuti;kopeoseukeuliseuti;korpasa kristi;kwrbws krysty;kwrps krysty;qwrpws krysty
+Thrissur|IN||10.517|76.217|316|Trichur;Trichura;tiruccur
+Cherepovets|RU||59.133|37.900|316|CEE;Cerepovec;Cerepoveca;Cerepovecas;Cerepoveco;Cerepovet;Cerepovets;Cerjepowjec;Charapavec;Cherepovec;Cherepovetz;Cserepovec;Czerepowiec;Tcherepovets;Tjerepovets;Tscherepowez;Tserepovets;Tsjerepovets;Txerepovets;chelepobecheu;cherepovuetsu;chrpwwts;chyrypwwts;qie lie bo wei ci;tshyrybwfyts
+Eloy Alfaro|EC||-2.169|-79.840|316|Alfaro;Duran
+Al-Kut|IQ||32.513|45.818|315|Al Koet;Ehl'-Kut;El'-Kut;Kut;Kut al Amara;Kut al Amarah;Kut al Imara;Kut-al-Imarah;alkwt;kwt;kwwt;Əl-Kuet;Əl-Küt
+Muar|MY||2.044|102.569|315|Bandar Maharani;Muar town;ma po
+Şişli|TR||41.060|28.987|315|Sijslij
+Lexington-Fayette|US|KY|38.050|-84.459|314|Fayette County;Leksington;Lexington
+Maroua|CM||10.591|14.316|314|MVR;Marua;Marva;ma lu a;maro'a;maroya;maruwa;marwa;marwwa
+Kingston upon Hull|GB||53.745|-0.335|314|Hull;Hulo;Kingston-apon-Khall
+Preston|GB||53.763|-2.705|313|Prehstan;Prestonas;Prestun;XPT;brstwn;peuleseuteon;prestana;prstwn;pu lei si dun;puresuton
+Lianshan|CN||40.764|120.853|313|Chin-hsi;Chin-hsi-chen;Chinshi;Chinsi;Jinxi;Leinshan;Lianshan Qu;Lien-shan;Ljan'shan
+Denizli|TR||37.774|29.087|313|DNZ;Dehnizli;Denisli;Denislu;Denizlis;Denizlu;Ntenizli;dai ni zi li;denijali;denijeulli;denizali;denizuri;dnyzly
+Ikeja|NG||6.597|3.342|313|Ikedzha;akja;akyja;aykyja
+New Cairo|EG||30.030|31.470|313|Novyj Kair;alqahrt aljdydt
+Vitória|BR||-20.319|-40.338|313|VIX;Victoria;Viktoriya;Vitorija;Vitorio;bhitoriya;bitoria;fytwrya;vitoriya;wytwrya;wytwryh
 Palmira|CO||3.535|-76.298|313|
-Vologda|RU||59.224|39.884|312|
-Iligan City|PH||8.250|124.400|312|
-Catania|IT||37.492|15.070|312|
-Nizāmābād|IN||18.672|78.099|311|
-Cincinnati|US|OH|39.127|-84.514|311|
-Percut|ID||3.625|98.864|311|
-Coatzacoalcos|MX||18.149|-94.445|311|
-Santa Ana|US|CA|33.746|-117.868|310|
-Sariwŏn-si|KP||38.507|125.756|310|
+Vologda|RU||59.224|39.884|312|Bologda;VGD;Volagda;Vologd;Vologdae;Vologdo;Wologda;Wołogda;bollogeuda;fwlwghda;vuoroguda;wlwgda;wo luo ge da;wo lxk da;wwlwgda;wwlwgdh
+Iligan City|PH||8.250|124.400|312|City of Iligan;Idigan;Iligan
+Catania|IT||37.492|15.070|312|CTA;Catane;Catina;Katane;Katania;Katanija;Katanio;katanya;qtnyh
+Nizāmābād|IN||18.672|78.099|311|nijamabad
+Cincinnati|US|OH|39.127|-84.514|311|CVG;Cincinnatopolis;Covalts Station;Cyncynaci;Fort Washington;Losantiville;Porkopolis;Queen City;Queen City of the West;Sinsinati;Sinsinatis;Sinsinato;Sinsinatti;Sinsinnati;cincinatti;shinshinati;sinasinati;sinsinaeti;synsynaty;synsynty;synsynty  awhayw;xin xin na ti
+Percut|ID||3.625|98.864|311|Perkut;Pertjoet;Pertjut
+Coatzacoalcos|MX||18.149|-94.445|311|Koacakoal'kos;Koacakoalkosas;Port of Mexico;Puerto Mexico;QTZ;koateusakoalkoseu;koatsuakoarukosu;kua cha kua er ke si;kwatzakwalkws
+Santa Ana|US|CA|33.746|-117.868|310|SNA;Santanna;saentaaena;santa ana  kalyfrnya;santa ana  kylyfwrnya;sheng an na;syanta ena
+Sariwŏn-si|KP||38.507|125.756|310|Hozan;Sa-ri-uen;Sarivon;Sarivone;Sariwon;Sariwon-up;Sarvon;Shariin;Syariin;kai cheng;saliwon;saliwonsi;sari'ona;sarivona;sariwoni;sarywn;sha li yuan;sha li yuan shi
 Botshabelo|ZA||-29.267|26.726|310|
-Butuan|PH||8.949|125.544|310|
-Shahrīār|IR||35.659|51.058|310|
-Qods|IR||35.721|51.109|310|
+Butuan|PH||8.949|125.544|310|BXU;Butuan City;Butuan Lakanbalen;Butuanas;City of Butuan;Dakbayan sa Butuan;Kota Butuan;Lungsod ng Butuan;Syudad nin Butuan;butouan;butu'ana;butuwani;butuyana;bwtwan;putuvan;wu duan shi
+Shahrīār|IR||35.659|51.058|310|Ali Shah 'Iwaz;Shahreyar;Shahriyar;Shakhrijar;'Ali Shah 'Avaz;shhryar
+Qods|IR||35.721|51.109|310|Gods;Karaj;Qal'eh Hasan;Qal'eh-ye Hasan Khan;Shahr-e Qods;Shahrak-e Qods;qds;shhr qds;shhrk qds
 Gia Lâm|VN||21.020|105.939|309|
-Kurgan|RU||55.449|65.343|309|
-Tampico|MX||22.285|-97.878|309|
-Akowonjo|NG||6.610|3.310|309|
-Cabuyao|PH||14.273|121.126|309|
-Tabora|TZ||-5.016|32.827|309|
-Kasugai|JP||35.248|136.972|309|
-An Nhơn|VN||13.886|109.108|308|
-Alimosho|NG||6.607|3.302|308|
-Ciudad Benito Juárez|MX||25.647|-100.091|308|
-Münster|DE||51.962|7.626|308|Muenster
-Mannheim|DE||49.489|8.467|308|
-Karawang|ID||-6.305|107.320|308|
-Akita|JP||39.717|140.117|308|
-Tumkūr|IN||13.341|77.102|307|
-Chinju|KR||35.193|128.085|307|
-Parbhani|IN||19.269|76.771|307|
-Hisar|IN||29.154|75.723|307|
-Iksan|KR||35.944|126.954|307|
+Kurgan|RU||55.449|65.343|309|KRO;Koergan;Kourgan;Kurgan Pervyy;Kurgan i Kurgan oblast;Kurgana;Kurganas;Kurgano;Kurgon;Kurqan;krgan;krghan;ku er gan;kuleugan;kuragana;kurigani;kurugan;kwrgan  awblast kwrgan;kwrgan  kwrgan awblast;kwrghan
+Tampico|MX||22.285|-97.878|309|TAM;Tampika;Tampikas;Tampiko;tambykw;tampykw;tan pi ke;tanpiko;tempiko
+Akowonjo|NG||6.610|3.310|309|Akouonijo
+Cabuyao|PH||14.273|121.126|309|Cabuyao City;Kabujao;Lungsod ng Cabuyao;ka bu yao
+Tabora|TZ||-5.016|32.827|309|TBO;Tampora;ta bo la;tabwra
+Kasugai|JP||35.248|136.972|309|Kasugai-chhi;Kasugaj;chun ri jing;chun ri jing shi;gaseugai si;kaswgay;kaswgay  aychy;kaswgayy  aychy;kaswghay;khasu ngi
+An Nhơn|VN||13.886|109.108|308|An Nkhon;Bhin-Dinh;Bin Din;Binh Dinh
+Alimosho|NG||6.607|3.302|308|Alimoso
+Ciudad Benito Juárez|MX||25.647|-100.091|308|Juarez;Kiudad Benito Khuarez;Villa Juarez
+Münster|DE||51.962|7.626|308|Muenster;FMO;Minster;Minstere;Miunsteris;Mjunstehr;Mjunster;Moenster;Monasterium;Munistri;Mynster;Mönster;ming si te;mwinseuteo;mwnstr;mynstr;myunsuta
+Mannheim|DE||49.489|8.467|308|MHG;Man'chaim;Man'geym;Mangejm;Manhajmi;Manheima;Manheimas;Manhejmo;Manhemium;Mankhajm;Monnem;man hai mu;man him;manaha'ima;manhaim;manhaimi;manhaym;mnhyym
+Karawang|ID||-6.305|107.320|308|Karavang;Krawang
+Akita|JP||39.717|140.117|308|AXT;Akita-shi;akita si;akyta;qiu tian;qiu tian shi
+Tumkūr|IN||13.341|77.102|307|Tumakooru;Tumakuru
+Chinju|KR||35.193|128.085|307|Chindzhu;HIN;Jinju;Shinshu;Sinsyu;Tschin-dschu;jin zhou;jin zhou shi;jinjusi
+Parbhani|IN||19.269|76.771|307|Parbaini;Parbani;Parbkhani;pa er ba ni;parabhani;prbany
+Hisar|IN||29.154|75.723|307|HSS;Hissar;Khisar;hisara;hsar;xi sa er
+Iksan|KR||35.944|126.954|307|Iri;Riri;aksan;ayksan;igsansi;iksani;yi shan shi
 Fīrozābād|IN||27.151|78.398|306|
-Palmas|BR||-10.167|-48.328|306|
-Vladikavkaz|RU||43.041|44.670|306|
-Port-de-Paix|HT||19.940|-72.830|306|
-Damietta|EG||31.416|31.813|306|
-Posadas|AR||-27.392|-55.924|306|
-Parauapebas|BR||-6.067|-49.902|306|
+Palmas|BR||-10.167|-48.328|306|PMW;balmas;palamasa;parumasu;plms
+Vladikavkaz|RU||43.041|44.670|306|Dzaeudzhykhuaeu;Dzhaudzhikau;OGZ;Ordshonikidse;Ordzhonikidve;Ordzhonikidze;Orjonikidze;Tehrchkualeh;Uladzikaukaz;Vladicaucaso;Vladikaukaza;Vladikaukazas;Vladiqafqaz;Vlantikavkaz;Wladikafkaz;Wladikawkas;Wladikawkaz;Wladykaukaz;Władykaukaz;beulladikabkaseu;fladyqwqaz;fu la ji gao jia suo;urajikafukasu;wladyqfqaz;wldyqwwqz
+Port-de-Paix|HT||19.940|-72.830|306|PAX;Podepe;Podpe;Por-de-Pe;Port Paix;Porto-da-Paz;he ping gang;poleudeupe;poleudeupei;porudope
+Damietta|EG||31.416|31.813|306|Damiata;Damieta;Damieti;Damiette;Damijeta;Dimyat;Dimyath;Doemjat;Dumiat;Dumjat;Dumjata;Dumjatas;Dumqat;Dumujat;Dumyat;QDX;Tamiathis;da meiy t ta;dimuyato;dmyat;du mu ya te
+Posadas|AR||-27.392|-55.924|306|PSS;Posadasa;Posadasas;bo sa da si;bwsadas  mysywnys;pasadas  mysywns;pasadasa;posadaseu;posadasu;pwsadas;pwsads
+Parauapebas|BR||-6.067|-49.902|306|CKS;Paravapebas
 Brakpan|ZA||-26.237|28.369|306|
-Stockton|US|CA|37.958|-121.291|306|
-Juazeiro do Norte|BR||-7.213|-39.315|306|
-Yokkaichi|JP||34.967|136.617|305|
+Stockton|US|CA|37.958|-121.291|306|SCK;Stoktn;Stokton;Stoktono;Tuleburg;Weberville;astwktwn;seutogteon;shi de dun;si tuo ke dun;stakatana;stwktwn;stwqtwn;sutokkuton
+Juazeiro do Norte|BR||-7.213|-39.315|306|JDO;Jaozeiro;Joazeiro;Juazeiro;Zhuazejru-du-Norti;Zhvazejro do Norte;Zuazeiro do Norte;bei ru a ze lu;juraajaye'iro do norte
+Yokkaichi|JP||34.967|136.617|305|Jokaichi;Jokaici;Jokkaichi;Jokkaiti;Yokkaiti;Yokkaiti-chhi;Yokkaitsi;si ri;si ri shi shi;yk ki chi;yoskaichi si;ywkaychy;ywkaytshy;ywkychy
 Kulti|IN||23.732|86.844|305|
-Tláhuac|MX||19.287|-99.005|305|
+Tláhuac|MX||19.287|-99.005|305|Delegacion Tlahuac;Tlakhuak
 Sapele|NG||5.894|5.677|305|
-Kashan|IR||33.982|51.428|304|
-Kāshān|IR||34.002|51.439|304|
-Pittsburgh|US|PA|40.441|-79.996|304|
-Armenia|CO||4.537|-75.673|304|
-Santa Catarina|MX||25.673|-100.458|304|
-Sumbawanga|TZ||-7.967|31.617|304|
-Orël|RU||52.969|36.079|304|
-Akashi|JP||34.655|135.007|304|
-Hai Bà Trưng|VN||21.013|105.848|304|
-Kurume|JP||33.317|130.517|304|
-Graz|AT||47.067|15.442|303|
-Saint Paul|US|MN|44.944|-93.093|303|
-Nghi Sơn|VN||19.327|105.821|302|
+Kashan|IR||33.982|51.428|304|Cassan;KKS;Kasan;Qashan
+Kāshān|IR||34.002|51.439|304|Kachan
+Pittsburgh|US|PA|40.441|-79.996|304|Allegheny;Fort Dunmore;Fort Duquesne;Fort Pitt;Fort Trent;PIT;Pitsbrg;Pitsburg;Pitsburga;Pitsburgas;Pitsburgo;Pitsmpernk;Pitts-Bourg;Pittsbarig;Pittsburg;Pittsburgum;Pittsburq;The Manor of Pittsburgh;bytsbrgh;phitts beirk;pi ci bao;pi zi bao;picheubeogeu;pitasabaraga;pitsabarga;pitspark;pittsubagu;pytsbrg  pnsylwanya;pytsbwrg
+Armenia|CO||4.537|-75.673|304|AXM;Armenija;Armeniya;Arminia;Ermenistan;aramini'a;armnstan;armynya;arumenia
+Santa Catarina|MX||25.673|-100.458|304|Ciudad Santa Catarina;Santa Katarina
+Sumbawanga|TZ||-7.967|31.617|304|SUT;Sumbauanga;Sumbavanga;Zumbawanga;Zumbayanga;smbwanga;song ba wan jia;sumba'oyanga;sumbawang-ga;sunbawanga;swmbawanga;swmbawanja
+Orël|RU||52.969|36.079|304|OEL;Oriol;Oriolas;Orjol;Oryol;Orzel;Orzeł;awryl;awrywl;olyol;orala;orela;oryoru
+Akashi|JP||34.655|135.007|304|Akasi;Akasi-chhi;Akasis;Akasyi;akashy;akashy  hywgw;akasi si;ming shi;ming shi shi;xa ka chi
+Hai Bà Trưng|VN||21.013|105.848|304|Khai Ba Trung
+Kurume|JP||33.317|130.517|304|Kurume-chhi;gulume si;jiu liu mi;jiu liu mi shi;khuru mea;kwrwmh  fwkwywka;kwrwmy;kwrwmy  fwkwka
+Graz|AT||47.067|15.442|303|GRZ;Grac;Graca;Gracas;Graco;Gradac;Gradec;Graecia;Gratz;Nkrats;Qras;Styrsky Hradec;ge la ci;geulacheu;ghrats;graja;grats;gratsa;gratsi;graza;guratsu;kras
+Saint Paul|US|MN|44.944|-93.093|303|City of Saint Paul;Imnizha ska;Saint Pol;San Pablo;Sejnt Pol;Sent Pol;Sent Polas;Sent Pols;Sentpola;Sint Pol;Sint-Paul;St. Paul;ceyint pal;saint pal;sant bawl;santa pala;seinteupol;senta pala;senta pola;sentoporu;sentphxl;sheng bao luo;snt pwl;syynt pwl
+Nghi Sơn|VN||19.327|105.821|302|Bien Son;Ngkhi Son
 Karnāl|IN||29.692|76.984|302|
-Changyi|CN||36.854|119.391|302|
-Ciudad del Este|PY||-25.504|-54.651|302|
-Rosetta|EG||31.400|30.417|302|
-Barddhamān|IN||23.256|87.857|302|
-Kediri|ID||-7.817|112.017|301|
-Solwezi|ZM||-12.169|26.389|301|
-Augsburg|DE||48.372|10.899|301|
-Valladolid|ES||41.655|-4.724|301|
-Miri|MY||4.399|113.992|301|
-Xinyi|CN||34.384|118.346|301|
-Mardan|PK||34.198|72.050|300|
-Surgut|RU||61.258|73.418|300|
-Swansea|GB||51.621|-3.943|300|
-San Pablo|PH||14.068|121.326|300|
-Newcastle upon Tyne|GB||54.973|-1.614|300|
-Gundupālaiyam|IN||11.941|79.803|300|
+Changyi|CN||36.854|119.391|302|Ch'ang-i;Ch'ang-i-hsien;Chanui;Kuiju
+Ciudad del Este|PY||-25.504|-54.651|302|AGT;Bandar del Este;Kota del Este;Presidente Stroessner;S'judad-del'-Ehste;S'judad-del'-Este;Sijudad del Este;Siudad del Este;Syudad del Este;dong fang shi;si'udada dela aisate;si'udada dela este;siudadeudel-eseute;siw dad del xe s te;sywdad dl asth;sywdad dyl asth
+Rosetta|EG||31.400|30.417|302|Ar-Rasid;Bolbitine;Er-Rashid;Rashid;Rasid;Rasido;Rasyid;Resid;Roseta;Rosette;Rozeta;lojeta;luo sai ta;rashidi;rozetta;rshyd;rsyd
+Barddhamān|IN||23.256|87.857|302|Bardhaman;Bardkhaman;Bordhoman;Burdwan;bardhamana
+Kediri|ID||-7.817|112.017|301|DHX;Kota Kediri;Kutha Kedhiri;jian yi li;kdyry;kydyry  mshrqy jawa
+Solwezi|ZM||-12.169|26.389|301|SLI;Solouezi;Soluezi;Solvezi;Solvezis;Solwesi;sol-weji;sola'oyeji;solaveji;solavezi;soruueji;suo lu wei qi;swlwyzy;swlwzy
+Augsburg|DE||48.372|10.899|301|AGY;Agsborg;Aounksmpournk;Augsberg;Augsboerj;Augsborg;Augsbourg;Augsburg-Innenstadt;Augsburga;Augsburgas;Augsburgo;Augsbörj;Augschburg;Augusta;Augusta Vindelicorum;Augzburg;Auqsburq;a'ugsaburga;agzbrg;ao ge si bao;aucupurku;augsburgi;augusuburuku;aukeuseubuleukeu;aukusuburuku;awghsbwrgh;awgsbwrg;xea k sburk
+Valladolid|ES||41.655|-4.724|301|Lungsod ng Valladolid;Pincia;Pucela;VLL;Vagiadolid;Val'jadalid;Val'jadolid;Valadoli;Valadolid;Valadolido;Valdoletum;Valhadolid;Valjadolida;Valjadolidas;Valladolis;Valladolit;Vallis Tolitum;Valyadolid;Vayadolid;Vaładołì;ba li ya duo li de;ba ya do lid;baryadoriddo;bayadollideu;bld alwlyd;fayadwlydh;valiadolidi;vayadolida;wayadwlyd
+Miri|MY||4.399|113.992|301|Bandar Miri;MYY;Marabu;mei li;mili;myry
+Xinyi|CN||34.384|118.346|301|Hsin-an;Hsin-an-chen;Hsin-i;Hsin-i-hsien;Sin'i;Xin'an;Xin'an Zhen
+Mardan|PK||34.198|72.050|300|Mardanas;ma er dan;mrdan
+Surgut|RU||61.258|73.418|300|SGC;Soergoet;Sorgyt;Sourgout;Surguta;Surgutas;Surguto;Surgutum;Surqut;Szurgut;srgwt;su er gu te;suleuguteu;suruguto;swrghwt;swrgwt
+Swansea|GB||51.621|-3.943|300|Abertawe;SWS;Souonsi;Suonsi;Suonzi;Svonsi;Svonsio;Svonsis;Svonzi;s wxn si;seuwanji;si wang xi;suuaeonji;suuonji;svanzi;svonjhi;swansy;swanzy;swwnsy
+San Pablo|PH||14.068|121.326|300|San Pablas;San Pablo City;San Pamplo;can  paplo;saina pablo;san bablw;san pa bol;sana pablu;sangpaullo;sena pablo;sheng ba bo luo;sn pablw;syan pablo
+Newcastle upon Tyne|GB||54.973|-1.614|300|An Caisteal Nuadh;N'jukasl;N'jukasl-apan-Tajn;N'jukasl-apon-Tajn;NCL;Neuchate;Newcastle;Newcastle-on-Tyne;Nioukasl;Niukaslas prie Taino;Njukasl na Tajnu;Njukasul upon Tajn;Novkastelo;Novum Castellum;Nukasla pie Tainas;Nyukasl apon Tayn;n'yukesala apona ta'ina;nyukaeseul-eopontain;nywkasl;nywkasl abwn tayn
+Gundupālaiyam|IN||11.941|79.803|300|Gundupalaijam;Ozhukarai;Uzhavarkarai
 Várzea Grande|BR||-15.647|-56.133|300|
-Gatineau|CA||45.477|-75.702|300|
-Yangshuo|CN||24.781|110.490|300|
-Biñan|PH||14.343|121.081|300|
-Winejok|SS||9.012|27.571|300|
-Mérida|VE||8.579|-71.169|300|
-Linqu|CN||36.516|118.540|300|
-Uruapan|MX||19.417|-102.058|300|
-Pātan|NP||27.677|85.314|299|
-Fergana|UZ||40.384|71.784|299|
-Bahía Blanca|AR||-38.718|-62.265|299|
+Gatineau|CA||45.477|-75.702|300|Gatino;gatynw;ghatynw;gytynw;jia di nuo;jia di nuo shi;kettinov
+Yangshuo|CN||24.781|110.490|300|Jansho;Yang-shuo-chen;Yang-shuo-hsien;Yangso;Yangso-hsien
+Biñan|PH||14.343|121.081|300|Bin'jan;Binan City;Binyang;Ciudad nin Binan;Kota Binan;Lungsod ng Binan;bngan
+Winejok|SS||9.012|27.571|300|Vinejok;Wanyjok
+Mérida|VE||8.579|-71.169|300|Emerita;MRD;Meria;Meridae;Merido;Meryda;mardt;mei li da shi;melida;mryda;mrydh;myryda;myryda  myryda
+Linqu|CN||36.516|118.540|300|Lin-ch'u;Lin-ch'u-hsien;Linku
+Uruapan|MX||19.417|-102.058|300|Opstina Uruapan;Ourouapan;UPN;Uruapan del Progreso;awrwapan;uluapan;wu lu a pan
+Pātan|NP||27.677|85.314|299|Lalitapura;Lalitpur;Manigal;Yala
+Fergana|UZ||40.384|71.784|299|FEG;Farg'ona;Farghana;Farghona;Fergan;Fergano;Ferghana;Fergona;Fernkana;Novyy Margelan;Skobelev;Skobelevo;fei er gan na;ferugana;frghanh;frghant;fyrghana;peleugana;pharagana;phargana;phargona;prgnh
+Bahía Blanca|AR||-38.718|-62.265|299|BHI;Bahija Blanka;Baija Blanka;Baija-Blankae;Bajja-Blanka;bahi'a balanka;bahiya bilanika;bahiya blanka;bahya blanka;baiabeullangka;baiaburanka;bayya blanka;bu lan ka gang
 Santol|PH||15.162|120.567|299|
-Kaolack|SN||14.152|-16.073|299|
-Jember|ID||-8.172|113.700|299|
-Aomori|JP||40.817|140.733|298|
+Kaolack|SN||14.152|-16.073|299|KLC;Kaolac;Kaolak;ka'olaika;ka'olaka;kaorakku;kawlak;kayalaika
+Jember|ID||-8.172|113.700|299|Djember;Dzhember;JBB
+Aomori|JP||40.817|140.733|298|AOJ;Aomori-shi;aomoli si;awmwry;qing sen;qing sen shi
 Bārāsat|IN||22.722|88.482|298|
 Mulugu|IN||18.191|79.943|298|
-Foz do Iguaçu|BR||-25.548|-54.588|297|
-Bihār Sharīf|IN||25.201|85.524|297|
-Zaxo|IQ||37.149|42.686|297|
-Tegal|ID||-6.869|109.140|297|
-Grozny|RU||43.312|45.689|297|
-Boma|CD||-5.851|13.054|297|
-Bāli|IN||22.649|88.341|297|
-Pu'er|CN||22.789|100.975|297|
+Foz do Iguaçu|BR||-25.548|-54.588|297|Fos do Iguasu;Fos-du-Iguasu;Foz de Iguassu;Foz de Iguazu;Foz do Iguassu;Foz do Iguasu;IGU;Iguassu;fwz dw ayghwasw;fwz dw lwachw;phoja do iguraaku;poseudu-iguasu;yi gua su
+Bihār Sharīf|IN||25.201|85.524|297|Behar;Bihar;Bikharsharif
+Zaxo|IQ||37.149|42.686|297|Zacho;Zachu;Zaho;Zakhaw;Zakho;Zakhu;Zaxu;jaho;sako;zakhw;zakiwo;zha hu
+Tegal|ID||-6.869|109.140|297|Kota Tegal;Kutha Tegal;tgal;tygal  wsty jawa;tyghal;zhi ge
+Grozny|RU||43.312|45.689|297|Dzhokhar;Dzhokhargala;Dzohar;Dzohhar;Dƶohargala;Dƶoxar;GRV;Grosni;Grosnij;Grosny;Grozna;Groznai;Groznas;Groznay;Grozni;Groznii;Groznij;Grozniy;Grozno;Groznoi;Groznyi;Groznyj;Groznyy;Groznıy;Nasongi;Nkrozny;Novyj Hutor;Qrozni;Qroznı;So'lzh-GIala;So'lzha-GIala;Soelz-Ghala;Soelƶ-Gala;Soelƶa-Gala;Sölž-Ghala;Sölƶ-Ġala;Sölƶa-Ġala;g. Groznyj;geulojeuni;ghrwzny;grojani;grozani;grwzny;gurozunui;Ƶovhar-Gala
+Boma|CD||-5.851|13.054|297|BOA;Mboma;bolobo;bwma;bwmh;poma
+Bāli|IN||22.649|88.341|297|Bally
+Pu'er|CN||22.789|100.975|297|Fu-hsing-chen;SYM;Simao;Simao Zhen;Ssu-mao;Ssu-mao-chen;Ssu-mao-hsien;Symao;Szemao;Szemao-hsien;pu er shi
 Rāmpur|IN||28.810|79.027|296|
-Darbhanga|IN||26.152|85.897|296|
-Panipat|IN||29.387|76.968|296|
-Mwene|CD||-9.817|22.870|296|
-Białystok|PL||53.133|23.164|296|Bialystok
-São José|BR||-27.615|-48.627|296|
-Rufisque|SN||14.715|-17.273|295|
-Murmansk|RU||68.968|33.099|295|
-Tirupati|IN||13.636|79.420|295|
-Southend-on-Sea|GB||51.538|0.714|295|
-Petrópolis|BR||-22.505|-43.179|295|
-Guarujá|BR||-23.993|-46.256|295|
-Itajaí|BR||-26.908|-48.662|295|
-Lincoln|US|NE|40.800|-96.667|295|
-Phu Quoc|VN||10.224|103.972|294|
-Baiyin|CN||36.547|104.170|294|
-Fukushima|JP||37.750|140.467|294|
-Bergen|NO||60.393|5.324|294|
-Greater Noida|IN||28.496|77.536|294|
-Noida|IN||28.580|77.330|294|
-Tambov|RU||52.736|41.441|294|
-Vigo|ES||42.233|-8.723|294|
-Aizawl|IN||23.729|92.718|293|
-Banjarbaru|ID||-3.441|114.837|293|
-Thanh Xuân|VN||20.995|105.800|293|
-Al Hufūf|SA||25.365|49.588|293|
-Cholula|MX||19.064|-98.304|293|
-Gandhinagar|IN||23.217|72.683|293|
-Semey|KZ||50.421|80.250|293|
-Cầu Giấy|VN||21.032|105.801|293|
-Dindigul|IN||10.369|77.980|293|
-Ponta Grossa|BR||-25.095|-50.162|292|
-Gaozhou|CN||21.920|110.857|292|
-Kamoke|PK||31.975|74.223|292|
-Limeira|BR||-22.565|-47.402|292|
-Thanjavur|IN||10.785|79.139|291|
-Kariega|ZA||-33.756|25.401|291|
-Adıyaman|TR||37.764|38.276|291|Adiyaman
-Al Mubarraz|SA||25.408|49.590|291|
-Resistencia|AR||-27.464|-58.987|291|
-Morioka|JP||39.700|141.150|291|
-Atyrau|KZ||47.105|51.884|291|
-Xiuying|CN||20.001|110.294|290|
-San Cristóbal|VE||7.766|-72.236|290|
-Cileungsi|ID||-6.395|106.959|290|
-Karīmnagar|IN||18.439|79.129|290|
-Victoria|CA||48.436|-123.352|290|
-Anchorage|US|AK|61.218|-149.900|290|
-Dewas|IN||22.966|76.055|290|
-Batna|DZ||35.556|6.174|290|
-Kaunas|LT||54.902|23.909|289|
-Sonīpat|IN||28.995|77.019|289|
-Machala|EC||-3.259|-79.959|289|
-Wiesbaden|DE||50.086|8.244|289|
-Meads|US|KY|38.413|-82.709|289|
-Kabwe|ZM||-14.447|28.446|289|
-Sinŭiju|KP||40.101|124.398|288|
-Ibaraki|JP||34.816|135.568|288|
-Bắc Ninh|VN||21.186|106.076|288|
-Ichalkaranji|IN||16.691|74.461|287|
-Phú Mỹ|VN||10.633|107.067|287|
-Ceilândia|BR||-15.809|-48.131|287|
-Katowice|PL||50.260|19.022|287|
-Adapazarı|TR||40.781|30.403|287|Adapazari
-Cluj-Napoca|RO||46.767|23.600|287|
-Gunpo|KR||37.367|126.947|286|
-Songea|TZ||-10.683|35.650|286|
-Butembo|CD||0.142|29.291|286|
-Tacna|PE||-18.015|-70.254|286|
-Tin Shui Wai|HK||22.457|114.002|286|
-Long Xuyên|VN||10.386|105.435|286|
-Bathinda|IN||30.207|74.939|286|
-Henderson|US|NV|36.040|-114.982|286|
-Jālna|IN||19.841|75.886|286|
+Darbhanga|IN||26.152|85.897|296|DBR;Darbanga;Darbkhanga;Ntarmpchan'nka;da er bang ge a;dalabhang-ga;darabhaga;darabhanga;darbnja;darubanga;dbarabhana;drbnga;drbnqa;tarpanka;thr phangkh a
+Panipat|IN||29.387|76.968|296|Panipata
+Mwene|CD||-9.817|22.870|296|Mvene
+Białystok|PL||53.133|23.164|296|Bialystok;Balstoge;Belastok;Belostok;Belostoko;Bialastoq;Bialistok;Bilostok;Bjalistok;Bjalistoka;Bjalistoko;Bjelostock;Bjolystok;Bjołystok;Byelostok;QYY;bi ya wei si tuo ke;bi'alisatoka;biawiseutokeu;biyalisitoki;biyalistaka;biyalistoka;byalystwk;byauisutoku;byawystwk
+São José|BR||-27.615|-48.627|296|San-Zhoze;sheng ruo ze
+Rufisque|SN||14.715|-17.273|295|Rifisk;Riufiska;Riufiskas;Rjufisk;Roufisk;Rufisko;Tengeej;lu fei si ke;lwipiseukeu;rophiska;ru fis khiw;ruphisakyu;ruphisk;ruphiska;rupiskyu;rwfsk;rwfysqwy;rwpysqh;ryufisuku
+Murmansk|RU||68.968|33.099|295|Gorod Murmansk;MMK;Moermansk;Mourmansk;Murmansk osh;Murmanska;Murmanskas;Murmanski;Murmansko;Murmanszk;Muurmanni;Muurmanski;Romanov;Romanov-na-Murmane;Romanov-on-Murman;Semenova;Semjonovskij;mo er man si ke;mrmnsk;muleumanseukeu;muramansaka;muramanska;muramyanska;murimanisiki;murumansuku;mwrmansk;mwrmnsq;rybnaja stolica;stolica Arktiki;stolica Zapoljar'ja
+Tirupati|IN||13.636|79.420|295|TIR;Tirumala - Tirupati;Tirumalai;Tirupathi;di lu pa di;tirumala;tirupatih;tiruppati;trwpty;tyrwpaty;tyrwpty
+Southend-on-Sea|GB||51.538|0.714|295|SEN;Sautend-on-Si;Southend
+Petrópolis|BR||-22.505|-43.179|295|bi de luo bo li si;peteulopolliseu;petoroporisu;petropolisa;ptrwpwlys
+Guarujá|BR||-23.993|-46.256|295|Guaruzha;Guyrajara;Gvaruzha;gua lu ya;guraaruja
+Itajaí|BR||-26.908|-48.662|295|Itajahi;Itajahy;Itazhai;yi da gu yi
+Lincoln|US|NE|40.800|-96.667|295|LNK;Lin'koln;Lincolnia;Linkal'n;Linkolna;Linkolnas;Linkolns;Linkuln;likana;lin ken;ling khxln;lingkeon;linikeni;linkan;linkana;lnkn;lnkn  nybraska;lynkln  nbraska;lynqwln;rinkan
+Phu Quoc|VN||10.224|103.972|294|Fukuok;Koh Trol;PQC;fu guo dao;fukokku dao;pukkog
+Baiyin|CN||36.547|104.170|294|Aho Chia Chuan;BKV;Bach Ngan;Bah-ngung;Baiyin Shi;Bajin';Bayin;Hao-chia-ch'uan;Ho-chia-ch'uan;Pai-yin;Pai-yin-ch'ang;Pai-yin-shih;Paj-jin;Peh-gin-chhi;baiin si;bayy yn
+Fukushima|JP||37.750|140.467|294|FKS;Fukushima-shi;Fukusima;Furukawa;Hukusima;fu dao;fu dao shi
+Bergen|NO||60.393|5.324|294|BGO;Bargen;Berga;Bergen (Hordaland);Bergena;Bergenas;Bergeno;Bergn;Bernken;Birgon;Bjoergvin;Björgvin;baragena;barajana;bargana;bargena;bei er gen;beleugen;bergeni;berigeni;berugen;brghn;brgn;perkan
+Greater Noida|IN||28.496|77.536|294|Bol'shaja Nojda;Didzioji Noida;Granda Noida;Velika Nojda;brhattara nayada;da nuo yi da;geuleiteo noida;gretar noyida;gretara no'eda;gretara no'ida;noyta perunakar;nwyda alkbry;nwyda bzrg
+Noida|IN||28.580|77.330|294|Naveen;Nojda;neayda;no'eda;no'era;noyada;noyida;noyta;nuo yi da;nwyda
+Tambov|RU||52.736|41.441|294|TBW;Tambof;Tambou;Tambova;Tambovas;Tambovia;Tambow;Tombu;tamabova;tambabha;tambopeu;tambwf;tan bo fu;tmbwb;tmbwf
+Vigo|ES||42.233|-8.723|294|Bigo;VGO;Viga;Vigas;Vigo shaary;Vigu;bi ko;bygw;fyghw;wei ge;wgw;wygw
+Aizawl|IN||23.729|92.718|293|AJL;Ai jal;Aidzhal;Aizal;Aizavlis;Aizol;Aizwal;Ajzol;a'ijala;a'ijola;a'izola;ai zao er;aijali;aijaul;aijavla;aijhavala;aijhola;aizauru;aycal;ayyzwl;ayzal;ayzwal
+Banjarbaru|ID||-3.441|114.837|293|Bandjarbaru
+Thanh Xuân|VN||20.995|105.800|293|Tankh Ksuan
+Al Hufūf|SA||25.365|49.588|293|Al Hofuf;Ehl'-Khufuf;El'-Khufuf;HOF;Hofuf;Huefuf;Hufuf;alhfwf;hfwf;hwpwp
+Cholula|MX||19.064|-98.304|293|Cholollan;Cholula de Rivadavia;Cholula de Rivadavija;Colula;San Andres Cholula;San Pedro Cholula;chollulla;chwlwla;qiao lu la
+Gandhinagar|IN||23.217|72.683|293|Gandinagar;Ghandhinagar;Ghandinagar;gandhinagara;gandhinagaram;gandinagaru;ganjinagaru;kantinakar
+Semey|KZ||50.421|80.250|293|Alash-kala;PLX;Semei;Semej;Semeja;Semejus;Semipalatinsk;Semipalatynsk;Shemej;sai mi yi;seme;smy;smyy;symay;symy
+Cầu Giấy|VN||21.032|105.801|293|Kau Giaj
+Dindigul|IN||10.369|77.980|293|Dhundgal;Dindukkal;Dundigal;dindigula;dindukkala;ding di gu er;dyndygwl;tindoukkaru;tindoukkaru xian;tintukkal
+Ponta Grossa|BR||-25.095|-50.162|292|PGZ;Ponta Grosa;peng ta ge luo sa;pon ta krx s sa;ponta grosasa;pwnta grwsa
+Gaozhou|CN||21.920|110.857|292|Gaochzhou;Kao-chou;Kaochow;Kochow;Kochowfu;Mao-ming;Mao-ming-hsien;Mowming
+Kamoke|PK||31.975|74.223|292|Kamoki
+Limeira|BR||-22.565|-47.402|292|Limejra;QGB;li mei la;li mey ra;limaye'ira
+Thanjavur|IN||10.785|79.139|291|TJV;Tancavur;Tandzavur;Tandzavura;Tandzavuras;Tandzawur;Tandzsavur;Tangavur;Tanjavur;Tanjor;Tanjore;Tantzavour;Thandzavur;Tkhandzhavur;tajavura;tan gu wu er;tanjabuleu;tanjabura;tanjavura;tanjavuru;tanjawwr;than cawu r;thanajabura;thanjabara;thnjfwr;tnjawr
+Kariega|ZA||-33.756|25.401|291|Ehjtenkhakhe;Ejtenkhakhe;Jutunkhakh;Uitenhage;Utienhage;awytnhag;oitenhahe;xxy then ha ke;you dan he zhi;you tan hei ge;ywtynhagh
+Adıyaman|TR||37.764|38.276|291|Adiyaman;ADF;Adiaman;Adijaman;Adijamanas;Adityman;Adiyamanska;Adujaman;Adyaman;Adyjaman;Adıyamanská;Antigiaman;Atiyaman;Bera;Carbanum;Hasan Mansur;Hisnumansur;Hsni Mansur;Husnimansur;Husnumansur;Hyusni Mansur;Pera;Perre;Pordonnium;Semsur;a de ya man;a de ya man sheng;adi'amana;adiamani;adiyamana;adouyaman;adyyamyn;yadyyama
+Al Mubarraz|SA||25.408|49.590|291|Ehl'-Mubarraz;almbrz
+Resistencia|AR||-27.464|-58.987|291|Ciudad de Resistencia;RES;Resistancia;Resistenseje;Resistensia;Resistensija;Resistentia;lei xi si teng xi ya;lesiseutensia;raizisatainsi'a;re si s ten seiy;rejistenasiya;rejistensiya;reshisutenshia;resisitenisiya;rsystnsyh;rysystyna;rysystynsya;rzystnsya;rzystnsya  chakw
+Morioka|JP||39.700|141.150|291|Morioka-chhi;Morioka-shi;moa ri xoa ka;molioka si;mwrywka;mwrywka  aywath;sheng gang;sheng gang shi
+Atyrau|KZ||47.105|51.884|291|Aterau;Atirau;Atirav;Atiraw;Atorau;Aturau;Atyraou;Atyraw;Atyroo;Atırau;Atırav;Atıraw;Chapayev;GUW;Gur'yev;Gurev;Guriev;a te lao;atilau;atyara'u;atyrayw  qzaqstan;yatraw
+Xiuying|CN||20.001|110.294|290|Hsiu-ying;Sjuin
+San Cristóbal|VE||7.766|-72.236|290|SCI;San Kristobal;San Kristobalis;San-Krystobal';saina krisatobala;saina kristobala;san krystwbal;san krystwbal  tachyra;sana kristobala;sankeuliseutobal
+Cileungsi|ID||-6.395|106.959|290|Cileungsir;Kileungsir;Tjileungsir
+Karīmnagar|IN||18.439|79.129|290|karinnagar
+Victoria|CA||48.436|-123.352|290|Viktori;Viktoria;Viktorija;Viktorijo;Viktoriya;Wiktoriye;YYJ;bhiktoriya;bigtolia;bikutoria;fktwrya;vhiktoriya;vikatori'a;vikitoriya;vuikutoria;wei duo li ya;wiktxreiy;wyktwrya;wyqtwryh
+Anchorage|US|AK|61.218|-149.900|290|ANC;Alaska City;An'koreitz;Ancoraria;Angits;Ankoric;Ankoridz;Ankoridza;Ankoridzas;Ankoridzh;Ankorigo;Ankorij;Ankorydzh;Ankuridzh;Brownville;Dgheyay Kaq';Enkoridz;Kisagvik;Port Woodrow;Qatuk'e'usht;Ship Creek;Tan;Ves Dnaghildeqt;Woodrow;aengkeoliji;amkareja;an ke la zhi;ancorage byuro;ankarej;ankarejji;ankwryj;aynkrayj  alaska;enkarej;enkoreja
+Dewas|IN||22.966|76.055|290|Devas;de wa si;de'oyasa;deraasa;devasa;dewasu;dwas;dywas
+Batna|DZ||35.556|6.174|290|BLJ;Batina;Batna City;Batnah;Tbatent;Wilaya de Batna;ba te na;batana;bateuna;batnh  aljzayr;batnt;batona;wlayt batnt
+Kaunas|LT||54.902|23.909|289|Caunas;Couna;KUN;Kaounas;Kauen;Kauna;Kauno;Kauns;Kawnas;Kovno;Kowno;Palemonas;ka'unasa;kao na si;kaunaseu;kaunasu;kawns;khea nas;konasa;qwbnh
+Sonīpat|IN||28.995|77.019|289|Sonepat;Sonepat Punjab
+Machala|EC||-3.259|-79.959|289|MCH;Macala;machalla;machara;matshala;mchala
+Wiesbaden|DE||50.086|8.244|289|Aquae Mattiacae;Aquae Mattiacorum;Aquae Matticae;Uisibada;Visbadehn;Visbaden;Visbadene;Vizmpanten;Vysbadenas;WIE;Wiasban;Wisibada;Wissbade;bhisabadena;biseubaden;fysbadn;visabadena;visabaidana;visbadeni;vuisubaden;wayzbadn;wei si ba deng;wi sba dein;wisibadeni;wysbadn
+Meads|US|KY|38.413|-82.709|289|mi zi;mydz;mydz  kntaky
+Kabwe|ZM||-14.447|28.446|289|Broken Hill;Kabue;Kabve;Kabveh;QKE;ka bu wei;kaba'oye;kabave;kabeuwe;kabiwe;kabuue;kabwh;kabwy
+Sinŭiju|KP||40.101|124.398|288|New Eui-chu;Shingishu;Sin-eui-chu;Sin-gi-shu;Sineidzu;Sinidzsu;Sinyichju;Sinyjdzhu;Wi-dschu;Wi-ju;sin-uijusi;synwyjw;xin yi zhou;xin yi zhou shi
+Ibaraki|JP||34.816|135.568|288|IBR;Ibaragi;Ibaraki-chhi;abaraky;aybaraky  awsaka;ci cheng shi;ci mu;ci mu shi;ibalaki si;xiba raki
+Bắc Ninh|VN||21.186|106.076|288|Bacht Ninh;Bak Nin;Bak Ninh;baika nina;baika ninha;bak nynh;baka ninha;baki ninihi;bakunin
+Ichalkaranji|IN||16.691|74.461|287|Icalkarandzi;Ichokarejndzhi;aychalkaranjy;aychl krnjy;aychlkyrnjy;icalakaranaji;icalakaranji;icalkaranji;yi qie er ge lun ji
+Phú Mỹ|VN||10.633|107.067|287|Fu Mij
+Ceilândia|BR||-15.809|-48.131|287|Sejlandija
+Katowice|PL||50.260|19.022|287|Catowice;KTW;Katavicy;Katobitse;Katovica;Katovicai;Katovice;Katovice osh;Katovicum;Katovits;Katovitse;Katowicy;Katowihi;Kattowitz;Kha-thok-vi-chu;Stalinogorod;Stalinograd;Stalinogrod;ka tuo wei ci;ka tuo wei zhi;ka tuo wei zi;katobhise;katobiche;katovis'sa;katovise;katovitsa;katovitses;katovuitsue;katwfytsh;katwwch;katwwyts;katwwytsh;ketovis;kha to wit se;kha to wits;kyatobhisa;mstkhdm:mhmd alqyrwany;qtwbyz;tcadrkatovitse
+Adapazarı|TR||40.781|30.403|287|Adapazari;Ada Bazar;Adapazar;Adapazaris;Adapazaru;Adapazary;Antapazari;Atabazar;Atapazar;Sakar'ja;Sakarya;Tarsia;a da pa zha lei;ada pzary;adabazary;adapajali;adapajari;yadapazary
+Cluj-Napoca|RO||46.767|23.600|287|CLJ;Castrum Clus;Claudiopolis;Clausemburgo;Clausenburg;Cloizanburg;Cluj;Clus;Clusenburg;Kalosvar;Klausenburg;Kloiznburg;Klouz-Napoka;Klujo;Kluz;Kluz Napok;Kluz-Napoka;Kluza;Kluza-Napoka;Kluzas;Kluzas-Napoka;Kluzh;Kluzh-Napoka;Kluzh-Napoka khot;Kolosvaru;Koloszvar;Kolozsvar;Napoca;kaluja-napoka;ke lu ri-na bo ka;keullujinapoka;khluch-na po ka;kluja-napoka;klwj nabwka;klwj napwka;klwzh napwka;klwzh-npwka;kuruju=napoka;qlwyznbwrg
+Gunpo|KR||37.367|126.947|286|Gunpo-si;Kunp'o;Kunpkho;Tang-ni
+Songea|TZ||-10.683|35.650|286|SGX;Songeja;Ssongea;sangy;song gai a;song-gea;songeya;songiya;sonigiya;swngya;swnjya
+Butembo|CD||0.142|29.291|286|RUE
+Tacna|PE||-18.015|-70.254|286|TCQ;Takna;Takno;Taqna;ta ke na;takana;takeuna;takina;takuna;tyakana
+Tin Shui Wai|HK||22.457|114.002|286|Tianshui Wei;Tin Shui Vai;tian shui tong;tyn shwy way
+Long Xuyên|VN||10.386|105.435|286|Cholong Xuyen;Long Suehn;Long Swiyen;Long-Shuyen;lam juyena;lang zwyin;lang zwyyn;langa ju'ena;langa svena;lwnj swyn;ronguzuen
+Bathinda|IN||30.207|74.939|286|BUP;Bkhatinda;ba ting da;bathida;batynda;bhatinda;pattinta
+Henderson|US|NV|36.040|-114.982|286|Basic;Chenterson;Genderson;Hendersonas;Jericho Heights;Khendehrsan;Khenderson;Khendersun;Midway City;Pittman;hendason;hendeoseun;heng de sen;hndrswn;hndrswn  nwada
+Jālna|IN||19.841|75.886|286|Dzhalna;jlna
 Sekondi|GH||4.934|-1.715|286|
-São Gonçalo|BR||-22.827|-43.054|285|
-Kyengera|UG||0.295|32.502|285|
-Greensboro|US|NC|36.073|-79.792|285|
-Haifa|IL||32.813|34.999|285|
-Århus|DK||56.157|10.211|285|
-Dengzhou|CN||32.683|112.089|285|
-Artux|CN||39.708|76.180|285|
-Chuncheon|KR||37.883|127.729|285|
+São Gonçalo|BR||-22.827|-43.054|285|San Gonsalas;San-Gonsalu;Sao Gonsalo;sang-gonsallu;sangonsaro;saw ghwnsalw;sayw gwnsalw;sheng gong sa luo
+Kyengera|UG||0.295|32.502|285|Kengera
+Greensboro|US|NC|36.073|-79.792|285|GSO;Grijnsburo;Grinsboras;Grinsboro;Grynsbara;Qrinsboro;ge lin si bo lei;geulinjeubeoleo;ghrynzbwrw;grinsaboro;grynsbwrw;gurinzuboro;kri ns bo ro
+Haifa|IL||32.813|34.999|285|Aifa;Caiffa;Chaifa;HFA;Hajfa;Hajfo;Hayfa;Hefa;Heifa;Hepha;Heyfa;Khajfa;Khajfae;Lungsod ng Hefa;ha'ipha;haipa;hifa;hph;hyfa;hyph;jhfyt;kaihpa;khaipa
+Århus|DK||56.157|10.211|285|Aarhus;Archous;Arhuzo;Arosar;Orhusa;Orkhus;ao hu si;ofusu
+Dengzhou|CN||32.683|112.089|285|Dehnzhou;Dengxian;Huazhou;Teng;Teng-hsien
+Artux|CN||39.708|76.180|285|A-t'u-shih;Artush;Atush;Atushi;Atux;Guangminglu;a tu shen;a tu shen shi
+Chuncheon|KR||37.883|127.729|285|Cchuncchon;Ch'unch'on;Chhun-chhen;Chhun-chhon-su;Chkhunchkhon;Cunceon;Cuncon;Cunconas;QUN;Shunsen;Shusen;Syunsen;Tsch-hun-tsch-hon;chanchywn;chnchywn;chun chuan;chun chuan shi;chuncheonsi;chwnchywn;cunaci'ona;cunciyona;cuniconi;tshntshwn
 Alto Barinas|VE||8.593|-70.226|284|
-Mbour|SN||14.422|-16.964|284|
-Brighton|GB||50.828|-0.139|284|
-Karlsruhe|DE||49.009|8.404|284|
+Mbour|SN||14.422|-16.964|284|Mbur
+Brighton|GB||50.828|-0.139|284|BSH;Braiton;Braitona;Braitonas;Brajtan;Brajton;Brajtono;Brajtun;Brightonia;bai li dun;beulaiteon;bir tan;bra'itana;brayatana;braytwn;bryytwn;bu lai dun;buraiton
+Karlsruhe|DE||49.009|8.404|284|Carlsruhe;Carolsruha;FKB;Kallsruh;Karlsroue;Karlsrue;Karlsrueh;Karlsruje;ka er si lu e;kaleulseulue;karlsaruha;karlsrwh;karlsrwhh;karusurue;qrlsrwhh
 Port Moresby|PG||-9.477|147.151|284|POM;Po Moresbi;Port Moresmpi;Port Morsbi;Port Morsbis;Port-Moresbo;Portus Moresbiensis;Pot Mosbi;Puerto Moresby;bwrt mwrsby;mo er ci bi gang;mo er zi bi gang;phxrt mxr sbi;porata moraisabi;porta moresbi;poteumoleujeubi;potomoresubi;pwrt mwrsby
-Minya|EG||28.092|30.758|284|
-Plano|US|TX|33.020|-96.699|284|
-Marabá|BR||-5.381|-49.132|284|
-Ichihara|JP||35.517|140.083|284|
-Qibao|CN||31.153|121.357|283|
+Minya|EG||28.092|30.758|284|Al Minya;EMY;Ehl'-Min'ja;El Minia;El-Minya;Minia;Minieh;almnya
+Plano|US|TX|33.020|-96.699|284|Planas;Planom;Plejno;Plejnou;blanw;peulleino;planw;plenea;pleno;plynw;pu lai nuo;pureino
+Marabá|BR||-5.381|-49.132|284|MAB;ma la ba
+Ichihara|JP||35.517|140.083|284|Ichikhara;Icihara;Itihara-chhi;Itikhara;aychyhara  chyba;aytshyhara;ichihala si;shi yuan shi;xi chi ha ra;yuan
+Qibao|CN||31.153|121.357|283|Ch'i-pao;Ch'i-pao-chen;Cibao
 Kirāri Sulemānnagar|IN||28.697|77.065|283|
-Cainta|PH||14.579|121.122|283|
-Satna|IN||24.577|80.827|283|
-Geelong|AU||-38.147|144.361|283|
-Chernihiv|UA||51.505|31.287|283|
-Xinyuan|CN||43.426|83.250|283|
-Chapecó|BR||-27.096|-52.618|283|
-Ba Vì|VN||21.083|105.383|283|
-Valparaíso|CL||-33.036|-71.630|282|
-Ica|PE||-14.075|-75.734|282|
-Purnia|IN||25.779|87.474|282|
-Newark|US|NJ|40.736|-74.172|282|
-Itagüí|CO||6.185|-75.599|282|Itaguei
-Villa Nicolás Romero|MX||19.626|-99.316|282|
-Gebze|TR||40.803|29.431|281|
-Lichinga|MZ||-13.313|35.241|281|
-Narsingdi|BD||23.923|90.718|281|
+Cainta|PH||14.579|121.122|283|Kainta
+Satna|IN||24.577|80.827|283|TNI
+Geelong|AU||-38.147|144.361|283|Dzhelong;Dzhilong;Dzilong;Dzilongas;GEX;Jelongo;Zhelon;ghylwngh;gilonga;gylang;gylwng;jeollong;ji lang;jilongi;jirongu;jylang;jylanq
+Chernihiv|UA||51.505|31.287|283|CEJ;Cernigau;Cernigiv;Cernigivo;Cernigov;Cernigovas;Cernigovia;Cernihiv;Cernihivo;Cernihiw;Cernihov;Cerniqov;Charnigau;Chernigiv;Chernigov;Csernyihiv;Czernihovia;Czernihow;Tchernihiv;Tjernihiv;Tschernigow;Tschernihiw;Tsernigiv;Tsernihiv;Tsjernihiv;Txernihiv;cheleunihiu;chernigovi;cherunihiu;chrnyhyf;hkyaarneheyaatb;qie er ni ge fu;tshrnyhyf;z'rnyhyb
+Xinyuan|CN||43.426|83.250|283|Hsin-yuan;Kjunes;Kunes;NLT;xin yuan xian
+Chapecó|BR||-27.096|-52.618|283|Shapeko;XAP;Xapeco;capeko;sha pei ke
+Ba Vì|VN||21.083|105.383|283|X. Lung
+Valparaíso|CL||-33.036|-71.630|282|Balparaiso;Ciudad de Valparaiso;Dakbayan sa Valparaiso;VAP;Val'paraisa;Vallis Paradisi;Valparaesos;Valparais;Valparaisas;Valparayso;Waer pa lai suo;bal pa ra xi so;balapara'iso;balpalaiso;balpara'i esa;balparaysw;balparejho;baruparaiso;bhalapara'iso;falbaraysw;valapara'iso;valparaijo;valpeyracov;walparaysw;walparayzw;walprayysw;walprayzw
+Ica|PE||-14.075|-75.734|282|Ika;aka  pyrw;ayka;ayka  prw;yi ka
+Purnia|IN||25.779|87.474|282|PXN;Pournia;Purnea;Purnija;bwrnya;pu er ni ya;pulina;pur na;puraniya;purniya;puruniya;pwrnya;pwrnyh
+Newark|US|NJ|40.736|-74.172|282|EWR;Milford;N'juark;New Worke;Nieworke;Niouark;Niuarkas;Novarcum;Nuarka;Nyuark;Youngs Point;n'yu'arka;n'yurka;nevark;niu hua ke;nuvark;nwrk;nyuaku;nyueokeu;nywark;nywark  nyw jrsy
+Itagüí|CO||6.185|-75.599|282|Itaguei;Itagoui;atagwy;aytagwyy;yi ta gui
+Villa Nicolás Romero|MX||19.626|-99.316|282|Ciudad Nicolas Romero;Nicolas Romero;Sijudad Nikolas Romero;Siudad Nikolas Romero;ni gu la si luo mei luo;nykwlas rwmrw  mkzykw
+Gebze|TR||40.803|29.431|281|Guebze;Libyssa;gai bu ze;gbzh;gebuze;keb se;kkbwzh
+Lichinga|MZ||-13.313|35.241|281|Lishinga;Lisinga;VXC;Vila Cabral;li xin jia;licinga;liciniga;lising-ga;lychynga;lytshynja;rishinga
+Narsingdi|BD||23.923|90.718|281|Narsinghdi;Satirpara
 Zeytinburnu|TR||40.994|28.904|281|
-Ostrava|CZ||49.835|18.282|281|
-Sfax|TN||34.741|10.760|281|
-Zumpango|MX||19.797|-99.099|280|
-Merkezefendi|TR||37.805|29.042|280|
-Madison|US|WI|43.073|-89.401|280|
-Bukhara|UZ||39.770|64.431|280|
-Wollongong|AU||-34.424|150.893|280|
-Volta Redonda|BR||-22.523|-44.104|280|
-St. Louis|US|MO|38.627|-90.198|280|
-Poltava|UA||49.589|34.554|280|
-Sumaré|BR||-22.822|-47.267|280|
-Brāhmanbāria|BD||23.975|91.112|279|
-Efon-Alaaye|NG||7.656|4.922|279|
-Binjai|ID||3.600|98.485|279|
-Pematangsiantar|ID||2.959|99.069|279|
-Petrozavodsk|RU||61.785|34.347|279|
-Enshi|CN||30.300|109.483|279|
-Taganrog|RU||47.236|38.905|279|
-Santa Teresa del Tuy|VE||10.233|-66.665|279|
-Quảng Ngãi|VN||15.120|108.792|278|
-Qarshi|UZ||38.861|65.789|278|
-Tanghe|CN||32.685|112.832|278|
-San Francisco Coacalco|MX||19.630|-99.104|278|
-Sincelejo|CO||9.305|-75.391|278|
+Ostrava|CZ||49.835|18.282|281|Maehrisch-Ostrau;Mährisch-Ostrau;OSR;Ostraba;Ostrawa;ao si te la wa;astrafa;awstrafa;awstrava;e si te la fa;osatrava;oseuteulaba;ostrabha;osutoravua
+Sfax|TN||34.741|10.760|281|SFA;Safakes;Safakis;Safaqis;Sfaks;Sfaksas;Sfakso;Sfaqes;Sfvks;Szfaksz;Taparura;Thaenae;safakasa;seupagseu;sfaqs;si fa ke si;spaksi;sphaksa;spqs;sufakkusu
+Zumpango|MX||19.797|-99.099|280|NLU;Zumpango de Ocampo;Zumpango-de-Okampo
+Merkezefendi|TR||37.805|29.042|280|Merkezefendij
+Madison|US|WI|43.073|-89.401|280|MSN;Madisonas;Madisonia;Madisons;Madisun;Madysan;Mantison;Medison;Medisona;Mehdison;madisan;madiseni;madisoni;madyswn;maediseun;mai di xun;maidisana;mdysn  wyskansyn;mdyswn;medisana;metican;myadisana;mydyswn
+Bukhara|UZ||39.770|64.431|280|Alt-Buchara;BHK;Bochara;Bokhara;Bouchara;Boukhara;Bucara;Buchara;Buhar;Buhara;Buharo;Buhhaara;Bujara;Bukar;Bukhaara;Bukhar;Bukhoro;Buxara;Buxoro;Staraya Bukhara;bkhara;bkhary;bu ha la;bukxara;bwkhara;bwkrh;pukara
+Wollongong|AU||-34.424|150.893|280|Uulongong;Vollonggong;Vulangang;Vullongon;Vullongong;Vulongong;Vulongongas;Vulongongo;WOL;ulangam;ulleongong;urongon;volon'gon'ga;vulamgamga;vulongongi;wlwnghwngh;wlwngwng;wo long gang;wo long gang shi;wwlwngwng;wwlwnqwnq
+Volta Redonda|BR||-22.523|-44.104|280|V Redonda;Volta-Rehdonda;bholata redonda;wo er ta lei dong da
+St. Louis|US|MO|38.627|-90.198|280|City of Saint Louis;Lacledes Village;Mound City;Pain Court;Pancore;STL;Saint Lewis;Saint Louis;Saint Louis City;San Luis;Sankta Luiso;Sejnt Luis;Sent Loisos;Sent Luis;Sent Luisas;Sentluisa;Sint-Louis;Urbs Sancti Ludovici;ceyint luyis;saint luyis;sant lwys;seinteulu-iseu;senta lu'isa;senthluys;sentoruisu;seyint luyis;sheng lu yi si;snt lwyys
+Poltava|UA||49.589|34.554|280|Baltavar;Ltava;PLV;Paltava;Pol'tova;Poltav;Poltavae;Poltave;Poltavo;Poltawa;Połtawa;Pultava;bo er ta wa;bwltafa;poltaba;poltarbar;porutavua;pwltawa;pwltbh;pxl ta wa
+Sumaré|BR||-22.822|-47.267|280|RWS;Reboucas;su ma lei
+Brāhmanbāria|BD||23.975|91.112|279|Brakhmanbarija
+Efon-Alaaye|NG||7.656|4.922|279|Effon-Alaiye;Efon;Efon Alaaye-Ekiti;Efon Alaye;Efon-Alaae;Efon-Alaiye
+Binjai|ID||3.600|98.485|279|Bindjai;Bindjei;Bindzhaj;Kota Binjai;min li
+Pematangsiantar|ID||2.959|99.069|279|Pematangsieantar
+Petrozavodsk|RU||61.785|34.347|279|AEaenislinna;PES;Petrazavodsk;Petrosavodsk;Petrosawodsk;Petroskoi;Petroskoj;Petroskoj osh;Petrozavodska;Petrozavodskas;Petrozavodszk;Petrozavontsk;Petrozawodsk;Petrozawodzk;Pietrozawodsk;Pjetrozawodsk;bi de luo zha wo ci ke;bytrwzwfwdsk;peteulojabocheukeu;petorozavuotsuku;petrojabhodaska;petrozavodasaka;ptrwzawdsk;ptrwzbwdsq;pytrwzawwdsk;Äänislinna
+Enshi|CN||30.300|109.483|279|ENH;Ehn'shi;En-shih;En-shih-hsien;Shih-nan;Shihnanfu;en shi shi
+Taganrog|RU||47.236|38.905|279|TGK;Taganrig;Taganroga;Taganrogas;Tankanronk;Taqanroq;ta gan luo ge;taganlokeu;taganrogu;taganrwg;taghanrwgh
+Santa Teresa del Tuy|VE||10.233|-66.665|279|Santa Teresa;Santa-Tereza-del'-Tuj
+Quảng Ngãi|VN||15.120|108.792|278|Kang Ngei;Kong-ngi-su;Kuang Ngaj;Kvang Ngaj;Kwang Ngai;Thanh pho Quang Ngai;Vilojati Kuang Ngaj;guang yi shi;kkwang-eung-ai;koyam enaga'i;ku'anga naga'i;kuangai;kvanga naga'i;kwang ngay;kwang ngayy;kwanj njay
+Qarshi|UZ||38.861|65.789|278|Bek Budi;KSQ;Karaki;Karchi;Karshi;Karshy;Karsi;Karsio;Karsis;Karsji;Karszy;Kharsh khot;Qarsi;Qarşı;ka er xi;kaleusi;karasi;karushi;nkhshb;qarishi;qarshy;qrshy;qrsy
+Tanghe|CN||32.685|112.832|278|Binhe;Pi-yuan;T'ang-ho;T'ang-ho-hsien;Tankhe
+San Francisco Coacalco|MX||19.630|-99.104|278|Coacalco;Coacalco de Berriozabal;Coacalco de Berriozaval;Koakalko
+Sincelejo|CO||9.305|-75.391|278|Cincelejo;Sinselechas;Sinselekho;shinsereho;sinaselejo;siniselejo;sinselleho;snsylkhw;snsylyjw;snsylyw;synslkhw;synsylykhw;xin sai lai huo
 Kasangati|UG||0.438|32.602|278|
-Khomeynī Shahr|IR||32.686|51.536|277|
-Kostroma|RU||57.766|40.928|277|
-Imphal|IN||24.808|93.944|277|
-Gagnoa|CI||6.132|-5.951|277|
-Ulu Bedok|SG||1.333|103.933|277|
-Bedok New Town|SG||1.326|103.942|277|
-Owo|NG||7.196|5.587|277|
-Suncheon|KR||34.950|127.488|276|
-Fangchenggang|CN||21.769|108.357|276|
-Komsomolsk-on-Amur|RU||50.550|137.010|276|
-Abbottabad|PK||34.146|73.212|276|
-Kaili|CN||26.586|107.980|276|
-Hakodate|JP||41.776|140.737|276|
+Khomeynī Shahr|IR||32.686|51.536|277|Homayoon Shahr;Homayunshahr;Khomejnishekhr;Mehrbin;Sedeh;Three Castles;khmyny shhr;mhrbyn;sdh
+Kostroma|RU||57.766|40.928|277|Costroma;KMW;Kastrama;Kostrom;Kostromna;Kosztroma;kastroma;ke si te luo ma;kosataroma;koseuteuloma;kosutoroma;kwesitiroma;kwstrwma;qwstrwmh
+Imphal|IN||24.808|93.944|277|IMF;Impkhal;impal;imphala;inparu
+Gagnoa|CI||6.132|-5.951|277|GGN;Gan'oa;Ganjoa;Gragnoa;gagano'a;gaganoya;gagnwa;gaigano'a;ganyoa;ganyowa;ganywa;ghanywa;jia ni ao a
+Ulu Bedok|SG||1.333|103.933|277|Ulu Bedok Village
+Bedok New Town|SG||1.326|103.942|277|Bedok;Bedok Novyj gorod;Bedok Village;Pitok;wu luo
+Owo|NG||7.196|5.587|277|Ovo
+Suncheon|KR||34.950|127.488|276|Junten;SYS;Sunch'on;Sunchkhon;Sunchun
+Fangchenggang|CN||21.769|108.357|276|Fanchehngan;Fangcheng;fang cheng gang shi
+Komsomolsk-on-Amur|RU||50.550|137.010|276|KXK;Komsomol's'k-na-Amuri;Komsomol'sk;Komsomol'sk-na-Amure;Komsomoljsk-na-Amuru;Komsomolsk am Amur;Komsomolsk del Amur;Komsomolsk-sur-l'Amour;Permskoye;komsomolseukeunaamule
+Abbottabad|PK||34.146|73.212|276|Abbotabad
+Kaili|CN||26.586|107.980|276|KJH;Kajli;Miao-tsu-tzu-chih-ch'u;kai li shi
+Hakodate|JP||41.776|140.737|276|HKD;Hakodate-chhi;Hokodate;Khakodate;Khakodateh;ha koa da tea;hakodate si;hakwdath;hakwdath  hwkaydw;han guan;han guan shi
 Yamoussoukro|CI||6.821|-5.277|276|ASK;Giamoussoukro;Jamusukra;Jamusukras;Jamusukro;Jamusukro khot;Yamosukro;Yamousoukro;Yamoussokro;Yamoussoukrou;Yamussukro;Yamusukro;ya mu su ke lei;ya mu su ke luo;ya mussu kor;yamucukro;yamusasutro;yamusukaro;yamusukeulo;yamusukuro;yamwsswkrw;yamwswkrw;ywmwswkrw
-Bab Ezzouar|DZ||36.726|3.183|276|
-Strasbourg|FR||48.584|7.746|275|
+Bab Ezzouar|DZ||36.726|3.183|276|Le Retour de la Chasse;bab alzwar
+Strasbourg|FR||48.584|7.746|275|Argentoratum;Estrasborg;Estrasbou;Estrasburg;Estrasburgo;Estrasburgu;Lungsod ng Strasbourg;SXB;Shtrazburg;Sjtraasburg;Straasburch;Straasbuurich;Straatsburg;Strasborg;Strasborgh;Strasbourgo;Strasbur;Strasbura;Strasburas;Strasburg;Strasburgo;Strasburgu;Strasburk;Strasburq;Strasbwrg;Strassborg;Strassbourg;Strassburg;Straszburg;Strazbur;Strazburg;Strazburgu;Straßborg;Straßburg;Stroatsburg;Stroosburi;Stroossbuerg;Strossburg;Strǣtburg;astrasbwrg;s thra sbur;satarasabaraga;seuteulaseubuleu;si te la si bao;stiraspurk;strasabarga;strasaborga;strasaburga;strasbwrgh;strsbwrg;sutorasuburu
 Klein|US|TX|30.048|-95.532|275|
-Saugor|IN||23.839|78.739|275|
-Neihu|TW||25.081|121.588|275|
-Tsu|JP||34.733|136.517|275|
-Xingning|CN||24.148|115.723|274|
-Linxia Chengguanzhen|CN||35.600|103.206|274|
-Khmelnytskyi|UA||49.418|26.979|274|
+Saugor|IN||23.839|78.739|275|Sagar;sagara
+Neihu|TW||25.081|121.588|275|Distretto di Neihu;District de Neihu;Distrik Neihu;Lai-o-khu;Nehjkhu;Neihu District;Noi Ho;Nui-fu-khi;nei hu qu;neihu gu
+Tsu|JP||34.733|136.517|275|Tsu-shi;jin;jin shi;sseu si
+Xingning|CN||24.148|115.723|274|Sinnin;XIN;Xingcheng;Xingcheng Zhen;Xingning Shi
+Linxia Chengguanzhen|CN||35.600|103.206|274|Ho-chou;Khechzhou;Lin'sja;Lin'sya;Lin-hsia;Lin-hsia-hsien;Lin-hsia-shih;Lin-hsin;Linsia;Linxia;Linxia Shi
+Khmelnytskyi|UA||49.418|26.979|274|Chmel'nyc'kyj;Chmelnyzkyj;Chmielnicius;Chmielnicki;HMJ;Hmeljnicki;Khmel'nic'kij;Khmel'nyts'kyy;Ploskuriv;Ploskurov;Ploskurow;Proscurovia;Płoskurów;fumerinitsuki
 Kushinagar|IN||26.741|83.887|274|
-Saddiqabad|PK||28.309|70.127|274|
-Loja|EC||-3.993|-79.204|274|
-Tai Po|HK||22.450|114.169|274|
-Isfara|TJ||40.126|70.625|274|
-Luena|AO||-11.783|19.917|274|
-Taboão da Serra|BR||-23.626|-46.792|274|
-Istaravshan|TJ||39.914|69.003|274|
-Turpan|CN||42.948|89.179|273|
-Rourkela|IN||22.225|84.864|273|
-Yao|JP||34.617|135.600|273|
-Banī Suwayf|EG||29.074|31.098|273|
-Imperatriz|BR||-5.526|-47.492|273|
-Nagar Naluākot|BD||24.156|90.773|273|
-Guantánamo|CU||20.144|-75.209|273|
-Baguio|PH||16.416|120.593|273|
-Ar Rayyān|QA||25.292|51.424|272|
-Polokwane|ZA||-23.904|29.469|272|
+Saddiqabad|PK||28.309|70.127|274|Sadikabad;Sadiqabad
+Loja|EC||-3.993|-79.204|274|LOH;Locha;Loha;Lokha;luo ha;lwja;lwkha;roha
+Tai Po|HK||22.450|114.169|274|Tai Po Market;Tai Po New Town;Tai Po Old Market;Tai Po Town;Tai-po-hui;Tai-wo-shi;Taipo NT;Taj Po;da bu;da bu xu;dapu
+Isfara|TJ||40.126|70.625|274|asfrh;asfrt;iseupala;isufara;yi si fa la
+Luena|AO||-11.783|19.917|274|LUO;Luehna;Luene;Luso;Luzo;Vila Luso;Vila Luzo;Vila Luzu;Villa Luso;lu ai na;luwena;luyena;lwna  angwla;lwyna;ruena
+Taboão da Serra|BR||-23.626|-46.792|274|Tabuao da Serra
+Istaravshan|TJ||39.914|69.003|274|Bundzhikat;Istaravchan;Istaravsan;Istaravsanas;Istaravsjan;Istaravson;Istarawschan;Istarawshan;Istarawszan;Ura-Tyube;Uroteppa;astrwshn;iseuteulabeusyan;isutarafushan;yi si ta la fu shang
+Turpan|CN||42.948|89.179|273|Lukchun;T'u-lu-fan;T'u-lu-fan-chen;T'u-lu-fan-hsien;T'urfang;TLQ;Tourfan;Tufan;Tulupan;Tulupan Xian;Turfan;torufan shi;tu lu fan shi;tu lu fan xian;tulupan si
+Rourkela|IN||22.225|84.864|273|RRK;Raurkella;Roukela;Rourella;Rourkera;Rurkela;lu ji la;ra'urakela;ravurkela;rurakela;rwrkla;rxr ke la
+Yao|JP||34.617|135.600|273|Jao;Yaocho;ba wei;ba wei shi
+Banī Suwayf|EG||29.074|31.098|273|Beni Souef;Beni Sue;Beni Suef;Beni Suweif;Beni-Suehjf;bny swyf
+Imperatriz|BR||-5.526|-47.492|273|IMP;Imperatris;Imperatrisas;Vila Nova de Imperatriz;imaperatrija;yin pei la te li si
+Nagar Naluākot|BD||24.156|90.773|273|Nogor Noluakot;Sutoria;Sutria;nagara naluyakota;sutariya
+Guantánamo|CU||20.144|-75.209|273|GAO;Guantanama;Guatanamo;gawanitanamo;ghwantanamw;guyantanamo;gvantanamo;gwantanamw
+Baguio|PH||16.416|120.593|273|BAG;Bagijas;Bagio;Baguio City;Baguio Lakanbalen;Ciudad ti Baguio;Dakbayan sa Baguio;Kota Baguio;Lungsod ng Baguio;Siyudad na Baguio;Syudad nin Baguio;ba keiy w;bagiyo;bagyw;bajyw;bi yao shi;pakiyo
+Ar Rayyān|QA||25.292|51.424|272|Al Raiyan;Al Rayyan;Ar-Rajan;Ar-Rajjan;Raiyan;alryan;ara raiyana;ara rayyana;arrayan;arryan
+Polokwane|ZA||-23.904|29.469|272|PTG;Palakvaneh;Petriburgum;Pietersburg;Pietrsburg;Polokouane;Polokvane;bo luo ke wa ni;bwlwkwan;pho lokhe wn;polakvani;pollokwane;polokavane;polokoyane;porokuwane;pwlwkwanh;pwlwkwyn
 Ljubljana|SI||46.051|14.505|272|Aemona;Jubaljana;LJU;Laibach;Laiboch;Lioumpliana;Liubliana;Liublianne;Liublijana;Liuibleana;Ljubljan;Ljubljana osh;Ljubljanae;Ljubljano;Lubian-a;Lubiane;Lubiann-a;Lubjana;Lublan;Lublana;Lubliano;Lubljana;Luebiana;Lueblaen;Lueblana;Lyoubyana;Lyublyana;li'ubali'ana;li'ubliyana;liyubliyana;liyupliyana;lu bu er ya na;lub li ya na;lyubeullyana;lywblyana;ryuburyana;Łubiana
-Jalālābād|AF||34.426|70.452|272|
-Deir ez-Zor|SY||35.336|40.141|272|
-Gijón|ES||43.536|-5.662|272|
-Santa Maria|BR||-29.684|-53.807|272|
-Parnamirim|BR||-5.916|-35.263|272|
-Hafar Al-Batin|SA||28.433|45.971|272|
-Kakogawachō-honmachi|JP||34.769|134.829|272|
-Quận Sáu|VN||10.747|106.649|271|
-Mỹ Tho|VN||10.360|106.360|271|
-Mito|JP||36.350|140.450|271|
-Derby|GB||52.923|-1.477|270|
-Petaẖ Tiqva|IL||32.089|34.887|270|
-Dessie|ET||11.133|39.633|270|
-Hạ Long|VN||20.950|107.073|270|
-Gelsenkirchen|DE||51.505|7.097|270|
-Longling County|CN||24.587|98.689|270|
-Cherkasy|UA||49.445|32.057|270|
-Malolos|PH||14.844|120.810|270|
-Southampton|GB||50.904|-1.404|270|
-Kapar|MY||3.133|101.383|270|
-Çorum|TR||40.549|34.953|270|
-Ghulja|CN||43.915|81.322|269|
-Merlo|AR||-34.665|-58.727|269|
-Yeosu|KR||34.761|127.662|269|
-Durg|IN||21.191|81.276|269|
-Fuling|CN||29.710|107.394|269|
-Mokpo|KR||34.813|126.392|268|
-Birgañj|NP||27.017|84.880|268|
-Yoshkar-Ola|RU||56.639|47.891|268|
-Russeifa|JO||32.018|36.046|268|
-Banda Aceh|ID||5.542|95.333|268|
-Shibīn al Kawm|EG||30.553|31.009|268|
-Mirpur Khas|PK||25.528|69.013|268|
-Sengkang New Town|SG||1.392|103.894|268|
-Floridablanca|CO||7.062|-73.086|268|
-Tokushima|JP||34.067|134.567|267|
-Sterlitamak|RU||53.638|55.953|267|
-Anantapur|IN||14.678|77.608|267|
-Gyeongsan-si|KR||35.823|128.738|267|
-Sohag|EG||26.557|31.695|267|
-Nagaoka|JP||37.450|138.850|267|
-Saint-Marc|HT||19.111|-72.701|267|
-Governador Valadares|BR||-18.851|-41.949|267|
-São Carlos|BR||-22.017|-47.891|266|
-Bagerhat|BD||22.657|89.791|266|
-Az-Zuhūr|EG||31.265|32.264|266|
-Hà Tĩnh|VN||18.343|105.906|266|
-Saskatoon|CA||52.132|-106.669|266|
-Chengzhong|CN||30.945|113.553|266|
-Djelfa|DZ||34.673|3.263|266|
-Chula Vista|US|CA|32.640|-117.084|266|
-Shimonoseki|JP||33.955|130.937|266|
-Toledo|US|OH|41.664|-83.555|266|
-Ulanhot|CN||46.083|122.083|266|
-Kibaha|TZ||-6.767|38.917|265|
-Hulan Ergi|CN||47.204|123.633|265|
-Bordeaux|FR||44.841|-0.580|265|
-Aachen|DE||50.777|6.083|265|
-Gent|BE||51.050|3.717|265|
-Gravataí|BR||-29.942|-50.993|265|
-Cité Soleil|HT||18.580|-72.338|265|
-Mantampay|PH||8.167|124.217|265|
-Ratlām|IN||23.330|75.040|265|
-Nogales|MX||31.309|-110.942|265|
-El Daein|SD||11.462|26.126|265|
-Donghai|CN||22.946|115.642|265|
-Dezful|IR||32.381|48.406|265|
-Gunsan|KR||35.979|126.711|265|
-Mossoró|BR||-5.188|-37.344|265|
-Macaé|BR||-22.385|-41.783|264|
-Rānipet|IN||12.925|79.333|264|
+Jalālābād|AF||34.426|70.452|272|Celalabad;Djelalabad;Dschalalabad;Dzalalabad;Dzhalalabad;Dzhelalabad;JAA;Jalakot;Jalal-Kut;Jalalkoat;Jalalkot;Jalolobod;Jelalabad;Tarun City;jalalabada;jalalabadi;jararabado;jlal abad
+Deir ez-Zor|SY||35.336|40.141|272|Azaura;DEZ;Dair az-Zaur;Dajr az-Zaur;Dajr ez Zaur;Dajr-ehz-Zaur;Dayr al-Zawr;Dayr al-Zor;Dayr az Zawr;Dayr az Zur;Dayr uz-Zur;Dehjr-ehz-Zor;Deir Azzor;Deir Zzor;Deir al-Zor;Deir al-Zour;Deir el-Zor;Deir ez Zoar;Deir ez Zoras;Deir-es-Sor;Dejr ez-Zor;Dejr-ehz-Zor;Der Ezzor;Der Zor;Derezor;Deyr-el-Zor;Deyrizor;Nteir al-Zor;dai er zu er;de'ira eja-jora;de'ira eza-zora;deileuejeujoleu;deileuejoleu;deir-el-zori;derizoru;dyr alzwr
+Gijón|ES||43.536|-5.662|272|Chichonas;Gigia;Gijon/Xixon;Hihono;Khikhon;Kixoi;QIJ;Xixon;gyjwn;hihon;hyhwn;khi khxn;khikhoni;khykhn;khykhwn;kikon;xi hong
+Santa Maria|BR||-29.684|-53.807|272|RIA;Santa Marija;san ta ma reiy;santa marya;santamalia;sheng ma li ya;snth mryh
+Parnamirim|BR||-5.916|-35.263|272|Eduardo Gomes;Parnamirin;parnamirima
+Hafar Al-Batin|SA||28.433|45.971|272|Al Hafar;Hafar;Haffar El Batin;Khafar Al-Batin
+Kakogawachō-honmachi|JP||34.769|134.829|272|Kakogava;Kakogawa;gakogawa si;jia gu chuan shi
+Quận Sáu|VN||10.747|106.649|271|Kuan Sau;Quan 6
+Mỹ Tho|VN||10.360|106.360|271|Mita;Mitho;ma'i tho;may tw;maya tho;mi to;miso;my thw
+Mito|JP||36.350|140.450|271|Mito-shi;shui hu;shui hu shi
+Derby|GB||52.923|-1.477|270|Darbi;Dehrbi;Deoraby;Derbi;Derbia;Derbio;Derbis;Derby i Derbyshire;Ntermpi;dabi;darby  anglstan;de bi;deobi;drby;dyrby
+Petaẖ Tiqva|IL||32.089|34.887|270|Mulebbis;Pehtakh-Tikva;Petach Tikva;Petach Tikwa;Petah Tikva;Petah Tikwah;Petah Tiqwa;Petaj Tikva;Petakh Tikva;Petakh-Tykva;Pethah Tiqva;Tigrah;btah tkfa;fth tkw;pei ta ti ke wa;perra tikva;pet ah tik wa;peta thikabha;peta tikva;petaha tikava;petaha tikva;petaha tikvaha;petatikeuba;pth tqwh;pth tqwwh;pth tyqwh;pth tyqwwh;ptkh tykwa
+Dessie|ET||11.133|39.633|270|Dase;Dehseh;Dehsse;Dese;Desje;Dessa;Desse;Dessi;Dessye;Ntesie;de si;de xi;desie;dsh;dysy;dysy  atywpy;dysyy;tes'si
+Hạ Long|VN||20.950|107.073|270|Hon Cay;Hon Gai;Hon Gay;Hon Goi;Hong Gai;Honggay;Khalong;Thanh Pho Ha Long;VDO;ha lam;ha lang;ha langa;ha lon'ga;ha lwng;hallong;halwnj;haron shi;xia long shi
+Gelsenkirchen|DE||51.505|7.097|270|Gel'zenkirkhen;Gelsenkiaerken;Gelsenkiärken;Gelzenkirchenas;Gelzenkirhene;Gelzenkirheni;Helzenkirxen;Nkelzen'kirchen;ZEJ;gai er sen ji xing;geljenkileuhen;gelsanakarsana;geruzenkiruhyen;ghylsnkyrshn;glsnkrchn;glznkyrshn;glznqyrkn;kel sen kheiyr khein
+Longling County|CN||24.587|98.689|270|Lunlin Kountij
+Cherkasy|UA||49.445|32.057|270|CKC;Cerkasad;Cerkasai;Cerkasi;Cerkaso;Cerkassi;Cerkasy;Charkasy;Cherkas khot;Cherkasi;Cherkassi;Cherkassy;Circassium;Cserkaszi;Czerkasy;Tcherkassi;Tcherkassy;Tjerkasy;Tscherkassy;Tserkasso;Tserkasy;Tsjerkasi;Tsjerkasy;Txerkassi;Txerkasy;cheleukasi;cherukasui;chrkasy;chrkysy;chyrkasy;hkyaarkarhce;qie er ka se;Çerkası
+Malolos|PH||14.844|120.810|270|Dakbayan sa Malolos;Lungsod ng Malolos;Malalos;Malolas;Malolos City;Malolos Lakanbalen;Syudad nin Malolos;mallolloseu
+Southampton|GB||50.904|-1.404|270|Hantonia;Hantonne;SOU;Saouthampton;Sautamptonas;Sautamptono;Sautgemptan;Sautgempton;Sauthempton;Sauthemptona;Sautkhamptun;Sautkhempton;nan an pu dui;sausaempeuteon;sausanputon;sawthhambtwn
+Kapar|MY||3.133|101.383|270|jia bu qu;kappar
+Çorum|TR||40.549|34.953|270|Charum;Chorum;Corumas;Euchaita;Tsoroum;cholum;chorumi;chorumu;chwrwm;corama;coruma;jwrwm;koruma;qiao lu mu
+Ghulja|CN||43.915|81.322|269|Ghulja Shehiri;Gkhulja;I-li Ti-ch'u;Ili Diqu;Yili;Yili Hasake Zizhizhou;Yining;Yining Shi
+Merlo|AR||-34.665|-58.727|269|marlo;mei luo;meleullo;meralo;merilo;meruro;mrlw;myrlw;myrlw  bwyns ayrs
+Yeosu|KR||34.761|127.662|269|Josu;RSU;Yoch'on;Yosu;iosu;li shui shi;yeosusi;ywsw;yywsw
+Durg|IN||21.191|81.276|269|Drug;Durga;Durgas;Ntarnk;deogeuleu;dourugu;drg;du er ge;durkh;dwrg;dwrj;dwrq;turk
+Fuling|CN||29.710|107.394|269|Fou-chou;Fou-ling;Fou-ling-hsien;Fowchou;Fowchow;Fowling;Fowlinghsien;Fuchou;Fuchow;Fulin;Pei-ling
+Mokpo|KR||34.813|126.392|268|Mogpkho;Mogpo;Mok-pho;Mokuho;Moppo;XKX
+Birgañj|NP||27.017|84.880|268|Birgandzh;Birgunj;brghnj;brgnj;byrghwnj
+Yoshkar-Ola|RU||56.639|47.891|268|Iochkar-Ola;Ioshkar Ola;JOK;Joschkar-Ola;Joshkar-Ola;Josjkar-Ola;Joskar-Ola;Joszkar-Ola;Joszkar-Oła;Tsarevokokshaysk;yosikaleuolla
+Russeifa|JO||32.018|36.046|268|Ar-Rusajfa;Er-Russajfa;Rouseifa;Rusaifa;Rusajfa;Rusayfa;Ruseifa;Ruseyfa;Russayfah;Russiefa;Rwseiffa;alrsyfh;alrsyft;ar-Rusayfa;ar-Russayfah;ruseypha;rwsyfa;rwsyyph
+Banda Aceh|ID||5.542|95.333|268|BTJ;Baiturahman;Banda Aceha;Banda Acehas;Banda Acheh;Banda Achekh;Banda Achem;Banda Atjeh;Banta Atsech;Koetaradja;Kota Banda Aceh;Kuta Banda Aceh;Kuta Raja;Kutaradja;Kutha Banda Aceh;ban da ya qi;ban dar xa ceah;banda ash;banda atshyh;bandaache
+Shibīn al Kawm|EG||30.553|31.009|268|Shabin al-Kum;Shebin al-Kom;Shibin el-Kom;Shibin-ehl'-Kom;shbyn alkwm
+Mirpur Khas|PK||25.528|69.013|268|MPD;mi er bu er ha si;myr pwr khas;myrpwr khas  pakstan
+Sengkang New Town|SG||1.392|103.894|268|Sengkang;Sengkang Novyj gorod;Sheng Gang;cenkan
+Floridablanca|CO||7.062|-73.086|268|Florida;Floridablanka
+Tokushima|JP||34.067|134.567|267|TKS;Tokushima - de dao shi;Tokushima-shi;Tokusima;de dao;de dao shi;dokusima si
+Sterlitamak|RU||53.638|55.953|267|Cterle;Staerletamaq;Stehrlitamak;Sterlitamaka;Sterlitamakas;Stärletamaq;Sztyerlitamak;astrlytamak;seuteleullitamakeu;si jie er li ta ma ke;strlytamak;suteruritamaku
+Anantapur|IN||14.678|77.608|267|Anantapour;Anantapuramu;Anantapure;a na en ta pu er;anantapura;anantapuram;anantapwr;annt pwr
+Gyeongsan-si|KR||35.823|128.738|267|Gyeongsan;Kjonsan;Kyongsan-si;qing shan shi
+Sohag|EG||26.557|31.695|267|HMB;Sauhadz;Sawhaj;Sevhac;Sogag;Sohagas;Sokhag;Souhag;Suhag;Suhaj;Suwhaj;sohageu;suhagi;suo ha jie;swhaj
+Nagaoka|JP||37.450|138.850|267|Nagaoka-chhi;na nga xoa ka;nagaoka si;nagawka  nygata;nagaywka  nygata;naghawka;zhang gang;zhang gang shi
+Saint-Marc|HT||19.111|-72.701|267|Sen-Mark
+Governador Valadares|BR||-18.851|-41.949|267|Figueira;GVR;Gov. Valadares;Governador Valadaresas;Governador Valadaris;Valadares;gobhernador bhaladaresa
+São Carlos|BR||-22.017|-47.891|266|QSC;San Karlosas;San-Karlos;San-Karlus;Sao Carlos do Pinhal;Sao Karlos;Urbs Carlopolitana;sa'o karlosa;sangkaleulluseu;saw karlws;sheng ka luo si
+Bagerhat|BD||22.657|89.791|266|Bagergat;Bagerhat Town;Bagerkhat;Bagherhat;bagarahata;bagerahata;bagerihati;bageruhatto;baghr hat
+Az-Zuhūr|EG||31.265|32.264|266|Al Zohur;Az-Zukhur;alzhwr
+Hà Tĩnh|VN||18.343|105.906|266|Ha Thin;Ha Tin;Ho-tshin-su;Kha Tin;Thanh Sen;ha tina;ha tinha;ha tinihi;ha tiy;ha tyn;ha tynh;hattin;he jing shi
+Saskatoon|CA||52.132|-106.669|266|Saskatoun;Saskatun;Saskatuna;Saskatunas;Saskatuno;YXE;caskatun;sa si ka tong;saeseukeotun;saskatwn;sasukatoun;ssqtwn
+Chengzhong|CN||30.945|113.553|266|Chehnzhun;Chengzhong Jiedao;Ying-ch'eng-hsien;Yingcheng
+Djelfa|DZ||34.673|3.263|266|Dzhelfa;Dzilfa;Jelfa;QDJ;aljlft;dajelapha;jelapha;jerufa;jlfh;wlayt aljlft
+Chula Vista|US|CA|32.640|-117.084|266|Cula Vista;chullabiseuta;churabisuta;chwla wsta;chwla wysta  kalyfrnya;cula bhista;qiu la wei si ta;tshwla fysta;zwlh wysth
+Shimonoseki|JP||33.955|130.937|266|Simanaseki;Simonoseki;Simonoseki-chhi;chi moa noa seaki;shymwnwsky;shymwnwsky  yamagwchy;shymwnwsyky  yamagwchy;simonoseki si;xia guan shi
+Toledo|US|OH|41.664|-83.555|266|Fort Industry;Port Lawrence;TOL;Talida;Tolido;Upper Toledo;Vistula;teollido;toredo;tuo lai duo;twldw;twlydw;twlydw  awhayw
+Ulanhot|CN||46.083|122.083|266|HLH;Horqin Youyi Qianqi;Huai-yuan-chen;Ulan Hoto;Ulan-Khoto;Ulanhot Shi;Van''yemyao;Wang-yeh-miao;Wangin Suem;Wangin Süm;Wangyemiao;Wu-lan-hao-t'e;Wu-lan-hao-t'e-shih;Wulanhaote Shi;awlan hwt
+Kibaha|TZ||-6.767|38.917|265|Kibakha;kybaha;kybha
+Hulan Ergi|CN||47.204|123.633|265|Fu-erh-la-chi;Fu-la-erh-chi;Fulaehrczi;Fularki;Lung-chiang
+Bordeaux|FR||44.841|-0.580|265|BOD;Bardo;Bordele;Bordeos;Bordeu;Bordeus;Bordo;Bordox;Bordozo;Bornto;Bourdel;Burdeos;Burdeus;Burdigala;bo er duo;boleudo;borado;bordu;borudo;bwrdw;bxr do;porto
+Aachen|DE||50.777|6.083|265|AAH;Aakhen;Aaxen;Achen;Achenas;Ahene;Aix-la-Chapelle;Aken;Akhen;Akisgran;Akwizgran;Aoke;Aquae Grani;Aquisgra;Aquisgran;Aquisgrana;Aquisgrano;Aquisgranum;Aquisgrao;Axhe;Axin;Axın;Cachy;Kreisfreie Stadt Aachen;Lungsod ng Aachen;Oche;Oochen;aakheni;achn;ahen;ahkan;akhana;akhn;xa khein;ya chen
+Gent|BE||51.050|3.717|265|GNE;Gaent;Gand;Gandavum;Gandawa;Gande;Gant;Gante;Ganti;Gend;Gentas;Gente;Gento;Ghent;Gint;Gænt;genta;ghnt;gnt;henteu;hento;jenta;jnt;ken t;khenta;khnt
+Gravataí|BR||-29.942|-50.993|265|Gravatahy;Karavatay;ge la wa ta yi;grabhata'i
+Cité Soleil|HT||18.580|-72.338|265|Cite Simone;Cite Simone Duvalier;Kite Soleil;Site Soley
+Mantampay|PH||8.167|124.217|265|Mantampaj
+Ratlām|IN||23.330|75.040|265|Hatlam
+Nogales|MX||31.309|-110.942|265|Heroica Nogales;Los Nogales;NOG;nuo jia lai si;nwgals  swnwra;nwgalys  swnwra
+El Daein|SD||11.462|26.126|265|ADV;Ad Du'ayn;Ad Duajn;Ad-Du'ain;Ed Daein;Ehl'-Dejn;ala daina;ela daina;ela de'ina;erudain
+Donghai|CN||22.946|115.642|265|Donghai Jiedao;Dunkhai;Lu-feng-hsien;Lu-feng-hsien-ch'eng;Lufeng;Lufung;Lukfung
+Dezful|IR||32.381|48.406|265|DEF;Dezfoul;Dizful;Qantara al-Rum;Qantarat Andamis;des ful;dezaphula;di zi fu lei;dyzfwl;dzfwl
+Gunsan|KR||35.979|126.711|265|Gunzan;KUV;Kunsan;Kunsanpo;Kunzan;gunsansi;qun shan shi
+Mossoró|BR||-5.188|-37.344|265|MVF;Mocoro;Mosoro;mo suo luo;mosasoro
+Macaé|BR||-22.385|-41.783|264|MEA;Macahe;Makae;Makaeh;ma ka ai;makaye
+Rānipet|IN||12.925|79.333|264|Ranippettai
 Porto-Novo|BJ||6.496|2.604|264|Borto-Novo;Porta-Nova;Porto Neuvo;Porto Nobo;Porto Novas;Portus Novus;Poto-Novo;bo duo nuo fu;bo tu nu bu;bwrtw nwfw;poleutonobo;porato-novo;porto-novho;porutonobo;pwrtw nwbw;pwrtw nwww;pxr to-no wo;xin gang
-Chernivtsi|UA||48.290|25.932|264|
-Jersey City|US|NJ|40.728|-74.078|264|
-Manta|EC||-0.949|-80.731|264|
-Reno|US|NV|39.530|-119.814|264|
-Bégoua|CF||4.454|18.535|264|
-Riobamba|EC||-1.665|-78.659|264|
-Sivas|TR||39.748|37.016|264|
-Dourados|BR||-22.221|-54.806|264|
-Rondonópolis|BR||-16.471|-54.636|264|
-Wolverhampton|GB||52.585|-2.123|264|
-Huayin|CN||34.565|110.066|263|
+Chernivtsi|UA||48.290|25.932|264|CWC;Cernauti;Cernivci;Cernivciai;Cernivco;Cernivtsi;Cernovci;Cernovice;Cernovizza;Charnaucy;Chernivci;Chernovci;Chernovcy;Chernovits;Chernovitsy;Chernovsi;Chernovtsy;Csarnoca;Csernyivci;Czerniowce;Czernovicum;Czernowitz;Tchernivtsi;Tjernivtsi;Tschernowitz;Tsernivtsi;Tsjernivtsi;Txernivtsi;cheleuniuchi;chernovtsi;cheruniutsui;chrnywtsy;chyrnywtsy;qie er nuo fu ce;zrnwbyz;Çernivtsı
+Jersey City|US|NJ|40.728|-74.078|264|Arissheck;Dinas Jersey;Dzersi Siti;Dzersi Sitis;Dzersisitija;Dzerzi Siti;Dzhehrsi-Sici;Dzhersej Siti;Dzhersi-Siti;Dzhursi Siti;Hudson;JEC;Jersey Ceety;Paulus Hook;Paulus's Hook;Powles Hook;Thanh pho Jersey;grzy syty;jajishiti;jarsi siti;jeojisiti;jrzy syty;jyrsy syty;ze xi shi
+Manta|EC||-0.949|-80.731|264|MEC;Manta Ecuador;Puerto de Manta
+Reno|US|NV|39.530|-119.814|264|Fullers Crossing;Lakes Crossing;RNO;Rehno;Reno-Stead;Rino;Rynas;lei nuo;lino;rynw;rynw  nwada
+Bégoua|CF||4.454|18.535|264|Begua
+Riobamba|EC||-1.665|-78.659|264|Rispampa;li ao ban ba;liobamba;ri xoba m ba;riobanba;rywbamba;rywbmbh
+Sivas|TR||39.748|37.016|264|Megalopolis;Sebastea;Sebastia;Sebastija;Sevas;Sevasteia;Sewas;Sivasas;Siwas;VAS;sibaseu;sibhasa;sivasa;sivasi;suivuasu;sywas;sywws;xi wa si
+Dourados|BR||-22.221|-54.806|264|DOU;Doradus;Dovrados;do'uradosa;duo la du si;dwradws
+Rondonópolis|BR||-16.471|-54.636|264|ROO;Rodonopolis
+Wolverhampton|GB||52.585|-2.123|264|Goulverchampton;Heantun;Ulvurkhamptun;Vulvergempton;Vulverhamptonas;Vulverhempton;Vulverhemptona;Vulverkhempton;Wulfrunehantona;XVW;ulbeohaempeuteon;uoruvuahanputon;wlwrhmptwn;wu er fu han pu dun;wwlbrhmptwn;wwlfrhambtwn
+Huayin|CN||34.565|110.066|263|Hua-yin-hsien;Hua-yin-hsien-ch'eng;Hwayinhsien;Khuain';Khuayanchuan
 Pasarkemis|ID||-6.170|106.530|263|
-Fanling|HK||22.495|114.139|263|
-Chiayi City|TW||23.479|120.449|263|
-Dongtai|CN||32.852|120.309|263|
-Fuchū|JP||35.675|139.482|263|
-Jurong Town|SG||1.334|103.723|263|
-Marāgheh|IR||37.392|46.239|263|
-Marāgheh|IR||35.829|59.633|263|
-Quilmes|AR||-34.721|-58.255|262|
-Fukui-shi|JP||36.064|136.223|262|
-Lal Bahadur Nagar|IN||17.348|78.558|262|
-Mönchengladbach|DE||51.185|6.442|262|Moenchengladbach
+Fanling|HK||22.495|114.139|263|Fan Leng;Fen-ling
+Chiayi City|TW||23.479|120.449|263|Chia-i;Chia-i-hsien;Chia-i-shih;Chiaj;Chiayi;Jiayi Shi;Jiayi Shih
+Dongtai|CN||32.852|120.309|263|Dongtai Shi;Dongtai Zhen;Duntai;Tung-t'ai;Tung-t'ai-chen;Tung-t'ai-hsien
+Fuchū|JP||35.675|139.482|263|fu zhong
+Jurong Town|SG||1.334|103.723|263|Bandar Baharu Jurong;Dzhurong;Jurong;Jurong New Town;Jurong Village;Yulang;juron
+Marāgheh|IR||37.392|46.239|263|ACP;Maraga;Maraghen;Merage;mraghh
+Marāgheh|IR||35.829|59.633|263|Maragheb;Maragkhekh;mraghh
+Quilmes|AR||-34.721|-58.255|262|Kil'mes;Kilmesas;ji er mei si;kilamesa;kilmeseu;kirumesu;ku'ilamesa;kwylms;kwylmys;kylms;qilamesa;qylms
+Fukui-shi|JP||36.064|136.223|262|FKJ;Fukui;Fukuj;fu jing;fu jing shi
+Lal Bahadur Nagar|IN||17.348|78.558|262|L.B.Nagar;Lal Bakhadur Nagar
+Mönchengladbach|DE||51.185|6.442|262|Moenchengladbach;Jlabbach;M'onkhengladbakh;MGL;Men'chen'nklantmpach;Menchengladbachas;Menhengladbaha;Menkhengladbakh;Mjonkhengladbakh;Muenchen-Gladbach;mein chen klad bakh;men xing ge la de ba he;menhyenguratobahha;menkhengladbakhi;mnsngldbk;moenhengeullateubaheu;mwnshnghladbakh;myonsanagladabakha
 Bagong Silang|PH||14.778|121.045|262|
-Zhytomyr|UA||50.262|28.679|262|
-Karamay|CN||45.585|84.887|261|
-Arrah|IN||25.556|84.663|261|
-Tongliao|CN||43.612|122.265|261|
-Bariadi|TZ||-2.800|33.983|261|
-Antsirabe|MG||-19.866|47.033|261|
-Chandler|US|AZ|33.306|-111.841|261|
-Yei|SS||4.094|30.676|261|
-Tampere|FI||61.499|23.787|261|
-Mahajanga|MG||-15.717|46.317|261|
-Minato City|JP||35.658|139.751|260|
-Fort Wayne|US|IN|41.131|-85.129|260|
-Plymouth|GB||50.372|-4.143|260|
-Nianbo|CN||36.480|102.416|260|
-Skardu|PK||35.298|75.634|260|
-Marawi City|PH||8.003|124.284|260|
-Embu das Artes|BR||-23.649|-46.852|260|
-Qo‘qon|UZ||40.529|70.942|260|
-Tacloban|PH||11.243|125.005|259|
-Rishon LeTsiyyon|IL||31.971|34.789|259|
-São José de Ribamar|BR||-2.556|-44.060|259|
-Changle|CN||36.706|118.828|259|
-Gajuwaka|IN||17.700|83.217|259|
-Srīpur|BD||24.200|90.473|259|
-Jining|CN||41.028|113.106|259|
-Hiratsuka|JP||35.328|139.337|258|
-Stoke-on-Trent|GB||53.004|-2.185|258|
-Buffalo|US|NY|42.886|-78.878|258|
-Verona|IT||45.439|10.994|258|
-Ðà Lạt|VN||11.946|108.442|258|Da Lat
-San Salvador de Jujuy|AR||-24.193|-65.293|258|
-Durham|US|NC|35.994|-78.899|258|
-Etāwah|IN||26.776|79.021|257|
-Gasteiz / Vitoria|ES||42.850|-2.673|257|
+Zhytomyr|UA||50.262|28.679|262|Jitomir;Jytomyr;Jıtomır;Schytomyr;Shitomir;ZTR;Zhitomir;Zhitomiru;Zhytomir;Zitomir;Zitomiria;Zjytomyr;Zotomor;Zsitomir;Zytomierz;Zytomyr;Zytomyras;jitomileu;jitomuiru;jytwmyr;ri tuo mi er;z'ytwmyr;zhytwmyr
+Karamay|CN||45.585|84.887|261|Hei-yu-shan;K'o-la-ma-i;K'o-la-ma-i-shih;K'o-na-ma-i;KRY;Karamai;Karamaj;Karamaj khot;Karamajus;Karamay-chhi;Kelamayi;Kramaj;karamai shi;ke la ma yi shi;keolamai si;kha ra mey
+Arrah|IN||25.556|84.663|261|Ara;Arrakh;Shahabad;a la;araraha
+Tongliao|CN||43.612|122.265|261|Bayan Tala;Horqin Qu;Ke'erqin Qu;Pa-lin-ai-hsin;Pai-an-ta-la;Pai-yin-t'ai-lai;Payintala;T'ung-liao;T'ung-liao-hsien;T'ung-liao-shih;TGO;Thong Lieu;Thong-liau-chhi;Thung-liau-su;Tongliao Shi;Tonljao khot;Tung-lieu;Tunglao;Tungliaochen;Tunljao;tunglyao si;twnglyaw
+Bariadi|TZ||-2.800|33.983|261|Bariati
+Antsirabe|MG||-19.866|47.033|261|ATJ;Ancirabe;Antisrabe;Sirabe;an qi la bei;anchilabe;antasirabe;antsuirabe;antsyrabh;antsyraby;atasirabe
+Chandler|US|AZ|33.306|-111.841|261|Candler;Candlera;Candleris;Chandler Junction;Chandlur;Tsantler;candalara;candlar;cantler;chaendeulleo;chandlr  aryzwna;chandora;chndlr  aryzwna;cyandalara;cyandlara;qian de lei;tshandlr;z'ndlr
+Yei|SS||4.094|30.676|261|Jej;Jejus;Yey;iei;yay;ye yi
+Tampere|FI||61.499|23.787|261|TMP;Tammerfors;Tammerforsia;Tampereh;amabere;tambyry;tampele;tamprh;tan pei lei;tanpere;tmprh
+Mahajanga|MG||-15.717|46.317|261|MJN;Machatzan'nka;Mahadzanga;Majunga;Makhadzanga;Makhadzhanga;ma ha zan jia;mahajaga;mahajang-ga;mahajaniga;majnka
+Minato City|JP||35.658|139.751|260|Minato;gang qu
+Fort Wayne|US|IN|41.131|-85.129|260|Arx Vainensis;FWA;Fort Gouein;Fort Miami;Fort Uejn;Fort Veinas;Fort Vejn;Fort Veyn;Fort-Uehjn;Fortveina;Frenchtown;Kekionga;Kiskakon;Miami Town;Omee Town;Post Miami;Twightwee Village;fotouein;fwrt wayn;phorta vena;poteuwein;pwrt wyyn;wei en bao
+Plymouth|GB||50.372|-4.143|260|Aberplymm;PLH;Pliemue;Plimmuta;Plimouth;Plimowt;Plimut;Plimuta;Plimutas;Plimuto;Suthtun on Defnum;Sūþtun on Defnum;blymwth;peullimeoseu;phli math;plimatha;plymwt;plymwth;pu li mao si;purimasu
+Nianbo|CN||36.480|102.416|260|Haidong;Khajdun;Le-tu;Ledu;Lo-tu;Lo-tu-hsien;Nianbai;Nien-po;Nien-po-chen;Nienpaihsien;Nyan'bo;hai dong shi
+Skardu|PK||35.298|75.634|260|KDU;si ka du;skrdw
+Marawi City|PH||8.003|124.284|260|City of Dansalan;Dansalan;Dansalan City;Islamic City of Marawi;Maraur;Maravi;Marawi
+Embu das Artes|BR||-23.649|-46.852|260|Ehmba;Embu Arte;Imbu;M'Boy
+Qo‘qon|UZ||40.529|70.942|260|Kokand;Kokandas;Kokon;OQN;Quqon;kokando;kokanteu
+Tacloban|PH||11.243|125.005|259|Bandaraya Tacloban;Ciudad ti Tacloban;Dakbayan sa Tacloban;Dakuban;Dayeuh Tacloban;Kota Tacloban;Lungsod ng Tacloban;Syudad han Tacloban;Syudad nin Tacloban;TAC;Taclaban;Tacloban City;Tacloban Lakanbalen;Takloban;Taklobana;Taklobanas;Taklompan;Taklopan;Tocloban;Urbs Taclobana;du lu wan shi;takeulloban;taklwban;takuroban;teklobena;tqlwbn
+Rishon LeTsiyyon|IL||31.971|34.789|259|Ayun Kara;Le Tsiyon;Richon le Sion;Rischon LeZion;Rishon Le Zion;Rishon LeZiyyon;Rishon Letsiyon;Rishon Lsiyon;Rishon le Siyon;Rishon le Ziyon;Rishon-le-Cion;Risjon Letsion;Rison-Le-Ciono;Riszon le-Cijjon;'Uyun Qara
+São José de Ribamar|BR||-2.556|-44.060|259|Ribamar;Sao Zhose De Ribamar;Sao-Jose-do-Ribamar
+Changle|CN||36.706|118.828|259|Ch'ang-lo;Ch'ang-lo-hsien;Ch'ang-lu;Chanle
+Gajuwaka|IN||17.700|83.217|259|Gajuuaka;gajuraaka;gajuvaka;gajwwaka;jia jiu wa ka;kajuvaka
+Srīpur|BD||24.200|90.473|259|Sreepur
+Jining|CN||41.028|113.106|259|Chi-ning;Chi-ning-hsien;Chi-ning-shih;Czinin;Jining Qu;P'ing-ti-ch'uan;P'ing-ti-ch'uan-chen;Tsining;Tszinin;ping de quan zhen
+Hiratsuka|JP||35.328|139.337|258|Hiracuka;Hiratuka;Hiratuka-chhi;Khiracuka;hi ra suk a;hilasseuka si;hyratswka;hyratswka  kanagawa;ping zhong;ping zhong shi
+Stoke-on-Trent|GB||53.004|-2.185|258|Stok-on-Trehnt;Stok-on-Trent;Stok-on-Trento;Stoka pie Trentas;Stokas prie Trento;Stoke;Stoke-upon-Trent;Stoouk on Trent;Stouk na Trent;Stouk na Trentu;Stouk on Trent;The Potteries;XWH;astwk-an-trnt;seutokeuonteulenteu;stwk-awn-trynt
+Buffalo|US|NY|42.886|-78.878|258|BUF;Bafalas;Bafalo;Baffalo;Bufala;Bufalo;Bufalum;Buffalo i New York;Bupalo;De-o-tro-weh;De-ose-lole;Ne-o-thro-ra;New Amsterdam;Tick-e-ack-gou-ga;Tsistekeriia'kon:ke;bafelo;baffaro;baphalo;baphelo;beopeollo;bfylw  nyw yark;bwfalw;bwfalw  nywywrk;bwfylw;pahpalo;shui niu cheng
+Verona|IT||45.439|10.994|258|VRN;Verone;Werona;belona;fyrwna;vuerona;wei luo na;wrwna;wrwnh
+Ðà Lạt|VN||11.946|108.442|258|Da Lat;DLI;da laita;da lata;da lati;daratto
+San Salvador de Jujuy|AR||-24.193|-65.293|258|JUJ;Jujuy;Khukhuj;San Salvador de Khukhuj;San Salvador de Xuxuy;san slfadwr dy khwkhwy;san-salvador-de-khukhui;sansalbadoleudehuhu-i;sn slbdwr dh hwhwy
+Durham|US|NC|35.994|-78.899|258|Daram;Darehm;Darem;Daremas;Duram;Durhamsville;RDU;daramu;de han;deoleom;dwrham;dyurema
+Etāwah|IN||26.776|79.021|257|Ehtavakh
+Gasteiz / Vitoria|ES||42.850|-2.673|257|Bittorixa;Gasteiz;VIT;Victoriacum;Vitoria;Vitoria-Gasteiz;Vitorija;Vitorija-Gastejs;Vitorio;bitoria;wytwryh
 Rugao|CN||32.370|120.576|257|
-Gómez Palacio|MX||25.569|-103.500|257|
-St. Petersburg|US|FL|27.771|-82.679|257|
-L'Hospitalet de Llobregat|ES||41.360|2.100|257|
-Gdynia|PL||54.519|18.532|257|
-Cilacap|ID||-7.726|109.009|257|
-Irvine|US|CA|33.669|-117.823|257|
-Kitchener|CA||43.425|-80.511|257|
-Suicheng|CN||33.896|117.933|257|
-Nada|CN||19.521|109.579|257|
-Los Mochis|MX||25.791|-108.998|257|
-Bratsk|RU||56.133|101.614|257|
-Pachuca de Soto|MX||20.117|-98.733|257|
-Chingola|ZM||-12.529|27.884|257|
-Sumy|UA||50.917|34.799|256|
-Milton Keynes|GB||52.042|-0.756|256|
-Indaiatuba|BR||-23.088|-47.212|256|
-Laredo|US|TX|27.506|-99.508|256|
-Juazeiro|BR||-9.412|-40.499|256|
+Gómez Palacio|MX||25.569|-103.500|257|Gomes-Palasio
+St. Petersburg|US|FL|27.771|-82.679|257|SPG;Saint Pete;Saint Petersburg;Sent-Pitersberg
+L'Hospitalet de Llobregat|ES||41.360|2.100|257|Hospitalet de Llobregat;Ospitalet-de-L'obregat;l'Hospitalet
+Gdynia|PL||54.519|18.532|257|Civitas Gdinensis;Gdina;Gdingen;Gdinio;Gdinja;Gdinya;Gdyna;Gdyne;Gdynja;Gotenhafen;Gothenhafen;Kak-ten-ni-a;Nkntinia;QYD;Qdinya;Qdınya;gdinia;gdnya;gdynyh;ge ding ni ya;geudinia;ghdynya;gudinya
+Cilacap|ID||-7.726|109.009|257|CXP;Chilachap;Kilakap;Tjilatjap
+Irvine|US|CA|33.669|-117.823|257|rvajn;Ervajn;Irvajn;Irvin;Irvinas;abain;arfayn;arwayn;arwayn  kalyfrnya;eobain;er wan;ou wen
+Kitchener|CA||43.425|-80.511|257|Ebytown;Kiceneris;Kicenero;Kichener;Kitchehner;Town of Berlin;YKF;ji qin na;kchnr;khitche nex r;kichineo;kitchina;kychnr;kytshnr;qyznr
+Suicheng|CN||33.896|117.933|257|Sui-ch'eng-chen;Sui-ning-ch'eng;Sui-ning-hsien;Suining;Sujchehn
+Nada|CN||19.521|109.579|257|Chan-hsien;Dan'chzhou;Danxian;Danzhou;Danzhou Shi;Na-ta;Na-ta-chen;Na-ta-shih;Nada Zhen;Nodoa;Tan-hsien
+Los Mochis|MX||25.791|-108.998|257|LMM;Los Mocis;Mochis;los-mochisi;loseumochiseu;luo si mo qi si;lws mwchys;lws mwzys;rosumochisu
+Bratsk|RU||56.133|101.614|257|BTK;Brack;Bratska;Bratskas;beulacheukeu;bu la ci ke;buratsuku
+Pachuca de Soto|MX||20.117|-98.733|257|Pachuca;Pachuka;Pachuka de Soto;Pachyohcan Soto;Pacuka;Pasuca Sotoensis;batshwka dy swtw;pa qiu ka;pachwka dy swtw;pachwka. aydalgw;pacuka de soto
+Chingola|ZM||-12.529|27.884|257|CGJ;Cingola;ching-golla;chingora;chngwla;qin ge la;shynghwla
+Sumy|UA||50.917|34.799|256|Soemi;Soemy;Soumy;Sumad;Sumae;Sumai;Sumi;Sumio;Sumo;Sumı;Szumi;UMY;su mei;sumui;suume;swmy
+Milton Keynes|GB||52.042|-0.756|256|KYN;Milton Keinsas;Milton Kins;Milton-Kinz;mi er dun kai en si;mil tan khiy ns;milteonkeinseu;myltwn kynz
+Indaiatuba|BR||-23.088|-47.212|256|Indajatuba;inda'iyatuba;yin da ya tu ba
+Laredo|US|TX|27.506|-99.508|256|LRD;Laredum;la lei duo;larydw;larydw  tgzas;leoleido;raredo
+Juazeiro|BR||-9.412|-40.499|256|Joazeiro;Zhuazeiro
 Vila Flor|AO||-8.980|13.308|256|
-Germiston|ZA||-26.215|28.164|256|
-Parakou|BJ||9.337|2.630|255|
-Isiro|CD||2.774|27.616|255|
-Sari|IR||36.563|53.060|255|
-Tarakan|ID||3.313|117.592|255|
-Kenema|SL||7.877|-11.190|255|
-Oaxaca|MX||17.060|-96.725|255|
-Mossamedes|AO||-15.196|12.152|255|
-Al Madīnah|IQ||30.963|47.270|255|
-Hobart|AU||-42.879|147.329|255|
+Germiston|ZA||-26.215|28.164|256|Dzhermiston;Germinston;jie mi si dun;kwaDukathole
+Parakou|BJ||9.337|2.630|255|PKO;Paraku;barakw;pa la ku;parakw;parakw  bnyn
+Isiro|CD||2.774|27.616|255|IRP;Isirio;Iziro;Paulis;ayzyrw;azyrw;ishiro
+Sari|IR||36.563|53.060|255|SRY;Sari i Iran;Saris;Sariyo;Shahr-i-Tajan;Shari-i-Tajan;Sori;Szari;sa li shi;sali;sary;sary  ayran
+Tarakan|ID||3.313|117.592|255|Kota Tarakan;Kutha Tarakan;TRK;ta la ka en
+Kenema|SL||7.877|-11.190|255|KEN;Keneme;kai nei ma;knma;kynyma
+Oaxaca|MX||17.060|-96.725|255|Byen Oaxaca;Guaxaca;Huaxyacac Juarez;Lungsod ng Oaxaca;Ndua;OAX;Oachaka;Oachaka nte Chouares;Oahaka;Oakhaka;Oakhaka de Khuares;Oakhakae-de-Khuares;Oaksaka de Khuarez;Oaxaca City;Oaxaca by;Oaxaca de Juarez;Oaxaka de Juarez;Oaxaka de Xuares;Santa Maria;awakhaka d khwarz;awkhaka;oagsaka;oyaksaka;vahaka de ju'ereza;vahaka de khu'arisa;vasaka de hu'arejha;wa ha ka;wa ha ka shi
+Mossamedes|AO||-15.196|12.152|255|MSZ;Mocamedes;Mosamedes;Namibe;mosamedesa;mosamedesi;mwsamdys;mwsamyds;na mi bei;namibeu;namybh  angwla
+Al Madīnah|IQ||30.963|47.270|255|Al Madina;Al Madinakh;Medina;Medineh;almdynt
+Hobart|AU||-42.879|147.329|255|Chompart;Gobart;HBA;Hobart Town;Hobarta;Hobartas;Hobarto;Hobat;Khobart;Khoubart;he ba te;hobarata;hobariti;hobateu;hobato;hopart;huo ba te;hwbart
 Ikot Ekpene|NG||5.182|7.715|255|
-Woodlands|SG||1.438|103.789|254|
-Hanam|KR||37.540|127.206|254|
-Mueang Nonthaburi|TH||13.861|100.515|254|
-Muridke|PK||31.803|74.258|254|
-Saint-Louis|SN||16.018|-16.490|254|
-Batu Caves|MY||3.238|101.682|254|
-Novo Hamburgo|BR||-29.678|-51.131|254|
-Jurong West|SG||1.350|103.723|254|
-Singkawang|ID||0.909|108.985|254|
-Cox’s Bāzār|BD||21.440|92.010|254|
-Cotia|BR||-23.604|-46.919|254|
-Marg‘ilon|UZ||40.472|71.725|254|
-Ambarnath|IN||19.200|73.167|253|
-Godomè|BJ||6.389|2.346|253|
-Naihāti|IN||22.894|88.415|253|
-Braşov|RO||45.649|25.606|253|
-Xuân Lộc|VN||10.933|107.233|253|
-Richards Bay|ZA||-28.783|32.038|253|
-Qina|EG||26.164|32.727|253|
-Bharatpur|IN||27.217|77.490|253|
-Vantaa|FI||60.294|25.041|253|
-Porto|PT||41.148|-8.611|253|
-Kiel|DE||54.321|10.135|253|
-El Fasher|SD||13.628|25.349|253|
-Thiès Nones|SN||14.783|-16.967|252|
-Suihua|CN||46.648|126.967|252|
-Los Teques|VE||10.350|-67.043|252|
-Santiago del Estero|AR||-27.800|-64.263|252|
-Sétif|DZ||36.191|5.414|252|
-Begusarai|IN||25.419|86.134|252|
-Borūjerd|IR||33.897|48.752|252|
-Qarchak|IR||35.429|51.578|252|
-Afyonkarahisar|TR||38.757|30.543|252|
-İskenderun|TR||36.587|36.173|252|
-Maracanaú|BR||-3.877|-38.626|252|
-Ota|NG||6.689|3.232|252|
-Thika|KE||-1.033|37.069|251|
-San Fernando|PH||15.034|120.684|251|
-Menongue|AO||-14.659|17.691|251|
-Jacareí|BR||-23.305|-45.966|251|
-Jimma|ET||7.673|36.834|251|
-Timişoara|RO||45.754|21.226|251|
-Santa Clara|CU||22.407|-79.966|251|
-Iwo|NG||7.635|4.182|250|
-A Coruña|ES||43.371|-8.396|250|
+Woodlands|SG||1.438|103.789|254|Vudlands;Woodlands New Town;WuLan
+Hanam|KR||37.540|127.206|254|Hanam-si;Khanam
+Mueang Nonthaburi|TH||13.861|100.515|254|Non Buri;Nondaburi;Nondha Buri;Nonthaburi;Nontkhaburi;mu'enga nonthaburi;muan'nontaburi;muyem nonathaburi;mwang nwntabwry;mwanj nwntabwry;thesbal nkhr nnthburi
+Muridke|PK||31.803|74.258|254|Muridike;mrydky;mu li de gai;muridake;muridouke cun;mwrydk;mwrydky
+Saint-Louis|SN||16.018|-16.490|254|Ndar;SanLuis;Sen Lui;Sen Luji;Senegalyn Sen-Lui;St-Louis;XLS;saenglu-i;san=rui;sant lwys;seniti luwisi;senta lu'isa dvipa;senta-lo'isa;senta-lu'i;senta-lu'isa;sheng lu yi
+Batu Caves|MY||3.238|101.682|254|Peshhery Batu
+Novo Hamburgo|BR||-29.678|-51.131|254|Novo Amburgo;Novo Hamburg;Novu-Amburgu;Potiguara;QHV;nobho hamaburgo;nobuambuleugu;nowu xam bur ku;xin han bao
+Jurong West|SG||1.350|103.723|254|Dzhurong Vest;Jurong West New Town;yu lang xi
+Singkawang|ID||0.909|108.985|254|SKJ;Sekawang;Singkavang
+Cox’s Bāzār|BD||21.440|92.010|254|CXB;Koks-Bazar
+Cotia|BR||-23.604|-46.919|254|Cutia;Kotia
+Marg‘ilon|UZ||40.472|71.725|254|Margelan;Marghilon;Margilan
+Ambarnath|IN||19.200|73.167|253|Amarnath;Amarnatkh
+Godomè|BJ||6.389|2.346|253|Godomey
+Naihāti|IN||22.894|88.415|253|Naikhati
+Braşov|RO||45.649|25.606|253|Brashov;Brasso;Braszow;Brazov;Kronstadt;Kronstant;Kruhnen;Orasu Stalin;Orasul Stalin;XHV;beulasyobeu;birashovi;brashwf;brasobha;brasova;brswb;burashofu
+Xuân Lộc|VN||10.933|107.233|253|Ksuan Lok;Xa Xuan Loc
+Richards Bay|ZA||-28.783|32.038|253|RCB;Ricardusbaia;Richards Bej;Richardsbaai
+Qina|EG||26.164|32.727|253|Caene;Kena;Keneh;Qana;Qena;astan qna;qna
+Bharatpur|IN||27.217|77.490|253|Baratpuras;Batarpur;Bcharatpour;Bharatpura;Bkharatpur;ba rat pu ra;bahalatupuleu;baratopuru;bharatapura;bharatapuram;bharatbwr;bharatpwr  rajstan;bhrtpwr;paretpur;po luo duo bu er
+Vantaa|FI||60.294|25.041|253|Vanda;Vanta;Vantania;banta;fanta;vhanta;vuanta;wan ta;wnth
+Porto|PT||41.148|-8.611|253|OPO;Oporto;Portu;Portus Cale;bo tu;bwrtw;porato;poruto;pwrtw
+Kiel|DE||54.321|10.135|253|KEL;Kielia;Kielo;Kil;Kile;Kilo;Kilonia;Kyle;Kylis;ji er;khil;ki'ela;kila;kiru;kyl;qyl
+El Fasher|SD||13.628|25.349|253|Al Fashir;Al-Faschir;Al-Fasir;ELF;Ehl'-Fasher;Ehl'-Fashir;El'-Fashir;Tendelti;ala phasara;alfashr;ela phasara;ela phasera;erufasha
+Thiès Nones|SN||14.783|-16.967|252|Ties Nones
+Suihua|CN||46.648|126.967|252|Chui-hua;Pei-lin-tzu;Pei-t'uan-lin-tzu;Suej-chua;Suejkhua;Sui-hoa-chhi;Sui-hua-chen;Sui-hua-hsien;Sui-hwa;Suihua Shi;Sujkhua;Tuy Hoa;sayhwa;ssu-ihwa si
+Los Teques|VE||10.350|-67.043|252|Los Tekes;Los Tekesas;lasa tekesa;losa tekasa;losa tekesa;loseutekeseu;losi tekesi;luo si te ke si;lws tks;lws tykys
+Santiago del Estero|AR||-27.800|-64.263|252|SDE;Sant'jago-del'-Ehstero;Sant'jago-del'-Estero;Santijago del Estero;Santjaga-dehl'-Ehstehra;Santjago del Esteras;sainti'ago dela atero;saintiyago dela estro;san tyagw dyl astyrw;santiagodel-eseutelo;santiyago dela estero;santyaghw dyl astyrw;santyagw dl astrw
+Sétif|DZ||36.191|5.414|252|QSF;Sathif;Satif;Setifas;Setyf;Sitifis;Stif;sai ti fu;setifu;setipeu;setipha;stf;styf;styp;wlayt styf
+Begusarai|IN||25.419|86.134|252|Begusaraj;Begusarajus;Bekousarai;be ku sa ri;begusalai;begusaray;begusaraya;begusura'i;bei gu sa lai;bjsaray;pekucaray
+Borūjerd|IR||33.897|48.752|252|Borudzherd;Burujird;brwjrd;bwrwjyrd
+Qarchak|IR||35.429|51.578|252|Garchak;qrchk
+Afyonkarahisar|TR||38.757|30.543|252|AFY;Acroenus;Af'on-Karakhisar;Afion;Afion Garahisar;Afion Karachisar;Afion Karahissar;Afion-Karahisar;Afionkarakhisar;Afioun-Kara-Hissar;Afium Kara Hissar;Afium Karahisar;Afiun Karahissar;Afiun Qarahisar;Afiun-Carahissar;Afjon;Afjonkarahisara;Afjonkarahisaras;Afyon;Afyoncarahisar;Afıon Karahissar;Kara Hissar Sahib;Karahisarisahip;Karahısarısahıp;afiyonkarahisaru;afywn qrh hsar;aphi'anakarahisara;aphyonakarahisara;apionkalahisaleu
+İskenderun|TR||36.587|36.173|252|Alejandreta;Aleksandretta;Alessandretta;Alexandretta;Alexandrette;Alexandria ad Issum;Iskandariyah;Iskanderun;Iskendehrun;Iskenderon;Iskenderunas;Lissandretta;Myriandrus;askndrwn;askndrwnt;iseukendelun;yi si ken de lun
+Maracanaú|BR||-3.877|-38.626|252|Marakanau
+Ota|NG||6.689|3.232|252|Otta;Sango Ota;Sango Otta
+Thika|KE||-1.033|37.069|251|Dhika;Tik
+San Fernando|PH||15.034|120.684|251|Kota San Fernando;Lungsod ng San Fernando;San Fernando City;San Fernando Lakanbalen;Santo Rosario;Siyudad na San Fernando;Urbs Sancti Ferdinandi;saina pharanando;saina pharnando;san frnandw;sana pharnando;sanferunando;sanpeleunando;sheng fei er nan duo
+Menongue|AO||-14.659|17.691|251|Menonge;Menongve;SPP;Serpa Pinto;Vila Serpa Pinto;mei nong gai;menong-geu;menongu;mnngw  angwla;mnwngh;mynwngw;mynwnjy
+Jacareí|BR||-23.305|-45.966|251|Jacarehy;Zhakarei;jakare'i;ya ka lei yi
+Jimma|ET||7.673|36.834|251|Djimma;Dzhimma;Dzima;Dzimma;Gima;Gimma;JIM;Jima;Tzima;g'ymh;jimama;jinma;jyma;jymma;kim mel wa ld
+Timişoara|RO||45.754|21.226|251|Freidorf;Josefvarosa;Josephs-Stadt;Jozsefvaros;Kendetelep;Szabadfalu;TSR;Temeschburg;Temeschwar;Temesvar;Temesvarinum;Temeswar;Temishvar;Temisoara;Temisvar;Timishoara;Timisvar;timishiwara;timisora;timisoyara;timisyoala;tmshwar;tymyshwara
+Santa Clara|CU||22.407|-79.966|251|SNU;Santa Klara;Santa-Klaro;sanita kilara;santa kalara;santa klara  kywba;santakeullala;sheng ke la la;snth qlrh
+Iwo|NG||7.635|4.182|250|Ivo
+A Coruña|ES||43.371|-8.396|250|A Cruna;A Koruna;A-Korun'ja;Caronium;Coruna;Corunako;Corunha;Corunya;In Coruna;Koruna;Korunjo;LCG;La Corogne;La Coronha;La Coruna;La Koruna;La Korunja;La Korunya;La-Karun'ja;The Groyne;la ke lu ni ya;la kwrwnya;lakolunya;lakrwnya;xa ko ruya
 Libertad|PH||8.944|125.502|250|
-La Paz|MX||24.142|-110.313|250|
-Kelar|IQ||34.628|45.319|250|
-Niš|RS||43.325|21.903|250|
-Singa|SD||13.148|33.931|250|
-San Bernardo|CL||-33.592|-70.700|250|
-Sōka|JP||35.836|139.800|250|
-Mzuzu|MW||-11.466|34.021|250|
-Navotas|PH||14.667|120.950|249|
-Tiruvottiyūr|IN||13.158|80.302|249|
-Burnaby|CA||49.266|-122.953|249|
-Lubbock|US|TX|33.578|-101.855|249|
-Thị Trấn Đông Triều|VN||21.082|106.514|249|Thi Tran GJong Trieu
-Yamagata|JP||38.233|140.367|249|
-Tehuacán|MX||18.464|-97.397|249|
+La Paz|MX||24.142|-110.313|250|LAP;La-Pas;Paz;la baz;la paja;la paza;rapasu
+Kelar|IQ||34.628|45.319|250|Kalar;Kallar;Klar
+Niš|RS||43.325|21.903|250|INI;Nich;Nisch;Nish;Niso;Nissa;Nisz;Nix
+Singa|SD||13.148|33.931|250|Senga;Sindscha;Sindza;Sinja;Sinjah;shinga;siga;siniga;sngh;snjt;synga
+San Bernardo|CL||-33.592|-70.700|250|sheng bei er na duo
+Sōka|JP||35.836|139.800|250|Sok;cao jia
+Mzuzu|MW||-11.466|34.021|250|Kaningina;Mzouzou;Mzuzo;ZZU;eumjuju;majuju;mazuzu;mjuju;mu zu zu;mzwzw
+Navotas|PH||14.667|120.950|249|Lungsod ng Navotas
+Tiruvottiyūr|IN||13.158|80.302|249|Tiruvattiyur;Tiruvottijur
+Burnaby|CA||49.266|-122.953|249|Barnabis;Bernabi;Bernabija;Bjornabi;Burnabi;banabi;banabi shi;ben na bi;beoneobi;brnaby;brnyby;bwrnby
+Lubbock|US|TX|33.578|-101.855|249|LBB;Labbok;Labok;Lubuk;la bo ke;labak  tgzas;labaka;lbk;leobeog;lwbwk;rabokku
+Thị Trấn Đông Triều|VN||21.082|106.514|249|Thi Tran GJong Trieu;Dong Trieu;Thi Tran Dong Trieu;Ti Tran Zong Trieu;Đông Triều
+Yamagata|JP||38.233|140.367|249|GAJ;Jamagata;Yamagata-shi;shan xing;shan xing shi
+Tehuacán|MX||18.464|-97.397|249|TCN;Tehuahcan;Teuakan;Tevakan;thwakan;ti wa kan
 Guarenas|VE||10.470|-66.619|249|
-Laferrere|AR||-34.750|-58.585|248|
-Montpellier|FR||43.611|3.876|248|
-Jimeta|NG||9.279|12.458|248|
-Częstochowa|PL||50.796|19.124|248|
-Gāndhīdhām|IN||23.083|70.133|248|
-Beibei|CN||29.827|106.436|248|
-Insein|MM||16.889|96.103|248|
-City of Westminster|GB||51.498|-0.136|248|
-Gilbert|US|AZ|33.353|-111.789|248|
-Chemnitz|DE||50.836|12.929|247|
-Paraná|AR||-31.733|-60.529|247|
-San Miguel|SV||13.483|-88.182|247|
-Shijie|CN||23.095|113.792|247|
-Chitato|AO||-7.300|20.733|247|
-Orsk|RU||51.232|58.488|247|
-Beykoz|TR||41.144|29.091|247|
-Vanderbijlpark|ZA||-26.712|27.838|247|
-Coro|VE||11.408|-69.678|247|
-Americana|BR||-22.739|-47.331|247|
-Hami|CN||42.834|93.506|246|
+Laferrere|AR||-34.750|-58.585|248|Gregorio de Laferrere
+Montpellier|FR||43.611|3.876|248|MPL;Manpel'e;Monpel'e;Monpelie;Monpelje;Monpeljeo;Monpelye;Monspessulanus;Montpelhier;Montpeller;Montpelyier;mamtapeli'e;meng bi li ai;meng bi li ye;mngpex liye;mongpellie;monperie;mwnblyyh;mwnplyh;mwnplyyh
+Jimeta|NG||9.279|12.458|248|Dzhimeta
+Częstochowa|PL||50.796|19.124|248|CZW;Censtakava;Censtochova;Censtohova;Censtokhova;Censtoxova;Chanstakhova;Chenstochov;Chenstokhov;Chenstokhova;Czenstochau;Czynstochowy;Khim-su-thok-khok-nga;Tschenstochau;Tsenstochova;chen s to kho wa;chengseutohoba;chensutohovua;chstwhwwa;qin si tuo huo wa;tshystwkhwfa;znstwhwbh
+Gāndhīdhām|IN||23.083|70.133|248|Gandi Dham;Gandkhidkham
+Beibei|CN||29.827|106.436|248|Behj;Paipei;Pehpei;Pei-p'ei-ch'ang;Pei-p'ei-kuan-li-chu;Pei-p'ei-shih
+Insein|MM||16.889|96.103|248|Inzein
+City of Westminster|GB||51.498|-0.136|248|Vestminster;Westminster
+Gilbert|US|AZ|33.353|-111.789|248|Gilbertas;Gilburt;gilbarta;gilbeoteu;girubato;gylbrt;gylbrt  aryzwna;ji er bo te
+Chemnitz|DE||50.836|12.929|247|Chemnicas;Chemnicium;Hemnica;Kamenica;Kamjenica;Karl-Marx-Stadt;Kemnic;Kemnits;Khemnic;Saska Kamenice;ZTZ;chymntz;kai mu ni ci;kemnicheu;kemunittsu;khe mniths;kmnytz;kymnts;qmnyz
+Paraná|AR||-31.733|-60.529|247|Cittae de Parana;PRA;ba la na;barana  antry ryws;palana;prnh;Çittæ de Paraná
+San Miguel|SV||13.483|-88.182|247|San Miquel;San-Migel';saina migu'ela;san myghyl;san mygwyl;sana migu'ela;sana miguyela;sanmigeru
+Shijie|CN||23.095|113.792|247|Shiczie;Shijie (Dongguan);Shijie Zhen
+Chitato|AO||-7.300|20.733|247|Chilalo;PGI
+Orsk|RU||51.232|58.488|247|OSW;Orska;Orskas;Orski;Orsko;ao er si ke;awrsk;oleuseukeu;orusuku
+Beykoz|TR||41.144|29.091|247|Beikos;Beukoz
+Vanderbijlpark|ZA||-26.712|27.838|247|Fanderbajpark;Fanderbejlpark;fan de bai er pa ke;fandrbyjlbark;phandarabilaparka;wandrbjlpark;wndrbyjlprk
+Coro|VE||11.408|-69.678|247|CZE;Corum;Koro;Koro shaary;Santa Ana de Coro;Santa Ana de Koras;Santa-Ana-de-Koro;kolo;kwero;kwrw;qwrw;santa ana dy kwrw;sheng an na de ke luo
+Americana|BR||-22.739|-47.331|247|Amerikana;QWJ;Vila Americana;Villa Americana;amrykna  sayw paywlw;ya mei li jia na
+Hami|CN||42.834|93.506|246|Chamil;HMI;Ha-mi-ch'eng-chen;Ha-mi-chen;Ha-mi-hsien;Ha-mi-shih;Kamil;Kha-mi;Khamil;Komul;Koumoul;Kumul;Qomul;Qumul;ha mi de qu;ha mi shi;kumuru shi
 Gaborone|BW||-24.655|25.909|246|GBE;Gabaroneh;Gaberones;Gaberones Village;Gaberono;Gaboron;Gaboronas;IGaborone;Nkamporone;Qaborone;gabolone;gaboroni;gabwrwn;gbrwn;gebaroni;goborni;haborone;jabwrwn;jia bai long li;jia bo long li;ka bo rone;kaparoni
-Al ‘Āshir min Ramaḑān|EG||30.296|31.746|246|
-Mau|IN||25.942|83.561|246|
-Puerto Montt|CL||-41.469|-72.942|246|
-Northampton|GB||52.250|-0.883|246|
-Juliaca|PE||-15.500|-70.133|246|
-Fuji|JP||35.167|138.683|245|
-Gyeongju|KR||35.843|129.212|245|
+Al ‘Āshir min Ramaḑān|EG||30.296|31.746|246|10 Ramadan City;10 Ramazan Sehri;10 va ramadan nagaram;10-asis Ramadanas;10. Ramadana;10e Ramadan stad;10ende Ramadan By;10ma ramadana sahara;10th of Ramadan;10th of Ramadan City;10vatu ramatan nakaram;Cidade do Ramadao;Ciudad del Ramadon 10;Ehl'-Ashir-min-Ramadan;El Asher;El'-Ashir-min-Ramadan;Kota 10 Ramadan;Poli 10is Ramantan;Ramadan 10 City;Ramadan City;Ramadan the 10th City;Stadt des 10. Ramadan;Tenth of Ramadan City;Ville de 10 Ramadan;lamadan 10ilsi;nep yid x;ramadan10rishiti;zhai yue shi di shi;zhai yue shi ri cheng
+Mau|IN||25.942|83.561|246|Mau Nath Bhanjan;ma'unatha bhanjana;mao na te ban zhan;mavu;maw;myw
+Puerto Montt|CL||-41.469|-72.942|246|Ciudad de Puerto Montt;PMC;Port Montt;Portus Monttii;Pouerto Mont;Puehrto-Mont;Puerta Muonts;Puerto Mont;Puerto Montas;Puertomonta;Puertomonto;Puertu Montt;bwyrtw mwnt;meng te gang;porato monta;prtw mwnt;pueleutomonteu;puerutomonto;puyerato manta;pwyrtw mwnt;pytrw mwnt;pyurto monta
+Northampton|GB||52.250|-0.883|246|Norsempton;Nortamptonas;Nortgempton;Northamptonia;Nortkhamptun;Nortkhempton;ORM;bei an pu dun;nosaempeuteon;nozanputon;nwrthambtwn;nwrthhambtwn
+Juliaca|PE||-15.500|-70.133|246|Hullaqa;JUL;Khul'jaka;Khulijaka;furiaka;hu li ya ka;hulliaka;khwlyaka
+Fuji|JP||35.167|138.683|245|Foutzi;Fudzhi;Fudzi;Fudzis;Huzi-chhi;fu ci;fu shi;fu shi shi;fwjy;fwjy  shyzwywka;fywjy  shyzwka;huji si;phuji
+Gyeongju|KR||35.843|129.212|245|Gyeongju-si;Keishu;Keisyu;Kjondzhu;Kjong-dschu;Kyeng-chu;Kyeng-ju;Kyong-choo;Kyongju;Kyonju;XAY;qing zhou;qing zhou shi
 Águas Lindas de Goiás|BR||-15.762|-48.282|245|
 Sinfra|CI||6.621|-5.911|245|
 Kaliakair|BD||24.070|90.222|245|
-Syktyvkar|RU||61.664|50.816|245|
-Gorgān|IR||36.843|54.444|245|
-Nizhnevartovsk|RU||60.934|76.553|245|
-Shahkot|PK||31.571|73.485|245|
-Groningen|NL||53.219|6.567|245|
-Biratnagar|NP||26.455|87.270|245|
-Braunschweig|DE||52.266|10.527|245|
-Valera|VE||9.318|-70.604|245|
+Syktyvkar|RU||61.664|50.816|245|SCW;Siktifkar;Siktivkar;Siktivkara;Soktovkar;Syktyukar;Syktyvkaras;Syktywkar;Sziktivkar;Sıktıvkar;Ust'-Sysol'sk;se ke te fu ka er;sigtibkaleu;sikatavakara;sikatibhakara;sikitivikari;siktyavkara;suikutifukaru;sukh tuf khar;syktyfkar;syqtybqr
+Gorgān|IR||36.843|54.444|245|Asterabad;GBT;Gurgan;Gurgon;Hirkanio;aastir abad;grgan;gwrgan
+Nizhnevartovsk|RU||60.934|76.553|245|NJC;Nijnevartovsk;Nischnewartowsk;Nizhn'ovartovs'k;Nizhne-Vartovskaya;Nizhne-Vartovskoye;Nizhnevartovskiy;Nizhnjavartausk;Nizjnevartovsk;Niznevartovsk;Niznevartovska;Niznevartovskas;Nizniewartowsk;Niznjevartovsk;nijeunebaleutobseukeu;nijinevuarutofusuku;nyjnfartwfsk;nyzhnwartwfsk;nyzhnywartwwsk;xia wa er tuo fu si ke
+Shahkot|PK||31.571|73.485|245|Shakhkot
+Groningen|NL||53.219|6.567|245|Chronin'nken;GRQ;Greunienge;Grins;Groninga;Groninge;Groningena;Groningenas;Groningue;Grunneng;Qroningen;Vilojati Groningen;furoningen;furoningen shi;ge luo ning gen;ghrwnynghn;groningana;groningeni;grwningn;heuloning-eon;hrwnyngn;khrwnyngn
+Biratnagar|NP||26.455|87.270|245|BIR;Biratnagur;bi la de ne ge er;bilasnagaleu;biratanagara;biratonagaru;byrat ngr;byratnaghar;byratnghr;viratanagara
+Braunschweig|DE||52.266|10.527|245|BWE;Braounsvaich;Braunshvajg;Braunshvejg;Braunshweyg;Braunsveiga;Braunsveigas;Bronswiek;Brunsvicum;Brunsvik;Brunswick;Brunswik;Brunswyck;Brunswyk;Brunszwik;beulaunsyubaikeu;bra'unasva'iga;branjavika;branshwyg;braunshvaigi;brawnshfaygh;brawnshwayg;bu lun rui ke;buraunshuvuaiku
+Valera|VE||9.318|-70.604|245|VLV;ba lai la
 Sīkar|IN||27.612|75.140|244|
-Bago|MM||17.335|96.481|244|
-Magdeburg|DE||52.131|11.632|244|
+Bago|MM||17.335|96.481|244|Bagas;Begu;Pegou;Pegu;baghw;bagw  brma;bagw  myanmar;bo gu;peku;pha kho
+Magdeburg|DE||52.131|11.632|244|CSO;Dzewin;Maagdenburg;Madeborch;Magathaburg [a. 936];Magdeboerj;Magdeborg;Magdeborgh;Magdebourg;Magdebourgo;Magdebuag;Magdeburga;Magdeburgas;Magdeburgh;Magdeburgo;Magdeburgu;Magdeburgum;Magdeburk;Magdebörj;Magdehburg;Makekepuka;Maqdeburq;Meideborg;Meyburch [a. 1275];ma ge de bao;magadeburga;magdbwrg;magdeburgi;mageudebuleukeu;maghdybwrgh;maigadebaraga;mak de bur k;makdeburga;makudeburuku;mgdbwrg;myagadebarga;mygdybrg
 Baruta|VE||10.434|-66.876|244|
-Magé|BR||-22.653|-43.041|244|
-Trabzon|TR||41.005|39.727|244|
-Tri-Cities|US|WA|46.245|-119.196|244|
-Jessore|BD||23.170|89.214|244|
-Manisa|TR||38.612|27.426|244|
-Arapiraca|BR||-9.752|-36.661|244|
-Rivne|UA||50.620|26.237|244|
-Padangsidempuan|ID||1.380|99.271|244|
-Probolinggo|ID||-7.754|113.216|244|
-Sabzevar|IR||36.213|57.682|244|
-Musaffah|AE||24.359|54.483|243|
-Sasebo|JP||33.168|129.725|243|
-Angarsk|RU||52.560|103.914|243|
-Ramagundam|IN||18.755|79.474|243|
-Hāpur|IN||28.730|77.781|243|
-Chigasaki|JP||35.336|139.404|243|
-Toli-Toli|ID||1.040|120.818|243|
-Chōfu|JP||35.659|139.548|243|
-Berbera|SO||10.440|45.014|242|
-Jiyuan|CN||35.089|112.588|242|
-Yamato|JP||35.473|139.451|242|
-Man|CI||7.413|-7.554|242|
-Bahawalnagar|PK||29.998|73.253|242|
-Bahawalnagar|PK||30.551|73.391|242|
-Novorossiysk|RU||44.732|37.762|242|
-Tsukuba|JP||36.083|140.117|242|
-Arica|CL||-18.476|-70.301|242|
-Peñalolén|CL||-33.468|-70.534|242|
-Rio Verde|BR||-17.798|-50.928|241|
-Laohekou|CN||32.386|111.668|241|
-Hải Dương|VN||20.941|106.333|241|
-Winston-Salem|US|NC|36.100|-80.244|241|
+Magé|BR||-22.653|-43.041|244|Mazhe;ma re
+Trabzon|TR||41.005|39.727|244|Atrabazandah;TZX;Tarabazandah;Tirabson;Tirabzon;Trabzona;Trabzonas;Trapesonda;Trapezonte;Trapezounta;Trapezund;Trapezunt;Trapezus;Trapisonda;Trapizon;Trebisonda;Trebizond;Trebizonda;Trebizonde;tarabazona;te la bu zong;teulabeujon;tirabizoni;torabuzon;trabajana;trabzwn;trbzwn;trebizona
+Tri-Cities|US|WA|46.245|-119.196|244|Tri-Sities;Trije Steden;san cheng;torishitizu
+Jessore|BD||23.170|89.214|244|Dzhessor;JSR;Jashore
+Manisa|TR||38.612|27.426|244|Magnesia;Magnesia ad Sipylum;Magnesia am Sipylos;Magnisiyah;Magnēsıa;Mahnisa;Manissa;Sarouhan;Saruhan
+Arapiraca|BR||-9.752|-36.661|244|APQ;Arapiraka
+Rivne|UA||50.620|26.237|244|Eractum;RWN;Rivno;Riwne;Rouna;Rovno;Rowne;Ruvne;liune;luo fu nuo;riune;rwbnw;rwfnw;rywn;rywnh
+Padangsidempuan|ID||1.380|99.271|244|Padangsidimpoean;Padangsidimpuan
+Probolinggo|ID||-7.754|113.216|244|Kota Probolinggo;Prabalingga;Probalingga;Probalinggo;Probolingo
+Sabzevar|IR||36.213|57.682|244|AFZ;Sabzawar;Sabzewar;Sabzivor;Sebzevar;sa bo ze wa er;sab si war;sabzevara;sbzwar
+Musaffah|AE||24.359|54.483|243|Musaffa;Musaffah City;msfh
+Sasebo|JP||33.168|129.725|243|Saseba;Sasebo-chhi;Sasebum;Saseho;sa sea boa;sasebo si;sasybw;sasybw  nagasaky;ssbw;zuo shi bao;zuo shi bao shi
+Angarsk|RU||52.560|103.914|243|Angarska;Angarskas;Angarskiy;Angarszk;Anqarsk;agarasaka;an jia er si ke;angaleuseukeu;angarusuku;angharsk
+Ramagundam|IN||18.755|79.474|243|RMD;la ma gu en da mu;ramagndm;ramagundam mandala;ramagundama;ramagwndam;ramakuntam
+Hāpur|IN||28.730|77.781|243|Khapur
+Chigasaki|JP||35.336|139.404|243|Chigaraki;Cigasakis;Tigasaki;Tigasaki-chhi;chi nga saki;chygasaky  kanagawa;jigasaki si;mao qi shi;maoke qi;maoke qi shi;tshyghasaky
+Toli-Toli|ID||1.040|120.818|243|Baru;Kampoengbaroe;Kampungbaru;TLI
+Chōfu|JP||35.659|139.548|243|Chofugaoka;diao buke qiu
+Berbera|SO||10.440|45.014|242|BBO;Berberah;Berbere;bai pei la;beleubela;berubera;brbrh;brbrt
+Jiyuan|CN||35.089|112.588|242|Chi-yuan;Chi-yuan-hsien;Czijuan';Jiyuan Shi;Jiyuan Xian;Shuangqiao;Shuangqiao Jiedao;Tsiyuanhsien
+Yamato|JP||35.473|139.451|242|Jamato;da he
+Man|CI||7.413|-7.554|242|MJC;mana;mani;myana
+Bahawalnagar|PK||29.998|73.253|242|Bahawalpur;Bahawatnagar;Bakhavalnagar
+Bahawalnagar|PK||30.551|73.391|242|Bakhaualnagar
+Novorossiysk|RU||44.732|37.762|242|NOI;Noborosisk;Novorosijsk;Novorossiejsk;Novorossiisk;Novorossijsk;Novorossisk;Noworossiisk;Noworossijsk;Noworosyjsk;nobolosiseukeu
+Tsukuba|JP||36.083|140.117|242|Cukuba;Tukuba-chhi;XEI;sseukuba si;suku ba;tsukuba shi;tswkwba;tswkwba  aybaraky;zhu bo;zhu bo shi
+Arica|CL||-18.476|-70.301|242|ARI;Areka;Arika;a li ka;a lie ka;aryka;erika
+Peñalolén|CL||-33.468|-70.534|242|Pen'jalolen;pei ni ya luo lun;penyallollen
+Rio Verde|BR||-17.798|-50.928|241|RVD;Riu Verdi;li ao wei er di;ri'o bherde;ryw wardh  gwyyas
+Laohekou|CN||32.386|111.668|241|Guanghua;Ho-k'ou-chen;Kuang-hua;LHK;Lao-ho-k'ou;Laohokow;Laokhehkou
+Hải Dương|VN||20.941|106.333|241|Hai Doong;Hai dzung;Hai-Doung;Haidong;Khajzyong;Thanh Pho Hai Duong
+Winston-Salem|US|NC|36.100|-80.244|241|INT;Uinston-Sejlem;Uinstun-Sejlum;Vinston-Salem;Vinston-Sejlem;Vinstonas-Seilemas;Winston;wen si dun-sai lei mu;winseuteonseilleom;wynstwn-sylm
 Farrukhābād|IN||27.391|79.579|241|
-Matsumoto|JP||36.233|137.967|241|
-Alappuzha|IN||9.490|76.326|241|
-Itapevi|BR||-23.549|-46.934|241|
-Katihar|IN||25.539|87.570|241|
-Buenaventura|CO||3.880|-77.031|240|
-Ciudad Ojeda|VE||10.202|-71.315|240|
-Gucun|CN||31.349|121.393|240|
-Glendale|US|AZ|33.539|-112.186|240|
-Xiulin|CN||29.717|112.400|240|
+Matsumoto|JP||36.233|137.967|241|Fukase;Fukashi;MMJ;Macumoto;Matumoto;Matumoto-chhi;Shonai;masseumoto si;masu moa toa;matswmwtw;matswmwtw  naganw;song ben;song ben shi
+Alappuzha|IN||9.490|76.326|241|Alapalli;Alapolai;Alappula;Alapulai;Aleppi;Allapuza;Alleppey;Alleppi;Aulapolai
+Itapevi|BR||-23.549|-46.934|241|Itapevy
+Katihar|IN||25.539|87.570|241|Hafiz Saifganj;Katikhar
+Buenaventura|CO||3.880|-77.031|240|BUN;Buehnaventura;bu ai na wen tu la;bwynawntwra
+Ciudad Ojeda|VE||10.202|-71.315|240|Ciudat Ojeda;S'judad-Okheda;Siudad Ocheda;ao he da cheng;siudad-okheda
+Gucun|CN||31.349|121.393|240|Gukun;Ku-chia-chen
+Glendale|US|AZ|33.539|-112.186|240|Glendehjl;Glendeilas;Glendejl;Nklenteil;Qlendeyl;ge lan dai er;geullendeil;ghlandyl;glenadela;glndyl  aryzwna;glndyyl;gurenderu
+Xiulin|CN||29.717|112.400|240|Shi-shau;Shih-shou;Shih-shou-hsien;Shih-show-hsien;Shishou;Shishow;Siulin
 Navegantes|AO||-12.590|13.391|240|
-Itaboraí|BR||-22.744|-42.859|240|
-Klang|MY||3.037|101.443|240|
-Golestān|IR||35.518|51.182|240|
-Khimki|RU||55.900|37.428|240|
-Horlivka|UA||48.300|38.017|240|
-Nacala|MZ||-14.563|40.685|240|
-Xiantao|CN||30.371|113.443|239|
-Nalchik|RU||43.498|43.619|239|
-Hachinohe|JP||40.500|141.500|239|
-Sete Lagoas|BR||-19.466|-44.247|239|
-Osan|KR||37.152|127.071|239|
-Lille|FR||50.634|3.055|239|
-Neyagawa|JP||34.766|135.628|239|
-Ormoc|PH||11.006|124.608|239|
-Cabo Frio|BR||-22.887|-42.026|238|
-Magdalena Contreras|MX||19.332|-99.211|238|
-Nāgarpur|BD||24.058|89.877|238|
-Kasulu|TZ||-4.577|30.102|238|
-Ngaoundéré|CM||7.328|13.585|238|
-Ivano-Frankivsk|UA||48.923|24.712|238|
-Balıkesir|TR||39.649|27.886|238|Balikesir
-Temuco|CL||-38.736|-72.597|238|
-Norfolk|US|VA|36.847|-76.285|238|
-Krefeld|DE||51.336|6.554|238|
-Halle (Saale)|DE||51.482|11.979|238|
-Sri Ganganagar|IN||29.920|73.875|238|
-Marília|BR||-22.214|-49.946|238|
-Amarapura|MM||21.907|96.049|238|
-Kilamba|AO||-8.849|13.275|238|
-Āmol|IR||36.470|52.351|238|
-Freiburg|DE||47.996|7.852|237|
-Batangas|PH||13.757|121.058|237|
-Al Jubayl|SA||27.017|49.623|237|
-Tŏkch’ŏn|KP||39.753|126.258|237|
-Oldham|GB||53.541|-2.118|237|
-Pathein|MM||16.779|94.732|237|
-Hialeah|US|FL|25.858|-80.278|237|
+Itaboraí|BR||-22.744|-42.859|240|Itaborahy;yi ta bo la yi
+Klang|MY||3.037|101.443|240|Kelang;Klangas;Klanq;Port Kelang;ba sheng;ba sheng shi;kalanga;keullang;killan;klagh;klaj;klam;klang syty;kuran;qlng
+Golestān|IR||35.518|51.182|240|Shahrak-e Golestan;glstan;shhrk glstan
+Khimki|RU||55.900|37.428|240|Chimkai;Chimki;Himki;Jimki;Moskau-Chimki;SVO;Ximki;himuki;hymqy;khymky;xi mu ji
+Horlivka|UA||48.300|38.017|240|Gorlauka;Gorlivka;Gorlovk;Gorlovka;Gorlovko;Gorlowka;Gorłówka;Horliwka;Qorlivka;ge er luo fu ka;gorofuka;holeulliuka;hwrlybqh;hwrlyfka
+Nacala|MZ||-14.563|40.685|240|Cidade de Nacala;Fernao Veloso;Gorod-de-Nakala;MNC;Maaia;Maiaia;Nacala-Porto
+Xiantao|CN||30.371|113.443|239|Hsien-t'ao-chen;Mianyang;Mien-yang;Mien-yang Hsien;Sientaochen;Sjan'tao;XTQ;Xiantaozhen
+Nalchik|RU||43.498|43.619|239|NAL;Nalcik;Naljcik;Nalshyk;Naltschik;Naltsik;Nalçık;nalacika;nalchk;nalchyk;naltshyk;naruchiku
+Hachinohe|JP||40.500|141.500|239|Khachinokhe;Khacinokhe;ba hu
+Sete Lagoas|BR||-19.466|-44.247|239|Seti-Lagoas;sete lagoyasa
+Osan|KR||37.152|127.071|239|OSN;Osan-ni;Usan';Usan-ri;Vu-san-su;awsan;osansi;wu shan shi;xo san
+Lille|FR||50.634|3.055|239|Insula;LIL;Lila;Lile;Lilis;Lill;Lilla;Lilo;Rijsel;Risel;Rysel;li er;lili;lly;lyl;riru
+Neyagawa|JP||34.766|135.628|239|Nejagava;Neyagawa-shi;qin wu chuan;qin wu chuan shi
+Ormoc|PH||11.006|124.608|239|Ciudad ti Ormoc;Dakbayan sa Ormoc;Kota Ormoc;Lungsod ng Ormoc;MacArthur;OMC;Ormco;Ormoc City;Ormoc Lakanbalen;Ormok;Oromoc;Syudad han Ormoc;awrmwk;oleumokeu;orumokku
+Cabo Frio|BR||-22.887|-42.026|238|CFB;Caput Frigidum;Kabu-Friu;QCK;ka bo fu li ao;kabo phri'o
+Magdalena Contreras|MX||19.332|-99.211|238|Magdalena Kontreras
+Nāgarpur|BD||24.058|89.877|238|Nagurpoor
+Kasulu|TZ||-4.577|30.102|238|Kassulo;Kasulo;kaswlw
+Ngaoundéré|CM||7.328|13.585|238|NGE;Ngaundere;en gang dai lei;eung-gaundele;naga'undere;ngawndrh;nqawndry;nugaundere
+Ivano-Frankivsk|UA||48.923|24.712|238|Frankivs'k;IFO;Ivano-Frankivszk;Ivano-Frankovsk;Iwano-Frankiwsk;Stanislaopoli;Stanislaopolis;Stanislau;Stanislav;Stanislavov;Stanislavyv;Stanislaw;Stanislawow;Stanisław;Stanisławów;Sztaniszlaviv;Sztanyiszlav;Sztanyiszlo;ivuano=furankiushiku;stnyslb
+Balıkesir|TR||39.649|27.886|238|Balikesir;Achyraus;Adrianoutherai;BZI;Bali-Kessir;Balikesira;Balikesr;Balikesri;Balikesyras;Balukesir;Balukisu;Balykesir;Belikesir;Belikiser;Hadrianutherae;Karassi;ba lei ke ai xi er;balikesiri;balikiseri;baliq asyr;ballikesileu;balyksyr;barukesuiru
+Temuco|CL||-38.736|-72.597|238|Ciudad Temuco;Temouko;Temukas;Temuko;Temuks;ZCO;te mu ke;temukwe;temyukea;tmwkw;tymwkw
+Norfolk|US|VA|36.847|-76.285|238|Norfalk;Norfok;Norfolk City;Norfolka;Norfolkas;Norfolko;ORF;narfwk  wrjynya;nofoku;nopeog;nuo fu ke;nwrfwk  wyrjynya;nwrfwlk;nwrpwq
+Krefeld|DE||51.336|6.554|238|Crefeld;Krefeld-Uerdingen;Krefeldas;Krefelde;Krefelnt;Krehfel'd;Krieevel;Krievel;QKF;ke lei fei er de;keulepelteu;kher fel d;krfld;kryfld;kureferuto;qrpld
+Halle (Saale)|DE||51.482|11.979|238|Galle;Halle;Halle / Sachsen-Anhalt;Halle an der Saale;Halle sul Saale;Halle-on-the-Saale;Khale;hale;halh;hare
+Sri Ganganagar|IN||29.920|73.875|238|Ganganagar;Sriganga Najar
+Marília|BR||-22.214|-49.946|238|MII;Maril'ja;Marilija;ma li li ya;mariliya
+Amarapura|MM||21.907|96.049|238|Amajapuja;Amarapura Hmandan;Amayabuya;amalapula;amrapwra
+Kilamba|AO||-8.849|13.275|238|Kilamba Kiaxi
+Āmol|IR||36.470|52.351|238|Amul;aml
+Freiburg|DE||47.996|7.852|237|Frajburg;Frajburg-im-Brajsgau;Freiburg im Breisgau;Fribourg-en-Brisgau;Friburg de Brisgovia;Friburgo de Brisgovia;Friburgo in Brisgovia;Fryburg Bryzgowijski;Phraimpournk;QFB;fraybwrg;fraybwrgh;fu lai bao;furaiburuku
+Batangas|PH||13.757|121.058|237|Batangas City
+Al Jubayl|SA||27.017|49.623|237|Ainain;Ainan;Al Jubail;Al'-Dzhubajl';Al-Dschubail;Al-Dzubajl;Dzhubail';Dzubail;El-Cuebeyl;El-Cübeyl;Jubail;Jubail al Bahri;Jubayl;Jubayl 'Aynayw;Jubayl al Bahri;'Aynayn;aljbyl;g'wbyyl;jbyl;Əl-Cuebeyl;Əl-Cübeyl
+Tŏkch’ŏn|KP||39.753|126.258|237|Sudokch'on;Tokch'on-up;Tokusen;deogcheon
+Oldham|GB||53.541|-2.118|237|Oldam;Oldamas;Oldem;Oldema;Oldum;Olntam;ao er de mu;awldham;oldeom;orudamu;xo ldam
+Pathein|MM||16.779|94.732|237|BSX;Basejn;Bassein;Bassejn;Pantejn;Patein;Patejn;Patheinas;Puthein;bathyyn;bo sheng;patha'ina;pathe'ina;pathina;patyn
+Hialeah|US|FL|25.858|-80.278|237|Hajalija;Khajalia;Khajalija;hai e li ya;haiaria;haieollia;hayali'ah;hyalya  flwryda;hyalyh
 Kunri|PK||25.179|69.566|237|
-Sylhet|BD||24.899|91.872|237|
-Paarl|ZA||-33.734|18.975|237|
-Garland|US|TX|32.913|-96.639|237|
+Sylhet|BD||24.899|91.872|237|Jalalabad;Rajnagar;Silet;Silhatas;Silhatta;Silhet;Silkhet;Silot;Sreehatta;Srihotto;Szilhet;ZYL;cil'het;shiretto;silahata;sileta;silles;sylht;sylt;xi er he te shi
+Paarl|ZA||-33.734|18.975|237|pa a er;paru
+Garland|US|TX|32.913|-96.639|237|Duck Creek;Embree;Garland i Texas;Garlanda;Garlandas;Garlend;Girljanda;Nkarlant;gallaendeu;garalainda;garalamda;garalenda;garalyanda;garando;garlnd  tgzas;garlyand;gharland;grlnd;jarland;jia lan;karlant;qarlnd  tkzas
 Podgorica|ME||42.441|19.263|237|Birziminium;Padgoryca;Podgairitse;Podgoricae;Podgoricja;Podgorico;Podgorika;Podgoritsa;Podgoritza;Podgorytsa;Podqoritsa;Podugorica;Pontnkoritsa;TGD;Titograd;bo de ge li cha;bwdghwrytsa;padagoritasa;phx dk xrit sa;podagorika;podeugolicha;podogoritsua;potkorikka;pwdgwrytsa;pwdgwryzh
-Scottsdale|US|AZ|33.509|-111.899|237|
-Hortolândia|BR||-22.858|-47.220|237|
-Irving|US|TX|32.814|-96.949|237|
-Centurion|ZA||-25.859|28.186|237|
-Qingzhou|CN||36.697|118.480|236|
-Pākdasht|IR||35.479|51.683|236|
-Kajang|MY||2.994|101.789|236|
-Sant Martí|ES||41.418|2.199|236|
-Eindhoven|NL||51.441|5.478|236|
-Boise|US|ID|43.614|-116.203|236|
-Batumi|GE||41.641|41.631|236|
-Rewa|IN||24.533|81.292|236|
-Sahiwal|PK||31.974|72.331|236|
-Yakutsk|RU||62.031|129.723|236|
-Bole|CN||44.893|82.070|236|
-Muzaffargarh|PK||30.073|71.194|236|
-Chesapeake|US|VA|36.819|-76.275|235|
-Uluberiya|IN||22.476|88.099|235|
-Ipatinga|BR||-19.468|-42.537|235|
-Dali|CN||25.585|100.212|235|
-Najafābād|IR||32.635|51.365|235|
-Thành Phố Bà Rịa|VN||10.496|107.168|235|
+Scottsdale|US|AZ|33.509|-111.899|237|SCF;Skotsdejl;Skotsdejlo;Skottsdejl;seukocheudeil;si ke ci dai er;skatasdela;skatzdyl  aryzwna;skwtsdyl;sqwtsdyyl;sukottsuderu
+Hortolândia|BR||-22.858|-47.220|237|Ortolandija;ao tuo lan di ya;hortolandiya
+Irving|US|TX|32.814|-96.949|237|rving;Erving;Irvin'nk;Irving i Texas;Irvinga;Irvingas;abingu;ai rong;arabhim;ayrfyngh;ayrfynj;ayrwyng  tgzas;ayrwynq  tkzas;eobing;iravinga;irvin;ou lin;ou wen;xe wing
+Centurion|ZA||-25.859|28.186|237|Lyttelton;Verwoerdburg;sacari'ana;senchurion;sencuriyana;sencyuriyana;shan qiu en;snchryan
+Qingzhou|CN||36.697|118.480|236|Ch'ing-chou;Cinchzhou;I-tu;I-tu-hsien;Tsingchow;Tsingchowfu;Yidu;Yitu
+Pākdasht|IR||35.479|51.683|236|Mamazan;pakdsht
+Kajang|MY||2.994|101.789|236|Bandar kajang;Jiaying
+Sant Martí|ES||41.418|2.199|236|Districte de Sant Marti;Distrikt Sant Marti;Distrito de Sant Marti;Sant Marti distritu
+Eindhoven|NL||51.441|5.478|236|Aintchofen;Ajndkhoven;Ajntoven;EIN;Ehjndkhoven;Ehjndkhoven khot;Eindhove;Eindhovena;Eindhovenas;Eindhoveno;Eindovia;Ejndgoven;Eyndhoven;a'indahovana;ai yin huo wen;aintohofen;ayndhwfn;ayndhwwn;eindhoveni;einteuhobeon;xind ho wen;yan hao fen
+Boise|US|ID|43.614|-116.203|236|BOI;Boise City;Boisisitija;Boizi;Boizis;Boizo;Bojse;Bojseh;Bojsi;Bojzi;Boyse;Buaze;bayase;baysi;bo yi xi;bo'ija;bo'ijhi;bo'isi;bo'iza;boishi;boyasi;boyise;bwysy;bwyz;bwyzy  aydahw;poyci
+Batumi|GE||41.641|41.631|236|BUS;Bathumi;Batoemi;Batomis;Batoum;Batoumi;Batum;Batumis;Batumo;ba tong;batwmy;btwmy
+Rewa|IN||24.533|81.292|236|REW;Reva;Rewah;lei wa;reva sahara;riva;riwa;rywa
+Sahiwal|PK||31.974|72.331|236|Sakhivale;Sohiwal
+Yakutsk|RU||62.031|129.723|236|D'okuuskaj;Iakoutsk;Jakutsk;YKS;Yerkutsk;iyakutaska;yakucheukeu;yakutasaka;yakutisiki;yakutska;yakutsuku;yakwtsk
+Bole|CN||44.893|82.070|236|BPL;Boro-Tala;Bortala
+Muzaffargarh|PK||30.073|71.194|236|Muzafargarkh;Muzafargaro;Muzaffargar;Muzaffargarkh;Muzaffargharh;mu zha fa er ge er xian;muzaffaragarha;mzfr grh  pakstan
+Chesapeake|US|VA|36.819|-76.275|235|Cesapikas;Chesapeack;Chesapijk;Chesapik;Norfolk County;South Norfolk;cespik;chesapiku;cheseopikeu;chsapyk  wrjynya;chsapyk  wyrjynya;qie sa pi ke;tshysabyk;z'spyq
+Uluberiya|IN||22.476|88.099|235|Ulubaria;Uluberia
+Ipatinga|BR||-19.468|-42.537|235|IPN;ipachinga;yi pa ting jia
+Dali|CN||25.585|100.212|235|Chung-ho-chen;DLU;Ta-ho;Ta-li;Talifu;Xiaguan;da li shi
+Najafābād|IR||32.635|51.365|235|Nadzhafabad;Nejafabad;njf abad
+Thành Phố Bà Rịa|VN||10.496|107.168|235|Ba Ria;Tanh Fo Ba Ria;Tkhan' Fo Ba Ria;tainfobaria;than fw ba rya;thana pho ba ri'a;thanh fw ba rya;thanha pho ba riya
 Georgetown|GY||6.804|-58.155|235|Demerara;Dzhordzhtaun;Dzordztaun;Dzordztauna;Dzordztaunas;Dzordztauns;GEO;Georgetown i Guyana;Georgiopolis;Georgurbo;Gorgtauno;Jojton;Tzortztaoun;Zhorzhtaun;cxrc thawn;jarajata'una;jarjata'una;jojitaun;jorjata'una;jorjtavun;jwrj tawn;jwrj twghn;qiao zhi dui;qiao zhi dun;zuo zhi cheng
-Xiangxiang|CN||27.733|112.533|235|
-Kismayo|SO||-0.358|42.545|235|
-North Las Vegas|US|NV|36.199|-115.118|235|
-Elche|ES||38.262|-0.701|235|
-Presidente Prudente|BR||-22.126|-51.389|235|
-Sivakasi|IN||9.450|77.798|235|
-Kindu|CD||-2.944|25.922|235|
+Xiangxiang|CN||27.733|112.533|235|Hsan-shan;Hsiang-hsiang;Hsiang-hsiang-hsien;Siangsiang;Siangsianghsien;Siong-hiong-su;Sjansjan;Tuong Huong;syangsyang si;xiang xiang shi
+Kismayo|SO||-0.358|42.545|235|Chisimaio;Chisimayu;KMU;Kisimayo;Kisimayu;Kismaanyo;Kismaayo;Kismajo;Kismanyo;Kismayu;kisamayo;kisumayo;ksmayw
+North Las Vegas|US|NV|36.199|-115.118|235|Bac Las Vegas;Norda Lasvegaso;Nort-Las-Vegas;Severen Las Vegas;Severni Las Vegas;Vegas Verdes;Vegas Verdi;bei la si wei jia si;las wgas shmaly  nwada;noseulaseubeigeoseu;nosurasubegasu;nwrth las fyghas
+Elche|ES||38.262|-0.701|235|Ehl'ch;Ehl'che;Elce;Elch;Elig;Elx;Illici;ai er qie;alchh;alsh;eruche;xelche
+Presidente Prudente|BR||-22.126|-51.389|235|PPB;Prezidente Prudente;Prezidenti-Prudenti
+Sivakasi|IN||9.450|77.798|235|Shivakasi;civakaci;sibakasi;xi wa ka xi
+Kindu|CD||-2.944|25.922|235|KND;Kindo;Kindu-Port-Empain;Port de Kindu;Port-Empain;jin du;kidu;kindou;kinidu;kndw;kyndw
 Digri|PK||25.157|69.111|235|
-Nizhnekamsk|RU||55.638|51.815|234|
-Karur|IN||10.958|78.081|234|
-Lubuklinggau|ID||-3.295|102.861|234|
-Craiova|RO||44.317|23.800|234|
-Rāichūr|IN||16.205|77.356|234|
+Nizhnekamsk|RU||55.638|51.815|234|Anat Kama;NBC;Nijnekamsk;Nischnekamsk;Nizhn'okams'k;Nizhnekamskiy;Nizhnjakamsk;Nizjnekamsk;Niznekamsk;Niznekamska;Niznekamskas;Nizniekamsk;Niznjekamsk;Tuban Kama;Tuebaen Kama;Tuebenkama;Tübenkama;nijeunekamseukeu;nijinekamusuku;nyjnkamsk;nyzhnkamsk;nyzhnykamsk;xia ka mu si ke
+Karur|IN||10.958|78.081|234|ka lu er;kaluleu;karura;karuru;karwr;krwr
+Lubuklinggau|ID||-3.295|102.861|234|Kota Lubuklinggau;LLJ;Loeboeklinggau;Lubuklingau;Lubuklinggao
+Craiova|RO||44.317|23.800|234|CRA;Croiova;Kraiov;Kraiova;Krajova;Krajova khot;Krajowa;ke la yue wa;keulaioba;kirayova;krayobha;krayova;kraywfa;kraywwa;krayywwa;kurayovua;qrywbh
+Rāichūr|IN||16.205|77.356|234|Rajchur
 Pallāvaram|IN||12.968|80.150|234|
 Danlí|HN||14.033|-86.583|234|
-Yongkang|TW||23.024|120.256|234|
-Bo|SL||7.965|-11.738|234|
-Granada|ES||37.188|-3.607|234|
-Ooty|IN||11.413|76.695|233|
-Saga|JP||33.233|130.300|233|
-Magugpo Poblacion|PH||7.447|125.805|233|
-Dzerzhinsk|RU||56.244|43.455|233|
-Pemba|MZ||-12.974|40.518|233|
+Yongkang|TW||23.024|120.256|234|Eng-khong-khu;Jongkang;Vinh Khang;Yongkang District;Yun-khong-khi;Yung-k'ang;Yung-k'ang-ts'un;yong kang qu;yungkang gu
+Bo|SL||7.965|-11.738|234|KBS;bo cheng;bw  syralywn
+Granada|ES||37.188|-3.607|234|GRX;Girnata;Grana;Granado;Granata;Grenada;Grenade;Grenado;Grenayd;Gırnata;Lungsod ng Granada;Qranada;ge la na da;ge lin na da;geulanada;ghrnatt;grndh;guranada;gurenada;jranada;jrynada;kiranata;kran a da
+Ooty|IN||11.413|76.695|233|Ootacamund;Udagamandalam;Udakamandalam;Udhagai;Udhagamandalam;Utakamand;udagamandalama;udakamandaramu;udhagamandalama;utakai;utakamantalam
+Saga|JP||33.233|130.300|233|HSG;Saga Japonija;Saga-shi;sa nga;saga si;sagha;zuo he;zuo he shi
+Magugpo Poblacion|PH||7.447|125.805|233|Magugpo;Tagum;Tagum City;Taguma;Tagumas;Tankoum;ta gu mu;tagam;tagama;tagwm;tajwm;takum;thaka m;tyagam
+Dzerzhinsk|RU||56.244|43.455|233|Chernorech'ye;Chernoye;Dserschinsk;Dzerhinsh;Dzerjinsk;Dzerzinsk;Dzerzinska;Dzerzinskas;Dzerzjinsk;Dzierzynsk;Dzjarzhynsk;Rastyapino;d seiyr cinskh;dzrzhynsk;dzyrjynsk;dzyrzhnsk;jeleujinseukeu;jerujinsuku;jie er ren si ke
+Pemba|MZ||-12.974|40.518|233|POL;Pempa;Porto Amelia;bymba;paba;penba;peng ba;pmba;pymba  mwzmbyq
 Geoje|KR||34.814|128.706|233|
-Teluk Intan|MY||4.022|101.021|233|
-Singida|TZ||-4.816|34.744|232|
-Kigoma|TZ||-4.877|29.627|232|
-Colombo|BR||-25.292|-49.224|232|
-Fremont|US|CA|37.548|-121.989|232|
-Viamão|BR||-30.081|-51.023|232|
-Jiayuguan|CN||39.811|98.286|232|
-Abadan|IR||30.339|48.304|231|
-Taytay|PH||14.559|121.133|231|
-Phổ Yên|VN||21.420|105.890|231|
-Neuquén|AR||-38.951|-68.059|231|
-Divinópolis|BR||-20.144|-44.891|231|
-Türkmenabat|TM||39.073|63.579|231|Tuerkmenabat
-Sơn Tây|VN||21.141|105.507|231|
-Ninh Hòa|VN||12.492|109.125|231|
+Teluk Intan|MY||4.022|101.021|233|Telok Anson;Teluk Anson;an shun;an shun shi;terokkuintan;teullug-intan
+Singida|TZ||-4.816|34.744|232|shingida;syngyda;synjyda
+Kigoma|TZ||-4.877|29.627|232|Kigoma-Ujiji;Kigome;Kigomo;TKQ;ji ge ma;kyghwma;kygwma;qygwmh
+Colombo|BR||-25.292|-49.224|232|Kolombo;Kolombu;ge lun bu;kollombu;kolomabo;koronbo
+Fremont|US|CA|37.548|-121.989|232|Centerville;Centreville;Fremontas;Frimont;Frimonta;Frymant;Hardscrabble;Irvington;Mission San Jose;Nikes;Warm Springs;fei li meng;fremonta;fri mxn t;frmwnt  kalyfwrnya;frymant  kalyfrnya;frymwnt;furimonto;peulimonteu;phremant;phremonta;phrimamta;phrimant;phrimanta;phrimeant;phrimonta;piremant;prmwnt
+Viamão|BR||-30.081|-51.023|232|Viaman;Vijamao;bhi'ama'o;wei ya mang
+Jiayuguan|CN||39.811|98.286|232|Ch'ia-hsu-kuan;Chia-yu-kuan;Chiayukwan;Czjajujguan';Ga-uk-guang;Gia Duc Quan;JGN;Jiayuguan Ceety;Jiayuguan Lakanbalen;Ka-iok-koan-chhi;Kia-yu-kuan;Kiayukwan;Tia-jue-kuan;Tseyasyuyguan';Yumen;jawigwan si;jia yu guan shi;jyaywgwan;Ťia-jü-kuan
+Abadan|IR||30.339|48.304|231|ABD;Abadana;Abadanas;Abadano;Ampantan;Obodon;abadani
+Taytay|PH||14.559|121.133|231|Tajtaj
+Phổ Yên|VN||21.420|105.890|231|Fo En
+Neuquén|AR||-38.951|-68.059|231|Ciuda de Neuquen;Ciudad de Neuquen;NQN;Nequen;Neuken;Neukenas;Neyken;Vila de Neuquen;n'yukvina;nayuku'ena;nei wu ken;ni'ukuyena;nywkn;nywkwyn
+Divinópolis|BR||-20.144|-44.891|231|DIQ;di wei nuo bo li si;dibhinopolisa
+Türkmenabat|TM||39.073|63.579|231|Tuerkmenabat;CRZ;Caerjew;Chardzha;Chardzhev;Chardzhou;Chardzhui;Chardzhuy;Charjew;Charjou;Leninsk-Turkmenski;Leninsk-Turmenski;Nov Charjui;Novo Chardzhou;Novo-Chardzhuy;Turkmanobod;Turkmenabad;Turkmenabatas;charjw;chharjwy;teyurukumenabato;trkman abad;trkmn abad;trkmynabat;tu ku man na ba de;tuleukeumenabateu;turakamenabata;turikimenabati;turkamenabata;turkmenabadi;Çärjew
+Sơn Tây|VN||21.141|105.507|231|Son-Taj;Sontai
+Ninh Hòa|VN||12.492|109.125|231|Ninkh Khoa
 Pasir Mas|MY||6.049|102.140|230|
-Purwokerto|ID||-7.421|109.234|230|
-José C. Paz|AR||-34.515|-58.768|230|
-Marka|SO||1.716|44.772|230|
-Pāli|IN||25.773|73.323|230|
-Ḩalwān|EG||29.841|31.301|230|
+Purwokerto|ID||-7.421|109.234|230|Kota Purwokerto;PWL;Poerwakerta;Poerwokerto;Purvokerto;Purwakerta
+José C. Paz|AR||-34.515|-58.768|230|Khose K. Pas;jose si. paja;jose si. paza;khwsh sy paz;khwsyh sy baz
+Marka|SO||1.716|44.772|230|Marca;Merca;Merka;maraka;marika;maruka;mrkh
+Pāli|IN||25.773|73.323|230|Pali-Marwar
+Ḩalwān|EG||29.841|31.301|230|Helouan;Helouan-les-Bains;Helwan;Helwan Les Bains;Hilwan;Hulwan;Kheluan;hlwan
 Atani|NG||6.013|6.748|230|
-Mariupol|UA||47.095|37.541|230|
-Bnei Brak|IL||32.081|34.834|230|
-Huanren|CN||41.265|125.367|230|
-Changzheng|CN||31.239|121.368|230|
-Kasukabe|JP||35.983|139.750|230|
-Paris 15 Vaugirard|FR||48.841|2.300|230|
-Windsor|CA||42.300|-83.017|230|
-Hosūr|IN||12.736|77.833|230|
-Spokane|US|WA|47.660|-117.429|229|
-Tripoli|LB||34.434|35.844|229|
-Longueuil|CA||45.515|-73.468|229|
-Ordu|TR||40.978|37.890|229|
-San Fernando de Apure|VE||7.890|-67.472|229|
-Croix-des-Bouquets|HT||18.577|-72.226|229|
-Lucena|PH||13.931|121.617|229|
-Yishun New Town|SG||1.433|103.831|229|
-Vizianagaram|IN||18.117|83.411|229|
-Ashdod|IL||31.792|34.650|229|
-Jinchang|CN||38.501|102.194|229|
-Phan Thiết|VN||10.929|108.102|229|
-Şabyā|SA||17.149|42.625|228|
-Netanya|IL||32.333|34.859|228|
-Ciudad Lineal|ES||40.445|-3.651|228|
-Meycauayan|PH||14.737|120.961|228|
-Bexley|GB||51.442|0.149|228|
-Aliayabiagba|NG||6.450|3.333|228|
+Mariupol|UA||47.095|37.541|230|Hayeren;MPW;Marijupol;Marioepol;Marioupol;Marioupoli;Mariupolj;Maryupal';Zhdanov;hindi;kartuli;ma li wu bo er;ma ri xupal;maliupol;mari'upola;marreyuupol;marywbwl;marywpwl;mrwpl;ri ben yu
+Bnei Brak|IL||32.081|34.834|230|Bein Berak;Benai Beraq;Bene Berak;Bene Berakas;Bene Beraq;Bene-Berac;Benei Beraq;Beney Beraq;Bne Beraq;Bnei Berak;Bnej Berak;Bnej Brak;Bney Brak;bei nei bei la ke;beuneibeulakeu;bny brak;bny brq;bnyy brq
+Huanren|CN||41.265|125.367|230|Chiu-huai-jen;Huai-jen;Huan-jen;Huan-jen-chen;Huan-jen-hsien;Hwanjen;Yuan Jen
+Changzheng|CN||31.239|121.368|230|Changzheng Zhen;Chanzhehn;zhang zheng;zhang zheng zhen
+Kasukabe|JP||35.983|139.750|230|Kasukabe-chhi;chun ri bu;chun ri bu shi;gaseukabe si;kaswkabh  saytama;kaswkaby;kha suk a bea;po bi
+Paris 15 Vaugirard|FR||48.841|2.300|230|15e Arrondissement;15eme Arr;Paris 15e;Parizh 15 Vozhirar;Vaugirard;XVe
+Windsor|CA||42.300|-83.017|230|Uindzur;Uinsor;Vindzor;Vindzoras;Vindzoro;YQG;u'indasara;uindzori;uinza;wen sha;winjeo;wndswr;wyndzwr;wynzr  antaryw
+Hosūr|IN||12.736|77.833|230|Khosur;Oossoor
+Spokane|US|WA|47.660|-117.429|229|GEG;Spakan;Spocanum;Spokan;Spokane Falls;Spokein;Spoken;aspwkn;sbwkyn;seupokaen;si bo kan;spwkyn;spwqyyn;supoken
+Tripoli|LB||34.434|35.844|229|KYE;Tarabulus;Trablous;Trablussam;Tripol;Tripole;Tripoli i Libanon;Tripolis;Tripolo;Tripuli;Trypali;Trypolis;de li bo li;teulipolli;toripori;trabls;trabls alsham;trippeali;trypwly
+Longueuil|CA||45.515|-73.468|229|Langjoj;Long'oj;Longej;Longejlo;Longjoj;lang ji er;long-goei;lwnghwy;lwngwl;lwngwy;rongeru
+Ordu|TR||40.978|37.890|229|Cotyora;Kotyora;OGU;Orntou;ardu;ardw;awrdw;oradu;orudou
+San Fernando de Apure|VE||7.890|-67.472|229|SFD;San Fernando;San Fernando Apure;san frnandw dy abwry;san frnandw dy apwrh
+Croix-des-Bouquets|HT||18.577|-72.226|229|Kruaks-Des-Bukec;Kwadebouke
+Lucena|PH||13.931|121.617|229|Dakbayan sa Lucena;Kota Lucena;Lucena City;Lucena Lakanbalen;Lungsod ng Lucena;Lusena;Siudad ti Lucena;lu sai na;lwsyna  flpayn
+Yishun New Town|SG||1.433|103.831|229|Dzhishun Novyj gorod;Nee Soon;Yishun;yicun putiya nakaram
+Vizianagaram|IN||18.117|83.411|229|Viguyanagram;Vizianagarm;Vizianagram;Vizianagram City;Vizijanagaram;bijayanagarama;bijianagalam;bijiyanagarama;fyzynjarm;vijayanagara;vijayanagaram;vijayanagarama;vijayanakaram;vuijayanagaramu;wei ji ya ne ge lei mu;wjayangrm
+Ashdod|IL||31.792|34.650|229|Aschdod;Asdod;Asdodas;Asdode;Ashdod Yam;Ashdod on the Sea;Asjdod;Asntont;Asot;Aszdod;Axdod;Azotus;Ukreir;a shen du de;asdead;ashdodi;ashdwd;ashudoddo;astotu;asyudodeu
+Jinchang|CN||38.501|102.194|229|Baijiazui;Czin'chan;Ging-chiong;JIC;Jinchang Shi;Jinchuan;Jinchuanzhen;Kim Xuong;Kim-chhiong-chhi;Tin-cchang;jinchang si;jnchang
+Phan Thiết|VN||10.929|108.102|229|Fan Thiet;Fan Tkhiet;Fant'et;Fanthit;Fantiet;Fantkh'et;PHH;Phan Tiet;Xa Phan Thiet;fan tyt;fan tyyt;fantietto;pan qie;phana thi'eta;phana thiyeta
+Şabyā|SA||17.149|42.625|228|Al-Sabya;As Sabya;Sab'ja;Sabie;Sabiya;sbya
+Netanya|IL||32.333|34.859|228|Natanya;Nathanya;Nehtanija;Netan'ja;Netana;Netania;Netanija;Ntanya;na ta neiy;natania;nattaniya;nei tan ya;netaniya;ntnyh
+Ciudad Lineal|ES||40.445|-3.651|228|Barrio Ciudad Lineal;Ciudad Lineal distritu;Linia Urbo;S'judad-Lineal';Syudad Lineal;ciuda Lineal;siudadeulineal;swydad lynyal;xiu da li nei ya er qu
+Meycauayan|PH||14.737|120.961|228|Kota Meycauayan;Mejkauajan;Meycauayan City;Meycawayan;myykawayan
+Bexley|GB||51.442|0.149|228|Beksli;Bexley keruelet;Bexley kerület;bksly;bykzly  lndn
+Aliayabiagba|NG||6.450|3.333|228|Alaiyabiagba;Aliajabiagba
 Nassau|BS||25.058|-77.343|228|City of Nassau;NAS;Nasau;Nasauo;Naso;Nassaou;Nassau City;Nassau pa Bahamas;na sao;nasaw;nasayw;nasea;nasso;neco;nsaw
-San Lorenzo|PY||-25.340|-57.509|228|
-Rennes|FR||48.111|-1.674|228|
-Mohammedia|MA||33.686|-7.383|228|
-Guatire|VE||10.474|-66.542|228|
-Tanjung Pinang|ID||0.917|104.458|228|
-Baton Rouge|US|LA|30.443|-91.187|227|
-Criciúma|BR||-28.677|-49.370|227|
-Sosnowiec|PL||50.287|19.104|227|
-Turkistan|KZ||43.295|68.257|227|
-Klerksdorp|ZA||-26.852|26.667|227|
-Staryy Oskol|RU||51.303|37.846|227|
-Ageo|JP||35.971|139.614|227|
-Gusau|NG||12.170|6.664|227|
-Kamyanske|UA||48.517|34.606|227|
-Radom|PL||51.403|21.147|227|
-Paya Terubong|MY||5.373|100.280|227|
-Richmond|US|VA|37.554|-77.460|227|
-Chang-hua|TW||24.073|120.563|227|
-Changhua|TW||24.069|120.551|227|
-Điện Bàn|VN||15.889|108.254|227|GJien Ban
-Takarazuka|JP||34.799|135.357|226|
-Nzérékoré|GN||7.756|-8.818|226|
-Regina|CA||50.450|-104.618|226|
-Cà Mau|VN||9.177|105.152|226|
-Shrīrāmpur|IN||22.753|88.342|226|
-Pangkalpinang|ID||-2.129|106.114|226|
-Huanggang|CN||23.677|117.000|226|
-Quthbullapur|IN||17.501|78.458|226|
+San Lorenzo|PY||-25.340|-57.509|228|San Lorensas;San Lorenso;san lwrynzw;sheng luo lun suo;sn lwrnzw  paragwyh
+Rennes|FR||48.111|-1.674|228|Condate Redonum;RNS;Rehn;Ren;Renas;Renes;Reneso;Renn;Renn Shehiri;Renna;Roazhon;lei en;len;ren'nu;reni;rhena;ryn
+Mohammedia|MA||33.686|-7.383|228|Al Muhammadiyah;Al-Muhammadijja;Fadalah;Fdala;Fedala;Fedalah;Fedhala;Mohamedija;Mohamedio;Mohammadia;Mokhammedija;Muhammediye;Sedala;alhrawyyn;almhmdyt;mhmdyh;mohamedia;mu han mo di ye
+Guatire|VE||10.474|-66.542|228|gua di lei;gwatile
+Tanjung Pinang|ID||0.917|104.458|228|Kota Tanjung Pinang;Kutha Tanjungpinang;TNJ;Tandjoengpinang;Tandjungpinang;Tandzhungpinang;dan rong bin lang;liao dou;tanjwng pynang;tanjwngh
+Baton Rouge|US|LA|30.443|-91.187|227|BTR;Batan-Ruzh;Baton Rouz;Baton Ruj;Baton Ruzas;Baton Ruzh;Baton Ruzos;Baton-Ruzo;Batonruza;Batun Ruzh;Dironbourg;New Richmond;Rubribaculum;ba tun lu ri;baeteonluji;batana ruja;batonruju;batwn rwj;batwn rwzh;betana ru;betana ruja;byatana ruja;patan ruj
+Criciúma|BR||-28.677|-49.370|227|CCM;Creciuna;Cresciuma;Krisiuma;Krisjuma;karisi'uma;ke li xi wu ma
+Sosnowiec|PL||50.287|19.104|227|Sasnovec;Sosnovec;Sosnoveca;Sosnovecas;Sosnovice;Sosnovjec;Sosnowez;Sossnowitz;swsnwbyz
+Turkistan|KZ||43.295|68.257|227|Tuerkistan;Turkestan;Turkiston;Turquistao;torukesutan;trkstan;turakesatana;turikisitani;turkestana
+Klerksdorp|ZA||-26.852|26.667|227|KXE;ke lai ke si duo pu
+Staryy Oskol|RU||51.303|37.846|227|Stari Oskol;Starij Oskol;Stary Oskol;Staryi Oskol;Staryj Oskol;seutalioseukol
+Ageo|JP||35.971|139.614|227|Ageomura;Ageoshimo;shang wei;shang wei shi;shang wei xia
+Gusau|NG||12.170|6.664|227|QUS;gwsayw;jwsaw
+Kamyanske|UA||48.517|34.606|227|Dneprojerzinsk;Dnieprodzierzynsk;Dniprodzerzhins'k;Dniprodzerzhynsk;Dniprodzerzyns'k;Dnyiprodzerzsinszk;Kam''jans'ke;Kamenskoe;Kamianske;Kamienskie;Kamjanszke;Ntniprontzerzinsk;donipurozerujinshiku;ka mu yang si kai;kamiyanshike;kamyaannhcakay
+Radom|PL||51.403|21.147|227|La-to-me;RDO;Radam;Radoma;Radomas;Radum;Rantom;la duo mu;ladom;rad xm;radomi;radomu;radwm
+Paya Terubong|MY||5.373|100.280|227|Long wei;Long-bue;Mukim 13;Paja Terubong;Paya terupon
+Richmond|US|VA|37.554|-77.460|227|Manchester;None Such;RIC;Richmond City;Richmund;Ricmonda;Ricmondas;Ricmondia;Ricmondo;Ricmonds;Ritsmont;Rychmand;Shoccoe's;Shockoe;li shi man;lichimeondeu;lie zhi wen;ricamada;ricamanda;ricimonidi;ricmand;ricmant;ritchimondo;rychmwnd;rychmwnd  wyrjynya;rytshmwnd;ryzmwnd
+Chang-hua|TW||24.073|120.563|227|Chang Hwa;Chang-hua Nan-pu;Chang-hua North;Chang-hua Pei-pu;Chang-hua-hsien;Chang-hua-shih;Chang-hua-south;Chzhankhua;Jhanghua;Zhanghua
+Changhua|TW||24.069|120.551|227|Bamboo Town;Changkhua;Chiang-hoa;Chiong-hoa;Pasua;Tsiong-hua-tshi;ban xian;zhang hua shi
+Điện Bàn|VN||15.889|108.254|227|GJien Ban;Dien Ban;Kwang Nam;Quang Nam;Vinh Dien;Vĩnh Điện;Zien Ban
+Takarazuka|JP||34.799|135.357|226|Takaradzuka;Takarazuka-chhi;bao zhong;bao zhong shi;dakalajeuka si;takarazwka;takarazwka  hywgw;tha ka ra suk a
+Nzérékoré|GN||7.756|-8.818|226|NZE;eunjelekole
+Regina|CA||50.450|-104.618|226|Redzaina;Redzajna;Redzhajna;Redzhajnae;Regina i Saskatchewan;Regino;Rehdzhajna;Rejayna;Rejina;Rengina;Ridzaina;Ridzhajna;Urbs Reginae;YQR;li gu na;li jia na;lijaina;rejaina;rgyynh;rija'ina;rjayna;ryjayna;ryjyna;ryjyna  saskchywan
+Cà Mau|VN||9.177|105.152|226|CAH;Camo;Cu Mau;Ka Mau;Kamao;Quan Long;Quang Long;Song Kualon;ka maw
+Shrīrāmpur|IN||22.753|88.342|226|Serampore;Serampur
+Pangkalpinang|ID||-2.129|106.114|226|Merawang;PGK;Pankal Pinang
+Huanggang|CN||23.677|117.000|226|Huang-kang;Huang-kang-ch'eng;Huang-kang-chen;Huanggang Zhen;Jao-p'ing;Khuangan;Ng kng;Raoping;Ung Kung
+Quthbullapur|IN||17.501|78.458|226|Kvsbullapur;Qutubullapur;ku te bu er la pu er;kutaba'ullapura;kutbullapura mandala
 Mubi|NG||10.269|13.267|226|
-Varāmīn|IR||35.324|51.646|226|
-Batu|ID||-7.870|112.528|225|
-Somerset West|ZA||-34.084|18.821|225|
-Luton|GB||51.880|-0.417|225|
-Ternopil|UA||49.554|25.591|225|
-Bitung|ID||1.441|125.128|225|
-Mymensingh|BD||24.756|90.406|225|
-Blagoveshchensk|RU||50.276|127.526|225|
-Nadiād|IN||22.694|72.862|225|
-Kumba|CM||4.636|9.447|225|
-Košice|SK||48.714|21.258|225|
-Kremenchuk|UA||49.063|33.405|225|
-Jingling|CN||30.650|113.100|225|
-Nāgercoil|IN||8.179|77.432|225|
+Varāmīn|IR||35.324|51.646|226|Esfandabad;Veramin;wramyn
+Batu|ID||-7.870|112.528|225|Batoe;Batyj;Kota Batu;Sisir
+Somerset West|ZA||-34.084|18.821|225|Somerset-Uehst;Somerset-Vest;Somerset-Wes
+Luton|GB||51.880|-0.417|225|Lutonas;Lutono;Lutun;lu dun;luteon;lwtn;lwtwn;ruton
+Ternopil|UA||49.554|25.591|225|TNL;Tarnopol;Tarnopoli;Tarnopolis;Ternopilj;Ternopilo;Ternopol;jie er nuo bo er;terunopiri;trnwbl;trnwpwl
+Bitung|ID||1.441|125.128|225|Bitoeng;Bitsun;Kota Bitung;bi tong;bytwng;bytwngh
+Mymensingh|BD||24.756|90.406|225|Majmensingkh;Mymensing;Nasirabad;mayamanasinha;mimanasigha;mimenshingu;myamanasinha;mymnsyng;mymnsyngh
+Blagoveshchensk|RU||50.276|127.526|225|BQS;Blagaveshchansk;Blagovechtchensk;Blagovescensk;Blagovescenska;Blagovescenskas;Blagoveschensk;Blagovescsenszk;Blagoveshensk;Blagoveshhens'k;Blagoveshhensk shaary;Blagovesjtjensk;Blagovesjtsjensk;Blagovestsensk;Blagovesxensk;Blagovextxensk;Blagovjescensk;Blagovjeshchensk;Blagovyeshchensk;Blagoweschtschensk;Blagowesjtsjensk;Blagowieszczensk;Blagowjeschtschensk;Błagowieszczeńsk;Hailanboo;Hailanpao;b la ko wech chen skh;balagovesacenasaka;beullagobesyenseukeu;bilagoveshicenisiki;blaghwfyshtshynsk;blagobhesacenaska;blagovesacenska;blagwwshchnsk;blagwwyshchnsk;blagwwyshchynsk;buragovueshichensuku
+Nadiād|IN||22.694|72.862|225|Hadiad;Nadiyad;Naidad
+Kumba|CM||4.636|9.447|225|Kumboj
+Košice|SK||48.714|21.258|225|Cassovia;KSC;Kaschau;Kassa;Koesice;Koshice;Koshici;Koshycy;Kositse;Koszyce;ke xi ce;koshitsue;kosiche;kositsa;kweshice;kwshychh;kwshytsh;qwsyzh
+Kremenchuk|UA||49.063|33.405|225|KHU;Kermenchuk;Kramjanchug;Krehmehnchuk;Kremenchug;Kremenciuk;Kremencsuk;Kremencug;Kremencuk;Kremencuka;Kremencukas;Kremencuko;Kremencuq;Krementchouk;Krementjuk;Krementschuk;Krementsjoek;Krementsjuk;Krementsuk;Krementxuk;Kreminchuk;Krzemienczuk;karammarhkyauu;ke lie mian qiu ge;keulemenchukeu;krmnchwk;krymnshwk;kuremenchuku;kær mæn chuk;qrmnzwg
+Jingling|CN||30.650|113.100|225|Czinlin;T'ien-men;T'ien-men-hsien;Tianmen
+Nāgercoil|IN||8.179|77.432|225|Nagarkoil;Nagarkovil;Nagerkojl;nakarkovil
 Sucre|BO||-19.033|-65.263|225|Chuqichaka;Ciudad Sucre;Ijoloti Sukre;SRE;Sik;Soukre;Sukre;Sukreh;Sukri;Sukro;su ke lei;su ker;sukare;sukeule;sukure;swkrh;swkry;swqrh
-Mutare|ZW||-18.971|32.671|225|
-Ōta|JP||36.300|139.367|224|
-Puerto Vallarta|MX||20.617|-105.230|224|
-Minamirinkan|JP||35.495|139.443|224|
-Cork|IE||51.898|-8.471|224|
-Atsugi|JP||35.443|139.369|224|
-Heihe|CN||50.244|127.490|224|
+Mutare|ZW||-18.971|32.671|225|Mutareh;Nyautare;UTA;Umtali;mu ta lei;mutale;mwtarh;mwtary
+Ōta|JP||36.300|139.367|224|Ota-chhi;awta;awta  gwnma;ota si;tai tian;tai tian shi;xo ta
+Puerto Vallarta|MX||20.617|-105.230|224|Las Penas;PVR;Pouerto Valarta;Pto Vallarta;Puehrto-Val'jarta;Puerto Valarta;Puerto Valjarta;Puerto Valyarta;Pverto-Val'jarta;ba ya er ta gang;bwyrtw falarta;porto vallarta;pueleutobayaleuta;purato valarta;purte vallarta;puyerto ba'iyarta;puyerto vallartta;pverto valarta;pwrtw bayarta  khalyskw;pwrtw wyyyarta;pxrtu bar ya ta;pyurto valarta;valarta
+Minamirinkan|JP||35.495|139.443|224|Minami Rinkan Yamato;nan lin jian
+Cork|IE||51.898|-8.471|224|Corc;Corcagia;Corcaigh;Cork - Corcaigh;Cork city;Corkee;Kork;Korka;Korkas;Korkig;ORK;ke ke;khxrk;kokeu;koku;kwrk;qwrq
+Atsugi|JP||35.443|139.369|224|Acugi;Atsugicho;Atsuki;Atugi;Atugi-chhi;NJA;asseugi si;atswghy;atswgy  kanagawa;hou mu;hou mu ding;hou mu shi;xa sungi
+Heihe|CN||50.244|127.490|224|Ai-hun;Ai-hun-hsien;Aigun;Aihui;Chej-che;HEK;Hac Ha;Haik-o;Hei-ho;Hei-ho-chen;Hei-ho-t'un;Heihe Shi;Hek-ho-chhi;Khehjkheh;Sa-ha-liang;Sachaljan;Sakhalyan;Ta-hei-ho;hayhy;heiheo si
 Mango|IN||22.828|86.216|224|
-Sinop|BR||-11.864|-55.502|224|
+Sinop|BR||-11.864|-55.502|224|OPS
 Paramaribo|SR||5.866|-55.167|224|PBM;Paramaribas;Paramarimpo;Paramaryba;ba la ma li bo;baramarybw;pa la ma li bo;paramaripo;paramarybw;prmrybw
-Klungkung|ID||-8.533|115.400|224|
-Narayanganj|BD||23.614|90.503|224|
-NIA Valencia|PH||7.906|125.094|224|
-Tongchuanshi|CN||35.075|109.085|224|
-Concepción|CL||-36.827|-73.050|224|
-Ramadi|IQ||33.421|43.308|224|
-Paradise|US|NV|36.097|-115.147|223|
-Tacoma|US|WA|47.253|-122.444|223|
-Mainz|DE||49.982|8.280|223|
-Velikiy Novgorod|RU||58.521|31.271|223|
-Sungai Buloh|MY||3.210|101.561|223|
-Puerto Princesa|PH||9.739|118.735|223|
-Palhoça|BR||-27.645|-48.668|223|
-Xintai|CN||35.901|117.752|222|
-El Tigre|VE||8.889|-64.253|222|
-Haeju|KP||38.041|125.715|222|
-Formosa|AR||-26.185|-58.173|222|
+Klungkung|ID||-8.533|115.400|224|Kloengkoeng
+Narayanganj|BD||23.614|90.503|224|Narajangandzh;Narajanganj
+NIA Valencia|PH||7.906|125.094|224|Dakbayan sa Valencia;Kota Valencia;Lungsod ng Valencia;Valencia;Valencia City;Valencia Lakanbalen;Valensija;ba lun xi ya cheng;ballensia
+Tongchuanshi|CN||35.075|109.085|224|Deng-chiong;GJong Xuyen;Shih-li-p'u;Shilipu;T'ung-ch'uan;T'ung-ch'uan-shih;Tang-chhoan-chhi;Tchung-cchuan;Tongchuan;Tunchuan';tungchwan si;twngchwan;Đồng Xuyên
+Concepción|CL||-36.827|-73.050|224|CCP;Ciudad de Concepcion;Ciudad ti Concepcion;Concepcioun;Conceptio;Kanseps'jon;Koncepciono;Koncepsion;Konsep'sion;Konsepcion;Konseps'jon;Konseps'on;Konsepshon;Konsepsi;Konsepsjona;Konsepsjonas;Konsepsjons;Konsepsjuons;Konsepsyon;kanasepasiyana;kancepciyan;kang sai pu xi weng;kansepsiyan;kansepsiyana;kasepasana;knspsywn  shyly;konsebsion;konsepsi'ona;konsepushion;kwnsbsywn   tshyly;kwnsypshywn;kwnsypsywn;kwnthbthywn  tshyly;kxn sep si xxn;qwnspsywn
+Ramadi|IQ||33.421|43.308|224|Al-Ramadi;Al-Rumadi;Ar Ramadi;Ehr-Ramadi;Er-Ramadi;Ramadie;Ramadieh;Ramadiyah;Ramanti;Remadi;Rumadiya;Rumadiyeh;XTM;alrmady;la ma di;ramady;rmady
+Paradise|US|NV|36.097|-115.147|223|Paradajs;Paradajz;baradays;paeleodaiseu;paradaisu;paradays  nwada;tian tang shi
+Tacoma|US|WA|47.253|-122.444|223|Chebaulip;Commencement City;Puyallup;T'kope;T'kopt;TIW;Takoma;Takouma;da jin ma;ta ke ma;takwma;takwma  washyngtn;teokoma;tqwmh
+Mainz|DE||49.982|8.280|223|Maeaenz;Maganza;Magontia;Magonza;Maguncia;Maguntzia;Magunza;Maianca;Maienta;Mainc;Mainca;Maincas;Maints;Majenco;Majnc;Majnci;Mayence;Mayns;Meenz;Meginsborg;Ments;Mogontiacum;Moguncia;Moguncja;Moguntiacum;Mohuc;Määnz;ma'intaja;ma'intsa;mainaza;maincheu;maintsi;maintsu;mainza;maynts;maynz;mei yin ci;mins;mynz;myynz
+Velikiy Novgorod|RU||58.521|31.271|223|Holmgardur;Hólmgarður;NVR;Naugard;Naugardas;Nobnkoront;Nov Grad;Novgorod;Novogardia Magna;Nowgorod;Nowogrod Wielki;Suuri Novgorodi;Veliki Novgorod;Velikij Novgorod;Veliky Novgorod;Weliki Nowgorod;bellikinobeugolodeu;bhelikiya nobhagoroda;da nuo fu ge luo de;didi novgorodi;novugorodo;nwbgwrwd;veliki novagoroda;veliki novigorodi;velikiya novagoroda;wlykya nwwgwrd
+Sungai Buloh|MY||3.210|101.561|223|Sungai Bulokh;Sungai Buluh
+Puerto Princesa|PH||9.739|118.735|223|Kota Puerto Princesa;PPS;Puehrto-Prinsesa;Puerta Princesa;Puerto Princesa City;Puerto Prinsesa;bwrtwbrnss;pu lin sai sa gang;pueleutopeulinsesa;pwrtwprnss;pwyrtw prnsysa
+Palhoça|BR||-27.645|-48.668|223|Pal'osa;pa e sa;palahoka
+Xintai|CN||35.901|117.752|222|Hsin-t'ai;Hsin-t'ai-hsien;Hsing-t'ai;Sin'taj;Sintai;Sintaihsien;Sintoihsien
+El Tigre|VE||8.889|-64.253|222|ELX;Ehl'-Tigre;ai er di ge lei;eltigeule;xel ti ker
+Haeju|KP||38.041|125.715|222|Hai-dschu;Hai-ju;Hai-tjyou;Haijuube;Haitcheou;Kaishu;Khehdzhu;hai zhou;haju;hajw;hayu;heju;hyjw
+Formosa|AR||-26.185|-58.173|222|Ciudad de Formosa;FMA;Formoza;farmwsa;forumosa;fu mo sa;fwrmwza;pharamosa;phormosa;poleumosa;pormosa;pwrmwsh
 Ikire|NG||7.370|4.186|222|
-Jiexiu|CN||37.024|111.912|222|
-La Ceiba|HN||15.760|-86.782|222|
-Tilburg|NL||51.556|5.091|222|
-Ba Dinh|VN||21.037|105.836|222|
-Murwāra|IN||23.838|80.394|222|
-Moshi|TZ||-3.350|37.333|222|
-Kanchipuram|IN||12.835|79.700|222|
-Sousse|TN||35.825|10.637|222|
-Tuluá|CO||4.085|-76.195|222|
-Soyo|AO||-6.135|12.369|222|
-Sóc Trăng|VN||9.600|105.972|221|
-Kankan|GN||10.385|-9.306|221|
-Shakhty|RU||47.719|40.216|221|
-Mbarara|UG||-0.605|30.649|221|
-Luziânia|BR||-16.253|-47.950|221|
-Olongapo|PH||14.829|120.283|221|
-Ibarra|EC||0.349|-78.125|221|
-Banja Luka|BA||44.779|17.206|221|
-Neyshābūr|IR||36.213|58.796|221|
-Sāveh|IR||35.021|50.357|221|
-Wuxue|CN||29.851|115.552|221|
-Chí Linh|VN||21.067|106.317|220|
-Campeche|MX||19.841|-90.517|220|
-Quận Ba|VN||10.775|106.686|220|
-Singrauli|IN||24.200|82.675|220|
-Mirzāpur|IN||25.145|82.565|220|
-Oviedo|ES||43.360|-5.845|220|
-Bandar Seri Alam|MY||1.504|103.875|220|
-Sorong|ID||-0.880|131.261|220|
-Messina|IT||38.194|15.553|220|
-Dehiwala-Mount Lavinia|LK||6.840|79.871|220|
-Kropyvnytskyi|UA||48.508|32.266|220|
-Kharagpur|IN||22.340|87.325|220|
-Kabinda|CD||-6.138|24.482|219|
-Jacobabad|PK||28.282|68.438|219|
+Jiexiu|CN||37.024|111.912|222|Chieh-hsien;Chieh-hsiu;Chieh-hsiu-hsien;Czesju;Gioi Huu;Jiexiu Shi;Kiehsiu;Kiehsuihsien;jesyu si;jyyshyw
+La Ceiba|HN||15.760|-86.782|222|Ceiba;LCE;La Seiba;La Sejba;la sai wa
+Tilburg|NL||51.556|5.091|222|Cilburg;Tilburch;Tilburga;Tilburgas;Tilburgo;Tilia;di er bao;thi lburk;tilbwileuheu;tiruburufu;tylbwrkh
+Ba Dinh|VN||21.037|105.836|222|Ba Dinkh;Ba GJinh;Ba Đình
+Murwāra|IN||23.838|80.394|222|Katni
+Moshi|TZ||-3.350|37.333|222|Moschi;Mosi;Mosis;QSI;mo xi;mwshy;mwsy
+Kanchipuram|IN||12.835|79.700|222|Conjeeveram;Conjevaram;Conjeveram;Kancheepuram;Kanchi;Kanchipurami;Kancipuram;Kancipuramas;Kancsipuram;Kanjippuram;gan ji bu lei mu;huang zhi;jian zhi bu luo;kanchipulam;kanchipuramu;kanchy pwrm;kanchypwram;kanci;kancipurama;kanshybwrm;kantshybwram
+Sousse|TN||35.825|10.637|222|Hadrumetum;QSO;Sousa;Souse;Soussa;Sus;Susa;Susah;Susas;Suss;Sussa;Szusza;su sai;suseu;susi;susu;swsh;swst;xi lan ni
+Tuluá|CO||4.085|-76.195|222|ULQ;twlwa
+Soyo|AO||-6.135|12.369|222|SZA;Saint Antonio do Zaire;San Antonio;Santo Antoni;Santo Antonio do Zaire;Santo-Antonio;Sao Antonio;Sazaire;Soio;Sojo
+Sóc Trăng|VN||9.600|105.972|221|Khanh Hong;Khanh Hung;SOA;Shokchang;Sok Chang;Sok Trang;soka tram;soka tranga;sokkuchan;swk trang;swk tranj
+Kankan|GN||10.385|-9.306|221|KNN;Kankanas;kangkan
+Shakhty|RU||47.719|40.216|221|Chakhty;Sachtos;Sachty;Sahti;Sahto;Sahty;Saxti;Schachty;Shajty;Shakhti;Sjachty;Sjakhty;Szachty;sha he te;shakhtay;syaheuti;Şaxtı
+Mbarara|UG||-0.605|30.649|221|Barara;MBQ;eumbalala;mabarara;mubarara
+Luziânia|BR||-16.253|-47.950|221|Luzilandia;Santa-Luzia
+Olongapo|PH||14.829|120.283|221|Bandaraya Olongapo;Ciudad ti Olongapo;Dakbayan sa Olongapo;Kota Olongapo;Lungsod ng Olongapo;Olongapo City;Olongapo Lakanbalen;Siyudad na Olongapo;Syodad nin Olongapo;ao long a bo;awlwngapw;ollong-gapo
+Ibarra|EC||0.349|-78.125|221|abara;aybara;ibara
+Banja Luka|BA||44.779|17.206|221|BNX;Bagnaluka;Bana Luka;Bania Louka;Bania Luka;Banialuca;Banja Luka - Bana Luka;Banja-Lukae;BanjaLucka;Banjaluko;Banya Luka;ba ni ya lu ka;banaja luka;banja lwka;banya lwka
+Neyshābūr|IR||36.213|58.796|221|Nejsaburo;Nichapur;Nisabur;Nischapur;Nishabur;Nishapur;Nishopur;nishapu;nysabwr;nyshabwr;nyshapwr
+Sāveh|IR||35.021|50.357|221|Sava;sawh
+Wuxue|CN||29.851|115.552|221|Guangji;Kuang-chi;Kuang-chi-hsien;Usjueh;Wu-hsueh;Wu-hsueh-chen;Wuhiutsun;Wusueh;Wuxue Jiedao
+Chí Linh|VN||21.067|106.317|220|Chi Linkh
+Campeche|MX||19.841|-90.517|220|CPE;Kampeche;kaimpece;kambytshy;kampchh;kampece;kanpeche;kmpychh;kyampece
+Quận Ba|VN||10.775|106.686|220|Kuan Ba;Quan 3
+Singrauli|IN||24.200|82.675|220|singara'uli;sinra'uli;sngrawly;syngrawly;xin ge lao li
+Mirzāpur|IN||25.145|82.565|220|Mirzapuro;Mirzarpur
+Oviedo|ES||43.360|-5.845|220|Aueda;OVI;Ov'edo;Ovetum;Oviedu;Ovieu;Ovjedas;Ovjedo;Uvieu;abydw;ao wei ye duo;awfyydw;awwydw;obiedo;ovhiyedo;oviyeto;xo beiy do
+Bandar Seri Alam|MY||1.504|103.875|220|Seri Alam;Seri Alam City
+Sorong|ID||-0.880|131.261|220|Kota Sorong;SOQ
+Messina|IT||38.194|15.553|220|Mesina;Messana;Messine;Mesyna;Missina;QME;messhina;mo xi na;msynh;mysyna
+Dehiwala-Mount Lavinia|LK||6.840|79.871|220|Dehivala-Galkissa;Dehivala-Maunt Lavinia;Dehivala-Maunt Lavinija;Dehiwala-Galkissa;Mount Lavania;Mount Lavina;Mount Lavinia;Mount Laviniya;Tehivalai-Kalkicai;dhywala-mawnt lawynya;tekivalai-kalkicai
+Kropyvnytskyi|UA||48.508|32.266|220|Elisavet;Elisavetgrad;Elizabethgrad;Elizavetgrad;Jelisawetgrad;Jelizawietgrad;KGO;Kiravagrad;Kirivograd;Kirovo;Kirovograd;Kirovogrado;Kirovohrad;Kirovohrada;Kirovohradas;Kirovohrado;Kirovoqrad;Kirowograd;Kirowohrad;Kropivnic'kij;Kropivnicki;Kropywnycki;Kropywnyzkyj;Yelisavetgrad;Zinov'evs'k;Zinovievsk;Zinovyevsk;Zinowjewsk;ji luo wo ge lei;ke luo pei fu ni ci ji;kiloboheuladeu;kirovuofurado;kyrwwhrad;qrwpybnyzqy;qyrwbw;qyrwbwgrd;ylysbtgrd;zynwbyybsq
+Kharagpur|IN||22.340|87.325|220|Khargpur;karakpur;ke lei ge bu er;kharagapura;khargapura;khragpwr
+Kabinda|CD||-6.138|24.482|219|KBN;kabynda
+Jacobabad|PK||28.282|68.438|219|Dzhejkobabad;JAG;Jacobadad;Khangarh;jakobabada;jykb abad;ya ge bu a ba de
 Tunduma|TZ||-9.300|32.767|219|
 Binangonan|PH||14.465|121.193|219|
-Oberhausen|DE||51.478|6.862|219|
-Chon Buri|TH||13.362|100.983|219|
-Santa Luzia|BR||-19.770|-43.851|219|
-Prokop’yevsk|RU||53.915|86.719|219|
+Oberhausen|DE||51.478|6.862|219|Obergauzen;Oberhauzen;Oberhauzenas;Oberhauzene;Oberkhauzen;Omperchaouzen;Overhus;ZOY;ao bo hao sen;awbrhawzn;obahauzen;obeohaujen;oberhauzeni
+Chon Buri|TH||13.362|100.983|219|Amphoe Muang Chon Buri;Baanburaisoi;Ban Bang Pla Soi;Ban Pla Sai;Ban Pla Soi;Bang Pla Soi;Bang Pla Soil;Changwat Chon Buri;Cholburi;Chor Buri;Jilburi;Muang Jol Buri;Muang Xonburi;Mueang Chon Buri;chlburi;chwn bwry;cona buri;coni buri;shwn bwry
+Santa Luzia|BR||-19.770|-43.851|219|Santa Lucia;Santa Luzija;Santa-Lusija;sheng lu xi ya
+Prokop’yevsk|RU||53.915|86.719|219|Prokop'evsk;Prokop'yevo;Prokop'yevskiy;Prokopjevsk;Prokopjewsk;Prokoyevsk
 Samambaia|BR||-15.882|-48.104|219|
-Erfurt|DE||50.977|11.035|219|
-Esmeraldas|EC||0.959|-79.654|219|
-Terrassa|ES||41.567|2.017|219|
-Barking|GB||51.533|0.083|219|
-Wuhai|CN||39.684|106.816|218|
+Erfurt|DE||50.977|11.035|219|ERF;Ehrfurt;Erfesfurt [a. 1144];Erfordia;Erfurtas;Erfurte;Erfurti;Erfurto;Erpesforth [a. 1133];Erphesfurt [a. 742];Erphord [a. 1210];Erphourte;Erpisfurt;Erpsfordia [a. 1222];Erpsfurd [a. 1196];Jarobrod;ai er fu te;airapharata;arfwrt;ayrfrt;eafuruto;eleupuleuteu;erapharta;eraphurta
+Esmeraldas|EC||0.959|-79.654|219|ESM;Ehsmeral'das;Volcan Chimborazo
+Terrassa|ES||41.567|2.017|219|Terasa;telasa;terrasa
+Barking|GB||51.533|0.083|219|Barking Town;Barking i England;bakingu;barkinga;barkyng
+Wuhai|CN||39.684|106.816|218|Hai-p'o-wan-shih;Hai-po-wan;Haibowan;O Hai;O-hai-chhi;U-hai;Uhajus;Ukhaj;Vu-hoi-su;Vuhajo;WUA;Wu-chaj;Wu-hai-shih;uhai si;wu hai shi;wwhay
 Valparaíso de Goiás|BR||-16.066|-47.979|218|
-Khuzdar|PK||27.812|66.611|218|
-Koutiala|ML||12.387|-5.465|218|
-Eluru|IN||16.713|81.104|218|
-San Pedro de Macorís|DO||18.454|-69.309|218|
-Galaţi|RO||45.437|28.050|218|
-Badalona|ES||41.450|2.247|218|
-Mokotów|PL||52.193|21.035|218|
-Taiping|MY||4.850|100.733|218|
-Yintai|CN||35.115|109.097|218|
-Yamuna Nagar|IN||30.128|77.284|217|
-Cabo de Santo Agostinho|BR||-8.288|-35.029|217|
+Khuzdar|PK||27.812|66.611|218|KDD;Khozdar;khddar
+Koutiala|ML||12.387|-5.465|218|KTX;Kucala;Kutiala;ku jia la
+Eluru|IN||16.713|81.104|218|Ehluru;Ellore;Elourou;Eluras;West Godavari;ai lu lu;aylwrw;elura;eruru;illulu;xxl lex rum
+San Pedro de Macorís|DO||18.454|-69.309|218|San Pedro Macoris;San-Pedro-de-Makoris;saina pedro de makorisa;san bydrw dy makwrys;san pdrw dmakwrys;sana pedro de makorisa
+Galaţi|RO||45.437|28.050|218|Galac;Galacis;Galacz;Galats;Galatz;Galaz;Gałacz;Kalas;Nkalatsi;galatsy;galaty;gallachi;garatsui;ghalats;ghalatsy;glatsy;jia la ci
+Badalona|ES||41.450|2.247|218|ba da luo na;badallona;badalwna;badarona
+Mokotów|PL||52.193|21.035|218|Makotau;Mokotouf;Mokotuv;mo ke tuo fu qu
+Taiping|MY||4.850|100.733|218|Bandar Taiping;TPG;Taipeng;Taipingo;Tajpin;taipin;taippin
+Yintai|CN||35.115|109.097|218|Czintai
+Yamuna Nagar|IN||30.128|77.284|217|Abdullahpur;Abdullapur;Jamna Nagar;Jamunanagar
+Cabo de Santo Agostinho|BR||-8.288|-35.029|217|Cabo
 Buenavista|MX||19.608|-99.169|217|
-Gilgit|PK||35.919|74.312|217|
-Rybinsk|RU||58.046|38.838|217|
-Santa Rosa|PH||14.312|121.111|217|
-Sobral|BR||-3.686|-40.350|217|
-Trondheim|NO||63.430|10.395|217|
+Gilgit|PK||35.919|74.312|217|GIL;Nkilnkit;gilagita;girugitto;glgt;glyt;gylgyt;ji er ji te;klkt
+Rybinsk|RU||58.046|38.838|217|Andropov;RYB;Ribins'k;Ribinska;Ribinsko;Robinsk;Rybinskas;Rıbinsk;Shcherbakov;lei bin si ke;libinseukeu;raybansk;ruibinsuku;rybnsk;rybynsk
+Santa Rosa|PH||14.312|121.111|217|Kota Santa Rosa;Santa Rosa City;Santa Rosa Lakanbalen
+Sobral|BR||-3.686|-40.350|217|JSO;Januaria de Acaracu;QBX;Sobrat
+Trondheim|NO||63.430|10.395|217|Drontheim;Kaupangen;Kommun Trondheim;Nidaros;Nidrosia;THrandheimur;TRD;Troandin;Trondheimas;Trondhjem;Trondkhajm;Trondkhejm;Trongejm;Tronheima;Tronkhejm;Trontchaim;Truondheims;te long he mu;teulonheim;thrx nd hem;toronhaimu;toronheimu;tronad'ehima;troneim;trwndhaym;trwndhyym;Þrándheimur
 Raurkela Industrial Township|IN||22.200|84.862|216|
-Porlamar|VE||10.958|-63.870|216|
-San Bernardino|US|CA|34.108|-117.290|216|
-Ciudad Acuña|MX||29.323|-100.952|216|
-Oulu|FI||65.012|25.468|216|
-Bidar|IN||17.908|77.515|216|
-Lutsk|UA||50.758|25.350|216|
-La Ceiba|HN||15.767|-86.833|216|
-San Cristóbal de las Casas|MX||16.730|-92.638|216|
-Zelenograd|RU||55.983|37.181|216|
-Archway|GB||51.567|-0.134|216|
-Wangsa Maju|MY||3.201|101.740|216|
-Salt Lake City|US|UT|40.761|-111.891|216|
-Biysk|RU||52.534|85.197|215|
-Novi Sad|RS||45.252|19.837|215|
-Jinzhou|CN||39.100|121.717|215|
-Jiutepec|MX||18.881|-99.178|215|
-Longgang|CN||22.723|114.263|215|
-Monclova|MX||26.907|-101.421|215|
-Tân An|VN||10.536|106.414|215|
-Ma On Shan|HK||22.406|114.241|215|
-Commonwealth|PH||14.697|121.080|215|
-Huntsville|US|AL|34.730|-86.586|215|
-Ziguinchor|SN||12.568|-16.273|215|
-Passo Fundo|BR||-28.263|-52.407|215|
-Kŭlob|TJ||37.915|69.785|215|
-Citeureup|ID||-6.486|106.882|215|
-Sa Dec|VN||10.291|105.756|215|
-Kure|JP||34.232|132.567|215|
-Shagamu|NG||6.848|3.646|215|
-Linz|AT||48.306|14.286|214|
-Khouribga|MA||32.881|-6.906|214|
-Yingtan|CN||28.233|117.000|214|
-Des Moines|US|IA|41.601|-93.609|214|
-Çiğli|TR||38.496|27.070|214|
-Marcory|CI||5.312|-3.994|214|
-Gojra|PK||31.149|72.683|214|
-Cartagena|ES||37.602|-0.984|214|
-Quevedo|EC||-1.029|-79.463|214|
-Oakville|CA||43.450|-79.683|214|
-Pasuruan|ID||-7.645|112.907|213|
-Naz̧arābād|IR||35.954|50.606|213|
-Munger|IN||25.375|86.475|213|
-Xilin Hot|CN||43.967|116.033|213|
-Jerez de la Frontera|ES||36.686|-6.136|213|
-El Jadida|MA||33.257|-8.509|213|
-Zitong|CN||30.178|105.830|213|
-Loa Janan|ID||-0.583|117.095|213|
-Târgu Mureş|RO||46.542|24.557|213|
-Fontana|US|CA|34.092|-117.435|213|
-Rancagua|CL||-34.169|-70.741|213|
-Zhubei|TW||24.838|121.008|213|
-Mallawī|EG||27.733|30.841|213|
-Cape Coast|GH||5.105|-1.247|212|
-Bukit Mertajam|MY||5.363|100.467|212|
-Lipa City|PH||13.941|121.163|212|
-Lanús|AR||-34.708|-58.391|212|
-Lübeck|DE||53.869|10.687|212|Luebeck
-Chāndpur|BD||23.227|90.654|212|
-Luojiang|CN||31.305|104.505|212|
-Sepang|MY||2.693|101.750|212|
-Cobán|GT||15.470|-90.375|212|
-Maricá|BR||-22.919|-42.819|212|
-Cao Lãnh|VN||10.460|105.633|212|
-Isesaki|JP||36.317|139.200|212|
-Sabadell|ES||41.543|2.109|212|
-Nandyāl|IN||15.478|78.484|211|
-Santa Cruz de Tenerife|ES||28.468|-16.255|211|
-Panchkula|IN||30.695|76.850|211|
-Modesto|US|CA|37.639|-120.997|211|
-Panabo|PH||7.308|125.684|211|
-Lijiang|CN||26.869|100.221|211|
-Konibodom|TJ||40.294|70.431|211|
-Hailar|CN||49.200|119.700|211|
+Porlamar|VE||10.958|-63.870|216|PMV;Porlamaras;bo la ma er
+San Bernardino|US|CA|34.108|-117.290|216|Kaampu'u;SBD;SBT;San Bernandino;saenbeoneodino;sanbanadino;sheng bei na di nuo;sn brnardynw  kalyfrnya;sn brnrdynw
+Ciudad Acuña|MX||29.323|-100.952|216|ACN;Acuna;Las Vacas;Lungsod ng Acuna;S'judad-Akun'ja;Siudad Akunja;Villa Acuna;a ku ni ya;akwna  kwawyla
+Oulu|FI||65.012|25.468|216|OUL;Ooulou;Oulo;Oulu linn;Ovlu;Uleaborg;Uleoborg;Uloa;ao lu;awlu;awlw;awlw  fnland;awwlw;oullu;ouru;xow lu
+Bidar|IN||17.908|77.515|216|IXX;bi de er;bidara;bidaru;bydr
+Lutsk|UA||50.758|25.350|216|Loetsk;Loutsk;Luc'k;Luceoria;Lucioria;Luckas;Lucko;Luzk;UCK;lu ci ke;lwtsk;lwzq;rutsuiku;Łuck
+La Ceiba|HN||15.767|-86.833|216|La Seiba;La Sejba;la sai wa
+San Cristóbal de las Casas|MX||16.730|-92.638|216|Ciudad Las Casas;Ciudad de las Casas;San Cristobal;San Cristobal las Casas
+Zelenograd|RU||55.983|37.181|216|Selenograd
+Archway|GB||51.567|-0.134|216|Arkkhuai
+Wangsa Maju|MY||3.201|101.740|216|Hawthornden;Vangsa Maju;Wangsa
+Salt Lake City|US|UT|40.761|-111.891|216|Cathair Salt Lake;Civitas Lacus Salsi;Kota Salt Lake;Lungsod ng Salt Lake;SLC;Sallaga Urbo;Salt Lake;Salt Lake Ceety;Salt-Lejk-Siti;Sol Lek Siti;Solt Leik Sites;Solt Leik Siti;Solt Leik Sitis;Solt Lejk Siti;Solt Leyk Siti;Solt-Lehjk-Sici;Soltleiksitija;Thanh pho Salt Lake;calt lek nakaram;salata leka siti;salt lek siti;salt lyk;salt lyk syty;salta leka siti;solta leka siti;solteuleikeusiti;sorutoreikushiti;swlt lyyq syty;sxltleksiti;yan hu cheng
+Biysk|RU||52.534|85.197|215|Biejsk;Biisk;Bijs'k;Biscum;Bisk;Biyusk;Mpisk;Viysk;bi si ke;biseukeu
+Novi Sad|RS||45.252|19.837|215|Neoplanta;Neusatz;Novi Sadas;Novi Sant;Novi-Sad khot;Novij Sad;Novisada;Novu Sadu;Novy Sad;Nowy Sad;O-petervaradja;Petervarad;QND;Ujvidek;Varadinum Petri;Vasaros-Varad;nobisadeu;novhi sada;novi-sadi;nuo wei sa;nwfy sad;nwwy sad;nx wi sad
+Jinzhou|CN||39.100|121.717|215|Chin;Chin-chou;Chin-chou-chen;Chin-chow;Chin-hsien;Czin'chzhou;Jinxian;Kin;Kinchow;Kinhsien;Kinshu;Kinsyu;Tschintschou
+Jiutepec|MX||18.881|-99.178|215|Kh'jutepek;Xiutepec
+Longgang|CN||22.723|114.263|215|District de Longgang;Liung-kong-khi;Long Cuong;Longgang Barrutia;Longgang District;Longgang Jiedao;Lun-kong;Lung-kang;Lung-kang-hsu;Lungan;Lungkonghu;langang;long gang qu;lung-gang gu
+Monclova|MX||26.907|-101.421|215|LOV;Monklova;meng ke luo wa;mwnklwwa
+Tân An|VN||10.536|106.414|215|Tan;Tan Am;tana ana
+Ma On Shan|HK||22.406|114.241|215|Ma On Shan Tsuen;Ma'an Shan;Ma'an Shan Cun
+Commonwealth|PH||14.697|121.080|215|Kommonvealt
+Huntsville|US|AL|34.730|-86.586|215|Gantsvill;HSV;Hantsvila;Hantsvilis;Hantsvill;Hunts Spring;Khantsvil;Khantsvill;Khuntsvil;Twickenham;hantsabhila;hantsubiru;hantswyl  alabama;heng ci wei er;heoncheubil;hntsfyl
+Ziguinchor|SN||12.568|-16.273|215|ZIG;Zighinkor;Zigincor;Ziginshor;Ziginsor;Ziginsoras;Zigiunchor;Zinguinhor;ji jin shao er;jiganshoru;jiginacara;jiginsyoleu;ziginacora;zigincora;ziginicori;zyghnshwr;zygnchwr;zygnshwr;zygynchwr
+Passo Fundo|BR||-28.263|-52.407|215|PFB;Pasu-Fundu;pa su feng du;pas su fun du;pasaso phunado
+Kŭlob|TJ||37.915|69.785|215|Kulab;Kuljab;Kulyab;TJU
+Citeureup|ID||-6.486|106.882|215|Citeurep;Kiteureup;Tjiteureup
+Sa Dec|VN||10.291|105.756|215|Sa Dek;Sa GJec;Sa Đéc
+Kure|JP||34.232|132.567|215|Kure-chhi;gule si;khurea;kwrh  hyrwshyma;kwrshy;qwrh;wu shi
+Shagamu|NG||6.848|3.646|215|Sagamu
+Linz|AT||48.306|14.286|214|LNZ;Lentia;Linc;Linca;Lincas;Linec;Lints;lin ci;linaja;linaza;lincheu;lins;lintsa;lintsi;linza;lynts;lyntz;lynz;rintsu
+Khouribga|MA||32.881|-6.906|214|Khouribja;Khuribga;Kouriga;Kourigha;khrybkt
+Yingtan|CN||28.233|117.000|214|Eng-tham-chhi;Ing-tang;Intan';Jing-tchan;Ung GJam;Yin-tham-su;Ying-t'an-chen;ingtan si;ying tan shi;yngtan;yyngtan;Ưng Đàm
+Des Moines|US|IA|41.601|-93.609|214|DSM;De Moinas;De Moins;De Mojn;De Moyn;De-Moinso;Deh-Mojn;Dehs Mojns;Demoina;Des Mojns;Monachopolis;Nte Moin;de mayne;de mei yin;de-moini;demoin;des mvane;desa mo'inesa;desi moyinisi;dh mwyn;di mo'ina;di mxyn;dimoin;dmwyn  aywwa;dy mwyn;dy mwyn  ayywwa;dys mwynz;ti moyin
+Çiğli|TR||38.496|27.070|214|Bosnaklar;Buyukcigli;Chigli
+Marcory|CI||5.312|-3.994|214|Markori
+Gojra|PK||31.149|72.683|214|Godzhra;Godzra;Gogra;Goira;Gorja;Nkotzra;gajara;ge ji la;ge jie la;ghwjra;gojara;gojila;gojura;gwjra;gwjrh;gwjrh  pakstan;jwjra;kujra;kx cra
+Cartagena|ES||37.602|-0.984|214|Cartachena;Cartagena i Spania;Cartaxena;Carthagene;Carthago Nova;Kartachena;Kartagena;Kartagina;Kartagjena;Kartahena;Kartaheno;Kartakhena;Karthageni;XUF;ka ta he na;kaleutahena;kartagna;kartajena;kartajina;kartakhyna;kartygana;karutahena;qrthnh
+Quevedo|EC||-1.029|-79.463|214|Kevedas;Kevedo;ke wei duo
+Oakville|CA||43.450|-79.683|214|Okvil;Okvill;XOK;ao ke wei er;awkfyl;okeubil;okubiru
+Pasuruan|ID||-7.645|112.907|213|Kota Pasuruan;Pasoeroean
+Naz̧arābād|IR||35.954|50.606|213|Nazarabad-e Bozorg;nazarabadi buzurg;nzr abad
+Munger|IN||25.375|86.475|213|Manger;Monghyr
+Xilin Hot|CN||43.967|116.033|213|A-pa-ha-na-erh-ch'i;A-pa-k'a-pei-tzu-fu;Abaga Pei-tzu-fu;Abagnar Qi;Hsi-lin-hao-t'e;Hsi-lin-kuo-ch'in;Pei-tzu-fu;Pei-tzu-miao;Peitzemiao;Shilin-Khoto;Silinghot;XIL;Xilinhaote Shi;a ba ha na er qi;xi lin hao te
+Jerez de la Frontera|ES||36.686|-6.136|213|Cheres de la Frontera;Herezo;Jarez de la Frontera;Jerez;Kheres de la Frontera;Kherez de la Frontera;XRY;Xeres;Xeresium;Xerez de la Frontera;heleseudelapeulontela;hrs dh lh prwntrh;jyraz dy la frwntyra;shrysh
+El Jadida|MA||33.257|-8.509|213|Al Jadida;Al Yadida;Al-Djadida;Al-Dzadida;Castilho Real;Dzadida;Ehl'-Dzhadida;Ehl'-Dzhadzida;El Jadid;El-Yadida;Mazagan;Mazagao;Mazaghan;Mazargan;aljdydh;aljdydt;ela jadida;jie di dai;xælcha di da
+Zitong|CN||30.178|105.830|213|T'ung-nan;T'ung-nan-hsien;Tongnan Xian;Tunnan;Zitong Jiedao;Zitun
+Loa Janan|ID||-0.583|117.095|213|Loa Djanan;Loa Dzhanan
+Târgu Mureş|RO||46.542|24.557|213|Maros-Vasarhely;Muresh;Nai Muark;Neumarkt;Neumarkt am Mieresch;Novum Forum Siculorum;TGM;Targu Muresh;Targul-Mures;Tirgu Mures;Tirgu-Muresh;Turgu Muresh;Turgul Mures;Tyrgu-Murehsh;Tyrgu-Muresh;Vasarhely;taragu muresa;targhw mwrys;targw mwrs;targw mwrysh;tarigu muresi;trgw mwrs
+Fontana|US|CA|34.092|-117.435|213|Rosena;fang ta na;fwntana;fwntana  kalyfrnya;phontana;pontaena
+Rancagua|CL||-34.169|-70.741|213|QRC;Ran'kagoua;Rancaqua;Rankagua;Rankagva;Rankawa;lan ka gua;langkagwa;ranakagu'a;ranakaguya;rangka kwa;ranikagwa;rankagwa;rankajwa
+Zhubei|TW||24.838|121.008|213|Chu-pei;Chzhubehj;Cu-pej;Hung-mao;Jhubei;Truc Bac;Tsuk-pet-su;jubei si;zhu bei shi
+Mallawī|EG||27.733|30.841|213|Mallauri;Mallavi;mlwy
+Cape Coast|GH||5.105|-1.247|212|Cabo Corso;Cape Coast Castle;Igua Ogwa;Keip Kostas;Kejp-Kost;Ogwa;hai an jiao;keipeukoseuteu;kyp kwst
+Bukit Mertajam|MY||5.363|100.467|212|Boukit Mertatzam;Bukit Mertadzamas;Bukit Mertarajam;Bukit-Mertadzham;Bukita Mertadzama;bukis meleutajam;bukit me xr ta cam;bukita maratajama;bukita martajama;bukita meratajama;bukita mrtajama;bwkyt myrtajam;bwkyt myrtajm;da shan jiao;pukkit mertajam
+Lipa City|PH||13.941|121.163|212|Ciudad ti Lipa;Lipa
+Lanús|AR||-34.708|-58.391|212|Lanusas;la nu si;lanusa;lanuseu;lanws;ranusu
+Lübeck|DE||53.869|10.687|212|Luebeck;LBC;Libek;Libeka;Limpek;Liubekas;Ljubek;Lubeca;Lubecca;Lubeck Hansestadt;Lubeka;Lubeko;Luebeca;Lybeku;Lyypekki;lu bei ke;lux bekh;lwbk;lwbyk;lwibekeu;lybq;lyubeka;ryubekku
+Chāndpur|BD||23.227|90.654|212|Chadpur
+Luojiang|CN||31.305|104.505|212|Lo-chiang;Lo-chiang-chen;Lo-chiang-hsien;Lokiang;Lokiang-hsien;Lotszyan;Luoczjan
+Sepang|MY||2.693|101.750|212|Xue bang
+Cobán|GT||15.470|-90.375|212|CBV;Koban;Kobanas;Santo Domingo de Coban;ke wan
+Maricá|BR||-22.919|-42.819|212|JMR;Marika
+Cao Lãnh|VN||10.460|105.633|212|Kao Lanh;Kao Lankh;Phong Thanh;ka'o lanha;kaoran;kaw lanh
+Isesaki|JP||36.317|139.200|212|Iseaki;Isehsaki;Isesaki-chhi;Isezaki;asysaky;asysaky  gwnma;isesaki si;xi sea saki;yi shi qi;yi shi qi shi
+Sabadell|ES||41.543|2.109|212|QSA;Sabadel'
+Nandyāl|IN||15.478|78.484|211|Nand'jal;Nandial;Nandyala
+Santa Cruz de Tenerife|ES||28.468|-16.255|211|Sancta Crux Nivariae;Santa Cruz;Santa Cruz Tenerifekoa;Santa Krus de Tenerife;Santa Kruz de Tenerife;Santakrusa de Tenerife;TCI;Tenerife;Tenerifes Santa Krusas;Teneriffa;santa krusa de tenarifa;santa krws;santa krws dy tynyryfa;santa krwth dy tynyryfh;santa krwz dy tynyrf;santakeuluseudetenelipe;snth qrws dh tnryph
+Panchkula|IN||30.695|76.850|211|Panchkula Urban Estate;Pusat Bandar Panchkula;bantshkwla;pancakula;pancakula upa sahara
+Modesto|US|CA|37.639|-120.997|211|MOD;Ralston;meodeseuto;mo de si tuo;modesuto;mwdstw;mwdstw  kalyfrnya;mwdystw
+Panabo|PH||7.308|125.684|211|Panabas;Panabo City;Panampo;ba na bo;banabw;panabw;panopa;penabo
+Lijiang|CN||26.869|100.221|211|LJG;La-gong;Le Giang;Le-kang-chhi;Li-chiang;Li-tiang;Liczjan;Liczjan shaary;Lidziangas;Likiang-hsien;Liszyan;Ta-yen-chen;li ceiyng;li jiang shi;lidziani;lijang si;liji'anga;liji'anga  yunnana;lyjyang;lyjyanj
+Konibodom|TJ||40.294|70.431|211|Kanibadam;Konibodomas;kan badam;kany badam;ke ni bo duo mu
+Hailar|CN||49.200|119.700|211|HLD;Hai-la-erh;Hai-la-erh-shih;Hailar Shi;Hairaru;Hu-lun;Khailar;Khajlar;hai la er qu;hairaru qu
 Kabankalan|PH||9.984|122.814|211|
-Burhānpur|IN||21.309|76.230|211|
-Abha|SA||18.216|42.505|211|
-Ternate|ID||0.791|127.384|211|
-Burgas|BG||42.507|27.469|211|
-Pskov|RU||57.819|28.332|211|
-Morvi|IN||22.817|70.838|210|
-Daliang|CN||22.841|113.250|210|
-Quilicura|CL||-33.368|-70.714|210|
-Beni Mellal|MA||32.337|-6.350|210|
-Ashuganj City|BD||24.040|91.012|210|
-Sidi Bel Abbes|DZ||35.190|-0.631|210|
-Arroyo Naranjo|CU||23.038|-82.377|210|
-Kostanay|KZ||53.214|63.625|210|
-Richmond|CA||49.170|-123.137|210|
-Rochester|US|NY|43.155|-77.616|210|
-Banjar|ID||-7.196|107.431|210|
-Novi Beograd|RS||44.806|20.424|210|
-Kanggye|KP||40.969|126.585|210|
-Chungju|KR||36.977|127.929|209|
-Anand|IN||22.553|72.955|209|
-São Leopoldo|BR||-29.760|-51.147|209|
-Bade|TW||24.930|121.284|209|
-Oruro|BO||-17.972|-67.093|209|
-Bachuan|CN||29.849|106.050|209|
-La Romana|DO||18.423|-68.966|208|
-Araçatuba|BR||-21.209|-50.433|208|
-Shashamane|ET||7.200|38.600|208|
-Hangu|CN||39.249|117.789|208|
-Ongole|IN||15.504|80.045|208|
-Pamplona|ES||42.817|-1.643|208|
-Gangneung|KR||37.753|128.872|208|
-Portsmouth|GB||50.799|-1.091|208|
-Gandajika|CD||-6.745|23.953|208|
-Gunan|CN||29.023|106.648|208|
-Phan Rang-Tháp Chàm|VN||11.564|108.989|208|
-Ciputat|ID||-6.237|106.696|208|
-Arlington|US|VA|38.881|-77.104|208|
-Bishoftu|ET||8.752|38.978|207|
-Nishi-Tokyo-shi|JP||35.725|139.538|207|
-Changam-ch’on|KP||40.606|128.782|207|
-Bila Tserkva|UA||49.799|30.116|207|
-Oxnard|US|CA|34.197|-119.177|207|
-Ciampea|ID||-6.555|106.701|207|
-Hurghada|EG||27.257|33.813|207|
-Móstoles|ES||40.322|-3.865|207|
-Columbus|US|GA|32.461|-84.988|207|
-Dosquebradas|CO||4.837|-75.669|207|
-Toledo|PH||10.377|123.639|207|
-Turku|FI||60.451|22.269|207|
-Worcester|US|MA|42.263|-71.802|207|
-Pagadian|PH||7.826|123.437|206|
-San Felipe|VE||10.340|-68.743|206|
-Dinajpur|BD||25.627|88.638|206|
-Hosapete|IN||15.270|76.387|206|
-Việt Yên|VN||21.267|106.133|206|
+Burhānpur|IN||21.309|76.230|211|Burkhanpur
+Abha|SA||18.216|42.505|211|AEbha;AHB;Abga;Abh;Abkha;Ebha;aba;abaha;abeuha;abuha;ai bo ha
+Ternate|ID||0.791|127.384|211|Kota Ternate;teleunate seom;terunate dao
+Burgas|BG||42.507|27.469|211|BOJ;Boergas;Bourgas;Bournkas;Burgas khot;Burgasa;Burgasas;Burgaso;Burgasz;Burgaz;Burghaz;Burqas;Mpournkas;bargasa;brgas;bu er jia si;buleugaseu;buragasa;burgasi;burigasi;burugasu;bwrgas;bwrghas;bwrgs
+Pskov|RU||57.819|28.332|211|PKV;Pihkova;Pihkva;Pleskau;Pleskava;Pleskov;Pscovia;Pskof;Pskou;Pskov osh;Pskovas;Pskovo;Pskow;Pszkov;bskwf;pas khxf;pasakabha;pasakova;paskova;peuseukopeu;pskwf;psqwb;pu si ke fu;pusukofu
+Morvi|IN||22.817|70.838|210|Morbi
+Daliang|CN||22.841|113.250|210|Daliang Jiedao;Daljan;P'an-shun;Schuntak;Shun-te;Shun-te-hsien;Shunde;Shuntak;Soon Duc;Ta-liang;Ta-liang-chen;shun de qu
+Quilicura|CL||-33.368|-70.714|210|Kilikura;ji li ku la;killikula
+Beni Mellal|MA||32.337|-6.350|210|Ayt Mellal;BEM;Bani Mallal;Beni Melal;Beni Melalis;Beni-Mellal-Centre;Beni-Millal';bei ni mai la lei;beni melala;bny mlal;bny mll
+Ashuganj City|BD||24.040|91.012|210|Ashugandzh;Ashuganj
+Sidi Bel Abbes|DZ||35.190|-0.631|210|BFW;Sid Bel Abbes;Sidi Bel Abbas;Sidi Bel Abes;Sidi Bilabbas;Sidi Bu-l-Abbas;Sidi bel Abesas;Sidi-Bal-Abbes;Sidy-Bel'-Abes;sidi bela abasa;sidi bela abbasa;sidi bela abbesa;sidibel-abeseu;xi di bei lei a ba si
+Arroyo Naranjo|CU||23.038|-82.377|210|Arrojo Narankho;Ponce
+Kostanay|KZ||53.214|63.625|210|KSN;Kostanai;Kostanaj;Kostanajus;Kustanai;Kustanaisk;Kustanaj;Kustanay;Nikolayevsk;Qo'stanay;Qostanai;Qostanaj;kosatana'e;koseutanai;kostanaya;kosutanai;ku s ta ni;ku si ta nai;kwesitanayi;kwstnay;qstnayy;qwstanay;qwstanay  qzaqstan;qwstanayy
+Richmond|CA||49.170|-123.137|210|Richmund;Ricmondas;lichimeondeu;lie zhi wen;ricamada;ritchimondo;rytshmwnd
+Rochester|US|NY|43.155|-77.616|210|Ga-sko-sa-ga;Gaskosago;ROC;Rocestera;Rocesteris;Rocestro;Rochesterville;Rochestur;Roffa;Rotsester;locheseuteo;luo che si te;racestara;rocestar;rocestara;rochesuta;rwchstr  nywywrk;rwtshstr;rwzstr;rx ches texr
+Banjar|ID||-7.196|107.431|210|Bandjar
+Novi Beograd|RS||44.806|20.424|210|New Belgrade;Nova Belgrado;Novbeogrado;Novi Belgrad;Novi Belgrade;Novi Beonkrant;Novy Belehrad;Nowy Belgrad;Opstina Novi Beograd;Yeni Belgrad;xin bei er ge lai de
+Kanggye|KP||40.969|126.585|210|Kakai;Kang-ge;Kange;Kanggye-si;Kokai;gang-gye;gang-gyesi;jiang jie;jiang jie shi;kanga'e;kangye;kangyh;kanige;kanjyh
+Chungju|KR||36.977|127.929|209|Cchungdzu;Chhung;Chkhundzhu;Chung-chu-su;Chushu;Cungcu;Cungdzu;JWO;Tsch-hung;Tyusyu;chungjusi;chwngjw;cunju;tshnghjw;zhong zhou shi
+Anand|IN||22.553|72.955|209|Aimand;Anaud;QNB;a nen de;anada;anand  gwjarat;ananda;anandeu;anandi;anando;anant;annd;annd  gjrat
+São Leopoldo|BR||-29.760|-51.147|209|San-Leopoldu;sa'o le'opolado;sangle-opoldu;sheng li ao bo er du
+Bade|TW||24.930|121.284|209|Bade District;Badeh;Bat GJuc;Bát Đức;Pa-k'uai;Pa-k'uai-chuang;Pa-k'uai-ts'o;Pa-te;Pa-te-shih;Pat-tek-khu;Pat-tet-khi;ba de qu;badeo gu
+Oruro|BO||-17.972|-67.093|209|Ciudad Oruro;Gruro;ORU;Oruras;Uru Uru;Ururu;ao lu luo;awrwrw;awrwrw  bwlywya;olulo
+Bachuan|CN||29.849|106.050|209|Bachuan Jiedao;T'ung-liang;T'ung-liang-hsien;Tongliang Xian
+La Romana|DO||18.423|-68.966|208|LRM;Romana;la rwmana;lalomana;lh rwmnh;luo ma na
+Araçatuba|BR||-21.209|-50.433|208|ARU;Arasatuba;a la sa tu ba;raarakatuba
+Shashamane|ET||7.200|38.600|208|Sciasciamanna;Sciasciamanne;Shashamana;Shashamani;Shashamanna;Shashamanni;Shashehmehnne;Shashemene
+Hangu|CN||39.249|117.789|208|Han-ku;Han-ku-shih;Khanga
+Ongole|IN||15.504|80.045|208|anagole;ao en ge lai;awngl;awngwl;ong-gol;ongol;ongola;ongolu;ongore;onkol
+Pamplona|ES||42.817|-1.643|208|Iruinea;Iruna;Irunea;Lungsod ng Irunea;PNA;Pampalona;Pampeluna;Pampelune;Pamplonae;Pamplono;Pompaelo;bnblwnt;iruniya;pam po lna;pampeullona;pamplwna;pan pu luo na;panpurona;pmplwnh
+Gangneung|KR||37.753|128.872|208|Gangreung;KAG;Kaguun;Kang-neung;Kangnung;Kannyn;Koryo;gangleung;gangleungsi;jiang ling shi
+Portsmouth|GB||50.799|-1.091|208|Porchemue;Portsmut;Portsmuta;Portsmutas;Portsmuto;Portus Ostium;bwrtsmwth;phxrt smath;pocheumeoseu;portasmatha;potsumasu;pu ci mao si;pwrtsmwt';pwrtsmwth
+Gandajika|CD||-6.745|23.953|208|GDJ;Gandazhika
+Gunan|CN||29.023|106.648|208|Ch'i-chiang;Ch'i-chiang-hsien;Chi-kiang;Gunan Zhen;Kikiang;Kikianghsien;Qijiang;Qijiang Xian
+Phan Rang-Tháp Chàm|VN||11.564|108.989|208|Fan Rang-Tkhap Cham;Fanrang-Tkhaptjam;PHA;Phan Rang;Phan Ranh;fan rang-tap cham;fan ranj-thab tsham;fanran=tappuchamu;phana ram-thapa cama;phana ranga-thapa cama
+Ciputat|ID||-6.237|106.696|208|Kiputat;Tjipoetat;Tjipoetat 2;Tjiputat;Tjiputat 2
+Arlington|US|VA|38.881|-77.104|208|Arlingtonas;a ling dun xian;arinton
+Bishoftu|ET||8.752|38.978|207|Biscioftu;Debra Zeit;Debre Zeit;Debre Zeyit;Debre Zeyt;Dehbreh-Zehjt
+Nishi-Tokyo-shi|JP||35.725|139.538|207|Hoya;Hoya-shi;Nishitokyo;Nisitokjo;Tanashi;Tanashi-machi;bao gu shi;tian wu shi;xi dong jing;xi dong jing shi
+Changam-ch’on|KP||40.606|128.782|207|Songjin;jang-amchon
+Bila Tserkva|UA||49.799|30.116|207|Belaja Carkva;Belaja Cerkov';Belaja Zerkow;Belaya Tserkov';Belaya serkov;Biala Cerkiew;Biała Cerkiew;Bila Cerkva;Bila Cerkwa;Bila Terkva;Bila Zerkwa;Shura Chirku;bai cai er ke wei;billacheleukeuba;byla tsrkfa;byla tsyrkfa;bylh zrqwwh;sdh lbn
+Oxnard|US|CA|34.197|-119.177|207|OXR;Oksnard;Oksnarda;Oksnardas;Oxnarnt;aksanarda;aksarada;aksnard;aksnart;ao ke si na de;awks nard  kalyfrnya;awksnard;awksnard  kalyfwrnya;ogseunadeu;okasanarda;okkusunado;oknard;oksanarda;wznard;xxk s nard
+Ciampea|ID||-6.555|106.701|207|Campea;Kiampea;Tjampea;Tjampea 1
+Hurghada|EG||27.257|33.813|207|Al Ghardaqah;Al-Ghardaqa;Al-Ghurdaqah;Chournkanta;El-Ghardaqa;Gurdaka;HRG;Hurgada;Khurgada;Khurgade;Urgada;alghrdqh;alghrdqt;furugada;ghrdqh;hong jia da;huleugada
+Móstoles|ES||40.322|-3.865|207|Monsteles;Mostales;Mostolesas;Mostolo;mo si tuo lai si;moseutolleseu;mosutoresu;mwstwls;mwstwlys
+Columbus|US|GA|32.461|-84.988|207|CSG;Kolambus;Kolumbas;Kolumbus;Kulumbus;ge lun bu;klmbws  jwrjya;kolambasa;kolleombeoseu;koronbasu;kwlmbs  jarjya;kwlwmbws;qwlwmbws
+Dosquebradas|CO||4.837|-75.669|207|Doskebradas
+Toledo|PH||10.377|123.639|207|Ciudad ti Toledo;Dakbayan sa Talisay;Dakbayan sa Toledo;Lungsod ng Toledo;Toledo City
+Turku|FI||60.451|22.269|207|Abo;Aboa;TKU;Tourkou;Turcu;Turu;touruku;trkw;tu er ku;tuleuku;twrkw;twrqw
+Worcester|US|MA|42.263|-71.802|207|Grafton Gore;ORH;Ouorster;Pakachoog;Uorsestehr;Ustur;Vigornia;Vustehr;Vuster;Vusteris;Worcester i USA;useuteo;usuta;wrsstr;wu si te;wwstr;wwstr  masachwst
+Pagadian|PH||7.826|123.437|206|Lungsod ng Pagad;PAG;Pagadian City;bajadyan;pagadi'ana;pagadiyana;pagadyan
+San Felipe|VE||10.340|-68.743|206|SNF;saina phelipe;san flyph;san fylyb;sana phelipe;sanpellipe;sheng fei li pei
+Dinajpur|BD||25.627|88.638|206|Dinadzhpur;dinajapura
+Hosapete|IN||15.270|76.387|206|Hospet;Hoszpet;Khospet;hosapeta;hospeta;hospete;huo si pei te;hwspt
+Việt Yên|VN||21.267|106.133|206|Distretto di Viet Yen;V'etjen;Viet Yen District
 Ifakara|TZ||-8.133|36.683|206|
-Sumbe|AO||-11.206|13.844|206|
-Ségou|ML||13.440|-6.259|206|
-Kon Tum|VN||14.355|108.008|206|
-Latacunga|EC||-0.934|-78.615|206|
-Nāngloi Jāt|IN||28.680|77.068|206|
-Kishiwada|JP||34.467|135.367|206|
-Yunjinghong|CN||22.015|100.798|206|
+Sumbe|AO||-11.206|13.844|206|Angungescapolo;NDD;Ngunza;Nova Redonda;Nova Redondo;Novo Redondo;sube;sun bei;sunbe;swmbh  angwla;swmby
+Ségou|ML||13.440|-6.259|206|SZU;Segi;Segoukoro;Segu;Senkou;sai gu;sgw;syghw;sygw;syjw
+Kon Tum|VN||14.355|108.008|206|Cong Tum;Tinh Kontum
+Latacunga|EC||-0.934|-78.615|206|LTX;Latakunga;Latakunka;la ta kun jia;latakung-ga;latakuniga;latakwnga;latakwnga  akwadwr;latakwngha;ratakunga
+Nāngloi Jāt|IN||28.680|77.068|206|Nangloi;Nangloi Dzhat
+Kishiwada|JP||34.467|135.367|206|Kisivada;Kisiwada;an he tian;an he tian shi;gisiwada si
+Yunjinghong|CN||22.015|100.798|206|Ch'e-li;Ch'e-li-hsien;Chianghung;Ching-hung;Ching-te;Chiu-lung-chiang;Czinkhun;JHG;Jinghong;Kenghung;Kianghung;Kinlungkiang;Kiulungkiang;Kiulunkiang;Kuilung-kiang;Pan-na-ching-hung;Pan-na-yun-ching-hung;Yun-ching-hung;Yun-ching-hung-chen;cheiyng rung;jing hong shi
 Mdantsane|ZA||-32.933|27.777|206|
-Bobruysk|BY||53.147|29.205|206|
-Gorontalo|ID||0.537|123.062|205|
-Qā’em Shahr|IR||36.467|52.868|205|
+Bobruysk|BY||53.147|29.205|206|Babroejsk;Babruisk;Babrujsk;Babruysk;Bobruisk;Bobruiskas;Bobrujsk;bwbrwysq
+Gorontalo|ID||0.537|123.062|205|GTO
+Qā’em Shahr|IR||36.467|52.868|205|Kaehmshekhr;Shahabad;Shahi;'Aliabad;qaym shhr
 Shikarpur|PK||27.956|68.638|205|
-Gongheyong|CN||22.759|113.795|205|
-Dhangaḍhi̇̄|NP||28.702|80.590|205|
-Nanchuan|CN||29.152|107.103|205|
-Córdoba|MX||18.884|-96.926|205|
-Bishan|CN||29.595|106.225|205|
-Biskra|DZ||34.850|5.728|205|
-Xizhi|TW||25.066|121.660|205|
-Yanghang|CN||31.370|121.437|205|
-Gaoping|CN||30.776|106.103|204|
-Trieste|IT||45.650|13.777|204|
-Mpanda|TZ||-6.344|31.070|204|
-Moreno Valley|US|CA|33.938|-117.231|204|
-Secunderabad|IN||17.504|78.543|204|
-Punggol|SG||1.414|103.907|204|
-Sodo|ET||6.860|37.762|204|
-Nossa Senhora do Socorro|BR||-10.855|-37.126|204|
-Zliten|LY||32.467|14.569|204|
-Padua|IT||45.408|11.886|204|
-Karnaphuli|BD||22.691|92.235|204|
-Las Tunas|CU||20.961|-76.952|204|
-Matsue|JP||35.483|133.050|204|
-Bayamón|PR||18.399|-66.156|203|
-Gimpo-si|KR||37.624|126.714|203|
+Gongheyong|CN||22.759|113.795|205|Gunkhejong
+Dhangaḍhi̇̄|NP||28.702|80.590|205|DHI;Dhangarhi;Dhantardhi;Dkhangadkhi
+Nanchuan|CN||29.152|107.103|205|Dongcheng;Nanchuan Qu
+Córdoba|MX||18.884|-96.926|205|Huilonco;Kordoba;Kordov;Kordova;ke er duo wa;kwrdwba  wrakrwz;kwrdwba  wyrakrwz
+Bishan|CN||29.595|106.225|205|Bicheng;Bicheng Jiedao;Bicheng Zhen;Bishan Xian;Pi-shan;Pi-shan-hsien;Pi-shan-hsien-ch'eng
+Biskra|DZ||34.850|5.728|205|BSK;Biskira;Briskra;Tibeskert;bi si ke la;bisakara;bisakra;biseukeula;bisikira;bisukura;bskrh;bskrt;wlayt bskrt
+Xizhi|TW||25.066|121.660|205|Hsi-Tzu;Hsi-Tzu-Chen;Hsi-chih;Hsi-chih-chen;Hsi-chih-chieh;Hszicse;Sek-chi-khu;Sichzhi;Sidzi;Sijhih;Sip-chu-khi;Tich Chi;Xizhi District;sijeugu;xi zhi qu
+Yanghang|CN||31.370|121.437|205|Jangkhan;Yang-chia-hang;yang xing
+Gaoping|CN||30.776|106.103|204|Gaopin;Nan-ch'ung;Nanchong
+Trieste|IT||45.650|13.777|204|TRS;Tergeste;Tergesti;Terst;Tit-li-nga-su-thit;Triest;Triestas;Triesti;Triesto;Triests;Trieszt;Trst;Tryest;astajankw;de li ya si te;di li ya si te;teulieseute;toriesute;tri xe s te;tri'esta;triyesrre;triyeste;trysth;tryysty
+Mpanda|TZ||-6.344|31.070|204|NPY;emapanda;mbnda;mpandaa;mupanda
+Moreno Valley|US|CA|33.938|-117.231|204|Marehna-Vali;Moreno Valei;Moreno Vali;Moreno Valli;Moreno slenis;Morenovaleja;Teeh Hodilhil;Tééh Hodiłhił;mareno bhyali;mo lei nuo gu;mo re no wal ley;molenobaelli;morano bhyali;moreno vaili;moreno veli;moreno vheli;moreno vyali;morenobare;mwrnw wly  kalyfrnya;mwrnw wly  kalyfwrnya;mwrynw faly;mwrynw wyly;mwrynw wyly  kylyfwrnya
+Secunderabad|IN||17.504|78.543|204|Sekunderabad;cikkantarapat;sai kang de la ba de;sekkandrabad;sekundarabada;sekundelabadeu;shikandarabado;sikandarabada;sikindrabad;skndr abad
+Punggol|SG||1.414|103.907|204|Bang'e;Ponggol;Punggol Village;ponkol;pwngl
+Sodo|ET||6.860|37.762|204|Wolaita Sodo;Wolaytta Sooddo
+Nossa Senhora do Socorro|BR||-10.855|-37.126|204|Contiguiba;Cotinguiba;Soccorro;Socorro
+Zliten|LY||32.467|14.569|204|Isliten;Izliten;QZL;Subgoli;Zalitan;Ziliten;Zlitan;Zlitenas;ci li tan;jeulliten;zlytn;zuriten
+Padua|IT||45.408|11.886|204|Padoa;Padoue;Padova;Padovo;Paduja;Padwa;Patavium;QPA;badwfa;pa duo wa;padoba;padovua
+Karnaphuli|BD||22.691|92.235|204|Karnafuli
+Las Tunas|CU||20.961|-76.952|204|Las Tunasas;Tunas;VTU;Victoria;Victoria de Las Tunas;Viktoria de las Tunas;Viktorija de Las Tunas;las twnas;las twns;lasa tunasa;laseutunaseu;lasi tunasi
+Matsue|JP||35.483|133.050|204|Macue;Macueh;Macuje;Matsu;Matsue-shi;Matsue-su;Matue;Matue-chhi;masseue si;masu xea;matswa;matswyh;song jiang;song jiang shi
+Bayamón|PR||18.399|-66.156|203|Bajamon;Bajamonas;ba a meng;bayamana;bayamona;bayamoni;bayamwn
+Gimpo-si|KR||37.624|126.714|203|Gimpo;Kimpcho
 Lauro de Freitas|BR||-12.894|-38.327|203|
-Deoghar|IN||24.490|86.699|203|
-Fianarantsoa|MG||-21.453|47.086|203|
-Atsiaman|GH||5.698|-0.328|203|
-Bandundu Province|CD||-3.317|17.381|203|
-Osmaniye|TR||37.074|36.248|203|
-Bābol|IR||36.551|52.679|203|
-Cabo San Lucas|MX||22.891|-109.912|203|
-Little Rock|US|AR|34.746|-92.290|203|
-Çorlu|TR||41.161|27.801|203|
-Madiun|ID||-7.630|111.524|203|
-Iringa|TZ||-7.767|35.700|202|
-Debrecen|HU||47.532|21.624|202|
-Chāpra|IN||25.780|84.747|202|
-Motijheel|BD||23.728|90.419|202|
-Barishal|BD||22.705|90.370|202|
-Richmond Hill|CA||43.871|-79.437|202|
-Fayetteville|US|NC|35.053|-78.878|202|
-Al Khums|LY||32.649|14.262|202|
-Huntington Beach|US|CA|33.660|-117.999|202|
-Koronadal|PH||6.503|124.847|202|
-Geneva|CH||46.202|6.146|202|
-Tallahassee|US|FL|30.438|-84.281|202|
-Swindon|GB||51.558|-1.781|202|
-Njeru|UG||0.442|33.179|201|
+Deoghar|IN||24.490|86.699|203|DGH;Deogar;Deogarh;Deogarkh;de ao jia er;de'ogara;de'oghara;devaghara;dwghar
+Fianarantsoa|MG||-21.453|47.086|203|Fianarancua;WFI;fei ya na lan chu a;fianarantsuoa;fyanarantswa;fyanaratswa;phi'anarantaso'a;phi'anarantso'a;phiyanaransoya;pianalanchoa;pianarantsua
+Atsiaman|GH||5.698|-0.328|203|Achiaman;Ashaiman
+Bandundu Province|CD||-3.317|17.381|203|Bandundu;Bandundu Boelgesi;Bandundu Bölgesi;Bandundu Lardin;Bandundu oblusu;Bandundu oblysy;Bandundu tartomany;Bandundu viloyati;Banningville;FDU;Gobolka Bandundu;Mkoa wa Bandundu;Pravincyja Bandundu;Provincia de Bandundu;Provincia di Bandundu;Provinco Bandundu;Provinsi Bandundu;Provinz Bandundu;Vilojati Bandundu;Wilayah Bandundu;astan bandwnw;ban dun du sheng;bandandw;bandoundou zhou;bandundu ju;bandundu pradesa;bandundu pranta;bandundu suba;walyt bndwndyw
+Osmaniye|TR||37.074|36.248|203|Asmanie;Cebelibereket;Gebelibereket;Kinikan;Osmanie;Osmanigie;Osmanije;ao si man ni ye;oseumaniye;osumanie
+Bābol|IR||36.551|52.679|203|Babul;Balfrush;Barfarush;Barfrush;Barfurush;babl
+Cabo San Lucas|MX||22.891|-109.912|203|CSW;Kabo San Lukas;Kabo Sanlukasa;Kavo San Loukas;Mys svaeteho Lukasa;Mys svätého Lukáša;San Lucas;ka bo sheng lu ka si;ka bu sheng lu ka si;kabo saina lukasa;kabo sana lukasa;kabo syan lyukas;kabosanlukaseu;kabu sana lukasa;kabw san lwkas;kabw sn lwkas;kabw sn lwks;kebo sena lukasa;kopo can lukas;sanrukasu jia
+Little Rock|US|AR|34.746|-92.290|203|Acropolis;Anilco;Arkopolis;LIT;La Petit Roche;Litl Rok;Litl Rokas;Litl Roks;Litlroka;Littl Rok;Litul Rok;Old Channel;Petit Roche;Petit Rochelle;Petit Rocher;lie du luo bu;litala raka;litala roka;liteullog;litil rak;litila raka;littil rak;lytl rak;lytl rak  arkanzas;lytl rwk;lytl rwq;ritorurokku;xiao shi cheng;xiao yan cheng
+Çorlu|TR||41.161|27.801|203|Charlu;Chorlu;Corum;Tzirallum;Tzurullum;chwrlw;qiao er lu;tshwrlw
+Madiun|ID||-7.630|111.524|203|Kota Madiun;Madioen
+Iringa|TZ||-7.767|35.700|202|IRI;Irin'nka;ayrnga;ayrynga;ayryngha;iling-ga;yi lin jia
+Debrecen|HU||47.532|21.624|202|DEB;Debrecena;Debrecenas;Debreceno;Debrechin;Debrecin;Debrecinum;Debreczen;Debreczin;Debreczyn;Debretin;Hadhazytelep;Hajduszentgyorgy;Jozsa;Ntempretsen;dbrsn;dbrtsn;dbrzn;de bu lei sen;debeulechen;debretseni;deburetsuen;dybrysyn
+Chāpra|IN||25.780|84.747|202|Chhapra;Chkhapra;Chupra;capara;capra;chapara;qia pu la
+Motijheel|BD||23.728|90.419|202|Motijkheel
+Barishal|BD||22.705|90.370|202|BZL;Barisal;Barisal Sadar;barisala;barisaru;baryshal;bryshal
+Richmond Hill|CA||43.871|-79.437|202|Richmond Khil;Richmond-Gill;Richmond-Khill;lichimeondeuhil;lie zhi wen shan;ritchimondohiru;rychmwnd hyl  antaryw;rytshmwnd hyl
+Fayetteville|US|NC|35.053|-78.878|202|Campbellton;Cross Creek;FAY;Fajetvil;Feetvil';Fejetvil;Fejetvill;Lower Campbellton;Upper Campbellton;faiettobiru;fayytfyl;fei ye te wei er;fey xett will;peiesbil
+Al Khums|LY||32.649|14.262|202|Al Hums;Al Jums;Al-Chums;Ehl'-Khums;El Choms;El Hums;El Xums;Homs;Humsas;Khoms;Khums;Kums;Labdah;Lebda;Qabilat al Khums;ala khumasa;ala khumsa;alkhms;alkhms  lyby;almrqb;el-khumsi;fumusu;hu mu si;humseu;khms  lybya;Əl-Khums
+Huntington Beach|US|CA|33.660|-117.999|202|Gantington-Bich;Hantington Bycas;Khntingtn Bijch;Khantington Bich;Pacific Beach;Pacific City;han ting tan bich;hantingatana bica;hantintonbichi;heng ting dun bi qi;heontingteonbichi;hwntynghtwn bytsh
+Koronadal|PH||6.503|124.847|202|Koronadal City;Koronadal Lakanbalen;Kota Koronadal;Marbel;ke luo na da er;kolonadal;koronadala;koronadaru;koronatal;krwnadal;kwrwnadal
+Geneva|CH||46.202|6.146|202|Cenevre;Cinewra;GVA;Genava;Genebe;Genebra;Geneue;Geneve;Genevi;Genevo;Genevra;Genewa;Genf;Genua;Ginebra;Ginevra;Janeva;Jenewa;Jenwe;Xenebra;Zeneva;Zhehneva;Zheneva;Znev;jeneba;jenebha;jeneva;jineva;jnyf;jnywa;junevu;ri nei wa;zhnw;znbh
+Tallahassee|US|FL|30.438|-84.281|202|Apalache Old Fields;Newton;Newtown;Old Field Town;Pueblo Nueva;TLH;Talachasi;Talahasi;Talahasis;Talajasy;Talakhasi;Talakhassi;Tallahassa;Tallahassee Talofa;Tallahassi;Tallahassia;Tallakhassi;Tonabys Town;Tunapy;Villanueva;da la ha xi;ta la he xi;taelleohaesi;talahaci;talahase;talahasy;tallahasai;tarahashi;telahasi
+Swindon|GB||51.558|-1.781|202|SWI;Suindon;Suindun;Svindon;Svindonas;Svindono;XWS;s win dan;seuwindeon;si wen dun;suuindon;swyndwn;swyyndwn
+Njeru|UG||0.442|33.179|201|Daru;Ndzheru
 Rengasdengklok|ID||-6.159|107.298|201|
-Rio Claro|BR||-22.411|-47.561|201|
-Cajamarca|PE||-7.164|-78.500|201|
-Townsville|AU||-19.266|146.806|201|
-Thanh Khê|VN||16.071|108.191|201|
-La Pintana|CL||-33.583|-70.634|201|
-Daşoguz|TM||41.836|59.967|201|
-Yonkers|US|NY|40.930|-73.898|201|
-Nawābganj|BD||24.590|88.274|201|
-Glendale|US|CA|34.143|-118.255|201|
-Dadu|PK||26.730|67.777|201|
-Arba Minch|ET||6.033|37.550|201|
-Petropavl|KZ||54.873|69.151|201|
-Lhokseumawe|ID||5.180|97.151|201|
-Cypress|US|TX|29.969|-95.697|201|
-Khandwa|IN||21.824|76.351|201|
-Aurora|US|IL|41.761|-88.320|201|
-Puri|IN||19.798|85.825|201|
-Morena|IN||26.499|77.995|200|
+Rio Claro|BR||-22.411|-47.561|201|QIQ;Rio Klaro
+Cajamarca|PE||-7.164|-78.500|201|CJA;Caxamarca;Kachamarka;Kajamarka;Kakhamarka;Kasamarko;Kashamarka;Qajamarka;Qashamarka;ka ha ma ka;ka ha mar ka;kahamaleuka;kahamaruka;kajamaraka;kajamarika;kakhamrka
+Townsville|AU||-19.266|146.806|201|TSV;Taunsvil;Taunsvilis;Taunsvill;ta'unsavhila;ta'unsavila;tang shi wei lu;tang si wei er;taunjeubil;taunzubiru;tawnsfyl;tawnzvyl;tawnzwyl
+Thanh Khê|VN||16.071|108.191|201|Tankh Khe
+La Pintana|CL||-33.583|-70.634|201|la ping ta na
+Daşoguz|TM||41.836|59.967|201|Dashaguz;Dashhowuz;Dashkhovuz;Dashoguz;Dashogyz;Dashowuz;Dasoguzas;Daszoguz;TAZ;Tashauz;Tasjauz;Toshhovuz;da sha gu ci;dash awghwz;dashoguzi;dashoguzu;dashwghwz;dasoguja;dasoguza;daswghwz;daswgz;dasyogujeu
+Yonkers|US|NY|40.930|-73.898|201|Ionkers;Jonkers;Jonkersas;Jonkurs;Yonckers;yang ke si;yankrz;yongkeoseu;yonkazu;ywnkrz;ywnkrz  nyw yark;ywnkyrs;ywnqrs
+Nawābganj|BD||24.590|88.274|201|Chapai;Chapai Nawabganj;Navabgandzh
+Glendale|US|CA|34.143|-118.255|201|Glendehjl;Glendeilas;Glendejl;Glendel;JGX;Mason;Riverdale;ge lun dai er;geullendeil;ghlyndyl;glenadela;glndyl;glndyyl;gurenderu
+Dadu|PK||26.730|67.777|201|DDU
+Arba Minch|ET||6.033|37.550|201|AMH;Arba Mench;Arba Mintch;Arba-Mynch;Arbbaa Mincce;Gantar;Minghi
+Petropavl|KZ||54.873|69.151|201|Kazakh;Kizilyar;Kızılyar;PPK;Petropavel;Petropavla;Petropavlas;Petropavlovs'k;Petropawl;Petropawlowsk;Petropawł;Pietropawlowsk;Pietropawłowsk;Qizilzhar;Qyzyljar;bi de luo ba fu er;btrwbafl;petaropavala;peteulopabeul;petoropaburu;petropabhala;petropavala;ptrwpawl  qzaqstan;pytrwpawl
+Lhokseumawe|ID||5.180|97.151|201|Kota Lhokseumawe;LSW;Lho'seumawe;Lhoksumawe;Lokseumave
+Cypress|US|TX|29.969|-95.697|201|Sijpress;saybrs;sayprs  tgzas
+Khandwa|IN||21.824|76.351|201|Kandva;kan de wa;khandava;khando'oya;khandoraa;khandva
+Aurora|US|IL|41.761|-88.320|201|AUZ;Avrora
+Puri|IN||19.798|85.825|201|Jagannath;Jagannathpur;Puri District;pwry
+Morena|IN||26.499|77.995|200|Pech Morena;mo lei na;molena;morina;muraina;mwryna
 Nicosia|CY||35.173|33.354|200|An Leafcois;Lefkosa;Lefkosha;Lefkosia;Lefkosian;Leucosia;NIC;Nekoseje;Nicosea;Nicosia (Lefkosia);Nicosie;Nicusia;Nikasija;Nikosi;Nikosia;Nikosie;Nikosii;Nikosij;Nikosija;Nikosija osh;Nikosiya;Nikozi;Nikozia;Nikozija;Nikozio;Nikozja;Niqusya;ni ke xi ya;ni kho seiy;nikkeasya;nikkociya;nikojya;nikoshia;nykwsya;nykwzya;nyqwsya;nyqwsyh
-Brescia|IT||45.536|10.215|200|
-Nasimshahr|IR||35.565|51.158|200|
+Brescia|IT||45.536|10.215|200|BRZ;Bresha;Breshia;Bresia;Bressia;Brixia;QBS;bryshya;bu lei xi ya;bureshia
+Nasimshahr|IR||35.565|51.158|200|Nasimshakhr
 Ugep|NG||5.809|8.081|200|
-Kamina|CD||-8.735|24.998|200|
-Yanbu|SA||24.090|38.062|200|
-Nagareyama|JP||35.856|139.903|200|
-Charleroi|BE||50.411|4.444|200|
-Lạng Sơn|VN||21.853|106.761|200|
-Talhar|PK||24.885|68.814|200|
-São José|BR||-28.213|-49.164|200|
-Nyingchi|CN||29.649|94.355|200|
-Yuen Long San Hui|HK||22.433|114.033|200|
-Yuen Long|HK||22.445|114.026|200|
-Sumedang|ID||-6.859|107.916|200|
-Gyānpur|IN||25.333|82.466|200|
-Az Zāwīyah|LY||32.757|12.728|200|
-Salé Al Jadida|MA||33.997|-6.740|200|
+Kamina|CD||-8.735|24.998|200|KMN;Kaminy;kamyna
+Yanbu|SA||24.090|38.062|200|Janbu;YNB;Yambo;Yanbu al-Bahar;Yanbu' al Bahr;Yenbo;Yenbo' al Bahar
+Nagareyama|JP||35.856|139.903|200|Nagarejama;Nagareyama-chhi;liu shan;liu shan shi;na ngarea ya ma;nagaleyama si;nagaryama  chyba;nagaryyama  chyba;nagharh yama
+Charleroi|BE||50.411|4.444|200|Carleroe;Caroloregium;Sarlero;Sarleroua;Sarlerua;Sarlrua;Sharleroa;Sharlerua;Sharlroa;Tchalerwe;char lex raw;charlyrwyy;sha lei luo wa;sharlrwa;sharlwrwa;sharururowa;syaleullua
+Lạng Sơn|VN||21.853|106.761|200|Thanh Pho Lang Son;lang swn;langa sona;lanj swn;lyam sana;ranguson
+Talhar|PK||24.885|68.814|200|Talkhar
+São José|BR||-28.213|-49.164|200|Sao Zhose
+Nyingchi|CN||29.649|94.355|200|Linzhi;N'ingchi;Nin'nktsi;Ningthri;Njingci;Nying khri;Nyingcsi;Nyingtri;n'yingaci
+Yuen Long San Hui|HK||22.433|114.033|200|Juen Long San Khui;Yuan-lang-hsin-hsu;Yuanlang;Yuanlang Xinxu;Yuen Long;Yuen Long Market;Yuen Long Town
+Yuen Long|HK||22.445|114.026|200|Juen Long;Un Long;Un long hui;Yuan-lang-hsu;Yuanlang;Yuanlang Xu;Yuen Long Old Town;Yuen long kou hui
+Sumedang|ID||-6.859|107.916|200|Soemadang;Soemedang
+Gyānpur|IN||25.333|82.466|200|G'janpur
+Az Zāwīyah|LY||32.757|12.728|200|Az Zawiya;Az Zawiyah al Gherbiyah;Ehz-Zavija;Ez Zauia;Ez Zaviye;Zauia;Zavia;Zawia;Zawiyah;aja ja'u'iyaha;alzawyh;alzawyt;aza zavi'a;aza zaviyaha;Əz-Zavija
+Salé Al Jadida|MA||33.997|-6.740|200|Sale Al Dzhadida
 Bandar Utama|MY||3.148|101.614|200|
-Bukit Jalil|MY||3.049|101.680|200|
-Chakwama|NG||11.560|9.664|200|
-Qadirpur Ran|PK||30.292|71.672|200|
+Bukit Jalil|MY||3.049|101.680|200|Bukit Dzhalil
+Chakwama|NG||11.560|9.664|200|Kkhakuama
+Qadirpur Ran|PK||30.292|71.672|200|Kadirpur Ran
 Dajal|PK||29.558|70.376|200|
 El Dibir|SO||11.767|51.217|200|
-Beiliu|CN||22.707|110.349|200|
-Sirjan|IR||29.451|55.681|200|
-Iquique|CL||-20.213|-70.150|200|
-Thuận Thanh|VN||21.046|106.079|200|
-Balakovo|RU||52.026|47.797|200|
-Armavir|RU||44.998|41.115|200|
-Jaraguá do Sul|BR||-26.486|-49.067|200|
-Yachiyo|JP||35.735|140.124|199|
-Saidpur|BD||25.778|88.892|199|
-Quận Bốn|VN||10.767|106.706|199|
-Arīsh|EG||31.132|33.798|199|
-Rawang|MY||3.321|101.577|199|
-Dudley|GB||52.500|-2.083|199|
-Mushin|NG||6.528|3.354|199|
-Yuzhno-Sakhalinsk|RU||46.954|142.736|199|
-Hagen|DE||51.361|7.472|199|
+Beiliu|CN||22.707|110.349|200|Behjlju;Lingcheng;Paklow;Paklow-hsien;Pei-liu;Pei-liu-hsien;Pie-liu
+Sirjan|IR||29.451|55.681|200|SYJ;Sa'idabad;Sircan;Sirdschan;Sirdzan;Sirdzhan;sirajana;syrjan;xi er zhan
+Iquique|CL||-20.213|-70.150|200|IQQ;Ikike;akwyykyw;akyky;aykykh;aykyky;ikika;yi ji ke
+Thuận Thanh|VN||21.046|106.079|200|Tuan Tankh
+Balakovo|RU||52.026|47.797|200|BWO;Balakova;Balakovas;Balakowo;Bałakowo;ba la ke wo;balakwfw;balakww;ballakobo
+Armavir|RU||44.998|41.115|200|Aramir;Armavir i Russland;Armavira;Armaviras;Armawir;Nor Armawir;a er ma wei er;aleumabileu;armafyr;armawyr;armawyr  rws;armawyr  rwsyh;arumavuiru
+Jaraguá do Sul|BR||-26.486|-49.067|200|Jaragua;Zharagua-du-Sul;jaragu'a do sula;nan ya la gua
+Yachiyo|JP||35.735|140.124|199|Jachijo;Jatijo;Yatiyo-chhi;ba qian dai;ba qian dai shi;ya chi yoa;yachiyo si;yashyw  chyba;yatshyw;ychyw  chba
+Saidpur|BD||25.778|88.892|199|SPD;Syedpur;saiyadapura
+Quận Bốn|VN||10.767|106.706|199|Kuan Bon;Quan 4
+Arīsh|EG||31.132|33.798|199|AAC;Al 'Arish;Al-Arisch;Al-Arisz;Al-Arix;Alarixe;Aris;Arisas;City of Cut Noses;Ehl'-Arish;El Aris;El Arish;El-Arich;Rhinocolorum;Rhinocolura;Rhinocorura;Rhinokorura;a li shen;alisi;arishu;el-arishi
+Rawang|MY||3.321|101.577|199|Ravang;Wan Nao
+Dudley|GB||52.500|-2.083|199|Dadli;Dadlis;Dudli;Ntantlei;da de li;dad liy;dadly  anglstan;dadori
+Mushin|NG||6.528|3.354|199|Mushin (Nigerija);Mushin Halt
+Yuzhno-Sakhalinsk|RU||46.954|142.736|199|Ioujno-Sakhalinsk;Iujno-Sahalinsk;Iujno-Sakhalinsk;Joezjno-Sachalinsk;Jujno-Sahalinsk;Juschno-Sachalinsk;Juzhna-Sakhalinsk;Juzhno-Sakhalins'k;Juzjno-Sachalinsk;Juzjno-Sakhalinsk;Juzno Sachalinskas;Juzno-Sachalinsk;Juzno-Sahalinsk;Juzno-Sahhalinsk;Juznosahalinska;Juzsno-Szahalinszk;Suvisahalinsk;Toekhara;Toyohara;Toyokhara;UUS;Urajimirofuka;Yujno-Sahalinsk;Yujno-Saxalinsk;Yuzhno-Sajalinsk;debubi-sakalinisiki;feng yuan;i'ujano-sakhalinaska;li yuan;nan sa ha lin si ke;yujeunosahallinseukeu;yujhno-sakhalinska;yujinosaharinsuku;yuzano-sakhalinasaka;yuzno-sakhalinska;ywjnw skhalynsk;ywjnw-sakhalynsk;ywzhnw-sakhalynsk;ywzhnw-skhalnsk;ywzhnwskhalynsk;ywznw-shlynsq
+Hagen|DE||51.361|7.472|199|Khagen;ZEY;hageni;haghn;hagn;hajn;hajyn
 Salatiga|ID||-7.332|110.493|199|
-Rio Grande|BR||-32.035|-52.099|199|
-Guacara|VE||10.226|-67.877|199|
-Khūy|IR||38.550|44.952|199|
-Gliwice|PL||50.298|18.677|199|
-Changji|CN||44.008|87.305|199|
-Kodaira|JP||35.726|139.485|199|
+Rio Grande|BR||-32.035|-52.099|199|RIG;Rio Grande do Sul;San Pedro do Rio Grande
+Guacara|VE||10.226|-67.877|199|Guakara
+Khūy|IR||38.550|44.952|199|Her;KHY;Khoi;Khoj;Khowy;Khoy;Khvoy;Xoy;khwy
+Gliwice|PL||50.298|18.677|199|Gleiwitz;Glivice;Glivices;Glivicy;Glivitse;Glywicy;Nklivitse;QLC;ge li wei cai;geullibiche;ghlyfytsh;glivisa;glybyzh;glywytsh;gurivuitsue
+Changji|CN||44.008|87.305|199|Ch'ang-chi;Ch'ang-chi-chen;Ch'ang-chi-hsien;Chanczi;Changji Shi;Changki;Chanki;Chantszi;Ning-pien-i;Sandzhi;Sanji;Sanji Shehiri;Yan'an Beilu;sanjy
+Kodaira|JP||35.726|139.485|199|xiao ping
 Plano Piloto|BR||-15.794|-47.883|199|
-Amarillo|US|TX|35.222|-101.831|199|
-Bulandshahr|IN||28.404|77.858|199|
+Amarillo|US|TX|35.222|-101.831|199|AMA;Amarilas;Amarilo;Amarilyo;a ma li luo;aemeolillo;amariro;amariyo;amarylw;amarylw  tgzas
+Bulandshahr|IN||28.404|77.858|199|Boulantsachr;Buelendsehr;Bulandsahr;Bulandsara;Bulandsaras;Bulandshakhr;Bulandshakhre;Bulandshar;Bülendşehr;blndshhr;bu lan de she he er;bu lan de si ha he er;buladasahira;buland sahar;bulandasahara;bullandeusyaleu;burandosharu;bwlndshhr;phu lan thsahr;pulantacakar
 Lusail|QA||25.418|51.508|199|
-Aberdeen|GB||57.144|-2.098|199|
-Taranto|IT||40.464|17.247|199|
-Capiatá|PY||-25.355|-57.445|199|
+Aberdeen|GB||57.144|-2.098|199|A-pak-ten;ABZ;Aberdin;Aberdina;Aberdino;Aberdins;Aberdon;Aberdonia;Aberdynas;Aberdzin;Aburdijn;Aiberdeen;Amperntin;Devanha;Obar Dheathain;a bo ding;abadin;aberdini;abrdyn;aebeodin;ebaradina;ya ba dian
+Taranto|IT||40.464|17.247|199|TAR;Tarde;Tarent;Tarente;Tarento;Tarento - Taranto;Tarentum;tarantw
+Capiatá|PY||-25.355|-57.445|199|Capista;Kap'jata;Kapiata;Kapijata;ka pi ya ta;kapyata
 Zango|AO||-9.012|13.384|199|
-Duyun|CN||26.267|107.517|199|
-Naivasha|KE||-0.714|36.433|198|
-Kaiyuan|CN||23.698|103.304|198|
-Cachoeiro de Itapemirim|BR||-20.849|-41.113|198|
-Rzeszów|PL||50.041|21.999|198|
-Lengshuijiang|CN||27.688|111.429|198|
-Rostock|DE||54.089|12.140|198|
-Parma|IT||44.799|10.326|198|
-Sibu|MY||2.300|111.817|198|
-Arnavutköy|TR||41.184|28.740|198|Arnavutkoey
-Itami|JP||34.784|135.401|198|
-Mentougou|CN||39.938|116.093|198|
-Bhind|IN||26.567|78.787|198|
-Akron|US|OH|41.081|-81.519|198|
-Talca|CL||-35.423|-71.650|197|
-Kassel|DE||51.317|9.500|197|
-Ciudad Madero|MX||22.247|-97.837|197|
-Sawangan|ID||-6.403|106.774|197|
-Gemena|CD||3.257|19.772|197|
-Bhālswa Jahangirpur|IN||28.736|77.167|197|
-Lushui|CN||25.823|98.859|197|
-Bīrjand|IR||32.866|59.221|197|
-Toruń|PL||53.014|18.598|197|
-Almería|ES||36.838|-2.460|197|
-Jijiang|CN||29.290|106.250|197|
-Ahmadpur East|PK||29.143|71.258|197|
-Huánuco|PE||-9.929|-76.240|197|
-Higashihiroshima|JP||34.409|132.737|197|
-İzmit|TR||40.765|29.929|197|
-Reims|FR||49.265|4.029|197|
-Hanfeng|CN||31.169|108.403|197|
-Vancouver|US|WA|45.639|-122.661|196|
-Birmingham|US|AL|33.521|-86.802|196|
-Itabuna|BR||-14.786|-39.280|196|
-Laayoune|EH||27.142|-13.188|196|
-Khammam|IN||17.248|80.144|196|
-Middelburg|ZA||-25.775|29.465|196|
-Icheon-si|KR||37.279|127.442|196|
-Khirdalan|AZ||40.448|49.755|196|
-Phra Pradaeng|TH||13.659|100.534|196|
-Moundou|TD||8.574|16.077|196|
-Sambhal|IN||28.585|78.570|196|
-Bhiwāni|IN||28.793|76.140|196|
-Engels|RU||51.484|46.105|196|
-Ciudad Lázaro Cárdenas|MX||17.963|-102.199|196|
-Mocuba|MZ||-16.837|36.986|196|
-Hetauda|NP||27.428|85.032|196|
-Durrës|AL||41.324|19.455|196|
-Fengcheng|CN||40.454|124.072|196|
-Suzuka|JP||34.883|136.583|196|
-Hub|PK||25.026|66.885|196|
-La Plata|AR||-34.921|-57.954|195|
-Janakpur|NP||26.729|85.926|195|
-Panvel|IN||18.989|73.110|195|
-Peicheng|CN||34.736|116.925|195|
-Maharagama|LK||6.848|79.927|195|
-Montgomery|US|AL|32.367|-86.300|195|
-Liège|BE||50.634|5.567|195|
-Kumagaya|JP||36.135|139.390|195|
-Guri-si|KR||37.599|127.139|195|
-Ambāla|IN||30.361|76.798|195|
-Grand Rapids|US|MI|42.963|-85.668|195|
-Prato|IT||43.880|11.097|195|
-Kumarapalayam|IN||11.445|77.711|195|
-Butwāl|NP||27.691|83.453|195|
-Dhirkot|PK||34.039|73.577|195|
-Kayes|ML||14.448|-11.444|195|
-Bontang|ID||0.132|117.485|195|
-Kafr ash Shaykh|EG||31.112|30.940|195|
-Tébessa|DZ||35.404|8.124|194|
-Kuala Kubu Baharu|MY||3.564|101.658|194|
+Duyun|CN||26.267|107.517|199|Dujun;OCD;Pingchowhsien;Tu-yun;Tu-yun-ch'eng;Tu-yun-hsien;Tu-yun-shih;dou yun;dou yun shi
+Naivasha|KE||-0.714|36.433|198|Naivasa;Najvasha;Najvaso;nai wa sha;naibasha;nayfasha;naywasha;naywasha  knya
+Kaiyuan|CN||23.698|103.304|198|A-mi;Ami-hsien;Amichow;K'ai-yuan-hsien;Kajjuan'
+Cachoeiro de Itapemirim|BR||-20.849|-41.113|198|CDI;Cacheiro;Cachoeiro do Itapemirim;QXD
+Rzeszów|PL||50.041|21.999|198|Jesuv;RZE;Reichshof;Resov;Resovia;Rjashiv;Rjeshov;Rzeshoo;Rzeszuw;Rzheshuv;Zesouf;Zesova;Zesuv;Zesuvas;Zhehshau;Zheshev;Zheshov;Zheshuv;che chuf;jeshufu;jesyupeu;jyshwf;rajeso;re shu fu;rzyshw;zhshwf;zswb
+Lengshuijiang|CN||27.688|111.429|198|Lanh Thuy Giang;Lehnshujczjan;Leng-chiang;Leng-chiang-shih;Leng-shui-chen;Leng-shui-chiang;Leng-shui-chiang-shih;leng shui jiang shi;leongsu-ijang si
+Rostock|DE||54.089|12.140|198|RLG;Roshhok;Roshtok;Rostak;Rostochium;Rostok;Rostoka;Rostokas;Roztok;loseutokeu;luo si tuo ke;rosutokku;rwstwk;rwstwq;rxs thxkh
+Parma|IT||44.799|10.326|198|PMF;Parme;Perma;barma;paruma
+Sibu|MY||2.300|111.817|198|Fort Brooke;SBW;Siboe;shi wu;shibu;sybw
+Arnavutköy|TR||41.184|28.740|198|Arnavutkoey;Arnavutkoej
+Itami|JP||34.784|135.401|198|ITM;Itami-chhi;Itan;atamy;aytamy  hywgw;itami si;xi ta mi;yi dan;yi dan shi
+Mentougou|CN||39.938|116.093|198|Men-t'ou-kou;Men-t'ou-kou-ho-t'an
+Bhind|IN||26.567|78.787|198|Bkhind;bhinda;bin de;pintu
+Akron|US|OH|41.081|-81.519|198|Akron City;Akrona;Akronas;Akrono;Akrun;CAK;Ehkron;New Portage;Summitville;a ke lun;aekeuleon;akran  awhayw;akrwn;akuron;ekran
+Talca|CL||-35.423|-71.650|197|TLX;Tal'ka;Talkao;ta er ka;talaka;taruka
+Kassel|DE||51.317|9.500|197|Cassala;Cassel;Castellum;Chasalla [a. 913];KSF;Kasel;Kasele;Kaseli;Kaselis;Kaselo;ka sai er;ka sai er shi;kasl;kasseru;khas seil;kysl
+Ciudad Madero|MX||22.247|-97.837|197|Cd Madero;S'judad-Madero;Siudad Maderas;Siudad Madero;Villa de Cecilia;ma de luo cheng;sywdad madrw
+Sawangan|ID||-6.403|106.774|197|Savangan
+Gemena|CD||3.257|19.772|197|GMA;Gemene;jmna;jmyna;jymyna
+Bhālswa Jahangirpur|IN||28.736|77.167|197|Bkhalsua Dzhakhangirpur
+Lushui|CN||25.823|98.859|197|Lushuj;lu shui shi
+Bīrjand|IR||32.866|59.221|197|Birdjand;Birdschand;Birdzhend;XBJ;byrjnd
+Toruń|PL||53.014|18.598|197|Thorn;Thorunium;Torn;Toroun;Toruna;Torune;Toruni;Torunj;thx run;tolun;trwny;tuo lun;twrwn;twryny
+Almería|ES||36.838|-2.460|197|Al'meri;Al'merija;Al'meryja;Almerio;LEI;Unci;a er mei li ya;almelia;almeriya;almrya;almryt;almyrya;arumeria
+Jijiang|CN||29.290|106.250|197|Chiang-chin;Chiang-ching;Chiang-ching-ch'eng;Chiang-ching-hsien;Czjanczin';Jiangjin Qu;Jijiang Jiedao;Kiangtsin;Kiangtsing-hsien
+Ahmadpur East|PK||29.143|71.258|197|Ahmadpur;Ahmedpur East;Ahmedpur Sarki;Ahmedpur Sharqia;Akhmadpur Ist;Amidper-Ist;Orienta Ahmedpur;Timur Ahmedpur;ahmd pwr;ahmdpwr shrqy;shrq ahmdbwr
+Huánuco|PE||-9.929|-76.240|197|HUU;Huanukas;Uanuko;Vanucum;Wanuku;awanwkw;hu'anuko;huyanuko;hwanwkw;wa nu ke;wanuko;wanwkw
+Higashihiroshima|JP||34.409|132.737|197|Khigashikhiroshima;dong guang dao
+İzmit|TR||40.765|29.929|197|Astacus;Cocaeli;Ismid;Ismit;Isnimid;Izmid;Kodja-Eli;Koja-Ili;Nicomedia;Nicomedie;Nikomedeia;Nikomedia;azmt;azmyt;ijamita;izamita;izumitto;yi zi mi te
+Reims|FR||49.265|4.029|197|Durocortorum;RHE;Rehjms;Reimsa;Reimsas;Reimso;Rejms;Remes;Rems;Rens;Reyms;Rheims;laengseu;lan si;rans;ransu;rayym;reimsi;rensa;rms;rns;ryyms
+Hanfeng|CN||31.169|108.403|197|Hanfeng Jiedao;K'ai;K'ai-hsien;Kai Xian;Khanfehn
+Vancouver|US|WA|45.639|-122.661|196|Alashikash;Camp Vancouver;Columbia Barracks;Fort Vancouver;Template:Vandalism;Van'kouver;Vancouver Barracks;Vancouver City;Vankuver;Vankuveris;Vankuvur;baenkubeo;bankuba;fankwfr;wen ge hua;wnkwwr  washyngtn;wnqwbr
+Birmingham|US|AL|33.521|-86.802|196|BHM;Bermincham;Bermingkham;Birmingam;Birmingamas;Birmingem;Birmingema;Birmingham i Alabama;Birminhem;baminguhamu;baminhamu;barmingahema;barmingahyama;beominghaem;birmingemi;bo ming han;brmnghham;brmyngm  alabama;parminkam
+Itabuna|BR||-14.786|-39.280|196|ITN;yi ta bu na
+Laayoune|EH||27.142|-13.188|196|Aaium;Aaiun;Aiun;Ajuno;Al Ayoun;Al-Aaiun;Al-Ajoen;Al-Ayun;Al-Ujun;EUN;Ehl'-Ajun;Ejbei Uad el Aabd;El Aaiun;El Aium;El Aiun;El Ajun;El Ayun;La'Youn;O Aaiun;a you en
+Khammam|IN||17.248|80.144|196|Khammamett;Khammamette;Kkhammam;ka mu ma mu;kam'mam;kham'mama;khamam
+Middelburg|ZA||-25.775|29.465|196|Middelberg;mdlbwrkh;mi de er bao
+Icheon-si|KR||37.279|127.442|196|Icheon
+Khirdalan|AZ||40.448|49.755|196|Hirdalan;Hırdalan;Khurdalan;Khyrdalan;Xirdalan;khiradalana;kiridalani;kirudaran
+Phra Pradaeng|TH||13.659|100.534|196|Amphoe Bhra Pradeng;Amphoe Phra Padaeng;Amphoe Phra Pradaeng;Bhra Pradeng;Khoan Khan;Muang Nakawn Khoan Khan;Muang Nakhon Khaun Khan;Muang Nakhon Khuan Khan;Nakhon Khuan Khan;Nakhon Khuen Khan;Pra Pradaeng;purapuraden jun
+Moundou|TD||8.574|16.077|196|MQQ;Mondou;Mondu;Moundu;Mundju;Mundu;mawndw;meng du;mndw;mundou;munidu;mwndw;mwwndww
+Sambhal|IN||28.585|78.570|196|Sambal;sambhala
+Bhiwāni|IN||28.793|76.140|196|Bkhivani
+Engels|RU||51.484|46.105|196|Ehngel's;Enehl's;Engeljs;Engels an der Wolga;Pokrovs'ka Sloboda;Pokrovsk;Pokrovskaya;Pokrovskaya Sloboda
+Ciudad Lázaro Cárdenas|MX||17.963|-102.199|196|LZC;Lasaro-Kardenas;Lazaro Cardenas;Melchor Ocampo
+Mocuba|MZ||-16.837|36.986|196|Mokuba;Mukuba;Vila de Mocuba;mwkwba  mwzambyk
+Hetauda|NP||27.428|85.032|196|Hetauda Bazar;Hetaunda;Hetaura;Hithaura;Hitura;Khetauda;hei dao da;hetoura
+Durrës|AL||41.324|19.455|196|DUH;Drac;Drach;Duraso;Durazo;Durazzo;Durazzu;Durehs;Dures;Duresi;Duresis;Durrazo;Durresa;Durresi;Durrsi;Durts;Durus;Durz;Dyrrachio;Dyrrachium;Dyrrakhion;Dyrrhachium;Epidamnos;deresi;dou la si;dourasu;draj;dras;duleoseu;duresa;dwrs;dyuresa
+Fengcheng|CN||40.454|124.072|196|Fehnchehn;Feng-ch'eng-chen;Feng-ch'eng-hsien;Feng-huang-ch'eng;Fenghwangcheng
+Suzuka|JP||34.883|136.583|196|Kambe;Sudzuka;Susuka;Suzuka-chhi;ling lu;ling lu shi;seujeuka si;swzwka;swzwka  myh
+Hub|PK||25.026|66.885|196|Khub
+La Plata|AR||-34.921|-57.954|195|Eva Peron;LPG;La Plat;La-Plata shaary;La-Platae;Urbs Platensis;la palata;la pu la ta;lablata;lapeullata;rapurata
+Janakpur|NP||26.729|85.926|195|Dzanakpuras;Dzhanakpur;JKR;Janakpur Dham;Zhanakpur;gu na ke bu er;janagpuleu;janakapura;janakapura nagarapalika;janakupuru;jankbwr;jnakpwr;jnkpwr
+Panvel|IN||18.989|73.110|195|Panwel;pan wei er;pana'oyela;panabela;panaraela;panavela;panwl;pnwyl
+Peicheng|CN||34.736|116.925|195|P'ei;P'ei-ch'eng-chen;P'ei-hsien;Pehjsjan';Peixian
+Maharagama|LK||6.848|79.927|195|Makharagama;ma ha la gu ma;makarakama
+Montgomery|US|AL|32.367|-86.300|195|MGM;Mantgomery;Mons Gomerici;Montgomeri;Montgomeris;Montgomuri;Montnkomeri;Montqomeri;mamtagomeri;mantagomeri;mantgameri;mantkamari;matagaumari;meng ge ma li;mong-gomeli;mongomeri;monitigomeri;montagomari;montagomeri;mwntghwmry;mwntgmry;mwntgwmry;mxn t kx me xri
+Liège|BE||50.634|5.567|195|L'ezh;LGG;Leck;Leodic;Leodicum;Leodium;Lidje;Liegi;Liego;Lieja;Liex;Liez;Liezh;Lige;Lijezh;Ljez;Ljeza;Ljezas;Luettich;Luik;Luttich;Lutych;Luuk;Suguru;lie ri;lieju;liezhi;lija;lyj;lyyj;lyyz;lyzh;rieju
+Kumagaya|JP||36.135|139.390|195|Kumagai;Kumagaja;Kumagaya-chhi;gumagaya si;khu ma nga ya;kwmagaya  saytama;kwmagaya  sayytama;kwmaghaya;xiong gu;xiong gu shi
+Guri-si|KR||37.599|127.139|195|Guri;Kuri;Kuri-si;guli;gulisi
+Ambāla|IN||30.361|76.798|195|Ambata
+Grand Rapids|US|MI|42.963|-85.668|195|GRR;Grand Rapidsas;Grend-Repids;da ji liu cheng;geulaendeulaepijeu;gramda repidsa;grndrpydz  myshygan;gurandorapizzu
+Prato|IT||43.880|11.097|195|Pratu;Pre;bratw;pu la tuo;purato
+Kumarapalayam|IN||11.445|77.711|195|Komarapalayam;Kumarapalajam
+Butwāl|NP||27.691|83.453|195|Butaul;Butval;Butwai;buta'oyala;butavala;butowaru;bwtwal
+Dhirkot|PK||34.039|73.577|195|Dkhirkot
+Kayes|ML||14.448|-11.444|195|KYS;Kaes;Kagies;Kajes;Kajesas;Kayi;ka'esa;kai;kay;kayesa;kayesi;kays;keseu;kyz
+Bontang|ID||0.132|117.485|195|BXT;Kota Bontang
+Kafr ash Shaykh|EG||31.112|30.940|195|Kafr al-Sheikh;Kafr el-Sheikh;Kafr-Sheikh;Kafr-ehsh-Shejkh;kfr alshykh
+Tébessa|DZ||35.404|8.124|194|TEE;Tebesa;Theveste;Tibissa;tai bei sa;tbsh  aljzayr;tbst
+Kuala Kubu Baharu|MY||3.564|101.658|194|Kuala Kubu;Kuala Kubu Bahru;Kuala Kubu Bakharu;Kuala Kubu Baru;Kuala Kubu Bharu;kola kupu paru;xin gu mao
 Karuri|KE||-1.176|36.756|194|
 Karuri|KE||-0.700|37.183|194|
-Manéah|GN||9.733|-13.417|194|
-Severodvinsk|RU||64.558|39.830|194|
+Manéah|GN||9.733|-13.417|194|Manea;Maneakh
+Severodvinsk|RU||64.558|39.830|194|Molotovsk;Molotowsk;Severadzvinsk;Severodvinska;Severodvinskas;Sewerodwinsk;Sewjerodwinsk;Siewierodwinsk;Sudostroy;bei de wen si ke;sebelodeubinseukeu;sevuerodovuinsuku;sfrwdfnsk;swrwdwynsk;sywrwdwnsk
 Matuga|KE||-4.168|39.571|194|
-Düzce|TR||40.839|31.164|194|Duezce
-Nnewi|NG||6.020|6.917|194|
-Yamaguchi|JP||34.183|131.467|194|
-Alcalá de Henares|ES||40.482|-3.360|194|
-Başakşehir|TR||41.106|28.791|194|
-Ezhou|CN||30.400|114.833|194|
-Zhengding|CN||38.145|114.566|194|
-Būkān|IR||36.521|46.209|194|
-Braga|PT||41.551|-8.423|193|
-Garhi Khairo|PK||28.057|67.979|193|
-Luanshya|ZM||-13.137|28.417|193|
+Düzce|TR||40.839|31.164|194|Duezce;Djuzdzhe;Dusje;Duzdje;Dyuzje;deyuzuje;dujje;duzase;dwzjh;dwzjt;dyuzsa
+Nnewi|NG||6.020|6.917|194|Newi;Nnjuvi
+Yamaguchi|JP||34.183|131.467|194|Jamaguci;Jamaguti;Yamaguchi-shi;Yamaguti;shan kou;shan kou shi;yamaghwtshy;yamaguchi si
+Alcalá de Henares|ES||40.482|-3.360|194|Al'kala-de-Ehnares;Al'kala-de-Enares;Al'kala-deh-Ehnarehs;Alkala de Henaresas;Alkala nte Enares;Compluto;Complutum;ai na lei si bao;alkala dy aynarys;alkalladeenaleseu;xal ka lade xe na res
+Başakşehir|TR||41.106|28.791|194|Basaksekhijr
+Ezhou|CN||30.400|114.833|194|EHU;Echeng;Echeng-hsien;Ehchehn;O-ch'eng;O-ch'eng-hsien;Shou-ch'ang;Wuchanghsien
+Zhengding|CN||38.145|114.566|194|Cheng-ting;Cheng-ting-ch'eng-kuan;Cheng-ting-hsien;Chengtingfu;Chzhendin;Zhehndin
+Būkān|IR||36.521|46.209|194|Bokan;Bowkan;bwkan
+Braga|PT||41.551|-8.423|193|BGZ;Bracara Augusta;Mpranka;biraga;bragha;buraga
+Garhi Khairo|PK||28.057|67.979|193|Garkhi Khairo
+Luanshya|ZM||-13.137|28.417|193|Luansh'ja;Luansha;Luanshyo;Luansija;lu an xia;luansya;lwanshya;ruansha
 Padalarang|ID||-6.838|107.473|193|
-Bang Khae|TH||13.693|100.408|193|
-Bago City|PH||10.533|122.833|193|
-Yongchuan|CN||29.354|105.894|193|
-Uji|JP||34.890|135.803|193|
-Machilīpatnam|IN||16.187|81.139|193|
-Hepu|CN||21.659|109.200|193|
-Aihui|CN||49.979|127.481|193|
-Hyesan|KP||41.402|128.178|193|
-Bayamo|CU||20.374|-76.643|193|
-Kielce|PL||50.870|20.628|192|
-Pār Naogaon|BD||24.804|88.949|192|
-Fuding|CN||27.327|120.214|192|
-Castanhal|BR||-1.294|-47.926|192|
-Zabrze|PL||50.325|18.786|192|
-Hamilton|NZ||-37.783|175.283|192|
-Bojnūrd|IR||37.475|57.329|192|
-Surulere|NG||6.502|3.358|192|
-Humen|CN||22.819|113.673|192|
-H̱olon|IL||32.012|34.778|192|
-Benfica|AO||-8.944|13.164|192|
-Hat Yai|TH||7.008|100.477|192|
-Haicheng|CN||40.852|122.748|192|
-Curug|ID||-6.266|106.556|191|
-Barrancabermeja|CO||7.065|-73.855|191|
-Zlatoust|RU||55.172|59.655|191|
+Bang Khae|TH||13.693|100.408|193|Khet Bang Khae;Khwaeng Bang Khae;Tambon Bang Khae;bangkhæ
+Bago City|PH||10.533|122.833|193|Bagas;Bago;Banko;City of Bago;ba ge;ba ko;bagw  nygrws ghrby;bajw;bego;bogo;pako
+Yongchuan|CN||29.354|105.894|193|Jongchuan';Jungchunghsien;Yongchang;Yung-ch'uan;Yung-ch'uan-hsien;Yungchwan;Yungchwan-hsien;yong chuan qu
+Uji|JP||34.890|135.803|193|Udyi;Udzhi;Udzi;Udzis;Ugi;Uji-cho;Uzi-chhi;Uđi;awjy  kywtw;uji si;xu ci;yu zhi;yu zhi shi;ywjy
+Machilīpatnam|IN||16.187|81.139|193|Bandar;Kistna;Krishna;Masulipatam;Masulipatao;Masulipatnam;macilipatnam
+Hepu|CN||21.659|109.200|193|Ho-p'u;Ho-p'u-hsien;Hoppo;Hoppohsien;Khehpu;Lianzhou;Lianzhou Zhen;Lien-chou;Lien-chou-chen;Limchow;Limchowfu;Linchow
+Aihui|CN||49.979|127.481|193|Ai-hui-hsiang;Ai-hui-ts'un;Ai-hun;Ai-hun-ts'un;Ai-kun;Aigun;Aihui Zhen;Aikhuj;Aygun';Chiu-ai-hun
+Hyesan|KP||41.402|128.178|193|Hesanjin;Hyesan-si;Hyesanjin;Keisanchin;Keizan;Keizanchin;Keizantin;Khjosan;haysan;hisana;hisani;hui shan;hui shan shi;hyesana;hysan
+Bayamo|CU||20.374|-76.643|193|BYM;Bajamo;bayamw;byamw
+Kielce|PL||50.870|20.628|192|Kel'ce;Kel'cy;Kel'tsy;Kelcai;Keltse;Khai-ngi-chhai;Kieltse;Kjelce;QKI;kai er cai;ki'elase;kielche;kiyelase;kyerutsue;kylch;kylsy;kylts;qyylzh
+Pār Naogaon|BD||24.804|88.949|192|Naogaon
+Fuding|CN||27.327|120.214|192|Fu-ting;Fu-ting-hsien;Fudin;Tongshan
+Castanhal|BR||-1.294|-47.926|192|Kastan'jal;ka si ta ni ya er;kastanahala
+Zabrze|PL||50.325|18.786|192|Hindenburg;Zabje;Zaborze;Zabzas;Zabze;Zabzhe;Zabzheh;Zobrze;jabeuje;sab che;zabjh;zabuje;zabzhh;zha bu re
+Hamilton|NZ||-37.783|175.283|192|Gamil'tan;Gamil'ton;HLZ;Hameldun;Hamilton City;Hamilton pa New Zealand;Hamiltonas;Khamiltn;Khamilton;Kirikiriroa;amiltan;ha mi er dun;haemilteon;haimilatana;haimiltana;hamiruton;hamltn;hamyltwn;hemiltana;hyamilatana
+Bojnūrd|IR||37.475|57.329|192|BJB;Bodzhnurd;Bojnord;Bojnourd;Bujnurd;bjnwrd
+Surulere|NG||6.502|3.358|192|QSL;Sufu-Lere
+Humen|CN||22.819|113.673|192|Fumunchai;Fumuntschai;Hu-men-chai;Hu-nien;Humen Zhen;Khumehn'
+H̱olon|IL||32.012|34.778|192|Cholon;Jolon;Kholon;hwlwn
+Benfica|AO||-8.944|13.164|192|Bemfica;Benfika;Cabolombo;Gomes e Irmao
+Hat Yai|TH||7.008|100.477|192|Amphoe Hat Yai;Ban Haad Yai;Ban Hat Yai;HDY;Haad Yai;Had Yai;Hatjaj;Hatjajus;Khat Jai;Khatujaj;has-yai;hat yay;hatoyai jun;he ai
+Haicheng|CN||40.852|122.748|192|Hai-ch'eng-chen;Hai-ch'eng-hsien;Haicheng Shi;Haitschong;Khajchehn;Lo-lang
+Curug|ID||-6.266|106.556|191|Kurug;Tjoeroeg;Tjurug
+Barrancabermeja|CO||7.065|-73.855|191|Barankabermecha;Barracana Bermeja;Barrankabermekha;EJA;ba lan ka wei mei ha;barankaberumeha
+Zlatoust|RU||55.172|59.655|191|Slatoust;Zlatavust;Zlato-oest;Zlatooust;Zlatousta;Zlatoustas;Zlatoutsk;Złatoust;ci la tuo wu si te;jeullatouseuteu;zlatwst;zlatwwst;zuratousuto
 Mukono|UG||0.353|32.755|191|
-Angren|UZ||41.017|70.144|191|
-Ciudad del Carmen|MX||18.646|-91.830|191|
-Khairpur Mir’s|PK||27.529|68.759|191|
-Khujand|TJ||40.283|69.622|191|
-Peoria|US|AZ|33.581|-112.237|191|
-Ashaiman|GH||5.700|-0.035|191|
-Tanjungbalai|ID||2.967|99.800|191|
-Providence|US|RI|41.824|-71.413|191|
-Mahesāna|IN||23.599|72.385|191|
-Knoxville|US|TN|35.961|-83.921|191|
-Rangel|AO||-8.826|13.263|191|
-Fuenlabrada|ES||40.284|-3.794|190|
-Hino|JP||35.673|139.400|190|
-Jhelum|PK||32.934|73.731|190|
-Mahbūbnagar|IN||16.744|77.986|190|
-Beipiao|CN||41.792|120.779|190|
-Pak Kret|TH||13.912|100.498|190|
-Cẩm Phả|VN||21.010|107.273|190|
-Al Fallūjah|IQ||33.349|43.786|190|
-Jinshanlu|CN||47.850|88.133|190|
-Ise-Ekiti|NG||7.465|5.423|190|
-Nova Friburgo|BR||-22.282|-42.531|190|
-Guarapuava|BR||-25.390|-51.465|190|
-Kofu|JP||35.667|138.567|190|
-Numazu|JP||35.100|138.867|189|
-Santa Bárbara d'Oeste|BR||-22.754|-47.414|189|
-Jōetsu|JP||37.148|138.236|189|
-Planaltina|BR||-15.618|-47.649|189|
-Sunrise Manor|US|NV|36.211|-115.073|189|
-Sambalpur|IN||21.465|83.976|189|
-Syzran|RU||53.158|48.468|189|
-Danshui|TW||25.172|121.443|189|
-Bytom|PL||50.348|18.933|189|
-Mwene-Ditu|CD||-7.009|23.453|189|
-Ilhéus|BR||-14.799|-39.032|189|
-Panalanoy|PH||11.251|125.006|189|
-Guixi|CN||30.334|107.345|189|
-Odawara|JP||35.256|139.160|189|
-Labuan Bajo|ID||-8.496|119.888|189|
-Anjō|JP||34.958|137.081|189|
-George|ZA||-33.963|22.462|189|
-Tottori-shi|JP||35.500|134.233|188|
-Leganés|ES||40.327|-3.764|188|
-Acarigua|VE||9.555|-69.196|188|
-Hosa’ina|ET||7.550|37.854|188|
-Sai Mai|TH||13.921|100.646|188|
-Yawnghwe|MM||20.660|96.934|188|
-Mabalacat City|PH||15.223|120.571|188|
-Riohacha|CO||11.544|-72.907|188|
-Laizhou|CN||37.181|119.942|188|
-Pilsen|CZ||49.747|13.378|188|
-Grand Prairie|US|TX|32.746|-96.998|188|
-Sorsogon|PH||12.974|123.993|188|
+Angren|UZ||41.017|70.144|191|Angrenas;Angrenshakhtstroy;Turk;Turn;an ge lian;ang-geulen;angrn  azbkstan;anguren
+Ciudad del Carmen|MX||18.646|-91.830|191|Altepetl Carmen;CME;Carmen;Cd Carmen;Cd del Carmen;S'judad-del'-Karmen;ka men cheng;sywdad dl karmn
+Khairpur Mir’s|PK||27.529|68.759|191|Khaipur;Khairpur;Khajrpura
+Khujand|TJ||40.283|69.622|191|Choedzjand;Chudschand;Chudzandas;Chudzjand;Hodjent;Hucand;Hudzand;Khodjent;Khodyent;Khodzhent;Khojend;Khudzhand;Khuzhant;Kojend;LBD;Leninabad;Leninobod;Ursaten;Xo'jand;hojendo;khjnd;khujada;khujanda;ku zhan
+Peoria|US|AZ|33.581|-112.237|191|Peori;Peorija;Periora;Piorija;bywrya;pe'oriya;pe-olia;periya;peyoriya;phi xo reiy;pi ao li ya;pioria;piyeariya;pyoriya;pywrya  aryzwna;pywrya  ayryzwna
+Ashaiman|GH||5.700|-0.035|191|Asaimana;Asaimanas;Aschaiman;Ashiaman;ao ba xi;ashaman;ashyaman;asi'amana;asiaman;asimana;asiyaman;asyamena
+Tanjungbalai|ID||2.967|99.800|191|Tandjoengbalai;Tandjungbalai;Tandzhungbalaj
+Providence|US|RI|41.824|-71.413|191|PVD;Provans;Provedensos;Providns;Providehns;Providenco;Providens;Providensa;Providensas;Providentia;Provintens;brwfydns;peulobideonseu;phr x wi den s;piravitens;prabhidensa;pravidens;prawydns;probhidensa;provhidansa;providainsa;prwbydns;prwwydns;pu luo wei deng si;pu luo wei dun si;purobidensu;purovuidensu
+Mahesāna|IN||23.599|72.385|191|Mehsana;Mekhsana;Meusana
+Knoxville|US|TN|35.961|-83.921|191|Noksvil;Noksvill;Noxvil;TYS;Whites Fort;Whites Mill;nakswyl  tnsy;nogseubil;nokkusubiru;noksavhila;nuo ke si wei er;nwksfyl;nwqswwyl
+Rangel|AO||-8.826|13.263|191|rangeru
+Fuenlabrada|ES||40.284|-3.794|190|Fons Laborata;Fuehnlabrada;feng la fu la da;fuenraburada;fwynlabrada
+Hino|JP||35.673|139.400|190|Hinas;Hino-chhi;Khino;hi noa;hino si;hynw;hynw  twkyw;ri ye;ri ye shi
+Jhelum|PK||32.934|73.731|190|Alessandria Bucefala;Dzelam;Dzelamas;Dzhelam;Jhelam;jehalama;jellum;jhelama sahara;jhlm;jie he lei mu
+Mahbūbnagar|IN||16.744|77.986|190|Mahboobnagar;Makhbubnagar
+Beipiao|CN||41.792|120.779|190|Behjpjao;Pehpiao;Pei-p'iao;Pei-p'iao-chen;Pei-p'iao-hsien
+Pak Kret|TH||13.912|100.498|190|Amphoe Pak Kret;Ban Pak Kret;Pak Kred;pakkerd
+Cẩm Phả|VN||21.010|107.273|190|Kamfa;VDO;jin pu shi;kamufa
+Al Fallūjah|IQ||33.349|43.786|190|Al Falluja;Al Falooja;Al-Falludza;Ehl'-Falludzha;Ehl'-Faludzha;Falloujah;Falludscha;Falludza;Falludzha;Falluja;Fallujah;Faludza;Faludzha;Faluga;Faluja;Faluya;Felluce;Feluce;Feludja;Feluja;TQD;alflwjt;faruja;fei lu jie;plwg'h
+Jinshanlu|CN||47.850|88.133|190|A-erh-t'ai;A-le-t'ai;A-lo-t'ai;A-lo-t'ai-chen;A-lo-t'ai-hsien;A-shan;AAT;Aletai Zhen;Altai;Altai-Sharasume;Altaj;Altajskaja;Altay;Ch'eng-hua;Ch'eng-hua-hsien;Ch'eng-hua-ssu;Cheng-hua-sze;Chenghwa;Chenghwasze;Chenkhua;Shara-Sumu;Sharasume;T'u-lo-t'a;Tulta;a lei tai;a lei tai shi;a lei tai zhen;aleotai;altay qalasy;yaltay
+Ise-Ekiti|NG||7.465|5.423|190|Ise
+Nova Friburgo|BR||-22.282|-42.531|190|Nova-Friburgu;Nueva Friburgo;QGJ;nobha phriburgo;xin fu li bao
+Guarapuava|BR||-25.390|-51.465|190|GPB;Gvarapuava;gua la pu a wa;guraarapuraabha
+Kofu|JP||35.667|138.567|190|Kofe;Kofu-shi;Kohu;Kohu-chhi;gohu si;jia fu;jia fu shi;kho fu;koufu;koufushi;kwfw;kwfw  yamanashy;qwpw
+Numazu|JP||35.100|138.867|189|Numadu;Numadzu;Numasu;Numazu-chhi;namazw;numajeu si;nwmazw  shyzwka;nwmazw  shyzwywka;zhao jin;zhao jin shi
+Santa Bárbara d'Oeste|BR||-22.754|-47.414|189|Santa Barbara do Oeste;Sta. Barbara do Oeste
+Jōetsu|JP||37.148|138.236|189|Dz'oecu;Dzjoehcu;Joecu;Joetsu-shi;Zyoetu-chhi;co xeasu;jo-esseu si;jwytsw;jwytsw  nygata;jwyytsw  nygata;shang yue;shang yue shi;Đoecu
+Planaltina|BR||-15.618|-47.649|189|gao yuan
+Sunrise Manor|US|NV|36.211|-115.073|189|Sanrajz Mejnor;Sanrajz-Mehner;sanraizumana;sanrayz mnwr  nwada;snrayz manwr
+Sambalpur|IN||21.465|83.976|189|Sambalpore;sa mu ba er pu er;sambalapura;sambalpuleu;sanbarupuru;smblpwr
+Syzran|RU||53.158|48.468|189|Sizranj;Sysran
+Danshui|TW||25.172|121.443|189|Dan'shuj;Danshuei;Tamsui;Tan-shui;Tan-shui-chen
+Bytom|PL||50.348|18.933|189|Beuthen;Bithomia;Bitom;Bitoma;Bytam;Bytomas;Bytun;Bıtom;bi tuo mu;bitomu;bytwm
+Mwene-Ditu|CD||-7.009|23.453|189|Mvene-Ditu
+Ilhéus|BR||-14.799|-39.032|189|IOS;Il'eus;Ilheos;Iljeusas;Sao Jorge dos Ilheos;ilahe'usa;ileusi;iryeusu;yi lie wu si
+Panalanoy|PH||11.251|125.006|189|Panalanoj
+Guixi|CN||30.334|107.345|189|Dianjiang Xian;Dyan'tszyan;Guixi Zhen;Gujsi;Tien-ch'iang;Tien-chiang-hsien;Tienkiang;Tienkiang-hsien
+Odawara|JP||35.256|139.160|189|Odauara;Odavara;Odawara-chhi;Ontagouara;awdawara  kanagawa;awdawara  kanaghawa;odawala si;xiao tian yuan;xiao tian yuan shi;xoa da wa ra
+Labuan Bajo|ID||-8.496|119.888|189|Badjo;LBJ;Laboean Bajo;Laboehanbadjo;Labuanbadzho;Labuhanbadjo;Labuhanbajo
+Anjō|JP||34.958|137.081|189|Andyo;Andz'o;Andzijas;Andzjo;Andzso;Anziyan;Anzyo-chhi;an cheng;an cheng shi;anjo si;anjw;anjw  aychy;aynjw;xan co
+George|ZA||-33.963|22.462|189|Dzhordzh;GRJ;jarj tavun;joji;qiao zhi
+Tottori-shi|JP||35.500|134.233|188|Lungsod ng Tottori;TTJ;Totori;Totoris;Tottori;Tottori-chhi;Tottori-su;Toturi;dostoli si;niao qu;niao qu shi;tht toa ri;twtwry;twtwry  twtwry
+Leganés|ES||40.327|-3.764|188|Legamar;Leganesas;lai jia nei si;leganeseu;lyjanys;reganesu
+Acarigua|VE||9.555|-69.196|188|AGV;Akarigua;Akarigva;a ka li gua;akaligwa;akarygwa
+Hosa’ina|ET||7.550|37.854|188|Hosaena;Hosana;Hosanna;Hossana;Hosseina;Khosayna
+Sai Mai|TH||13.921|100.646|188|sayhim
+Yawnghwe|MM||20.660|96.934|188|N'jaung-Shve;Nyaungshwe
+Mabalacat City|PH||15.223|120.571|188|CRK;Mabalacat;Mabalakat
+Riohacha|CO||11.544|-72.907|188|RCH;Rio de la Hacha;Rioacha;Riochacha;ri'ohaca;riohatcha;riyohaca;rywhacha;rywhachh;rywhatsha
+Laizhou|CN||37.181|119.942|188|I-hsien;Lai-chou;Lai-chow-fu;Laichow;Lajchzhou;Weichanglu;Weichanglu Jiedao;Ye Xian;Yeh;Yehsien;Yixian;lai zhou shi;wen chang lu;wen chang lu jie dao
+Pilsen|CZ||49.747|13.378|188|P'lzen;Pil'zen';Pilsna;Pilzenas;Pilzno;Plzena;bi er sen;blzn;peil sen;pelaja'ina;peuljen;pilasena;pilsana;plsn;plzn;puruzeni;pylzn
+Grand Prairie|US|TX|32.746|-96.998|188|Deckman;Grand Preri;Grand Preris;da cao yuan cheng;geulaendeupeuleli;ghrand brary;grnd pryry  tgzas;gurandopureri
+Sorsogon|PH||12.974|123.993|188|Sorsogon City
 Ait Melloul|MA||30.342|-9.504|188|
-Sutton|GB||51.350|-0.200|188|
-Shreveport|US|LA|32.525|-93.750|188|
-Choa Chu Kang New Town|SG||1.383|103.750|188|
-Getafe|ES||40.306|-3.733|188|
-Quận Năm|VN||10.756|106.667|188|
-Bhusawal|IN||21.044|75.785|187|
-Alvorada|BR||-30.000|-51.076|187|
-Chilpancingo|MX||17.552|-99.501|187|
-Pinar del Río|CU||22.416|-83.697|187|
-Huixing|CN||29.684|106.615|187|
-Kırıkkale|TR||39.845|33.506|187|Kirikkale
-Burlington|CA||43.386|-79.837|187|
-Pābna|BD||24.006|89.237|187|
-Brownsville|US|TX|25.902|-97.497|187|
-Changyuan|CN||29.405|105.588|187|
-Cienfuegos|CU||22.147|-80.448|187|
-Beersheba|IL||31.252|34.791|187|
-Dixinn|GN||9.551|-13.673|187|
-El Oued|DZ||33.356|6.863|187|
-Overland Park|US|KS|38.982|-94.671|187|
-Raebareli|IN||26.231|81.233|186|
-Shangri-La|CN||27.825|99.708|186|
-Newport News|US|VA|36.980|-76.430|186|
-Yangcheng|CN||30.000|106.256|186|
-Mopti|ML||14.484|-4.183|186|
-Khuraybat as Sūq|JO||31.879|35.921|186|
-Zawiya|LY||32.752|12.728|186|
-Zamora de Hidalgo|MX||19.984|-102.286|186|
-Haridwar|IN||29.948|78.160|186|
-Ad-Damazin|SD||11.789|34.359|186|
-Dunhuang|CN||40.167|94.683|186|
-Jing’an|CN||22.211|113.292|186|
-Le Havre|FR||49.493|0.108|186|
-Phusro|IN||23.756|86.005|186|
-Donostia / San Sebastián|ES||43.313|-1.975|185|San Sebastian
-Poza Rica de Hidalgo|MX||20.533|-97.459|185|
-Bilbeis|EG||30.420|31.562|185|
-Roxas City|PH||11.585|122.751|185|
-Paris 20 Ménilmontant|FR||48.865|2.398|185|
-Kütahya|TR||39.424|29.983|185|Kuetahya
-Palopo|ID||-2.993|120.197|185|
-Potsdam|DE||52.399|13.066|185|
-Modena|IT||44.648|10.925|185|
-Bolu|TR||40.736|31.606|185|
+Sutton|GB||51.350|-0.200|188|Satton;Sutton keruelet;Sutton kerület
+Shreveport|US|LA|32.525|-93.750|188|SHV;Shreve Town;Shreves Landing;Shrivport;shen li fu bo te;shryfbwrt;shrywpwrt  lwyyzyana;shuribupoto;srivaporta;srybpwrt;syulibeupoteu
+Choa Chu Kang New Town|SG||1.383|103.750|188|CCK;Cai Cuo Gang;Chhoa Chhu Kang;Choa Chu Kang;Chua Chu Kang;cuva cu kan
+Getafe|ES||40.306|-3.733|188|Chetafe;Khetafe;Khetafeh;Tituacia;Xetafe;he ta fei;hetafe;hetape;khytafy
+Quận Năm|VN||10.756|106.667|188|Kuan Nam;Quan 5
+Bhusawal|IN||21.044|75.785|187|Bhusaval;Bkhusaval
+Alvorada|BR||-30.000|-51.076|187|Passo do Feijo
+Chilpancingo|MX||17.552|-99.501|187|Chilpansingo;Ciudad Bravos;chirupanshingo;chlpansngw;chylpansyngw;cilapanasingo;cilapansingo;tshylbansynjw
+Pinar del Río|CU||22.416|-83.697|187|LCL;bynar dyl ryw;pinara dela ri'o;pinara dela riyo;pynar dl ryw
+Huixing|CN||29.684|106.615|187|Huanggeping;Huixing Jiedao;Khujsin
+Kırıkkale|TR||39.845|33.506|187|Kirikkale;Kirikale;Kurukkale;Kyrykale;Kyrykkale;Qirixqele;Qırıxqele;ke lei ke ka lai;kilikalle;krykalh;kurukkare;kyrkaly
+Burlington|CA||43.386|-79.837|187|Berlington;barinton;beollingteon;bo ling dun;brlyngtwn  antaryw;byrlynjtwn
+Pābna|BD||24.006|89.237|187|Pabne
+Brownsville|US|TX|25.902|-97.497|187|BRO;Braunsvil;Braunsvila;Braunsvilis;Braunsvill;Fort Brown;Fort Taylor;beulaunjeubil;brawnzfyl;brawnzwl;brawnzwyl  tgzas;bu lang si wei er;buraunzubiru
+Changyuan|CN||29.405|105.588|187|Changyuan Jiedao;Chanjuan;Jung-ch'ang;Jung-ch'ang-hsien;Rongchang Xian;Yung-ch'ang
+Cienfuegos|CU||22.147|-80.448|187|CFG;S'enfuegos;S'enfuehgas;S'enfuehgos;Sienfuegos;Sienfuehgos;Sjenfuegos;Sjenfuegosas;seiyn fwy kos;shienfuegosu;si'enaphi'egosa;sienpuegosi;siyenaphuyegosa;syn fwygws;synfwyghws;xi en fu ge si
+Beersheba|IL||31.252|34.791|187|B'er Sheva';B'eyr-Sheva';BEV;Be'er Scheva;Be'er Sheva;Beehr-Sheva;Beer Seba;Beer Seva;Beer Sjeva;Beer Szewa;Beer-Xeva;Beerxeba;Ber Seva;Bersabee;Berseba;Bersyeba;Bir el Saba;Bir es Sab';Bir es Sabe;Birsheba;beerusheba;bei er xie ba;beiyr chi ba;beleusyeba;pircepa
+Dixinn|GN||9.551|-13.673|187|Diksinn
+El Oued|DZ||33.356|6.863|187|Al-Wadi;ELU;Ehl'-Uehd;El Qued;Oued Souf;Uedas;ala vadi;alwady;ela oyeda;wa de;wady;wady swf
+Overland Park|US|KS|38.982|-94.671|187|Ouvurlund Park;Overlend-Park;awfrland bark;awwrlnd park  kanzas;obarandopaku;obeollaendeupakeu;ou fu lan pa ke
+Raebareli|IN||26.231|81.233|186|Raj-Bareli;Rampereli;la ai ba lei li;la-ebalelli;rabarly;raebareri;ray bryly;raya bereli;rayabareli;raybareli;rayh brly;repareli;ri bare li
+Shangri-La|CN||27.825|99.708|186|Shangelila;xiang ge li la;xiang ge li la shi
+Newport News|US|VA|36.980|-76.430|186|N'juport-N'jus;New Port Newce;New Porte Newce;Newport Ness;Newport Newse;Newport's News;Newportes Newce;Newportes Newes;PHF;Point Hope;Pointe Hope;Porte Newce;ZWW
+Yangcheng|CN||30.000|106.256|186|Heyangcheng;Jangchehn;Yangcheng Jiedao
+Mopti|ML||14.484|-4.183|186|MZI;Moptis;Moti;mapti;mbty;mo pu ti;mobti;mopati;mwbty;mwpty
+Khuraybat as Sūq|JO||31.879|35.921|186|Kherbet Al-Souk;Khirbat al-Suq;Khirbat el-Suq;Khirbat es Suq;Khurajbat As Suk;Khureibat es Suq;khrybt alswq
+Zawiya|LY||32.752|12.728|186|Al Harah;Ehz-Zavija;El-Hara;Haraf Az Zawiyah;Harat az Zawiyah;alzawyt
+Zamora de Hidalgo|MX||19.984|-102.286|186|Samora-de-Idal'go;ZMM;Zamora
+Haridwar|IN||29.948|78.160|186|Hardwar;Haridvar;Khardvar;Kharidvar;arittuvar;haraduraara;haradvara;haridowaru;haridu'ara;haridvara;haridvaram;he er de wa er
+Ad-Damazin|SD||11.789|34.359|186|Damazin;Ed Damazin;Ehd-Damazin;RSS;ada-damajina;addamajin;aldmazyn
+Dunhuang|CN||40.167|94.683|186|DNH;Duenxuang Shehiri;Dun'khuan;Dung-huong;Dunxuan;Dünxuang Shehiri;GJon Hoang;Tun-chuang;Tun-huang;Tun-huang-hsien;Tunghwang;Tunhwang;dui huang;dui huang shi;dun huang shi;dunahu'anga;dunhwang si;dwnhwangh;Đôn Hoàng
+Jing’an|CN||22.211|113.292|186|Ching-an;Doumehn';Doumen;Jing'an Zhen;Tou-men;Tou-men-hsu;Tou-men-t'u-ch'eng;Towmoon
+Le Havre|FR||49.493|0.108|186|An Havr Nevez;Avr;Chabre;El Havre;Franciscopolis;Gaur;Gavr;Grasville-Lheure;Havr;Havra;Havras;Havre;Havro;Hawr;Khavur;LEH;La Havro;Le port de Grace;O Havre;Saint-Jean-sur-Mer;havri;la avra;le avar;lei a fu er;leuabeuleu;lex xafwr;lh hbr;lw awr;lw hafr;xia hua
+Phusro|IN||23.756|86.005|186|Fusro
+Donostia / San Sebastián|ES||43.313|-1.975|185|San Sebastian;Donosti;Donostia;Donostia San Sebasian;Donostio;EAS;La Bella Easo;Saint-Sebastien;San-Sebast'jan;Sanse;Sant Sebastia;Sao Sebastiao;san sbastyan;sheng sai wa si ti an
+Poza Rica de Hidalgo|MX||20.533|-97.459|185|PAZ;Posa Rika;Posa-Rika-de-Idal'go;Poza Rica;Poza Rika de Idal'go;bo sa li ka;pwsa ryka;pwsh ryqh;pwza ryka  wrakrwz
+Bilbeis|EG||30.420|31.562|185|Belbeis;Bil'bejs;Bilbajs;Bilbays;Bilbeisa;Bilbeisz;Bilbes;Bilbeys;Bimpais;bi lei bai si;bilbeiseu;birubesu;blbys;bylbys
+Roxas City|PH||11.585|122.751|185|RXS;Rokhas;Roxas
+Paris 20 Ménilmontant|FR||48.865|2.398|185|20e Arrondissement;20eme Arr;Menil'montan;Menilmontant;Paris 20e;XXe
+Kütahya|TR||39.424|29.983|185|Kuetahya;Cotiaeum;Cotyaeum;KZR;Kioutacheia;Kiutahija;Kjutakh'ja;Kjutakhija;Kuetahiya;Kuetahj;Kutahiyah;Kutaia;Kutakh'ja;Kutaya;Kütahiya;Kütahj;kutahia;kwitahia;kwtahyh;kwtahyt;kyutahiya;qu ta xi ya
+Palopo|ID||-2.993|120.197|185|LLO;Paloppo;Wara
+Potsdam|DE||52.399|13.066|185|Poczdam;Podstupim;Postupim;Potsdamo;Poztupimi;bo ci tan;bwtsdam;patasadama;pocheudam;potasadama;potsadaima;potsudamu;ptsdam;pwtsdam;pwtsdm
+Modena|IT||44.648|10.925|185|Modene;Modna;Mutina;ZMO;mwdyna
+Bolu|TR||40.736|31.606|185|Balu;Boli;Bolou;Claudiopolis;bollu;boru;bwlw;bwly
 Sopāra|IN||19.416|72.801|185|
-Toyokawa|JP||34.817|137.400|185|
+Toyokawa|JP||34.817|137.400|185|Tojokava;Toyokawa-chhi;doyokawa si;feng chuan shi;li chuan;li chuan shi;thoa yoa kawa;twywkawa  aychy;twywkawa  aytshy
 Adoni|IN||15.628|77.275|185|
-Izumi|JP||34.483|135.433|185|
-Santa Anita - Los Ficus|PE||-12.050|-76.973|185|
+Izumi|JP||34.483|135.433|185|he quan
+Santa Anita - Los Ficus|PE||-12.050|-76.973|185|Santa Anita-Los Fikus
 Paltan|BD||23.736|90.414|184|
-Al Qāmishlī|SY||37.052|41.231|184|
-Abakan|RU||53.715|91.426|184|
+Al Qāmishlī|SY||37.052|41.231|184|Al-Kamishly;Ehl'-Kamyshly;El Qamishliye;KAC;Kamechlie;Kamichlieh;Kamischli;Kamishli;Kamishlie;Kamisli;Qameshli;Qamichli;Qamichliyah;Qamichliye;Qamischli;Qamishliyah;Qamisli;Qamislo;Qamışlı;alqamshlw;alqamshly;byt zlyn;qamshlw;qamshly;qmysly
+Abakan|RU||53.715|91.426|184|ABA;Abakan shaary;Abakana;Abakanas;Abakanskoye;Agban;Ampakan;abkan
 Pemalang|ID||-6.892|109.383|184|
-Breda|NL||51.587|4.776|184|
-Langsa|ID||4.468|97.968|184|
-Vĩnh Châu|VN||9.324|105.980|184|
-Baishan|CN||41.939|126.420|184|
-Sūjāngarh|IN||27.700|74.467|184|
-Linhares|BR||-19.391|-40.072|184|
-Castelló de la Plana|ES||39.986|-0.049|184|
-Tachikawa|JP||35.709|139.419|184|
-Cergy-Pontoise|FR||49.039|2.078|183|
-Unaizah|SA||26.100|44.000|183|
-Mobile|US|AL|30.694|-88.043|183|
-St Helens|GB||53.450|-2.733|183|
-Fort Lauderdale|US|FL|26.122|-80.143|183|
-Lembang|ID||-6.812|107.618|183|
-Paris 18 Buttes-Montmartre|FR||48.892|2.344|183|
-Oradea|RO||47.046|21.918|183|
-Araguaína|BR||-7.191|-48.207|183|
-Saarbrücken|DE||49.233|7.010|183|Saarbruecken
+Breda|NL||51.587|4.776|184|Breda khot;Bredo;Brehda;Brenta;GLZ;be rda;beuleda;brda;brdh;bred;brida;bryda;bu lei da;bureda;pireta
+Langsa|ID||4.468|97.968|184|Langsar
+Vĩnh Châu|VN||9.324|105.980|184|Vinkh Chau
+Baishan|CN||41.939|126.420|184|Bach Son;Badaojiang;Bah-sang;Baishan Shi;Bajshan';Hun-chiang;Hun-chiang-shih;Hunjiang;NBS;Pa-tao-chiang;Pa-tao-kou;Paj-san;Pek-san-chhi;baisan si;bayshan
+Sūjāngarh|IN||27.700|74.467|184|Sudzhangarkh
+Linhares|BR||-19.391|-40.072|184|LHN;Lin'jaris;linaharesa
+Castelló de la Plana|ES||39.986|-0.049|184|CDT;Castello;Castellon;Castellon de la Plana;Kastel'on-de-la-Plana
+Tachikawa|JP||35.709|139.419|184|Tachikava;li chuan
+Cergy-Pontoise|FR||49.039|2.078|183|Serzhi-Pontuaz
+Unaizah|SA||26.100|44.000|183|Unaizakh
+Mobile|US|AL|30.694|-88.043|183|La Mobila;La Mobile;MOB;Mo-il-la;Mobajl;Mobil;Mobila;Mobilas;Mobille;Moville;mo bi er;moba'ila;mobili;mobiru;mwbayl  alabama;mwbyl;mwbyl  alabama
+St Helens|GB||53.450|-2.733|183|Saint Helens;Sent-Khelens
+Fort Lauderdale|US|FL|26.122|-80.143|183|FLL;Fort Loderdeil;Fort Loderdeilas;Fort Loderdejl;Fort Lodurdejl;Fortloderdeila;Ft. Lauderdale;f xr tlxde xrdel;fotorodaderu;fwrt ladrdyl  flwryda;fwrt lawdrdal;lao de dai er bao;pharta la'udaradela;phorta lodaradela;poteulodeodeil;pwrt lwdrdyyl
+Lembang|ID||-6.812|107.618|183|Lembang 1;Lembange
+Paris 18 Buttes-Montmartre|FR||48.892|2.344|183|18eme Arr;18eme arrondissement;Butte-Montmartre;Monmartr;Monmartre;Montmartre;Paris 18e;XVIIIe;meng ma te;monmarutoru
+Oradea|RO||47.046|21.918|183|Aradzja;Gran Varadino;Grosswardein;Groysvardeyn;Großwardein;Nagyvarad;OMR;Oradae;Oradea-Mare;Oradeas;Oradi;Oradia;Oradja;Oradja khot;Oradä;Orantea;Varad;Varadija;Varadin;Varadinum;Varat;Veliki Varadin;Velky Varadin;Wardein;ao la di ya;awradya;awradyah;oladea;oradiya;orateya;orediya
+Araguaína|BR||-7.191|-48.207|183|AUX;Lontra;a la gua yi na
+Saarbrücken|DE||49.233|7.010|183|Saarbruecken;SCN;Saarbrecken;Saarbrigge;Saarbrjuken;Saarbrjukken;Saarbruekken;Saarbruken;Saarbrükken;Saarmpryken;Saravipons;Sarbriken;Sarbriukenas;Sarbruch;Sarbrukeno;Sarebryken;Sarrebruck;Zaarbruekken;Zaarbrükken;Zarbrikene;jaleubeulwiken;jarabryukana;sa er bu lu ken;sar brkn;sar brukhkhein;sarabarukana;sarabrukena;sarbrwkn;saribirukeni;sha bo qin;zarbrwkn;zaruburyukken
 Bunda|TZ||-2.022|33.871|183|
-Skikda|DZ||36.876|6.909|183|
-Tirmiz|UZ||37.224|67.278|183|
-Singosari|ID||-7.892|112.666|183|
-Porto Seguro|BR||-16.450|-39.065|183|
-Cúa|VE||10.162|-66.882|183|
-Sirsa|IN||29.535|75.029|183|
-Kamensk-Ural’skiy|RU||56.406|61.933|182|
-Reggio Calabria|IT||38.110|15.661|182|
+Skikda|DZ||36.876|6.909|183|Philippeville;Phillippville;SKI;Sukaikida;Sukajkida;Sukaykida;fylybfyl;sakikada;seukigda;si ji ke da;sikikida;skikada;skykdh;skykdt;sukikuda
+Tirmiz|UZ||37.224|67.278|183|Termez;Termiz;altrmdh;tai er mei zi;tarameza;taramija;tarmeza;terumezu;trmdh;trmz
+Singosari|ID||-7.892|112.666|183|Singasari
+Porto Seguro|BR||-16.450|-39.065|183|BPS;Portu-Seguru;bwrtw syjwrw;parto seguro;sai gu lu gang
+Cúa|VE||10.162|-66.882|183|Kua
+Sirsa|IN||29.535|75.029|183|sirasa;syrsa;xi er sa
+Kamensk-Ural’skiy|RU||56.406|61.933|182|Kamenisk;Kamensk;Kamensk-Ural'skij;Kamensk-Uraljski;Kamensk-Uralski;Kamensk-Uralsky
+Reggio Calabria|IT||38.110|15.661|182|REG;Redzho-di-Kalabrija;Reggio de Calabre;Reggio de Calabria;Reggio di Calabria;Regio;Regio de Calabria;Rhegium;Riggiu Calabbria;lei jiao ka la bu li ya;rg'w dy qlbryh;rydjw kalabrya
 Dinapur Nizamat|IN||25.638|85.051|182|
-Santa Clarita|US|CA|34.392|-118.543|182|
-Carletonville|ZA||-26.361|27.398|182|
-Dubréka|GN||9.791|-13.523|182|
-Metro|ID||-5.113|105.307|182|
-Banhā|EG||30.460|31.184|182|
-Bahraigh|IN||27.574|81.595|182|
-Ash Shaţrah|IQ||31.409|46.173|182|
-Tsing Yi Town|HK||22.350|114.100|182|
-Monywa|MM||22.109|95.136|182|
-Dessalines|HT||19.262|-72.516|182|
-Mwala|KE||-1.353|37.455|182|
-Kāraikkudi|IN||10.066|78.768|182|
+Santa Clarita|US|CA|34.392|-118.543|182|Sanita Clarita;Santa Klarita;saentakeullalita;santa klaryta;santakurarita;sheng ta ke la li ta;snth qlryth;syanta klarita
+Carletonville|ZA||-26.361|27.398|182|Karletonvill
+Dubréka|GN||9.791|-13.523|182|Debreeka
+Metro|ID||-5.113|105.307|182|Kota Metro;Metra
+Banhā|EG||30.460|31.184|182|Athribis;Bandar Banha;Benha;Benkha;Benna;bnha
+Bahraigh|IN||27.574|81.595|182|Baharaich;Bahraich;Bakhrajch
+Ash Shaţrah|IQ||31.409|46.173|182|Ehsh-Shatra;Shatra;Shatrat al Muntafiq;Shatreh;Shatret el Muntefiq;Shattra;Shattrah el Muntifik;alshtrt
+Tsing Yi Town|HK||22.350|114.100|182|Cinui;Tsing Yi;qing yi
+Monywa|MM||22.109|95.136|182|Moniva;Mounujua;Munya;Munywa;NYW;mani'oya;meng yu wa;mon'yava;mon'yuwa;moni'a;moniwa;mwnywa
+Dessalines|HT||19.262|-72.516|182|Desalin;Marchand
+Mwala|KE||-1.353|37.455|182|Muala
+Kāraikkudi|IN||10.066|78.768|182|Karaikudi
 Araure|VE||9.581|-69.239|182|
-Barra Mansa|BR||-22.544|-44.171|182|
+Barra Mansa|BR||-22.544|-44.171|182|Bara Mansa;QBN;ba la man sa shi
 Sultan Pur Majra|IN||28.690|77.076|182|
-Zhenping|CN||33.035|112.228|182|
-Anda|CN||46.449|125.302|181|
-Paris 13 Gobelins|FR||48.832|2.356|181|
-Petropavlovsk-Kamchatsky|RU||53.064|158.628|181|
-Wādī as Sīr|JO||31.954|35.818|181|
-Fardīs|IR||35.755|50.997|181|
-Chattanooga|US|TN|35.046|-85.310|181|
-Guna|IN||24.647|77.311|181|
-Odense|DK||55.396|10.388|181|
-Sacaba|BO||-17.398|-66.038|181|
-Quetzaltenango|GT||14.845|-91.523|181|
-Gongzhuling|CN||43.501|124.820|181|
-Chandannagar|IN||22.862|88.368|181|
-Baharampur|IN||24.105|88.252|181|
-Ploieşti|RO||44.950|26.017|181|
-Berazategui|AR||-34.765|-58.213|181|
-Shahuwadi|IN||16.910|73.947|180|
-Madanapalle|IN||13.550|78.503|180|
-Tangail|BD||24.250|89.917|180|
-Shulin|TW||24.991|121.422|180|
-Edirne|TR||41.677|26.556|180|
-Nepean|CA||45.336|-75.722|180|
-Pingwu County|CN||32.407|104.527|180|
-Kyaukpyu|MM||19.428|93.551|180|
-Phúc Yên|VN||21.237|105.705|180|
-Shivpuri|IN||25.424|77.662|180|
-Yangju|KR||37.833|127.062|180|
-Praga Południe|PL||52.244|21.085|180|Praga Poludnie
-Kasama|ZM||-10.213|31.181|180|
-Surendranagar|IN||22.727|71.649|180|
-Obuase|GH||6.202|-1.668|180|
+Zhenping|CN||33.035|112.228|182|Chen-p'ing;Chen-p'ing-hsien;Chengguan Zhen;Zhenpin;Zhenping Chengguanzhen
+Anda|CN||46.449|125.302|181|An-ta;An-ta-chan;An-ta-chen;An-ta-hsien;An-ta-shih;Anda Shi;Anda Zhen
+Paris 13 Gobelins|FR||48.832|2.356|181|13e Arrondissement;13eme Arr;13eme Arrondissement;Gobelins;Paris 13e;Parizh 13 Gobelen;XIIIe
+Petropavlovsk-Kamchatsky|RU||53.064|158.628|181|PKC;Petrapaulausk-Kamchacki;Petropavlovsk;Petropavlovsk Kamcatkal;Petropavlovsk Kamcatski;Petropavlovsk Kamciatki;btrwbaflwfsk;ptrwpblwbsq-qmztsqy;pytrwpawlwsk kamchatsky;pytrwpawlwwsk kmchatsky
+Wādī as Sīr|JO||31.954|35.818|181|Vadi-ehs-Sir;Wadi Al Seer;Wadi Esseir;Wadi Sir;Wadi as Sayr;Wadi es Sir;wady alsyr
+Fardīs|IR||35.755|50.997|181|frdys
+Chattanooga|US|TN|35.046|-85.310|181|A'tla'nuwa;Atala'nuwa';CHA;Catanuga;Chatanuga;Chattanuga;Lookout City;Old French Store;Ross Landing;Ross's Landing;Ross's Store;Ross's Warehouse;Ross's Wharf;Tsattanounka;cetanuga;cha ta nu jia;chaeteonuga;chatanwga  tnsy;tshatanwgha;ztnwgh
+Guna|IN||24.647|77.311|181|GUX;gana;gna;kuna
+Odense|DK||55.396|10.388|181|ODE;Odehnseh;Odensa;Odinsve;Ontense;Othania;Ottensee;adnsh;awdnsh;odinse;ou deng sai;xo den se;Óðinsvé
+Sacaba|BO||-17.398|-66.038|181|Sakaba;Sakampa;Sakawa;cak apa;sa kha ba;sikaba
+Quetzaltenango|GT||14.845|-91.523|181|AAZ;Kecaltenangas;Kecaltenango;Kesal'tenango;Ketsaltenan'nko;Ketzaltenango;Quetzaltenanco;Quexaltenango;Quezaltenango;ke sa er te nan ge;keteusaltenang-go;ketsuarutenango
+Gongzhuling|CN||43.501|124.820|181|Gunchzhulin;Huai-te;Huai-to-hsien;Huaide;Kung-chu-ling;Kung-chu-ling-chen
+Chandannagar|IN||22.862|88.368|181|Candanagar;Candanagaro;Candarnagar;Chandanagar;Chandernagor;Chandernagore;can thn nkhr;candanagara;candananagara;cantannakar;chandanagaleu;chandanagari;chndn ngr;chndngr;jin de ne ge er;shanderunagoru
+Baharampur|IN||24.105|88.252|181|Bahrampur;Bakharampur;Berhampore;ba ha la mu pu er;baharamapura
+Ploieşti|RO||44.950|26.017|181|Ploeshh;Ploesht';Ploeshti;Ploesti;Ploeszti;Plojesht;blwyshty;palo'isati;playesti;plwyshty;plwyst;plwysty;puroieshuti
+Berazategui|AR||-34.765|-58.213|181|Berasategi;Berasategija;Berasategis;Berasategs;Berazategi;Berazatekoui;barajhategu'i;barmojategu'i;be ras teki;bei la sa te ji;belasategi;berajategi;berajategyu'i;berajatuyi;brasatyy;byrazatyghy;byrazatyjwy;perasttekuy
+Shahuwadi|IN||16.910|73.947|180|Shakhuuadi
+Madanapalle|IN||13.550|78.503|180|ma da na pa er lai;ma da na pa li;madanapalle mandala;madanapalli;matanappalli;mdnply
+Tangail|BD||24.250|89.917|180|Tangajl
+Shulin|TW||24.991|121.422|180|Chhiu-na-khu;Shulin District;Su-na-khi;Sulin;Sulinas;Thu Lam;shu lin qu;sulin gu
+Edirne|TR||41.677|26.556|180|Adrianapolis;Adrianopel;Adrianople;Adrianopoja;Adrianopol;Adrianopoli;Adrianopolis;Adrianoupoli;Adrianoupolis;Adrianupolis;Adrinople;Andrianoplin;Andrinople;Drinapoly;Drinopolje;Ederne;Edirnae;Edirnä;Edrene;Ehdirne;Ehdyrneh;Etirne;Hadrianople;Hadrianopolis;Jedrene;Odrin;adrnh;adrnt;ai di er nei;edileune;edirane;edirune;xe dirne;Ədirne
+Nepean|CA||45.336|-75.722|180|Nepin
+Pingwu County|CN||32.407|104.527|180|Pinvu Kountij
+Kyaukpyu|MM||19.428|93.551|180|KYP;Kjaukpju;Kyaukpyn;ceaa ph yu;chauppyu;jiao piao;kyawkbyw
+Phúc Yên|VN||21.237|105.705|180|Fuk En
+Shivpuri|IN||25.424|77.662|180|si xi wo pu li;sibapuri;sivapuri
+Yangju|KR||37.833|127.062|180|Jandzhu;Yangju-gun;Yangju-si;yang zhou shi;yangjw
+Praga Południe|PL||52.244|21.085|180|Praga Poludnie;Praga-Poludne
+Kasama|ZM||-10.213|31.181|180|Arcidiocesi di Kasama;KAA;Kazama;kasama  zymbya;kasma
+Surendranagar|IN||22.727|71.649|180|Civil Station;Surendranagar Dudhrej;Wadhwan;Wadhwan Camp;Wadhwan City;Wadhwan Civil Station
+Obuase|GH||6.202|-1.668|180|Oboase;Obuasi;Obuasis;Obuassi
 Ibirité|BR||-20.022|-44.059|180|
-Legaspi|PH||13.141|123.741|179|
-Phú Quốc|VN||10.287|104.010|179|
-Podolsk|RU||55.424|37.555|179|
-Purwakarta|ID||-6.557|107.443|179|
-Jizzax|UZ||40.134|67.830|179|
-Ferraz de Vasconcelos|BR||-23.541|-46.369|179|
-Ila Orangun|NG||8.017|4.904|179|
-Thị Trấn Đại Từ|VN||21.634|105.638|179|Thi Tran GJai Tu
-Neyveli|IN||11.609|79.499|179|
-Angra dos Reis|BR||-23.007|-44.318|179|
-Qianjiang|CN||30.421|112.892|179|
-Hamm|DE||51.680|7.821|179|
-Si Racha|TH||13.173|100.932|179|
-Tiaret|DZ||35.371|1.317|179|
-La Rioja|AR||-29.413|-66.856|179|
-Silchar|IN||24.827|92.798|179|
+Legaspi|PH||13.141|123.741|179|LGP;Legaspi City;Legazpi;Legazpi City
+Phú Quốc|VN||10.287|104.010|179|Fu Kuok
+Podolsk|RU||55.424|37.555|179|OSF
+Purwakarta|ID||-6.557|107.443|179|Kota Purwakarta;Poerwakarta;Purvakarta
+Jizzax|UZ||40.134|67.830|179|Cizzak;Cizzax;Dishsak;Djizak;Djizaks;Dschizak;Dzhizak;Dzhizzak;Dzizakas;Dzjizak;Dzyzak;Gizaho;Jizak;Jizzak;Jizzakh;Jizzaq;Zhyzak;dzyzq;ji zha ke;jijaheu;jijjakha;jizafu;jizakha;jizaki;jyzakh;jyzk;jyzkh
+Ferraz de Vasconcelos|BR||-23.541|-46.369|179|Ferraz De Vaskonkelos
+Ila Orangun|NG||8.017|4.904|179|Ila
+Thị Trấn Đại Từ|VN||21.634|105.638|179|Thi Tran GJai Tu;Dai Tu;Thi Tran Dai Tu;Ti Tran Zai Tu;Đại Từ
+Neyveli|IN||11.609|79.499|179|Neiveli;Nejveli;naiveli;nebheli;nei yi wei li;neyabeli;nywaly
+Angra dos Reis|BR||-23.007|-44.318|179|Angra;Angra-dus-Rejs;GDR;an ge la du si lei si;anagra dosa re'isa
+Qianjiang|CN||30.421|112.892|179|Ch'ien-chiang;Ch'ien-chiang-hsien;Chien-kou;JQJ;Juan'lin';Tsienkiang;Yuanlin;Yuanlin Jiedao
+Hamm|DE||51.680|7.821|179|Gamm;Hamas;Hammona;Hamo;Kham;Khamm;ha mu;ham;hami
+Si Racha|TH||13.173|100.932|179|Amphoe Si Racha;Amphu Sri Maha Raja;Ban Si Racha;Ban Sriracha;Siracha (gorod);Sri Maha Raja;Sriracha;Srirachi
+Tiaret|DZ||35.371|1.317|179|TID;Tiaretas;Tijarat;ti ya lei te;ti'areta;tiareto;tiyareta;tiyareti;tyart
+La Rioja|AR||-29.413|-66.856|179|A Rioxa;Ciudad de La Rioja;IRJ;La Riocha;La Rioja llaqta;La Riokha;La Rioxa;La-Ryjokha;Larjoha;Rioja;Riokha;la li ao ha;la riyoha;la riyoja;la rywja;la rywkha;la rywkha  arzhantyn;lalioha;lh rywhh
+Silchar|IN||24.827|92.798|179|IXS;cilcar;silacara;silacara-nagaram;xi er qia er
 Amadora|PT||38.754|-9.231|179|
-Cuautitlán|MX||19.665|-99.179|179|
-Ipswich|GB||52.059|1.155|179|
-Toliara|MG||-23.350|43.667|179|
-Paris 19 Buttes-Chaumont|FR||48.882|2.382|179|
-Saki|NG||8.668|3.394|179|
-Chlef|DZ||36.165|1.335|179|
-Fontanar|CU||23.024|-82.408|179|
-Seogwipo|KR||33.253|126.562|179|
-Concepcion|PH||15.325|120.657|179|
-Spring Valley|US|NV|36.108|-115.245|178|
-Livingstone|ZM||-17.842|25.854|178|
-Potchefstroom|ZA||-26.717|27.100|178|
-Santa Rosa|US|CA|38.440|-122.714|178|
-Sambizanga|AO||-8.789|13.275|178|
-Proddatūr|IN||14.750|78.548|178|
-Sittwe|MM||20.146|92.898|178|
-Dundo|AO||-7.366|20.816|178|
-Basel|CH||47.558|7.573|178|
-Meiktila|MM||20.878|95.858|177|
-Gulu|UG||2.775|32.299|177|
-Nijmegen|NL||51.843|5.853|177|
-Idkū|EG||31.307|30.298|177|
-Uppsala|SE||59.859|17.639|177|
-Hugli|IN||22.909|88.397|177|
-Hashtsāl|IN||28.634|77.058|177|
-Bragança Paulista|BR||-22.953|-46.544|177|
-Bet Shemesh|IL||31.731|34.993|177|
-Teresópolis|BR||-22.417|-42.978|177|
-San Luis Río Colorado|MX||32.456|-114.770|177|
-Santa Ana|SV||13.988|-89.557|177|
-Eugene|US|OR|44.052|-123.087|177|
-Nador|MA||35.168|-2.934|177|
-Al Muharraq|BH||26.257|50.612|177|
-Bielsko-Biala|PL||49.822|19.047|177|
-Marsá Maţrūḩ|EG||31.353|27.237|176|
-Almere Stad|NL||52.370|5.214|176|
-Burgos|ES||42.341|-3.702|176|
-Gijang|KR||35.244|129.214|176|
+Cuautitlán|MX||19.665|-99.179|179|Kuautitlan
+Ipswich|GB||52.059|1.155|179|Gippevicum;IPW;Ipsuich;Ipsvicas;Ipsvich;Ipsvico;abswtsh;aypswyych;ibseuwichi;ipsuichi;ipsvic;ipusuuitchi;xips wich;yi pu si wei qi
+Toliara|MG||-23.350|43.667|179|TLE;Toliary;Tulear;Tuliara;Tullear;to li xa ra;toliyara;tolliala;touriara;tu li ya la;twlyara
+Paris 19 Buttes-Chaumont|FR||48.882|2.382|179|19e Arrondissement;19eme Arr;Buttes-Chaumont;Paris 19e;Parizh 19 Bjut-Shomon;XIXe
+Saki|NG||8.668|3.394|179|Shaki
+Chlef|DZ||36.165|1.335|179|CFK;Castellum Tingitanum;Ech Cheliff;Ech Chlef;El Asnam;Hlef;Khlef;Orleansville;Selifas;Shlef;Szalif;al-Asnam;alshlf;as-Salif;asch-Schalif;ash-Shalif;awrlyanfyl;calepha;chalepha;halepha;kastylywm tanjytanywm;kstlm tnjytanm;shlf;shurefu;xie li fu
+Fontanar|CU||23.024|-82.408|179|Reparto Fontanar
+Seogwipo|KR||33.253|126.562|179|JSP;Sogvipkho
+Concepcion|PH||15.325|120.657|179|Conception;Konseps'on
+Spring Valley|US|NV|36.108|-115.245|178|Printempa Valo;Spring Vali;Spring-Vehlli;Spring-Velli;aspryng wly  nwada;aysprynq walyy  nwada;sbryngh faly;sbrynj faly;seupeulingbaelli;si pu lin wa li;supuringubare
+Livingstone|ZM||-17.842|25.854|178|LVI;Livin'nkston;Livingston;Livingston shaary;Livingstonas;Livingstore;Livingstun;Maramba;li wen si dun;libingseuteon;lywwyngstwn
+Potchefstroom|ZA||-26.717|27.100|178|PCF;Pochefstrum;Potchefstrum;bo qie fu si te lu mu;peaccephestrum;pocephastruma;pochefusutorumu;pochepeuseuteulom
+Santa Rosa|US|CA|38.440|-122.714|178|Franklin Town;STS;Santa Roza;saentaloja;santa rwsa;santa rwza  kalyfrnya;sheng luo sha;snth rwzh;syanta roja
+Sambizanga|AO||-8.789|13.275|178|Sambizanha;sanbizanga
+Proddatūr|IN||14.750|78.548|178|prodduturu
+Sittwe|MM||20.146|92.898|178|AKY;Ak'jab;Akyab;Sittvi;Situe;Situeh;Sitve;shi dui;shittoue;sitave;siteuwe;sitiwe;sitta'oye;sytwh;sytwy;wytwy
+Dundo|AO||-7.366|20.816|178|DUE;Dundu;doundo;dudo;dunido;dwndw
+Basel|CH||47.558|7.573|178|BSL;Bala;Bale;Basilea;Basileia;Basilej;Basilia;Basle;Baxilea;Baxiłea;Baza;Bazel;Bazel' khot;Bazele;Bazeli;Bazelis;Bazelo;Bazilej;Bazylea;EAP;Robur;Vasileia;ba sai er;ba seil;bai cai er;bajel;bajela;basala;bazeru;bazl;besala;byzl;bzl;pecel
+Meiktila|MM||20.878|95.858|177|Mejtkhila;Miktila;mea thi la;meikeutilla;meittira;myyktyla
+Gulu|UG||2.775|32.299|177|Gul;Nkoulou;Qulu;ULU;gullu;guru;gwlw;jwlw
+Nijmegen|NL||51.843|5.853|177|Gemeen Nimwaege;Naimechen;Najmegen;Neimegena;Neimegenas;Nejmegen;Neymeyxen;Nijmeyen;Nimega;Nimegen;Nimegue;Nimwege;Nimwegen;Nymegen;Nymwegen;QNQ;nai mei heng;naimehen;naymykhn;ne me ken;neimegeni;neimeheon;njmygan;nymykhn;nyymkn
+Idkū|EG||31.307|30.298|177|Edkou;adkw
+Uppsala|SE||59.859|17.639|177|Oupsala;QYX;Ubsala;Upfala;Uppsal;Uppsalae;Uppsalir;Upsala;Upsalia;Upsalo;apsala;awbsala;awpsala;ubsalla;upasala;upcala;upusara;wu pu sa la;xup sx la
+Hugli|IN||22.909|88.397|177|Hooghly;Hooghly-Chinsura;Hooghly-Chinsurah;Khugli
+Hashtsāl|IN||28.634|77.058|177|Khashcal
+Bragança Paulista|BR||-22.953|-46.544|177|BJP;Baraganca;Braganca;Bragansa-Paulista;bra kang sa pea li s ta;braga'anaka pa'ulista
+Bet Shemesh|IL||31.731|34.993|177|Beit Semes;Beit-Shemesh;Bejt Semes;Bejt-Shehmesh;Bejt-Shemesh;Bet Schemesch;Betxemeix;Beyt Semes;Maabarat Hartuv;byt shymsh;byt sms
+Teresópolis|BR||-22.417|-42.978|177|Terezopolis;Therezopolis;te lei suo bo li si;teresopolisa
+San Luis Río Colorado|MX||32.456|-114.770|177|San Luis;San-Luis-Rio-Kolorado;UAC;san lwys ryw kwlwradw;sn lwyys ryw klradw
+Santa Ana|SV||13.988|-89.557|177|Cihuatehuahcan;sanata-ana;sheng an na
+Eugene|US|OR|44.052|-123.087|177|EUG;Eugine City;Judzhijn;Judzhin;Judzhyn;Judzin;Judzinas;you jin;yujin;ywgyn;ywjyn;ywjyn  awrgn
+Nador|MA||35.168|-2.934|177|NDR;Nadora;Nadoras;Nnadur;Villa Nador;alnazwr;na zu er;nad xr;nadoleu;nazwr
+Al Muharraq|BH||26.257|50.612|177|Al Muharrak;Al'-Mukharrak;Moharek;Muharrak;Muharraq;Muharraq Town;Muhurraq;aalmuharaq;mhrq
+Bielsko-Biala|PL||49.822|19.047|177|Bel's'ko-Bjala;Belsko-Biala;Biala;Biała;Bielitz-Biala;Bielsko-Biała;Bilsko-Bela;Bjelsko-Bjala;Bjylsko-Bjolo;Bjylsko-Bjoło;Byala;QEO;bie er si ke-bi ya wa;bielseukobiawa;byerusuko=byawa;bylskw byawa
+Marsá Maţrūḩ|EG||31.353|27.237|176|MUH;Madara;Marsa-Matrukh;Matruh;Mersa Matrouh;Mersa Matruh;Mhadara;Paraetonium;mrsy mtrwh
+Almere Stad|NL||52.370|5.214|176|Almere;almrh astad
+Burgos|ES||42.341|-3.702|176|Bourgos;Burgas;Burgi;Burgosa;Burgosas;Burgoso;Burgus;Burqos;RGS;brghsh;brgws;bu er ge si;buleugoseu;bur kos;burugosu;bwrgws
+Gijang|KR||35.244|129.214|176|Kichang;Kicho;Kijang
 Lander|VE||10.183|-66.700|176|
-Saint-Étienne|FR||45.434|4.390|176|
-Amroha|IN||28.903|78.470|176|
-Narashino|JP||35.682|140.042|176|
-Béjaïa|DZ||36.756|5.084|176|
-Zhenzhou|CN||32.280|119.170|176|
-Tempe|US|AZ|33.415|-111.909|176|
-Xindi|CN||29.817|113.467|176|
-Oceanside|US|CA|33.196|-117.379|176|
-Fengcheng|CN||29.826|107.060|176|
-Salem|US|OR|44.943|-123.035|176|
-Wigan|GB||53.543|-2.637|175|
-Garden Grove|US|CA|33.774|-117.941|175|
-Karaman|TR||37.181|33.215|175|
-Oshawa|CA||43.900|-78.850|175|
-Siverek|TR||37.755|39.317|175|
-Rancho Cucamonga|US|CA|34.106|-117.593|175|
-Cape Coral|US|FL|26.563|-81.950|175|
+Saint-Étienne|FR||45.434|4.390|176|Armes-Ville;Canton-d'Armes;Commune-d'Armes;EBU;Libre-Ville;Saint-Etien;Sainte;Sankta-Etjeno;Sankta-Stefano;Sant Esteve;Sant-Etieve;Sent Etien;Sent Etjen;Sent Etjenas;Sent-Ehc'en;Sent-Eht'en;Sent-Et'en;Sent-Etyen;Sentetjena;St Etienne;saengtetien;san=techien'nu;san=tetien'nu;sant atyan;senta-etyena;sheng ai di an;sn-atyn;snt atyn
+Amroha|IN||28.903|78.470|176|Amrokha
+Narashino|JP||35.682|140.042|176|xi zhi ye
+Béjaïa|DZ||36.756|5.084|176|BJA;Bedzaja;Bedzhaja;Bejayd;Bidschaya;Bigaya;Bijaya;Bougie;Bugia;beja'iya;bejaya;bjayh;bjayt
+Zhenzhou|CN||32.280|119.170|176|I-chang;I-cheng;I-cheng-hsien;I-tcheng;Icheng Ku;Yangtzehsien;Yicheng;Yizheng Shi;Zhenzhou Zhen
+Tempe|US|AZ|33.415|-111.909|176|Butte City;Haydens Butte;Haydens Ferry;Haydens Mill;San Pablo;Tempi;tan pei;tenpi;tmb;tmpy  aryzwna
+Xindi|CN||29.817|113.467|176|Honghu;Hsin-ti;Hsin-ti-chen;Hung-hu;Jingsee;Shin-ti;Sindi;Sing Ti;Sinti
+Oceanside|US|CA|33.196|-117.379|176|OCN;Oushansajd;Oushensajd;Oushunsajd;awshn sayd  kalyfrnya;awsyansydy;osanasa'ida;oshansaido;osyeonsaideu;ou shen sai de
+Fengcheng|CN||29.826|107.060|176|Changshohein;Changshou Qu;Fehnchehn;Fengcheng Jiedao;zhang shou qu
+Salem|US|OR|44.943|-123.035|176|Chemeketa;SLE;Salem (Oregon);Salemas;Salems;Seilema;Sejlem;Sejlum;celam;sai lei mu;salema;salm;saylm;se lem;seilleom;seiramu;selama;sylm  awrgan;sylm  awrygwn;syylm
+Wigan|GB||53.543|-2.637|175|Uigan;Uigun;Vigan;Viganas;XWI;la uigyn;wei gan;wei gen;wigeon;wygan
+Garden Grove|US|CA|33.774|-117.941|175|Garden Grouv;Garden Grov;Garden Grovas;Gardun Grouv;gadengurobu;gadeungeulobeu;gardena grobha;gardn grww  kalyfrnya;ghardyn ghrwfy;jia deng ge luo fu
+Karaman|TR||37.181|33.215|175|Ak Yokus;Darende;Garaman;Karamana;Karamanas;Kuaraman;Laranda;Laranta;Qereman;ka la man;karamani;qraman;qrman
+Oshawa|CA||43.900|-78.850|175|Osava;Oshava;QWA;YOO;ao sha hua;awshawa;osyawa
+Siverek|TR||37.755|39.317|175|Severek;Sivereke;Suverek
+Rancho Cucamonga|US|CA|34.106|-117.593|175|Cucamonga;North Cucamonga;Rancho Kukamanga;Rancho Kukamonga;ku ka meng ge mu chang;laenchokukamong-ga;rantshw kwkamwngha;rryanco kukamonga
+Cape Coral|US|FL|26.563|-81.950|175|Cabo Coral;Keip Koralas;Kejp Koral;Kejp Korul;kai pu ke lei er;keipeukoleol;kepa korala;kepukoraru;kyb kwral;kyp kwral  flwryda;qyyp qwrl
 Tân Châu|VN||10.798|105.239|175|
 Teluknaga|ID||-6.099|106.638|175|
-Jiutai|CN||44.151|125.830|175|
-Chhindwāra|IN||22.057|78.940|175|
-Itu|BR||-23.264|-47.299|175|
-Senador Canedo|BR||-16.708|-49.093|175|
-Khānaqīn|IQ||34.348|45.391|175|
-Naga|PH||13.619|123.181|175|
-Tomakomai|JP||42.637|141.603|175|
-Tambaram|IN||12.925|80.127|175|
-San Miguel de Allende|MX||20.915|-100.744|175|
-Cianjur|ID||-6.822|107.139|175|
+Jiutai|CN||44.151|125.830|175|Chiu-t'ai;Chiu-t'ai-chen;Chiu-t'ai-hsien;Czjutaj;Hsia-chiu-t'ai;Shachutai;Siakiutai;T'eu-t'ai;Teutay;Teymau
+Chhindwāra|IN||22.057|78.940|175|Chindwara;Chkhindvara;Sindwara
+Itu|BR||-23.264|-47.299|175|QTU;Ytu;Ytua;itou;yi tu
+Senador Canedo|BR||-16.708|-49.093|175|Senador Kanedo
+Khānaqīn|IQ||34.348|45.391|175|Kanaqin;Khanakin;Khanaqeen;Khaneqeyn;Khaneqin;Khanikin;Khaniqin;Xaneqin;khanqyn
+Naga|PH||13.619|123.181|175|Ciudad nin Naga;Dakbayan sa Naga;Kota Naga;Lungsod ng Naga;Maogmang Naga;Naga City;Naga Lakanbalen;Nagi;Syudad nin Naga;WNP;naga  kamarynz jnwby
+Tomakomai|JP||42.637|141.603|175|QTM;Tomakomai-chhi;Tomakomaj;domakomai si;shan xiao mu;shan xiao mu shi;thoa ma koami;twmakwmay;twmakwmay  hwkaydw
+Tambaram|IN||12.925|80.127|175|ta mu ba la mu;tambarama;tamparam
+San Miguel de Allende|MX||20.915|-100.744|175|San Migel de Al'ende;San Migel de Aljende;San Miguel Allende;San Minkel nte Agiente;San-Migel'-deh-Al'endeh;san myghyl dy allyndy;san-migel-de-aliende;sanmigeldeayende;sn mygwl d alnd
+Cianjur|ID||-6.822|107.139|175|Chiandzhur;Chianjur;Kabupaten Cianjur;Kabupaten de Cianjur;Tjandjoer;Tjiandjoer;Tjiandjur;chianjuri;ciyancur;zhan yu
 Pamulang|ID||-6.343|106.738|175|
-Hitachi|JP||36.600|140.650|175|
-Timon|BR||-5.094|-42.837|174|
-Bhetia|IN||22.793|86.141|174|
-Pathānkot|IN||32.275|75.653|174|
+Hitachi|JP||36.600|140.650|175|Hidachi;Hitati-chhi;Khitachi;Khitati;hitachi si;hytachy  aybaraky;hytatshy;ri li;ri li shi
+Timon|BR||-5.094|-42.837|174|Flores
+Bhetia|IN||22.793|86.141|174|Adityapur;Bkhetia
+Pathānkot|IN||32.275|75.653|174|IXP;Patkhankot;Rathankot;bathankwt;bo tan guo de;pa tan ke te;papankoteu;pasankotou;patankwt;pathanakota;pattankot
 Tando Adam|PK||25.768|68.662|174|
-Badlapur|IN||19.155|73.266|174|
-Cikupa|ID||-6.236|106.508|174|
-Puerto Cabello|VE||10.473|-68.013|174|
-Sakura|JP||35.717|140.233|174|
-Ube|JP||33.943|131.251|174|
-Daule|EC||-1.860|-79.977|174|
-Bayjī|IQ||34.929|43.489|174|
-Cuddalore|IN||11.756|79.767|174|
-Santander|ES||43.466|-3.805|174|
-Tlemcen|DZ||34.878|-1.315|174|
-Shimla|IN||31.104|77.167|174|
-Shāhīn Shahr|IR||32.858|51.553|173|
-Croydon|GB||51.383|-0.100|173|
-Myeik|MM||12.440|98.600|173|
-Khān Yūnis|PS||31.340|34.306|173|
-Dharān|NP||26.814|87.280|173|
-Mülheim|DE||51.432|6.880|173|Muelheim
-Albacete|ES||38.994|-1.856|173|
-Bata|GQ||1.864|9.766|173|
-Kamakura|JP||35.311|139.547|173|
-Chicoloapan de Juárez|MX||19.417|-98.902|173|
-Gadag-Betageri|IN||15.417|75.617|173|
-Licheng|CN||23.295|113.825|173|
-Izumo|JP||35.367|132.767|173|
-São Caetano do Sul|BR||-23.623|-46.551|173|
-Pindamonhangaba|BR||-22.924|-45.462|173|
+Badlapur|IN||19.155|73.266|174|ba de la pu er;badalapura;bdlapwr
+Cikupa|ID||-6.236|106.508|174|Kikupa
+Puerto Cabello|VE||10.473|-68.013|174|PBL;Portus Cabellensis;Puehrto-Kabel'o;Puerto Kabeljas;Puerto Kabello;Puerto-Kabel'jo;ka bei e gang;pueleutokabeyo
+Sakura|JP||35.717|140.233|174|Sakura-chhi;sakula si;sakwra;sakwra  chyba;zuo cang;zuo cang shi
+Ube|JP||33.943|131.251|174|UBJ;Ube-chhi;Ubi;awbh  yamagwchy;ube si;xu bea;yu bu;yu bu shi;ywby
+Daule|EC||-1.860|-79.977|174|dao lai
+Bayjī|IQ||34.929|43.489|174|Baiji;Bajdzhi;byjy
+Cuddalore|IN||11.756|79.767|174|Gondelour;Gudalur;Kudalur;Kuddalor;Kuddalore;gu da luo er;kadalura;kadaluru;kadaruru;kaddalora;katalur;kudalloleu
+Santander|ES||43.466|-3.805|174|SDR;Sanandere;Santandehr;Santandel;Santandera;Santanderas;Santandero;cantanter;sang tan de;santandeleu;santanderu;santandr;santandyr;sntndr
+Tlemcen|DZ||34.878|-1.315|174|Pomaria;TLM;Termicen;Tilimsan;Tilimsen;Tlemsen;Tlemsenas;Tremecen;Wilaya ya Tlemcen;te lai mu sen;teullemsen;tlemasena;tlmsan;toremusen
+Shimla|IN||31.104|77.167|174|SLV;Simla;cimla;shimura;shymla;simala;sinla;symlh;xi mu la
+Shāhīn Shahr|IR||32.858|51.553|173|Shakhinshekhr;shahyn shhr
+Croydon|GB||51.383|-0.100|173|Croydon Grants;Croydon  London;Krojdon;Krojdono;Krojdun;Kroydon;ke luo yi deng;krwydwn;kuroidon
+Myeik|MM||12.440|98.600|173|M'ej;M'joj;MGZ;Mergui;Merguj;Mgeik;Mjeik;Mjeika;Mjeikas;Mjejk;dan lao;ma'eka;ma'inyeka;maiyik;marid;maya'eka;mayek;mayeka;mayyk;mayyk  myanmar;meleugwi;meykka;myeiku;myyyk
+Khān Yūnis|PS||31.340|34.306|173|Hanut Yona;Jan Yunis;Khan Younes;Khan Younis;Khan Yumus;Khan Yunus;Khan-Junis;Yunas;Yunus;khan ywns
+Dharān|NP||26.814|87.280|173|Dharan Bazar;Dkharan
+Mülheim|DE||51.432|6.880|173|Muelheim;Milchaim;Mjul'khajm-na-Rure;Moelm;Moeln;Muelheim (Ruhr);Muelheim an der Ruhr;Mulheim-on-Ruhr;Mölm;Möln;Mülheim (Ruhr);Mülheim an der Ruhr;ZOO
+Albacete|ES||38.994|-1.856|173|ABC;Al'basete;Al'baseteh;Albacet;a er wa sai te;albasth;albasyty;albsyt;arubasete;bsyt
+Bata|GQ||1.864|9.766|173|BSG;Batao;Kokapipa
+Kamakura|JP||35.311|139.547|173|Kamakura-chhi;Komakura;gamakula si;kamakwra;kamakwra  kanagawa;kha ma kura;lian cang;lian cang shi
+Chicoloapan de Juárez|MX||19.417|-98.902|173|Chicoloapan;Chikoloapan;San Vicente Chicoloapan;San Vicente Chiloloapan
+Gadag-Betageri|IN||15.417|75.617|173|Gadag-Betigeri
+Licheng|CN||23.295|113.825|173|Czehnchehn;Licheng Jiedao;Tseng-ch'eng;Tseng-ch'eng-hsien;Tsengching;Tsengshing;Zengcheng;ceng cheng
+Izumo|JP||35.367|132.767|173|IZO;Idzumo;Isumo;Itsumo;Izumo-chhi;ayzwmw;azwmw;chu yun;chu yun shi;ijeumo si;xisu moa
+São Caetano do Sul|BR||-23.623|-46.551|173|QCX;San-Kaehtano-du-Sul
+Pindamonhangaba|BR||-22.924|-45.462|173|Pindamon'jangaba;pindamonahanagaba
 Gadag|IN||15.430|75.630|173|
-Ongata Rongai|KE||-1.395|36.764|173|
-Tunja|CO||5.545|-73.358|173|
-Lages|BR||-27.816|-50.326|172|
-Quillacollo|BO||-17.392|-66.278|172|
-Alcorcón|ES||40.346|-3.825|172|
-Gisenyi|RW||-1.703|29.256|172|
-Poços de Caldas|BR||-21.788|-46.561|172|
-Isparta|TR||37.764|30.552|172|
-Warrington|GB||53.393|-2.580|172|
-Klaipėda|LT||55.707|21.139|172|
-Ramat Gan|IL||32.082|34.811|172|
-Walsall|GB||52.585|-1.984|172|
-Herne|DE||51.539|7.226|172|
-Mansfield|GB||53.133|-1.200|172|
-Reggio nell'Emilia|IT||44.698|10.631|172|
-Barreiras|BR||-12.153|-44.990|172|
+Ongata Rongai|KE||-1.395|36.764|173|Langata Rongai
+Tunja|CO||5.545|-73.358|173|Toun'cha;Tun'kha;Tuncha;tnja;tong ha;tounha;tunaja;tunha;tunija;twnja;twnkha
+Lages|BR||-27.816|-50.326|172|LAJ;Lajes;Lazesas;Lazhis;la re si;lagesa
+Quillacollo|BO||-17.392|-66.278|172|Ciudad Quillacollo;Ciudad de quillacollo;Kijakolo;Kil'jakol'o;Kiljakoljas;Kiljakoljo;Killaqullu;Kouilakolo;Kviljakoljo;ji ya ke yue;khiw la khol lo;ki'ullakalo;kiyakoyo;kkiyakkoyo;kullak ollo;kvilaikolo;kvilakolo;kvileko;kvillakollo;kyakwyw;qwylakwlw
+Alcorcón|ES||40.346|-3.825|172|Al'karkon;Al'korkon;Alcorconum;Alkorkonas;Alkorkono;a er ke er kong;alkoleukon;alkwrkwn;arukorukon
+Gisenyi|RW||-1.703|29.256|172|Gisehn'i;Gisen'i;Gisenjis;Gosenyi;Nkiseni;ji sai ni;jysayny
+Poços de Caldas|BR||-21.788|-46.561|172|POO;Poco Caldas;Posus-di-Kaldas;bo su si-di ka er da si;pokosa de kaladasa
+Isparta|TR||37.764|30.552|172|sparta;Baris;Hamid;Hamid-Abad;Hamitabat;ISE;Isbarta;Ispartah;Izbarta;Izparta;Sparte;Ysparta;asbrtt;asparta;asprta;isaparata;iseupaleuta;usuparuta;yi si pa er ta
+Warrington|GB||53.393|-2.580|172|Uorrington;Varingtono;Vorington;waryngtwn;wo ling dun;wolingteon
+Klaipėda|LT||55.707|21.139|172|Klaipada;Klaipenta;Klajpeda;Klaypeda;Kłajpeda;Lungsod ng Klaipeda;Memel;Memela;kalaipida;ke lai pei da;keullaipeda;khil pheda;klaipedas;klaybyda;klaypda;klaypyda;kuraipeda;qlypdh;qlyypdh
+Ramat Gan|IL||32.082|34.811|172|Gan;Ramat Ganas;Ramat Nkan;Ramat-Qan;la ma gan;lamateugan;ramat-gani;rmat ghan;rmt ghan;rmt gn
+Walsall|GB||52.585|-1.984|172|Owolsol;Uolsol;Uolsoll;Volslas;Volsol;Walhshalh;Wallsall;uorusoru;walsal;wo er suo er;wolsol
+Herne|DE||51.539|7.226|172|Gerne;Kherne;Kherneh;hei er ne;heleune;herune;hrnh;hyrnh
+Mansfield|GB||53.133|-1.200|172|Mansfijld;Mansfildas;Mansfildo;Mehnsfild;Mensfild;ZMA;maenseupildeu;man si fei er de;mansufirudo;mnspyld;mnzfyld
+Reggio nell'Emilia|IT||44.698|10.631|172|Redzho-Ehmilija;Reggio;Reggio Emilia;Reggio d'Emilie;ZRO
+Barreiras|BR||-12.153|-44.990|172|BRA;Barejras;Barrejras
 Kēng Tung|MM||21.631|99.927|172|
-Sioux Falls|US|SD|43.544|-96.728|172|
-Prizren|XK||42.214|20.740|171|
-Dongling|CN||41.814|123.576|171|
-Ungaran|ID||-7.140|110.405|171|
-Urayasu|JP||35.659|139.901|171|
-Long Khánh|VN||10.927|107.248|171|
-Dagupan|PH||16.043|120.333|171|
-Ontario|US|CA|34.063|-117.651|171|
-Watthana|TH||13.730|100.585|171|
+Sioux Falls|US|SD|43.544|-96.728|172|FSD;Siou Fols;Siuks Fols;Su Fols;Sufolsa;saywks falz;siyuka folsa;su fxls;su pholsa;su pu;suforuzu;supolseu;sw falz  dakwtay jnwby;sw pwls
+Prizren|XK||42.214|20.740|171|Perzeren;Perzerin;Prizrena;Prizrenas;Prizreni;bryzrn;peulijeulen;prijarena;prizarena;pryzrn;pu li ci lun;purizuren
+Dongling|CN||41.814|123.576|171|Donlin;Tung-ling
+Ungaran|ID||-7.140|110.405|171|Oengaran;Unggaran
+Urayasu|JP||35.659|139.901|171|Urajasu;Urayasu-chhi;awrayasw  chyba;pu an shi;ulayaseu si;xu ra yasu;ywrayasw  chyba;ywraysw
+Long Khánh|VN||10.927|107.248|171|Long Khankh
+Dagupan|PH||16.043|120.333|171|Dagupan City;Dagupan Lakanbalen;Dagupanas;Dakbayan sa Dagupan;Kota Dagupan;Lungsod ng Dagupan;Siyudad na Dagupan;dagwpan
+Ontario|US|CA|34.063|-117.651|171|ONT;Ontehrio;an da e;antaryw  kalyfrnya;awntaryw;ontalio;ontariyo
+Watthana|TH||13.730|100.585|171|Vadhana;Vattkhana
 Verāval|IN||20.908|70.368|171|
-Navsari|IN||20.942|72.925|171|
-Imabari|JP||34.070|133.000|171|
-Mansa|ZM||-11.200|28.894|171|
-Fort Collins|US|CO|40.585|-105.084|171|
-Bảo Lộc|VN||11.548|107.808|171|
+Navsari|IN||20.942|72.925|171|Nausari;Navasari;Nosari
+Imabari|JP||34.070|133.000|171|Imabari-shi;Imabaru-shi;jin zhi
+Mansa|ZM||-11.200|28.894|171|Fort Rosebery;MNS;Mbila;Roseberry;manasa;manisa;mansa  zymbya
+Fort Collins|US|CO|40.585|-105.084|171|Camp Collins;FNL;Fort Kolins;Fort Kolinsas;Fort Kollins;Ft Collins;fwrt kalynz  klradw;fwrt kwlnz;ke lin si bao;pharta kolinsa;phorta kolinsa;poteukollinseu;pwrt qwlyns
+Bảo Lộc|VN||11.548|107.808|171|Ap Thanh Tam;Ban Lao;Baolok;Blao;Cong Hinh
 Kulim|MY||5.365|100.562|171|
 Oshodi|NG||6.555|3.344|171|
-Bahadurgarh|IN||28.693|76.936|171|
-Haldia|IN||22.060|88.110|171|
-Temirtau|KZ||50.052|72.955|171|
-Parnaíba|BR||-2.905|-41.777|170|
-Carolina|PR||18.381|-65.957|170|
-Rāiganj|IN||25.613|88.124|170|
-Malāyer|IR||34.302|48.822|170|
-Springfield|US|MO|37.215|-93.298|170|
-Sunderland|GB||54.905|-1.382|170|
-Takaoka|JP||36.750|137.017|170|
-Baranovichi|BY||53.133|26.008|170|
-Malda|IN||25.004|88.146|170|
-Guadalupe|MX||22.747|-102.519|170|
-Nishio|JP||34.867|137.050|170|
-San Luis|AR||-33.291|-66.325|170|
-Ouargla|DZ||31.949|5.325|170|
-Olsztyn|PL||53.784|20.493|170|
-Kipushi|CD||-11.761|27.251|170|
-Yuen Long Kau Hui|HK||22.448|114.032|170|
-Jaunpur|IN||25.754|82.687|170|
-Khlong Sam Wa|TH||13.871|100.737|169|
-Chūō|JP||35.670|139.775|169|
-Mufulira|ZM||-12.550|28.241|169|
+Bahadurgarh|IN||28.693|76.936|171|Bahadurgarho;Bakhadurgarkh;ba ha du er jia er;bahaddurgad;bahadouga;bahaduleugaleu;bahadur ghar;bahaduragadha;bahaduragara;bahaduragarha;pahaturkkar
+Haldia|IN||22.060|88.110|171|Khaldija
+Temirtau|KZ||50.052|72.955|171|Samarand;Samarka;Samarkand;Samarkandskoye;Temirtaou;Temirtaw;Temyrtau;temileutau;tie mi er tao;tmyrtaw
+Parnaíba|BR||-2.905|-41.777|170|Feitoria;PHB;Parnahiba;Parnahyba;Parnaimpa;Porto das Barcas;Sao Joao da Parnahiba;ba na yi ba
+Carolina|PR||18.381|-65.957|170|Caroline;Karolina;kairolina;karolayina;karorina;karwlyna;kyarolina;kyrwlyna
+Rāiganj|IN||25.613|88.124|170|Rajgandzh;Rayganj
+Malāyer|IR||34.302|48.822|170|Daulatabad;Dowlatabad;Melajer;mlayr
+Springfield|US|MO|37.215|-93.298|170|North Springfield;SGF;Springfijld;Springfild;aspryngfyld  myzwry;sbrynghfyld;seupeulingpildeu;si pu lin fei er de;spryngpyld;supuringufirudo
+Sunderland|GB||54.905|-1.382|170|Sanderland;Sanderlandas;Sanderlend;Sanderlenda;Santerlant;Sundurland;sandaralamda;sandarando;sandrlnd;sandrlnd  tayn w wr;sang de lan;seondeollaendeu;sndrland;sndrlnd
+Takaoka|JP||36.750|137.017|170|Takaoka-chhi;dakaoka si;gao gang;gao gang shi;takawka;takaywka  twyama
+Baranovichi|BY||53.133|26.008|170|Baranavichy;Baranavitsjy;Baranawitschy;Baranoviche;Baranoviciai;Baranovitchi;Baranovitsi;Baranowicze;Baranowitschi
+Malda|IN||25.004|88.146|170|English Bazar;LDA;inglisa bajara;malada
+Guadalupe|MX||22.747|-102.519|170|Gvadalupe
+Nishio|JP||34.867|137.050|170|Nisio;Nisio-chhi;Nisyio;nisio si;nyshw;nyshyw;nyshyw  aychy;xi wei;xi wei shi
+San Luis|AR||-33.291|-66.325|170|Ciudad de San Luis;LUQ;San Luisas;Sanctus Ludovicus;saina lu'isa;san lwys;san lwyys;san-luisi;sana lu'isa;sani luwisi;sanlu-iseu;sheng lu yi si
+Ouargla|DZ||31.949|5.325|170|OGX;Quargla;Uargla;Varcla;Warkala;Warqla;oyargala;ualeugeulla;varagala;varagla;wa er ge la;war kla;warugura;wrqlh  aljzayr;wrqlt
+Olsztyn|PL||53.784|20.493|170|Allenshteyn;Allenstein;Alnasteini;Ol'shtin;Ol'shtyn;Olstin;Olstyn;Olstynas;QYO;awlshtyn;olajatina;olazatana;olaztina;orushutin
+Kipushi|CD||-11.761|27.251|170|Kipusis;ji pu xi;kybwshy
+Yuen Long Kau Hui|HK||22.448|114.032|170|Juen Long Kau Khui;Yuanlang Jiuxu;yuan lang xu
+Jaunpur|IN||25.754|82.687|170|Caunpur;Dzhaunpur;Jawnpur;jaunapura;jaunapuram;jaunpuru;jauyanapura;jwn pwr;jwnfwr;jwnpwr  atrprdysh;qiao en pu er
+Khlong Sam Wa|TH||13.871|100.737|169|Khlong Sam Va
+Chūō|JP||35.670|139.775|169|Chuo City;zhong yang qu
+Mufulira|ZM||-12.550|28.241|169|Mufulire
 Deoli|IN||28.503|77.231|169|
-Jaffna|LK||9.668|80.007|169|
-Arad|RO||46.183|21.317|169|
-Chetumal|MX||18.520|-88.304|169|
-Bharūch|IN||21.695|72.981|169|
-Gurúè|MZ||-15.467|36.978|169|
-San Miguel|AR||-34.543|-58.712|169|
-Hirosaki|JP||40.593|140.472|169|
-Chalco de Díaz Covarrubias|MX||19.261|-98.896|169|
-Toulon|FR||43.124|5.928|169|
-Hoshiārpur|IN||31.537|75.913|169|
-Calabozo|VE||8.924|-67.429|169|
-Jabālyā|PS||31.527|34.483|169|
-Cuauhtémoc|MX||28.406|-106.867|168|
-Araraquara|BR||-21.794|-48.176|168|
-Yopal|CO||5.336|-72.394|168|
-Ituzaingó|AR||-27.585|-56.687|168|
-Piranshahr|IR||36.701|45.141|168|
-Mahābād|IR||36.763|45.722|168|
-Florencia|CO||1.615|-75.604|168|
-Tây Hồ|VN||21.069|105.811|168|
-Moratuwa|LK||6.773|79.882|168|
-Angers|FR||47.472|-0.552|168|
-Ilford|GB||51.558|0.073|168|
-Hasilpur|PK||29.692|72.546|168|
+Jaffna|LK||9.668|80.007|169|Dzafn;Dzafna;Dzhafna;JAF;Jaffna Town;gu fu na;jafna;jafuna;japeuna;japhana;japhna;japna;jfna;yalppanam
+Arad|RO||46.183|21.317|169|ARW;Altarad;Aradia;Aradinum Vetus;Micalaca;Mikelaka;Murasel;Muresel;O-Arad;Orodinum;Zsigmondhaza
+Chetumal|MX||18.520|-88.304|169|CTM;Cetumal;Cetumalis;Ciudad Chetumal;Payo Obispo;cetumala;chetoumaru;chtwmal;chtwmal. kyntana rw;chytwml;qie tu ma er;tshytwmal;ztwml
+Bharūch|IN||21.695|72.981|169|Baroach;Bharoch;Bkharuch;Broach
+Gurúè|MZ||-15.467|36.978|169|Gerju;Guruje;VJQ;Vila Junqueiro;grwyh  mwzambyk;gu lu ai
+San Miguel|AR||-34.543|-58.712|169|San Migel;san myghyl  bwyns ayrs;san mygwyl;sheng mi ge er
+Hirosaki|JP||40.593|140.472|169|Hirosaki-chhi;Hiroszaki;Khirosaki;hi roa saki;hilosaki si;hong qian;hong qian shi;hyrwsaky;hyrwzaky  aywmwry
+Chalco de Díaz Covarrubias|MX||19.261|-98.896|169|Chalco
+Toulon|FR||43.124|5.928|169|Port-la-Montagne;TLN;Telo Martius;Tolo;Tolon;Tolone;Toulon-sur-Mer;Tulon;Tulona;Tulonas;Tulono;Tuluni;touron;tu lng;tu lun;tulam;tullong;tulom;twlwn
+Hoshiārpur|IN||31.537|75.913|169|HSX;Hushiarpur;Khoshiarpur
+Calabozo|VE||8.924|-67.429|169|CLZ;Kalabosas;Kalaboso;ka la wo suo
+Jabālyā|PS||31.527|34.483|169|Dzhabalija;Jabalia;Jabaliya;jbalya
+Cuauhtémoc|MX||28.406|-106.867|168|Ciudad Cuauhtemoc;Cuahtemoc;Kuautemok
+Araraquara|BR||-21.794|-48.176|168|AQA;Ararakuara;Ararakvara;a la la kua la;raararakuraara
+Yopal|CO||5.336|-72.394|168|EYP;El Yopal;Jopal';Jopalis;Juopales;Marroquin;i'upala;yopala;yoparu;yue pa er;ywbal;ywpal
+Ituzaingó|AR||-27.585|-56.687|168|Itusaingo;aytwzaynghw;aytwzayngw;itouzaingu;ituja'ingo
+Piranshahr|IR||36.701|45.141|168|KHA;Khaneh;Okrug Peronsahr;Piransaher;Piransahr;Piransar;Piransara;Piranschahr;Piransehr;Piranshekhr;Piransherkh;Piransjahr;Piranszahr;Piranxahr;byranshhr;pi lan sha he er;piranshafuru;pyranshar;pyranshhr
+Mahābād|IR||36.763|45.722|168|Makhabad;Mehabad;Saujbulagh;Sovucbulag;mhabad;mih abad
+Florencia|CO||1.615|-75.604|168|FLA;Florensija;falorenasi'a;flwransya;flwrnshya;flwrnsya;furorenshia;phlorenasiya;phlorensiya
+Tây Hồ|VN||21.069|105.811|168|Taj Kho
+Moratuwa|LK||6.773|79.882|168|Moratuva;mo la tu wa;moratouwa;morattuvai;mwratwwa
+Angers|FR||47.472|-0.552|168|ANE;Andecavis;Angero;Angieus;Anje;Anze;Anzhe;Anzheh;Anzier;Bonne-Terre;Fruits-Sucres;amji;ang re;angje;anjyh;anzhh;anzhw;ayngrz;x xngche
+Ilford|GB||51.558|0.073|168|aylfwrd;ilafarda;ilpeodeu;irufodo;yi er fu de
+Hasilpur|PK||29.692|72.546|168|Chasilmpour;Hasilpura;Hasipur;Khasilpur;ha si li pu;ha si phxr thach sil;hacilppur tehasil;haseupilleo tesil;hashipuru;hasilapora tesila;hasilapura tahasila;hasilapura tahesila;hasilpur tahasil;hasilpur tehsil;hasl pwr;hasylbwr
 Rio das Ostras|BR||-22.527|-41.945|168|
-Pátra|GR||38.246|21.735|168|
-Đồng Xoài|VN||11.535|106.883|168|GJong Xoai
-Jamālpur|BD||24.920|89.948|168|
-Kushiro|JP||42.975|144.375|168|
-Berezniki|RU||59.409|56.820|168|
-Awka|NG||6.213|7.072|168|
-Volgodonsk|RU||47.511|42.153|168|
-Oyama|JP||36.300|139.800|168|
-Ijero-Ekiti|NG||7.815|5.067|168|
-Jīnd|IN||29.316|76.315|168|
-Miass|RU||55.046|60.108|168|
-Tuguegarao|PH||17.616|121.723|167|
-Carúpano|VE||10.665|-63.254|167|
-Kumbakonam|IN||10.962|79.391|167|
-Plumbon|ID||-6.705|108.473|167|
-Darmstadt|DE||49.872|8.650|167|
-Mary|TM||37.594|61.830|167|
-Novocherkassk|RU||47.422|40.094|167|
-Elk Grove|US|CA|38.409|-121.372|167|
-Reẖovot|IL||31.894|34.809|167|
-Ashkelon|IL||31.669|34.571|167|
-Mohali|IN||30.680|76.722|167|
-Sampit|ID||-2.531|112.950|167|
-Clarksville|US|TN|36.530|-87.359|167|
-Wan Chai|HK||22.281|114.173|167|
-Linköping|SE||58.411|15.622|167|Linkoeping
-Iwata|JP||34.700|137.850|167|
-Kamalia|PK||30.727|72.646|167|
-Pembroke Pines|US|FL|26.003|-80.224|167|
-Maicao|CO||11.378|-72.240|167|
-Obihiro|JP||42.917|143.204|167|
-Fatehpur|IN||25.928|80.813|166|
-Osnabrück|DE||52.274|8.051|166|Osnabrueck
-Calama|CL||-22.457|-68.924|166|
-Nepalgunj|NP||28.050|81.617|166|
-Comitán|MX||16.240|-92.137|166|
-Ocumare del Tuy|VE||10.118|-66.775|166|
-Niiza|JP||35.821|139.558|166|
-Greater Sudbury|CA||46.490|-80.990|166|
-Khobar|SA||26.279|50.208|166|
-Songcheng|CN||26.882|120.001|166|
-Bang Khun Thian|TH||13.663|100.434|165|
-Murfreesboro|US|TN|35.846|-86.390|165|
-Bushehr|IR||28.969|50.837|165|
+Pátra|GR||38.246|21.735|168|Patrae;Patrai;Patras;Patrasse;Patrasso;Patres;pa te lei;patora;ptrs
+Đồng Xoài|VN||11.535|106.883|168|GJong Xoai;Ap Dong Xoai;Cong Xoai;Don Luan;Dong Xoa;Dong Xoai;Dong Xoi;Zong Khoaj;gajaunga khu'a'i;gajon'ga khva'i;jiyam khoya'i;jywng khwayy;jywng khwy;jywnj khwy;zonhoai;Ấp Đồng Xoài
+Jamālpur|BD||24.920|89.948|168|Dzhamalpur;Jamaipur;Singhjani;Zhamalpur;jamalapura;jamarupuru;jmalbwr;jmalpwr
+Kushiro|JP||42.975|144.375|168|KUH;Kushira;Kushiro  Hokkaido;Kushiro-shi;Kusiras;Kusiro;Kusiro-chhi;Kusyiro;chuan lu;chuan lu shi;gusilo si;khu chi roa;kwshyrw;kwshyrw  hwkaydw;qwsyrw
+Berezniki|RU||59.409|56.820|168|Beresniki;Bereznikai;Bereznyiki;Bieriezniki;Bjarehzniki;Bjerezniki;Kydzzakar;Usol'ye-Solikamskoye;belejeuniki;berezuniki;bie lie ci ni ji;bryznyky;brznyky;byryznyky
+Awka|NG||6.213|7.072|168|Akwa;Avka;Oka;a'oka;auka;avaka
+Volgodonsk|RU||47.511|42.153|168|VLK;Valgadonsk;Volgodonska;Volgodonskas;Volqodonsk;Wolgodonsk;Wołgodońsk;bolgodonseukeu;fu er jia dun si ke;fwlghwdwnsk;vuorugodonsuku;wlgwdwnsk;wwlgwdwnsk;wwlgwdwnsq
+Oyama|JP||36.300|139.800|168|Ojama;Oyama-chhi;awyama;awyama  twchygy;oyama si;xiao shan;xiao shan shi
+Ijero-Ekiti|NG||7.815|5.067|168|Ijero
+Jīnd|IN||29.316|76.315|168|Dzhind
+Miass|RU||55.046|60.108|168|Mias;Miasa;Miasas;Miassz;Mijas;mi a si;miaseu;miasu;myas
+Tuguegarao|PH||17.616|121.723|167|Lungsod ng Tuguegarao;TUG;Tugegarao;Tuguegarao City;Tuguegaro;tjygaraw;touguegarao;tuguyegara'o;twggaraw;twjyjaraw
+Carúpano|VE||10.665|-63.254|167|CUP;Karupanas;Karupano;ka lu pa nuo
+Kumbakonam|IN||10.962|79.391|167|Kudanthai;ku mu ba ke na mu;kumbakonama;kumbhakeanam;kumbhakonam;kumbhakonama;kumpakonam
+Plumbon|ID||-6.705|108.473|167|Pelumbon;Ploembon
+Darmstadt|DE||49.872|8.650|167|Darmshhat;Darmshtadi;Darmshtadt;Darmshtat;Darmstadium;Darmstat;Darmstatas;Darmstate;Darmundestadt;Ntarmstat;ZCS;da mu shi ta te;daleumsyutateu;darmastata;darumushutatto;drmstdt
+Mary|TM||37.594|61.830|167|MYP;Maras;Margiana;Mari;Mary shaary;Marı;Merv;ma lei;mairi;mali;maru;mary  trkmanstan;meri;mrw
+Novocherkassk|RU||47.422|40.094|167|Novacharkask;Novocerkaska;Novocerkaskas;Novocerkassk;Novocherkas'k;Novocserkasszk;Novotcherkassk;Novotjerkassk;Novotserkassk;Novotsjerkassk;Nowoczerkask;Nowotscherkask;Nowotscherkassk;Nowotsjerkassk;nobocheleukaseukeu;novuocherukassuku;nwbwzrqsq;nwfwtshrkask;nwwchrkask;nwwchrkysk;xin qie er ka si ke
+Elk Grove|US|CA|38.409|-121.372|167|Ehlk-Grov;Elk Grouv;ai er ke ge luo fu;al kgrww  kalyfrnya;alk ghrwfy;alk grww;elka grobha;elkeugeulobeu;erukugurobu
+Reẖovot|IL||31.894|34.809|167|Khirbet Deiran;Rechovot;Rechowot;Rehobot;Rehovoth;Rejovot;Rhovot;Ruhaybah;rekhovot;rhwbwt
+Ashkelon|IL||31.669|34.571|167|Al Majdal;Ashqelon;Ashquelon;El Majdal;El Medjdel;Majdal;Majdal 'Asqalan;Migdal Ascalon;Migdal Ashqelon;Migdal Gad
+Mohali|IN||30.680|76.722|167|Mokhali;S.A.S. Nagar
+Sampit|ID||-2.531|112.950|167|SMQ;Tanah Hevea
+Clarksville|US|TN|36.530|-87.359|167|CKV;Klarksvil;Klarksvilis;Klarksvill;ke la ke si wei er;klarks vyl  tynysy;klarksavhila;klarksfyl;kurakusubiru
+Wan Chai|HK||22.281|114.173|167|Van'chaj;wan zi
+Linköping|SE||58.411|15.622|167|Linkoeping;LPI;Lin'kopin'nk;Linchehping;Lincheping;Linchjoping;Lincopia;Linkøping;Linsepinga;Linsh'oping;Linsheping;Linsiopingas;likopiga;lin chex ping;lin xue ping;linkopim;linkopinga;linsyeping;lnkwmng;lnkwpng;lnshwpng;lynshwbyngh;lynshwpyng;rinshepingu
+Iwata|JP||34.700|137.850|167|Ivata;Iwata-chhi;awata;aywata  shyzwywka;iwata si;pan tian;pan tian shi;xi wa ta
+Kamalia|PK||30.727|72.646|167|Kamalija;kamaliya;kmalya;kmalyh  pakstan
+Pembroke Pines|US|FL|26.003|-80.224|167|Pembrok-Pajns;Pembrouk Pajns;Pembruk Pajns;bymbrwk baynz;pembeulokeupainjeu;pembroka pa'insa;penburokupainzu;pmbrwk paynz  flwryda;pmbrwk payynz
+Maicao|CO||11.378|-72.240|167|MCJ;Maikao
+Obihiro|JP||42.917|143.204|167|OBO;Obibiro;Obihiro-chhi;Obikhiro;awbyhyrw;awbyhyrw  hwkaydw;dai guang;dai guang shi;obihilo si;xoa bi hi roa
+Fatehpur|IN||25.928|80.813|166|Fatehpur City;Fatekhpur
+Osnabrück|DE||52.274|8.051|166|Osnabrueck;Asnabruk;Osnabrik;Osnabrika;Osnabriukas;Osnabrjuk;Osnabruga;Osnabrugensis;Osnabruko;Ossenbruegge;Ossenbrügge;ao si na bu lu ke;asnabrwk;awsnabrwk;oseunabeulwikeu;osunaburyukku
+Calama|CL||-22.457|-68.924|166|CJC;Kalama;kallama;karama
+Nepalgunj|NP||28.050|81.617|166|KEP;Nepalganj;Nepalgun
+Comitán|MX||16.240|-92.137|166|CJT;Comitan de Dominguez;Komitan-de-Dominges
+Ocumare del Tuy|VE||10.118|-66.775|166|Ocumare;Okumare-del'-Tuj
+Niiza|JP||35.821|139.558|166|Niidza;Niisa;Niiza-chhi;Niza;nija si;nyza;xin zuo;xin zuo shi
+Greater Sudbury|CA||46.490|-80.990|166|Bol'shoj Sadberi;Gran Sudbury;Grand Sudbury;Granda Sudbury;Sadberi;Sadberis;Sudbury;Veliki Sadberi;YSB;catpari perumpakam;da sa de bo li;ghrytr swdbwry;gryytr sdbry;sadbry bzrg;sadobari;seodeubeli
+Khobar|SA||26.279|50.208|166|Al Khobar;Al Khubar;Al-Chubar;Ehl'-Khubar;El Huber;El'-Khubar;Hubar;ala-khobara;alkhbr;khbr;kobaleu
+Songcheng|CN||26.882|120.001|166|Funing;Funing-fu;Hsia-p'u;Hsia-p'u-hsien;Siapo;Siapu;Siapu-hsien;Songcheng Jiedao;Sunchehn;Xiapu
+Bang Khun Thian|TH||13.663|100.434|165|Amphoe Bang Khun Thian;Bang Khun Tian;Bangkhunthien;bangkhuntheiyn
+Murfreesboro|US|TN|35.846|-86.390|165|Cannonsburgh;Merfrisboro;Murfreesborough;Murfreysburo;Murfrijzburou;Murfrisboro;Murfrizboro;mafurizuboro;meopeulijeubeoleo;mo fu li si bo lei;mrprysbwrw;mwrfryzbwrw  tnsy
+Bushehr|IR||28.969|50.837|165|Abu Shahr;Abu Shehr;Abuschehr;Antiocheia in Persis;Antiocheia tes Persidos;Antiocheia tis Persidos;BUZ;Bandar Abu Shehr;Bandar Bushehr;Bandar Nadiriya;Bandar-e Busahr;Bandar-e Bushehr;Bouchehr;Boxar;Buschehr;Buschir;Busehr;Busher;Bushir;Bushire;Liyan;Ram Ardashir;Reyshahr;bndr bwshhr;bwshhr;bwshihr
 Dar Bouazza|MA||33.515|-7.817|165|
-Tonk|IN||26.166|75.788|165|
-Saqqez|IR||36.250|46.273|165|
-Béchar|DZ||31.617|-2.217|165|
-Tam Kỳ|VN||15.574|108.474|165|
-Gölbaşı|TR||39.790|32.809|165|Goelbasi
-Francisco Morato|BR||-23.282|-46.745|165|
-Bima|ID||-8.460|118.727|165|
+Tonk|IN||26.166|75.788|165|Tonk City;dong ge;tank;tanka;tong ke;tongkeu;tonka;tonku;twnk;twnq
+Saqqez|IR||36.250|46.273|165|Saggiz;Saggız;Saghez;Saghghez;Sakez;Sakezo;Sakiz;Sakkiz;Saqez;Saqqez (2);Saqqiz;Saqqız;Sekkez;Seqiz;sa gai zi;saghiz;sakkeja;sakyz;saqiz;sqz;sqz (1);sqz (2)
+Béchar|DZ||31.617|-2.217|165|Basyar;Baszszar;Besar;Besaras;Beshar;Beshare;Bexar;CBH;Colomb-Bechar;Wilaya de Beshar;becara;becari;bei sha er;besharu;besyaleu;bshar;bshar  aljzayr;byshar
+Tam Kỳ|VN||15.574|108.474|165|TMK;Tam Ki;Tanky;tama ki;tamuki
+Gölbaşı|TR||39.790|32.809|165|Goelbasi;Gjol'bashi;Golbasi
+Francisco Morato|BR||-23.282|-46.745|165|Frankisko Morato
+Bima|ID||-8.460|118.727|165|BMU;Bim
 Mu-se|MM||23.997|97.901|165|
-Udupi|IN||13.335|74.746|165|
-Shahrud|IR||36.418|54.976|165|
-Banjaran|ID||-7.045|107.588|165|
-Thenali|IN||16.243|80.640|165|
-Mthatha|ZA||-31.589|28.784|165|
-Hengshan|CN||45.208|130.898|165|
-Slough|GB||51.509|-0.595|165|
-Bocoio|AO||-12.470|14.137|165|
-Port Saint Lucie|US|FL|27.294|-80.350|165|
+Udupi|IN||13.335|74.746|165|Ountoupi;Udipi;Udupis;Udupisa;awdwby;awdwpy;brahmavar;uddapi;udoupi;udpi;udupimandalam;uduppi;urupi;utuppi;wu du pi;xuthupi
+Shahrud|IR||36.418|54.976|165|Emamshahr;Imamshekhr;RUD;Sharud;aimamshahr;shahrwd;sharwd
+Banjaran|ID||-7.045|107.588|165|Bandjaran
+Thenali|IN||16.243|80.640|165|Andhra Paris;Tenali
+Mthatha|ZA||-31.589|28.784|165|UTT;Umtata;umutata;wu mu ta ta
+Hengshan|CN||45.208|130.898|165|Fendou;Hengshan Qu;Khehnshan
+Slough|GB||51.509|-0.595|165|Slau
+Bocoio|AO||-12.470|14.137|165|Bokoio;Sousa Lara;Sousa de Lara;Vila Sousa Lara
+Port Saint Lucie|US|FL|27.294|-80.350|165|Port Sint Lucie;Port St. Lucie;Port-Sent-Lusi
 Sītāpur|IN||27.562|80.683|164|
-Zenica|BA||44.202|17.904|164|
-Solingen|DE||51.173|7.085|164|
-Itapetininga|BR||-23.592|-48.053|164|
-Ðông Hà|VN||16.816|107.100|164|Dong Ha
-Corona|US|CA|33.875|-117.566|164|
-Ḩawallī|KW||29.333|48.029|164|
-Musoma|TZ||-1.500|33.800|164|
+Zenica|BA||44.202|17.904|164|Zenicja;jenicha;jenika;se nit sa;ze ni cha;zenika;zenitsa;zenitsua;znyka;znytsa;znyzh;zynyka;zynytsa
+Solingen|DE||51.173|7.085|164|Solich;ZIO;Zolin'nken;Zolingen;Zolingenas;Zolingene;jolling-gen;so ling ngein;suo lin gen;swlngn;zolingeni;zoringen;zwlynghn;zwlyngn
+Itapetininga|BR||-23.592|-48.053|164|Itapetinga;ZTP;yi ta pei di ning jia
+Ðông Hà|VN||16.816|107.100|164|Dong Ha;AQT;Dong Kha;Dong Na;GJong Ha;Thi Xa Dong Ha;Thi Xã Ðòng Hà;dam ha;daunga ha;donga ha;donha;dwng ha;dwnj ha;Đông Hà
+Corona|US|CA|33.875|-117.566|164|Circle City;Karona;Korona;South Riverside;ke luo na;kho ro na;kolona;korono;kwrwna;kwrwna  kalyfrnya;kwrwna  kalyfwrnya;kwrwna  kylyfwrnya;qwrwnh
+Ḩawallī|KW||29.333|48.029|164|Havalli;Hawali-nogra;Hawally;Hawaly;Khavalli;ha'oyali;havali;hawali;hawaliy;hawari;hwly
+Musoma|TZ||-1.500|33.800|164|MUZ;Mazama;Misoma;Musome;Muzoma;maswma;mu suo ma;mwswma
 Inisa|NG||7.849|4.330|164|
-Nazran|RU||43.226|44.773|164|
-Ilagan|PH||17.149|121.889|164|
-Port-Gentil|GA||-0.719|8.782|164|
-Bhadrāvati|IN||13.848|75.705|164|
-Santana de Parnaíba|BR||-23.444|-46.918|164|
-Hadano|JP||35.371|139.224|164|
-Piraeus|GR||37.942|23.646|164|
-Vapi|IN||20.372|72.905|164|
-Bournemouth|GB||50.720|-1.879|164|
-Sidon|LB||33.558|35.371|164|
-Caxias|BR||-4.859|-43.356|164|
+Nazran|RU||43.226|44.773|164|Imeni Kost-Khetagurova;Kazran;Kosta-Khetagurovo;Na'sar;Nana-Naa'sare;Nasran;Nazrane;Nazranj;Nazrano;Nesara;Poselok Nazran';najeulan;nazrani
+Ilagan|PH||17.149|121.889|164|alagan
+Port-Gentil|GA||-0.719|8.782|164|Mandji;POG;Port Zantilis;Port Zhantil;Port-Jantil;bwrt jntyl;poleujangti;porujanti;pwrt-gntyl;rang di er gang
+Bhadrāvati|IN||13.848|75.705|164|Bkhadravati
+Santana de Parnaíba|BR||-23.444|-46.918|164|Parnahyba;Parnaiba;Sant'Ana-de-Paranaiba
+Hadano|JP||35.371|139.224|164|Hadano-chhi;Hatano;Hatano-machi;Khadano;ha da noa;hadano si;hadanw;hadanw  kanagawa;qin ye;qin ye shi
+Piraeus|GR||37.942|23.646|164|El Pireo;El Pireu;Il Pireo;Le Piree;Lo Pireu;O Pireo;Peiraeus;Peiraia;Peiraias;Peiraiefs;Peiraieus;Peiraievs;Piraievs;Piraus;Pire;Pireas;Pireefs;Pirehj;Pirej;Pireja;Pirejas;Pireo;Pireu;Pireus;Pireusz;Piræus;bi lei ai fu si;byrayws;phiri xas;pileaseu;pireusu;pyrh
+Vapi|IN||20.372|72.905|164|Wapi;bapi;vappi;wapy;wpy
+Bournemouth|GB||50.720|-1.879|164|BOH;Bornmut;Bornmutas;Bornmuto;bo en mao si;bonmasu;bonmeoseu;bor nmath;bornmuti;bwrnmwth
+Sidon|LB||33.558|35.371|164|Cidono;QSQ;Saida;Sajda;Sayda;Sido;Sidona;Sidonas;Sidone;Sidoni;Sidun;Sydon;Szidon;si dxn;sidana;syda;zydwn
+Caxias|BR||-4.859|-43.356|164|Kashias;Kasias;Kasijasas;ka xi ya si
 ‘Ibrī|OM||23.226|56.516|163|
-Jomvu|KE||-3.986|39.608|163|
-Garissa|KE||-0.453|39.646|163|
-Moga|IN||30.814|75.169|163|
-Peterborough|GB||52.574|-0.248|163|
-Piedecuesta|CO||6.988|-73.050|163|
-Tongzhou|CN||39.904|116.662|163|
-Ludwigshafen am Rhein|DE||49.481|8.446|163|
-Lat Krabang|TH||13.722|100.785|163|
-Şalālah|OM||17.015|54.092|163|
-Büyükçekmece|TR||41.021|28.585|163|Bueyuekcekmece
-Rāj-Nāndgaon|IN||21.097|81.029|163|
-Aydın|TR||37.845|27.840|163|Aydin
-Envigado|CO||6.176|-75.592|163|
-Itapecerica da Serra|BR||-23.717|-46.849|163|
-Al-Junaynah|SD||13.453|22.447|163|
-Anbu|CN||23.449|116.681|163|
-McKinney|US|TX|33.198|-96.615|163|
-Mostaganem|DZ||35.931|0.089|163|
-Chirchiq|UZ||41.469|69.582|163|
-Bandar-e Māhshahr|IR||30.557|49.189|163|
-Leverkusen|DE||51.030|6.984|163|
-Pandi|PH||14.865|120.957|163|
-Capas|PH||15.331|120.590|163|
-Ning’er|CN||23.041|101.037|163|
-Haarlem|NL||52.381|4.637|163|
-Arnhem|NL||51.980|5.911|162|
-Nkongsamba|CM||4.955|9.940|162|
-El Vigía|VE||8.614|-71.657|162|
-Araucária|BR||-25.593|-49.410|162|
-Robertsonpet|IN||12.956|78.275|162|
-Kitale|KE||1.016|35.006|162|
-Suleja|NG||9.181|7.179|162|
-Pouso Alegre|BR||-22.230|-45.936|162|
-Taza|MA||34.210|-4.010|162|
-Oxford|GB||51.752|-1.256|162|
-Al Maţarīyah|EG||31.183|32.031|162|
-Kunduz|AF||36.729|68.857|162|
-Fengcheng|CN||34.704|116.587|162|
-Trảng Bàng|VN||11.030|106.358|162|
-Unnāo|IN||26.547|80.488|162|
-N'dalatando|AO||-9.298|14.912|162|
-Budaun|IN||28.038|79.127|162|
-Ōgaki|JP||35.350|136.617|162|
-Newport|GB||51.588|-2.998|162|
-Coquimbo|CL||-29.953|-71.339|161|
-Baubau|ID||-5.463|122.602|161|
-Đưc Trọng|VN||11.736|108.373|161|GJuc Trong
-Blitar|ID||-8.098|112.168|161|
-Alagoinhas|BR||-12.136|-38.419|161|
-KwaDukuza|ZA||-29.328|31.290|161|
-Miyakonojō|JP||31.733|131.067|161|
-Madhyamgram|IN||22.689|88.446|161|
-Lancaster|US|CA|34.698|-118.137|161|
-Rubtsovsk|RU||51.515|81.206|161|
-Tacheng|CN||46.745|82.958|161|
-Kindia|GN||10.057|-12.866|161|
-Tauranga|NZ||-37.686|176.167|161|
-Kalemie|CD||-5.947|29.195|161|
-Chatuchak|TH||13.829|100.559|161|
-San Juan de los Morros|VE||9.912|-67.354|161|
-Sayama|JP||35.853|139.412|161|
-Sullana|PE||-4.904|-80.685|161|
-'s-Hertogenbosch|NL||51.699|5.304|161|
-Szeged|HU||46.253|20.148|161|
-Malakal|SS||9.533|31.660|161|
-Chittoor|IN||13.211|79.096|161|
-Toledo|BR||-24.714|-53.743|161|
-Salamanca|MX||20.570|-101.198|161|
-Ban Khlong Prawet|TH||13.719|100.681|161|
-La Gi|VN||10.660|107.772|161|
-Anderlecht|BE||50.836|4.315|161|
-Mytishchi|RU||55.911|37.730|161|
-Delegación Cuajimalpa de Morelos|MX||19.369|-99.291|160|
-Hebron|PS||31.529|35.094|160|
-Camaragibe|BR||-8.022|-34.981|160|
-Mogi Guaçu|BR||-22.368|-46.946|160|
-Mejicanos|SV||13.724|-89.188|160|
-Trà Vinh|VN||9.947|106.342|160|
+Jomvu|KE||-3.986|39.608|163|Dzhomvu;Jumvu
+Garissa|KE||-0.453|39.646|163|GAS;Gaarisa;Garisa;galisa;garysa;garysa  knya;gharysa;jia li sa
+Moga|IN||30.814|75.169|163|Mogu;moka;mwga;mwga  pnjab
+Peterborough|GB||52.574|-0.248|163|Peterbrough;Petersborough;Petroburgum;Piterboras;Piterboro;XVH;bi de bo lei;pitabara;piteobeoleo;pytrbwrw
+Piedecuesta|CO||6.988|-73.050|163|Piedekuesta
+Tongzhou|CN||39.904|116.662|163|T'ung;T'ung-chen;T'ung-chou;T'ung-chou-ch'u;T'ung-chou-shih;T'ung-hsien;T'ung-hsien-chen;Tingchow;Tongxian;Tunchzhou;Tunsyan'
+Ludwigshafen am Rhein|DE||49.481|8.446|163|Ljudvigsgafen-na-Rejni;Ljudvigskhafen-na-Rejne;Lountvichschafen;Ludvigskhafen;Ludvigskhafen na Rajni;Ludwichshafe;Ludwigshafen;Ludwigshafen sul Reno;Luedviqshafen;Lüdviqshafen;lu de wei xi gang;ludaviksahaphena;luteubihiseuhapen;lwdfyghshafn;lwdwygshafn;rainis ludvigshapeni;rutovuihhisuhafen;rutovuihisuhafen
+Lat Krabang|TH||13.722|100.785|163|Amphoe Lat Kabang;Amphoe Lat Krabang;Khet Lat Krabang;Lartkrabang;Lat Kabang;Lat Kabing;ladkrabang
+Şalālah|OM||17.015|54.092|163|Al Kathir;As Salala;As Salalah;SLL;Salala;Salola;salalaha;salalahi;sarara;slalh;slalt
+Büyükçekmece|TR||41.021|28.585|163|Bueyuekcekmece;Buejuekdzhekmedzhe
+Rāj-Nāndgaon|IN||21.097|81.029|163|Radzhnandgaon;Raj Nandga
+Aydın|TR||37.845|27.840|163|Aydin;Aidin;Aidinas;Aidinio;Aidinion;Ajdin;Ajdun;Ajdyn;Ajdın;Aytin;CII;Guesel Hissar;Guezel Hissar;Guezelhisar;Güsel Hissar;Güzel Hissar;Güzelhisar;Tralleis;Tralles;Tralli;a'idina;ai deng;aidini;aidoun;ayadina;aydn;aydyn;aywdn
+Envigado|CO||6.176|-75.592|163|Ehnvigado;Envigadas;anwygadw;aymbygadw;en wei jia duo
+Itapecerica da Serra|BR||-23.717|-46.849|163|Itapecerica;Itapeserika-da-Serra
+Al-Junaynah|SD||13.453|22.447|163|Aj Jinena;Al Geneina;Al Jeneina;Al Jinena;Al'-Dzhunajna;Al-Dschunaina;Al-Dzunajna;EGN;El DZunajna;El Geneina;Geneina;ala-juna'inaha;ala-junaina;aljnynh;aljnynt;arujunaina
+Anbu|CN||23.449|116.681|163|An-pu;Anbu Zhen
+McKinney|US|TX|33.198|-96.615|163|DTX;Mak-Kinni;Makini;maekini;mai jin ni;makkini;makkyny
+Mostaganem|DZ||35.931|0.089|163|MQV;Mastaganeam;Mostaganemas;Mustaghanam;Mustaghanim;mosataganema;mostaganema;mostaghanemi;mosutaganemu;mstaghanm;mstghanm;mu si ta jia nai mu
+Chirchiq|UZ||41.469|69.582|163|Chirchik;Chyrchyk;Circig;Circik;Circikas;Tchirtchik;Tjirtjik;Tschirtschik;chileuchikeu;chiruchiku;chyrchyq;chyrchyq  azbkstan;qi er qi ke;tshyrtshyq
+Bandar-e Māhshahr|IR||30.557|49.189|163|Bandar Ma'sbur;Bandar Ma'shur;Bandar Mah Sharh;Bandar Mah-Shahr;Bandar-Mashour;Bandar-e Ma'shur;Bandar-mashoor;Bar Andaz;Bender-Makhshekhr;MRX;Mah Shahr;Mashur;bndr mahshhr
+Leverkusen|DE||51.030|6.984|163|Laevverkuuse;Leberkouzen;Leverkuzen;Leverkuzenas;Leverkuzene;Lävverkuuse;ZOA;lbrqwzn;le fexr khu sein;lebeokujen;lei wo ku sen;lwrkwzn;lyfrkwzn;lywrkwsn;rebakuzen
+Pandi|PH||14.865|120.957|163|Panda
+Capas|PH||15.331|120.590|163|Bayan ng Capas;Capaz;Kapas
+Ning’er|CN||23.041|101.037|163|Niner;Ning-erh;Ning-erh-chen;Ning-erh-hsien;P'u-erh;Pu'er;Pu-erh-pu;Puerhfu
+Haarlem|NL||52.381|4.637|163|Chaarlem;Garlem;Haarlemo;Haarlim;Harlem;Harlema;Harlemas;Harlemum;Khaarlem;Kharlem;ha lei mu;haarlemi;haleulleom;haralema;harlama;harlm;haruremu
+Arnhem|NL||51.980|5.911|162|Arecanum;Arnem;Arnema;Arnheim;Arnhemas;Arnhemia;Arnhim;Gemeen Arnem;ZYM;a na mu;aleunheom;anemu;aranahema;arnahema;arnemi;arnhm;arnhym;arnm
+Nkongsamba|CM||4.955|9.940|162|NKS;Nkongsomba
+El Vigía|VE||8.614|-71.657|162|Ehl'-Vikhija;VIG
+Araucária|BR||-25.593|-49.410|162|Araukarija
+Robertsonpet|IN||12.956|78.275|162|Roberconpet;rabartasana peta;rabartsan pete;rapartcanpettai;robartasanapeta
+Kitale|KE||1.016|35.006|162|KTL;ji ta lai;kitare;kytalh  knya
+Suleja|NG||9.181|7.179|162|Abudzha;Abuja;Sulaija;Suleija
+Pouso Alegre|BR||-22.230|-45.936|162|PPY;Pozu-Alegri;Puzu Alegri;bo su a lai ge li;pa'uso alegre;po su xa lek ri
+Taza|MA||34.210|-4.010|162|ta zha;tazh;tazt
+Oxford|GB||51.752|-1.256|162|Ath nan Damh;OExnafurda;OXF;Oksfard;Oksford;Oksforda;Oksfordas;Oksfordo;Oksfuords;Oxenaford;Oxenaforda;Oxenford;Oxnaford;Oxneford;Oxonia;Oxonium;Oxphorde;Rhedicina;Rhydychen;Rysoghen;Uxavad;Uxavað;akasaforada;akcuportu;aksaphorda;aksfwrd;awksfwrd;niu jin;ogseupeodeu;okkusufodo;oksapharda;oksaphorda;okspordi;x xksf xrd;Öxnafurða
+Al Maţarīyah|EG||31.183|32.031|162|El Mataria;El-Matariya;Matarieh;Matarijja;almtryt
+Kunduz|AF||36.729|68.857|162|Kondoz;Konduz;Kundus;Kunduz khot;Kunduzas;Qonduz;Qunduz;Shahr-e Qondoz;UND;kantacu;kndwz;kndz;kuduza;kun dou shi;kundouzu;kunduja;kundujeu;kunduza;qndwz;qndz
+Fengcheng|CN||34.704|116.587|162|Fehnchehn;Feng;Feng-hsien;Fengxian
+Trảng Bàng|VN||11.030|106.358|162|Changbang
+Unnāo|IN||26.547|80.488|162|Unao
+N'dalatando|AO||-9.298|14.912|162|Dalatando;NDF;Ndalatanda;Salazar;Vila Salazar;Villa Salazar;aina'dalatando;ayndalatandw;ena'dalatando;ndalatandw;ndaratando;nidalatanido
+Budaun|IN||28.038|79.127|162|Badajun;Badaun;badanyu;badauna;badayum;bu dao en;budauna;patavun
+Ōgaki|JP||35.350|136.617|162|Oaki;Ogaki-chhi;awgaky  gyfw;awghaky;da yuan;da yuan shi;ogaki si
+Newport|GB||51.588|-2.998|162|Casnewydd;N'jupart;N'juport;Newport (Wales);Niouport;Niuportas;Novus Burgus;Nuporta;Nyuport;Trefdraeth;XNE;n'yuporta;niu bo te;niw phxrt;nyupoteu;nyupoto;nywbwrt;nywpwrt
+Coquimbo|CL||-29.953|-71.339|161|COW;Ciudad de Coquimbo;Kokimbas;Kokimbo;Kukimpu;Mkoa wa Coquimbo;ke jin bo;kokinbo;kwkwymbw
+Baubau|ID||-5.463|122.602|161|BUW;Baoebaoe;Boetoeng;Boeton;Buton;Butung
+Đưc Trọng|VN||11.736|108.373|161|GJuc Trong;Duc Trong;Dyk Trong;Lien Nghia
+Blitar|ID||-8.098|112.168|161|Belitar;Kota Blitar
+Alagoinhas|BR||-12.136|-38.419|161|Alagoin'jas;Alagoinjasas;QGS;a la ge yi ni ya si;alago'inahasa;alagoniasi
+KwaDukuza|ZA||-29.328|31.290|161|Kvadukuza;Stanger;Stanger Station
+Miyakonojō|JP||31.733|131.067|161|Mijakonodzh'o;Mijakonodzjo;Mijakonojo;Mijakonođo;Miyakonozyo;Miyakonozyo-chhi;dou cheng;dou cheng shi;mi ya koa noa co;miyakonojo si;myakwnwjw;myakwnwjw  myazaky
+Madhyamgram|IN||22.689|88.446|161|Maddham Gram;Madkhjamgram;ma di ya mu ge la mu;madhyagrama;madhyamagrama
+Lancaster|US|CA|34.698|-118.137|161|Lankaster;Lankastur;WJF;lan kai si te;lankstr;lnkstr  kalyfrnya;lnqstr;lyancestara;rankasuta
+Rubtsovsk|RU||51.515|81.206|161|Roebtsovsk;Roubtsovsk;Rubcousk;Rubcovs'k;Rubcovska;Rubcovskas;Rubcowsk;Rubtovsk;Rubzowsk;Rupcovsk;Rustovsk;lu bu zuo fu si ke;lubchobseukeu;ruputsuofusuku;rwbtswfsk;rwbtswwsk
+Tacheng|CN||46.745|82.958|161|Ch'ukuchak;Chochek;Chuguchak;Chuguchalk;Chuguchuk;Qoqek;T'a-ch'eng-chen;T'a-ch'eng-hsien;T'a-erh-pa-ha;T'a-erh-pa-ha-t'ai;TCG;Tachen;Tacheng Xiang;Tachzn;Tahcheng;Tancheng;Tarbagatai;Tchougoutchak;Tchuruchak;ta cheng shi
+Kindia|GN||10.057|-12.866|161|Kindla
+Tauranga|NZ||-37.686|176.167|161|TRG;Tauranga-moana;ta'iranga;tao lang jia;taranga;taulang-ga;taywranga
+Kalemie|CD||-5.947|29.195|161|Albertstad;Albertville;FMI;Kalemi;Kalemije;ka lai mi;kallemi;karemi
+Chatuchak|TH||13.829|100.559|161|ctucakr
+San Juan de los Morros|VE||9.912|-67.354|161|San Juan de los Moros;San-Khuan-de-los-Morros;san khwan dy lws mwrws
+Sayama|JP||35.853|139.412|161|Irumagawa;Sajama;Sayama-chhi;sayama si;sayama  saytama;xia shan;xia shan shi
+Sullana|PE||-4.904|-80.685|161|Sul'jana;Sulana;su ya na;suliana;swyana
+'s-Hertogenbosch|NL||51.699|5.304|161|'s Bosch;Bois-le-Duc;Bolduque;Boscoducale;De Bosk;Den Bosch;Hertogenbosch;Herzogenbusch;Khertogenbos;NL416;NL_GM0796;Oeteldonk;Sertogenbos;Silva Ducis;haratojanabosa;haritojeniboshi;hartojenabosa;herutohenbosu;hrtwjn bwsh;hrtwkhnbwsh
+Szeged|HU||46.253|20.148|161|Kiskundorozsma;QZD;Seged;Segedin;Seghedin;Seghedino;Szegedin;Szeghed;Tape;skdyn
+Malakal|SS||9.533|31.660|161|MAK;Malakalis;ma la ka er;malakala;mallakal;marakaru;mlakal;mlkal
+Chittoor|IN||13.211|79.096|161|Chittor;Chittur;Chitturu;chtwr;cittara;cittur;cittura;citturu;citura;qi te tuo ao er;shytwr
+Toledo|BR||-24.714|-53.743|161|TOW
+Salamanca|MX||20.570|-101.198|161|Ciudad Salamanca;Salamanka;salamanka  gwanakhwatw;slamanka  gwanakhwatw;slamnka
+Ban Khlong Prawet|TH||13.719|100.681|161|Ban Khlong Pravet;Klong Pra Wek
+La Gi|VN||10.660|107.772|161|La Ghi;Lag;la gy;la jy;laji;luo yi shi she;raji
+Anderlecht|BE||50.836|4.315|161|Anderlacum;Anderlech;Anderleht;Anderlek;Anderlekht;Anderlihto;Brussel (Anderlecht);Bruxelles (Anderlecht);an de lai he te;andeoleheuteu;anderurehito;andrlkht;andrlsht;xandexr lekht
+Mytishchi|RU||55.911|37.730|161|Mitischi;Mitisci;Mitishchi;Mitishhi;Mitisi;Mitisxi;Mityiscsi;Miytisci;Motistsi;Mycishchy;Mytichtchi;Mytischtschi;Mytisci;Mytisciai;Mytishhi;Mytishi;Mytisjtji;Mytisjtsji;Mytistsi;Mytiszczi;Mıtişi;Mıytişçi;maytshy;mei ji xi;mitisichi;muitishi;muy thich chi;mytyshchy
+Delegación Cuajimalpa de Morelos|MX||19.369|-99.291|160|Cuajimalpa;Cuajimalpa de Morelos;Guajimalpa
+Hebron|PS||31.529|35.094|160|Al Khalil;Chevrona;El Halil;El Khalil;El Khulil;Habrun;Hebrom;Hebronas;Hebroni;Hevron;Khalil';Khalil-el-Rahman;Khebron;Kheuron;Khevron;alkhlyl;epiron;hbrwn;hebarana;hebeulon;hebrona;heburon;hi brxn;xi bo lun
+Camaragibe|BR||-8.022|-34.981|160|Kamaragibe
+Mogi Guaçu|BR||-22.368|-46.946|160|Mogy Guassu;Moji-Guacu;Mozhi-Guasu;mo ji gua su;mogi guraaku
+Mejicanos|SV||13.724|-89.188|160|Mekhikanos;Mexicanos
+Trà Vinh|VN||9.947|106.342|160|PHU;Phu Vinh;Thanh pho Tra Vinh;Tkhan' Fo Tra Vin';Tra Vin;tan fw tra wynh;tana pho tra vina;tanfotorabin;thanh fw tra fyn;thanha pho tra vinha;thantha pho tra bhinaha
 Parepare|ID||-4.013|119.626|160|
-Jāmuria|IN||23.705|87.079|160|
-Koudougou|BF||12.252|-2.367|160|
-Taunggyi|MM||20.789|97.038|160|
-Dhamār|YE||14.543|44.405|160|
-Ash Sharqāt|IQ||35.517|43.228|160|
-Uzhhorod|UA||48.624|22.295|160|
-Dijon|FR||47.313|5.014|160|
-Salavat|RU||53.383|55.911|160|
-Ede|NG||7.736|4.435|160|
-Sukrah|TN||36.877|10.247|160|
-Manzanillo|MX||19.117|-104.342|160|
-Jalapa|GT||14.635|-89.991|160|
-Paech’ŏn-ŭp|KP||37.993|126.301|160|
-Cary|US|NC|35.792|-78.781|160|
-Tahoua|NE||14.889|5.269|159|
-Alexandria|US|VA|38.805|-77.047|159|
-Tuxtepec|MX||18.088|-96.125|159|
-Puthia|BD||24.365|88.834|159|
-Paris 16 Passy|FR||48.864|2.277|159|
-Zhicheng|CN||30.296|111.505|159|
-Ang Mo Kio New Town|SG||1.380|103.840|159|
-Limuru|KE||-1.114|36.642|159|
-San Miguel del Padrón|CU||23.095|-82.327|159|
-Tarija|BO||-21.535|-64.730|159|
-Patos de Minas|BR||-18.579|-46.518|159|
-Oldenburg|DE||53.140|8.215|159|
-Paris 17 Batignolles-Monceau|FR||48.883|2.322|159|
-Matsusaka|JP||34.579|136.537|159|
-Catamarca|AR||-28.470|-65.785|159|
-Tochigi|JP||36.383|139.733|159|
-Bordj Bou Arreridj|DZ||36.074|4.761|159|
-Dīla|ET||6.417|38.317|159|
-Jaigaon|IN||26.848|89.376|159|
-Atibaia|BR||-23.117|-46.550|159|
-Batāla|IN||31.809|75.203|159|
-Grenoble|FR||45.179|5.715|159|
-Sāmarrā’|IQ||34.196|43.886|159|
-Tempe Junction|US|AZ|33.414|-111.943|158|
-Palmdale|US|CA|34.579|-118.116|158|
-George Town|MY||5.411|100.335|158|
-El Achir|DZ||36.064|4.627|158|
-Hayward|US|CA|37.669|-122.081|158|
-Orai|IN||25.990|79.453|158|
-Thốt Nốt|VN||10.272|105.534|158|
-Gweru|ZW||-19.450|29.817|158|
-Abaetetuba|BR||-1.718|-48.883|158|
+Jāmuria|IN||23.705|87.079|160|Dzhamuria;Jaykayanagar;Jaykaynagar
+Koudougou|BF||12.252|-2.367|160|Kondougou;Kudugu;Kuduguo;khu du ku;kudougu;kwdwghw;kwdwgw
+Taunggyi|MM||20.789|97.038|160|Taundzhi;Taundzi;Taundzis;Taunggi Mong;Taunji;dong zhi;ta'ungi;ta'ungyi;taungji;tawngyy;tawnjy;txng yi
+Dhamār|YE||14.543|44.405|160|DMR;Damar;Damari;Damor;damaru;dhamara;dhmar
+Ash Sharqāt|IQ||35.517|43.228|160|Ash Sharkat;Sharqat;alshrqat
+Uzhhorod|UA||48.624|22.295|160|Oezjhorod;Oujhorod;UDJ;Ujgorod;Ujhorod;Ujhorodo;Ujqorod;Ungvar;Ungwar;Uschgorod;Uschhorod;Uzgorod;Uzhgarad;Uzhgorod;Uzhorod;Uzhorodas;Uzhorodum;Uzjhorod;awzhhwrwd;ujuholodeu;ujuhorodo;uzhgorodi;wu ri huo luo de
+Dijon|FR||47.313|5.014|160|DIJ;Digion;Digione;Digono;Divio;Diviodunum;Dizhon;Dizon;Dizona;Dizonas;Dyzhon;Ntizon;di rong;dichng;dijam;dijom;dijong;dizhoni;dyjwn;dyzhwn;dyzwn
+Salavat|RU||53.383|55.911|160|Salauat;Salavat i Russland;Salavata;Salavatas;Salawat;Saławat;Szalavat;sa la wa te;salafat;salawat  rwsyh;saravuato
+Ede|NG||7.736|4.435|160|Edde
+Sukrah|TN||36.877|10.247|160|La Soukra;Soukra;skrt
+Manzanillo|MX||19.117|-104.342|160|Cozcatlan;Mansanil'o;ZLO;man sa ni yue;mansaniyo;manzanylw;mnsnyw
+Jalapa|GT||14.635|-89.991|160|Khalapa
+Paech’ŏn-ŭp|KP||37.993|126.301|160|Hakusen;Paech'on;Paekch'on;Paekch'on-up;Pakch'on;Peachon;baecheon-eub
+Cary|US|NC|35.792|-78.781|160|Kehri;Keri;Keris;Pages Siding;Pages Tavern;Pages Turnout;ka rui;kary;keli;kry  karwlynay shmaly;kyry  shmaly kyrwlayna
+Tahoua|NE||14.889|5.269|159|THZ;Tahua;Takhoa;Takhua;ta wa;tahau'a;taho'a;tahoya;tahwa;taua
+Alexandria|US|VA|38.805|-77.047|159|Aleksandri;Aleksandrija;Alexandria City;Allexandria;Belhaven;Belle Haven;Bellhaven;Chincoteague Creek;Gincatic Creek;Guicatic Run;alaskndryt;alksandrya  wyrjynya;allegsandeulia;arekusandoria;ya li shan de li ya
+Tuxtepec|MX||18.088|-96.125|159|San Juan Bautista;Tustepekas
+Puthia|BD||24.365|88.834|159|Putkhija
+Paris 16 Passy|FR||48.864|2.277|159|16e Arrondissement;16eme Arr;16eme arrondissement;Arrondissement de Passy;Paris 16;Paris 16e;Passi;Passy;XVIe
+Zhicheng|CN||30.296|111.505|159|Chi-Kiang;Chih-ch'eng;Chih-chiang;Chih-chiang-chen;Chih-chiang-hsien;Chihkiang;Chihkianghsien;Zhichehn;Zhicheng Zhen
+Ang Mo Kio New Town|SG||1.380|103.840|159|AMK;Ang Mo Kio;Ang Mo Kio Novyj gorod;hong mao qiao
+Limuru|KE||-1.114|36.642|159|li mu lu;lymwrw;rimuru
+San Miguel del Padrón|CU||23.095|-82.327|159|San Migel Del Padron
+Tarija|BO||-21.535|-64.730|159|Ciudad Tarija;TJA;Taricha;Tarikha;Tarixa;ta li ha;tariha;taryja;tarykha
+Patos de Minas|BR||-18.579|-46.518|159|POJ;Patos;Patus-di-Minas;pa tu si di mi na si;patosa de minasa
+Oldenburg|DE||53.140|8.215|159|Aldenboarch;Aldinborg;Byen Oldenburg;Ol'dehnburg;Oldemburgh;Oldemburgo;Oldenboerj;Oldenbourg;Oldenburg (Oldenburg);Oldenburgas;Oldenburgo;Oldenburgum;Oldenbörj;Ollnborg;Ooldenbuurich;ao er deng bao;awldnbwrg;awldnbwrgh;oldenbuleukeu;oldenburgi;orudenburuku
+Paris 17 Batignolles-Monceau|FR||48.883|2.322|159|17e Arrondissement;17eme Arr;Batignolles;Batignolles-Monceau;Batin'ol' (kvartal);Paris 17;Paris 17e;XVIIe
+Matsusaka|JP||34.579|136.537|159|Macusaka;song ban;song ban shi
+Catamarca|AR||-28.470|-65.785|159|CTC;Katamarka;ka ta ma ka;katamaraka;katamarika;kyatamarka;qtmrqh
+Tochigi|JP||36.383|139.733|159|Lungsod ng Tochigi;Totigi;Totigi-chhi;dochigi si;li mu;li mu shi;twchygy;twtshyghy
+Bordj Bou Arreridj|DZ||36.074|4.761|159|Bordj Bou Arerridj;Bordzh-Bu-Arreridzh;Borj Bu Arrerij;Burdz Bu Urajridz;QBJ;boraja bu arerija;borja bu arerija;borja bu arrerija
+Dīla|ET||6.417|38.317|159|Dilla
+Jaigaon|IN||26.848|89.376|159|Dzhajgaon
+Atibaia|BR||-23.117|-46.550|159|Atibaja;QTA;a di ba ya;achibaia shi;atiba'iya
+Batāla|IN||31.809|75.203|159|Butala
+Grenoble|FR||45.179|5.715|159|GNO;Gratianopolis;Grehnobl';Grelibre;Grenobel;Grenobl;Grenoblis;Grenoblo;Grenobul;Nkrenompl;Qroenobl;Qrönobl;ge lei nuo bu er;geuleunobeul;ghrwnwbl;granobala;grenobala;grenobla;grenobli;grnwbl;grwnwbl;grynwbl;gurunoburu;kiranopil
+Sāmarrā’|IQ||34.196|43.886|159|Saimarreh;Samara;Samarrah
+Tempe Junction|US|AZ|33.414|-111.943|158|Tempe Dzhunkshen
+Palmdale|US|CA|34.579|-118.116|158|PMD;Palmdejl;balmdyl;palm dyl  kalyfrnya;pamadela;pamuderu;zong lu gu
+George Town|MY||5.411|100.335|158|Dzhordzhtaun;Dzordz Taun;Dzordztauna;Dzordztaunas;Gorgtauno;Khiau-chhu-su;PEN;Penang;Pinang;Pinang George Town;cxrc thawn;jaraja ta'una;jarj tavun;jarja ta'una;jojitaun;jorja ta'una;jrj tawn pnang;jwrj tawn;jwrj twn;qiao zhi shi
+El Achir|DZ||36.064|4.627|158|alyshyr
+Hayward|US|CA|37.669|-122.081|158|Cheigouarnt;Gejvard;HWD;Hayward Station;Hayward's;Haywards Station;Haywood;Heivordas;Hejvorda;Hejvordo;Heyvard;Heyvord;Khejurd;Khejvard;hai wo de;haivard;hayward  kalyfwrnya;he'oyarda;heiwado;heiwodeu;hevard;hevarda;hey weird;heyvartu;hyward  kalyfrnya;hyywwrd;xi huo
+Orai|IN||25.990|79.453|158|Oraj (gorod)
+Thốt Nốt|VN||10.272|105.534|158|Tho Not;Tot Not
+Gweru|ZW||-19.450|29.817|158|GWE;Gveru;Gvru;Gwelo;gaveru;gberu;guueruu;gwyrw;jwyrw
+Abaetetuba|BR||-1.718|-48.883|158|Abaete
 Panguíla|AO||-8.693|13.449|158|
-Chom Thong|TH||13.677|100.484|158|
-Sunggal|ID||3.576|98.615|158|
-Salzburg|AT||47.799|13.044|158|
-Diourbel|SN||14.648|-16.244|158|
-Ueda|JP||36.403|138.282|157|
-Aberdeen|HK||22.248|114.153|157|
-Salinas|US|CA|36.678|-121.656|157|
-Cuautla|MX||18.813|-98.955|157|
-Perbaungan|ID||3.568|98.956|157|
-Nong Chok|TH||13.856|100.862|157|
-Ussuriysk|RU||43.805|131.957|157|
-Arif Wala|PK||26.325|66.296|157|
-Nanpiao|CN||41.098|120.748|157|
-Livorno|IT||43.544|10.326|157|
-Río Cuarto|AR||-33.130|-64.353|157|
-Harar|ET||9.314|42.118|157|
-Tiraspol|MD||46.843|29.628|157|
-Enfield Town|GB||51.651|-0.085|157|
-Westonaria|ZA||-26.319|27.649|157|
-Lizhi|CN||29.703|107.395|157|
-Hitachi-Naka|JP||36.397|140.535|157|
-Saharsa|IN||25.875|86.596|157|
-Qalyub|EG||30.179|31.206|156|
-Escuintla|GT||14.301|-90.788|156|
-Marbella|ES||36.515|-4.886|156|
-Ereğli|TR||37.513|34.047|156|
-Batu Pahat|MY||1.855|102.933|156|
-Sitiawan|MY||4.217|100.700|156|
+Chom Thong|TH||13.677|100.484|158|Chom Tong;cxmthxng
+Sunggal|ID||3.576|98.615|158|Sungal
+Salzburg|AT||47.799|13.044|158|Estado de Salzburgo;Ijolati Zaltsburg;Lungsod ng Salzburg;SZG;Saizburg;Salcburg;Salcburk;Salisburgh;Salisburgium;Salisburgo;Salisburgu;Salisburgum;Saltsmpournk;Saltzburg;Salzborg;Salzbourg;Salzburgi liidumaa;Salzburgo;Salzbursko;Sałisburgo;Zal'cburg;Zalcburga;Zalcburgas;Zaltsburq;chai er ci bei ge;jalcheubuleukeu;jaltsaburga;sa er ci bao;sa er si bao;salajaburga;salazabaraga;saljhabarga;sals bur k;salzaborga;salzbrg;salzbwrgh;zaltsburgi;zaltsbwrg;zarutsuburuku;zlzbwrg
+Diourbel|SN||14.648|-16.244|158|Diourbei;Diurbel;Diurbelis;Jurbel;di'orabela;di'urabela;diuleubel;diuruberu;diyurabela;dywrbl;dywrbyl;jiu er bei lei
+Ueda|JP||36.403|138.282|157|Oweda;Ueda-chhi;Uehda;awyda  naganw;shang tian;shang tian shi;ueda si;ywyda
+Aberdeen|HK||22.248|114.153|157|Aberdeen Harbour;Aberdin;Aburdijn;Heung Kong Tsai;Shekpaiwan;abrdyn;aebeodin;xiang gang zi
+Salinas|US|CA|36.678|-121.656|157|SNS;Salinae;sa li na si;salinasa;sallinaseu;salynas;salynas  kalyfrnya;sarinasu
+Cuautla|MX||18.813|-98.955|157|Cuautla Morelos;Kuautla
+Perbaungan|ID||3.568|98.956|157|Baoengan;Baoengar;Baungan
+Nong Chok|TH||13.856|100.862|157|Amphoe Nong Chok;Ban Nong Chok;Hnohng Chohk;Hnongchok;Naung Chauk;hnxngcxk
+Ussuriysk|RU||43.805|131.957|157|Lungsod ng Ussurijsk;Nikol'sk-Ussuriyskiy;Nikolaevsk-Ussuri;Oessoeriejsk;Ussuriisk;Ussurijsk;Ussuryjsk;Usszurijszk;Voroshilov;usuliseukeu;usurisuku;wu su li si ke
+Arif Wala|PK||26.325|66.296|157|Arif Uala
+Nanpiao|CN||41.098|120.748|157|Pien-lien-tzu
+Livorno|IT||43.544|10.326|157|Alikurna;Labro;Leghorn;Levuorno;Liborno;Liorna;Livorn;Livornas;Livornoy;Livornu;Livourne;lybwrnw;lyfwrnw;rivuoruno
+Río Cuarto|AR||-33.130|-64.353|157|Ciudad de Rio Cuarto;RCU;Rio Kuartas;Rio Kuarto;Rio Kvarto;li ao kua er tuo;liokualeuto;ri'o koyarto;ri'o ku'arato;riyo kuwarito;riyo kvarto;ryw kwartw;ryw kwartw  qrtbt
+Harar|ET||9.314|42.118|157|Charar;Harar Jugol;Hararas;Harer;Harrar;Kharar;Kharehr;Kharer;ha lei er;halaleu;harara;harari;hararu;hrr
+Tiraspol|MD||46.843|29.628|157|Ciraspal';Tiraspole;Tiraspoli;Tiraspolis;Tiraspolo;Tyraspol;di la si bo er;ti ras pxl;tilaseupol;tirasapala;tirasapola;tiraspola;tirasupori;tyrasbwl;tyraspwl;tyrspwl
+Enfield Town|GB||51.651|-0.085|157|Ehnfild;Enfield
+Westonaria|ZA||-26.319|27.649|157|Vestonarija
+Lizhi|CN||29.703|107.395|157|Fuling Qu;Lizhi Jiedao
+Hitachi-Naka|JP||36.397|140.535|157|Khitachinaka;Khitatinaka;hitachinaka shi
+Saharsa|IN||25.875|86.596|157|Sakharsa;cakarca;sa ha er sa;sahaleusa;saharasa;saharusa;sharsa
+Qalyub|EG||30.179|31.206|156|Kal'jub;Kalyub;Qaliub;qlywb
+Escuintla|GT||14.301|-90.788|156|Ehskuintla;Esquintla;esukuintora
+Marbella|ES||36.515|-4.886|156|Marbel'ja;Marbela;Marbellja;Marbelya;Marvegia;QRL;ma bei la;maleubeya;marbla;marbya;marbyla;maruberya
+Ereğli|TR||37.513|34.047|156|Arakli;Cybistra;Ehregli;Erakleia;Erekli;Ereyil;Heraclea;Heraclea Minoa;Heracleia Minoa;Herakleia;Heraklia;Konyaereglisi;ai lei li;arghly
+Batu Pahat|MY||1.855|102.933|156|Bandar Penggaram;Batu-Pakhat (gorod)
+Sitiawan|MY||4.217|100.700|156|SWY;Simpang Ampat;Sitiavan
 Mariveles|PH||14.434|120.486|156|
-San Pablo de las Salinas|MX||19.666|-99.090|156|
-Lampang|TH||18.292|99.493|156|
-York|GB||53.958|-1.083|156|
-Bạc Liêu|VN||9.294|105.728|156|
-Juja|KE||-1.101|37.013|156|
-Nek’emtē|ET||9.083|36.550|156|
-Örebro|SE||59.274|15.207|156|OErebro
-Al Miqdādīyah|IQ||33.979|44.937|156|
-Katsuta|JP||36.383|140.533|156|
-Malabo|GQ||3.756|8.782|156|
-Vidisha|IN||23.526|77.811|156|
-Tuy Hòa|VN||13.095|109.321|156|
-Yizhou|CN||24.500|108.667|156|
-Xinqiao|CN||31.065|121.308|156|
-Sunnyvale|US|CA|37.369|-122.036|156|
-Tema|GH||5.670|-0.017|156|
-Yichun|CN||47.721|128.875|156|
-Đức Phổ|VN||14.814|108.959|156|GJuc Pho
-San Martin Texmelucan de Labastida|MX||19.284|-98.439|156|
-Ar Ramthā|JO||32.559|36.008|156|
-Hanumāngarh|IN||29.582|74.329|156|
-Zemun|RS||44.846|20.401|156|
-Telford|GB||52.677|-2.449|156|
-Kisi|NG||9.083|3.852|156|
-Nilópolis|BR||-22.808|-43.414|156|
-Villa Canales|GT||14.483|-90.534|155|
-Guyong|PH||14.836|120.978|155|
-Settat|MA||33.001|-7.617|155|
-Brusque|BR||-27.098|-48.913|155|
-Paço do Lumiar|BR||-2.532|-44.108|155|
-Jampur|PK||29.642|70.595|155|
+San Pablo de las Salinas|MX||19.666|-99.090|156|Salinas;San Pablo;San Pablo de Salinas
+Lampang|TH||18.292|99.493|156|Amphoe Muang Lampang;Amphoe Mueang Lampang;Changwat Lampang;Changwat Muang Lampang;LPT;Lakhon;Lakhon Lampang;Lampangas;Lampanq;Muang Lakhon Lampang;Muang Lampang;Muang Nagorn Lambang;Muang Nakon Lampang;Mueang Lampang;Nakawn;Nakawn Lampang;Nakhon Lampang;Nakon Lampang;Nakorn Lampang;lamapanga;lampanga;lamppang;lapang;lmpang;lyampam;lympyng;ranpan;thesbal nkhr lapang
+York|GB||53.958|-1.083|156|Aebura;Eabhrac;Eabhraig;Eboracum;Efrog;Eoforwic;Everoui;Evrek;Giork;Jork;Jorka;Jorkas;Jorko;Jorvik;QQY;York (England);yark;yokeu;yoku;yorka;yue ke;ywrk;ywrq;yxrk
+Bạc Liêu|VN||9.294|105.728|156|Bac-Lien;Bach Lieu;Bak Lieu;Bakl'eu;Thanh Pho Bac Lieu;Vinh Loi
+Juja|KE||-1.101|37.013|156|Dzhuja
+Nek’emtē|ET||9.083|36.550|156|Lakemti;Lechempte;Lechempti;Lechemti;Lechenti;Lehempti;Lekempti;Lekemt;Lekemte;Lekemti;NEK;Nak'amet;Nakamti;Nakempti;Naqamet;Naqamti;Nehkehmte;Nekempt;Nekempte;Nekempti;Nekemt
+Örebro|SE||59.274|15.207|156|OErebro;Ehrebru;Ehrehbru;Erebro;Erebru;Erempro;Jorebru;OErebro kommuna;OErebro  Isvec;ORB;Orebrogia;arybrw;awrbrw;awrybrw;e lei bu lu;erebre;ereburu;oelebeulo;xex re bru;Örebro kommuna;Örebro  İsveç;Ørebro
+Al Miqdādīyah|IQ||33.979|44.937|156|Muktadija;Muqdadiyah;Shahraban;Shahroban;almqdadyt
+Katsuta|JP||36.383|140.533|156|Kacuta
+Malabo|GQ||3.756|8.782|156|Ciudad de Malabo;Malaba;Malabas;Malampo;Port Clarence;Rev Malebo;SSG;Santa Isabel;malabw;malapo;mallabo;marabo;mlabw
+Vidisha|IN||23.526|77.811|156|Bhilsa;Vidisa;Vintisa;bidisa;bidisya;fydysha;pi di sha;vitisa;vuidisha;wdysha;wei di si ha;wydysh
+Tuy Hòa|VN||13.095|109.321|156|Chau Thanh;TBB;Thanh pho Tuy Hoa;Thuy Hoa;Toy Hoa;Tuikhoa;Tuj Khoa;sui he shi;touihoa;tu'e ho'a;tu'i hoya;tuya ho'a;tuyi howa;twy hwa;twyy hwa
+Yizhou|CN||24.500|108.667|156|Ch'ing-yuan;Ch'ing-yuan-chen;Czizhou;I-shan;I-shan-hsien;I-shan-hsien-ch'eng;Kingyuan;Qingyuan;Yishan
+Xinqiao|CN||31.065|121.308|156|Hsin-ch'iao;Hsin-ch'iao-chen;Sinciao;Xinqiao Zhen
+Sunnyvale|US|CA|37.369|-122.036|156|Encinal;Snivejl;Sanivejl;Sannivejl;saniberu;sanivela;sannibhela;sanyfal;sen ni wei er;seonibeil;snywyl
+Tema|GH||5.670|-0.017|156|Tehma;Temma;Toma;the ma;tma;tmh;tyma
+Yichun|CN||47.721|128.875|156|I-cchun;I-chhun-chhi;I-chung;Ichun';LDS;Y Xuan;Yichun i Heilongjiang;ichun si;ichuni;yaychan;yi chun shi
+Đức Phổ|VN||14.814|108.959|156|GJuc Pho;Duc Pho;Pho Duc;Zuk Fo
+San Martin Texmelucan de Labastida|MX||19.284|-98.439|156|San Martin;San Martin Texmelucan;Texmelucan
+Ar Ramthā|JO||32.559|36.008|156|Al ramtha;Ehr-Ramta;El Remteh;Er Remtha;Ramtha;alrmtha
+Hanumāngarh|IN||29.582|74.329|156|Khanumangarkh;Sadulgarh
+Zemun|RS||44.846|20.401|156|Opstina Zemun;Semlin;Semlino;Taurunum;Zemlen;Zimony;jemun;ze meng;zmwn
+Telford|GB||52.677|-2.449|156|Tehlfard;Telfordas;te er fu de;terufodo;tlfwrd
+Kisi|NG||9.083|3.852|156|Kishi
+Nilópolis|BR||-22.808|-43.414|156|ni luo bo li si;nilopolisa
+Villa Canales|GT||14.483|-90.534|155|Vil'ja Kanales;Villa Anales
+Guyong|PH||14.836|120.978|155|Gujong
+Settat|MA||33.001|-7.617|155|Azettad;Sattat;Setatas;sai ta te;setateu;sltat;stat
+Brusque|BR||-27.098|-48.913|155|Bruski;brusakuye;bu lu si ke
+Paço do Lumiar|BR||-2.532|-44.108|155|Pako Do Lumiar
+Jampur|PK||29.642|70.595|155|Dzhampur
 Port Louis|MU||-20.162|57.499|155|Bort Lois;Po-Loui;Por Loui;Port Lois;Port Louis Town;Port Lui;Port Luis;Port Luisas;Port Luiz;Port-Luiso;Portus Ludovici;Puerto Louis;bwr lwys;lu yi gang;phxrt hluys;porata lu'i;port luyis;porta lu'i;porta lu'isa;poteulu-iseu;potoruisu
-Kawanishi|JP||34.817|135.417|155|
-Thānesar|IN||29.973|76.832|155|
-Kajansi|UG||0.215|32.535|155|
-Al Ḩawāmidīyah|EG||29.900|31.250|155|
-Hassan|IN||13.007|76.096|155|
-Lianghu|CN||29.992|120.898|155|
-Kishangarh|IN||26.590|74.854|155|
-Birendranagar|NP||28.597|81.617|155|
-Dalūpura|IN||28.606|77.319|155|
-Guangshui|CN||31.620|113.998|155|
+Kawanishi|JP||34.817|135.417|155|Kauanishi;Kavanishi;Kavanisi;Kawanisi-chhi;chuan xi;chuan xi shi;gawanisi si;kawanyshy;kawanyshy  hywgw
+Thānesar|IN||29.973|76.832|155|Tannasar
+Kajansi|UG||0.215|32.535|155|KJJ
+Al Ḩawāmidīyah|EG||29.900|31.250|155|Al Khavamidijakh;El Hawamdeya;El-Hawamdiya;Hawamidyah
+Hassan|IN||13.007|76.096|155|Gasan;Hasszan;Khasan;ha sang;hacan;has'sana;hasan;hasana;hasanam;hsn
+Lianghu|CN||29.992|120.898|155|Lianghu Zhen;Ljankhu
+Kishangarh|IN||26.590|74.854|155|KQH;Kishangarkh;kil'ha harikrisanagarha;kisanagadha;kisanagara;kisanagarha
+Birendranagar|NP||28.597|81.617|155|Birendranagan;Birendranagara;bi lan de la na jia er;birendoranagaru;birenidiranagari;bryndrngr;byrndrangr;byrndranjr;byryndrangr;virendranagara
+Dalūpura|IN||28.606|77.319|155|Dallo Pura
+Guangshui|CN||31.620|113.998|155|Guangshui Jiedao;Gvanshuj;Kuang-shui;Kuang-shui-chen;Kuang-shui-shih;Kwangshia;Kwangshui
 Saint-Denis|RE||-20.882|55.450|155|RUN;Saint-Denis (Reunion);Sen-Deni;St. Denis;saengdeuni;snt dnys
-Brăila|RO||45.272|27.974|155|
-Lyubertsy|RU||55.677|37.893|155|
-Bumba|CD||2.188|22.468|155|
-Rudrapur|IN||28.980|79.400|155|
-La Serena|CL||-29.906|-71.250|155|
-Miskolc|HU||48.103|20.778|155|
-Abū Kabīr|EG||30.725|31.671|154|
-Fu’an|CN||27.091|119.644|154|
+Brăila|RO||45.272|27.974|155|Berail;Brailov;Braiła;Brajla;Brehila;Breila;Brillago;Drinago;Ibrail;Iprayil;Proilabum;Uebereyl;birayila;buraira
+Lyubertsy|RU||55.677|37.893|155|Lioubertsy;Liubercai;Liuberti;Liubertsi;Liubertsy;Ljoebertsy;Ljuberci;Ljubercy;Ljubertso;Ljubertsy;Ljuberzy;Luberci;Lubertsi;Lubiercy;Lyubertsi;Lyubertsı;liu bie er qi;lyubeleuchi;lywbartsy;lywbrtsy;lywbyrtsy;ryuberutsui
+Bumba|CD||2.188|22.468|155|BMB;Boumpa;bamba;ben ba;bunba;bwmba;pumpa
+Rudrapur|IN||28.980|79.400|155|lu de la pu er;rudrapura;rudrapuram;rwdarpwr
+La Serena|CL||-29.906|-71.250|155|LSC;Serena;la sai lei na;la syryna;la syryna  chly;laselena;lasrna;lh srnh
+Miskolc|HU||48.103|20.778|155|Bukkszentlaszlo;MCQ;Mishkol'c;Mishkovec';Miskolca;Miskolcas;Miskolcz;Miskole;Miskovec;Miszkolc;mi shen ke er ci;mishukorutsu;misyukolcheu;mskwls;myshkwlts;mysqwlz
+Abū Kabīr|EG||30.725|31.671|154|Abu Kebir;Abu Kibir;Kafr Abu Kabir;Kafr Abu Kebir;abw kbyr
+Fu’an|CN||27.091|119.644|154|Chengyang;Chengyang Xiang;Fu'an Shi;Fu-an-hsien;Fuanja;Hanyang
 Kitengela|KE||-1.476|36.961|154|
-Frisco|US|TX|33.151|-96.824|154|
-Zhaodong|CN||46.052|125.955|154|
-Wujiaqu|CN||44.163|87.522|154|
-Shomolu|NG||6.539|3.374|154|
-Janzūr|LY||32.819|13.017|154|
-Xai-Xai|MZ||-25.052|33.644|154|
-Springfield|US|MA|42.101|-72.590|154|
-Nalgonda|IN||17.054|79.267|154|
+Frisco|US|TX|33.151|-96.824|154|Firsco;Frisko;fryskw;fryskw  tgzas;furisuko;peuliseuko;phriskea
+Zhaodong|CN||46.052|125.955|154|Chao-tung;Chao-tung-chen;Chzhaodun;HLJ;Man'gou;Man-kou;T'ien-tsao-kang;Zhaodong Shi;Zhaodong Zhen
+Wujiaqu|CN||44.163|87.522|154|Uczjacjuj;Wujiaqu Shi
+Shomolu|NG||6.539|3.374|154|Somolu
+Janzūr|LY||32.819|13.017|154|Dzhanzur;Zanzur;jnzwr
+Xai-Xai|MZ||-25.052|33.644|154|Chai Chai;Joa Belo;Joao Belo;Khaj-Khaj;Khoj-Khoj;Sai Sajus;Sai-Sai;Shai-Shai;VJB;Vila de Joao Belo;Vila-Joao-Belo;Xay-Xay;ja'i-ja'i;khay khay;kisayi-kisayi;shay-shay;syaisyai
+Springfield|US|MA|42.101|-72.590|154|Agawam;Agawome;Campifons;Nayasset;SFY;Springfield City;Springfijld;Springfild;Springfilda;Springfildas;Spryngfild;aspryngfyld  masachwst;sbrynghfyld;seupeulingpildeu;si pu lin fei er de;spryngpyld;supuringufirudo
+Nalgonda|IN||17.054|79.267|154|na er ge en da;nalaganada;nalagonda;nalgonda-nagaram;naljwnda;nalkonta
 Katabi|UG||0.084|32.470|154|
-Gwangyang|KR||34.941|127.696|154|
-Kovrov|RU||56.358|41.319|154|
-Viranşehir|TR||37.223|39.755|154|
-Noda|JP||35.949|139.868|154|
-San Cristóbal|DO||18.417|-70.107|154|
-East Chattanooga|US|TN|35.065|-85.249|154|
-Limassol|CY||34.684|33.038|154|
-Kariya|JP||34.983|136.983|154|
-Pasadena|US|TX|29.691|-95.209|154|
-Mīt Ghamr|EG||30.715|31.259|154|
-Sanshui|CN||23.155|112.892|154|
-Jackson|US|MS|32.299|-90.185|154|
-Enschede|NL||52.218|6.896|154|
-Boshan|CN||36.483|117.833|154|
-Hazāribāgh|IN||23.992|85.362|154|
-Yangchun|CN||22.167|111.783|154|
-Souk Ahras|DZ||36.286|7.951|153|
-Musanze|RW||-1.500|29.635|153|
-Medinīpur|IN||22.421|87.323|153|
-Andong|KR||36.568|128.730|153|
-Bālurghāt|IN||25.221|88.777|153|
-Pomona|US|CA|34.055|-117.752|153|
-Valle de La Pascua|VE||9.216|-66.007|153|
-Chincha Alta|PE||-13.410|-76.132|153|
-Cairns|AU||-16.924|145.766|153|
-Fyzābād|IN||26.775|82.150|153|
-Thị Trấn Thuận Châu|VN||21.438|103.690|153|
-Dinapore|IN||25.637|85.048|153|
-Dingzhou|CN||38.515|114.987|153|
-Kansas City|US|KS|39.114|-94.627|153|
-As Samawah|IQ||31.332|45.294|153|
-Porbandar|IN||21.642|69.609|153|
-Sinp’o|KP||40.040|128.194|153|
-Pengpu|CN||31.285|121.437|153|
-Wazirabad|PK||32.443|74.120|153|
-Lakewood|US|CO|39.705|-105.081|153|
-Baqubah|IQ||33.754|44.605|153|
-Sumayl|IQ||36.858|42.848|153|
+Gwangyang|KR||34.941|127.696|154|Kvanujan;Kwangyang;Tonggwangyang
+Kovrov|RU||56.358|41.319|154|Kaurou;Kovrova;Kovrovas;Kowrow;kawrww;ke fu luo fu;kobeulopeu;kovurofu;kwfrwf;kwwrwf
+Viranşehir|TR||37.223|39.755|154|Antoninopolis;Veeranshahr;Viranshekhire;Wiranschehir
+Noda|JP||35.949|139.868|154|Noda-Shi;Noda-chhi;noa da;noda si;nwda;nwda  chyba;ye tian;ye tian shi
+San Cristóbal|DO||18.417|-70.107|154|San-Kristobal';saina karisatobala;saina kristobala;san krystwbal;sana kristobala
+East Chattanooga|US|TN|35.065|-85.249|154|Ist Kkhattanuga
+Limassol|CY||34.684|33.038|154|Lemesos;Lemessus;Leymosun;Limasol;Limasol shaary;Limasolis;Limasolo;Limisso;QLI;li ma suo er;li ma sxl;limasala;limasola;limasoli;lymaswl;lymswl;rimasoru
+Kariya|JP||34.983|136.983|154|Karija;Kariya-chhi;Kariya-cho;galiya si;karya  aychy;karyya;karyya  aychy;yi gu;yi gu shi
+Pasadena|US|TX|29.691|-95.209|154|Pasadina;basadyna;paeseodina;pasadna  tgzas
+Mīt Ghamr|EG||30.715|31.259|154|Mit-Gamr;myt ghmr
+Sanshui|CN||23.155|112.892|154|Hsi-man;Hsi-nan-chen;Hsin-nan;Sainam;Sainan;San'shuj;Xinan
+Jackson|US|MS|32.299|-90.185|154|Dzekson;Dzeksona;Dzeksonas;Dzeksons;Dzhaksun;Dzhehksan;Dzhekson;JAN;Jackson i Mississippi;Le Fleurs Bluff;Siti of Dzhekson;Tzakson;Zhehkson;gqswn;jaegseun;jaikasana;jaiksana;jakcan;jakiseni;jaksan;jakswn;jakuson;jeksana;jie ke xun;jksn;jkswn  mysysypy;jyakasana;jyaksana;jyksn;jyksn  msyspy
+Enschede|NL||52.218|6.896|154|ENS;Eanske;Ehnskhede;Ehnskhedeh;Ensjedee;Enskede;Enskhede;Ensxeyde;Ynskedee;anskhdh;anskhydh;en si he de;enseuhedeo;ensuhede;xen s kede
+Boshan|CN||36.483|117.833|154|Po-shan;Tzu-po;Tzu-po-shih
+Hazāribāgh|IN||23.992|85.362|154|Hazaribag;Hazarybaugh;Khazaribag;hajaribaga
+Yangchun|CN||22.167|111.783|154|Ch'un-ch'eng-chen;Chuncheng;Janchun';Yang-ch'un-hsien;Yeungchun
+Souk Ahras|DZ||36.286|7.951|153|QSK;Soukaras;Souq Ahras;Suk Aharas;Suk Ahras;Suk Ahrasas;Suk Aras;Suk-Akhras;Suq Ahras;Szuk Ahrasz;Tagaste;sauka aharasa;su ge ai he la si;sukeualaseu;swq ahras;swq ahras  aljzayr
+Musanze|RW||-1.500|29.635|153|RHG;Ruhengeri;Ruhengeris;Rukhengeri
+Medinīpur|IN||22.421|87.323|153|Midnapor;Midnapore;Midnapur
+Andong|KR||36.568|128.730|153|An'dun;Andang;Andon;Andona;Andongas;Anto;adonga;an dong shi;andonga;andongsi;andoni;andwng;andwngh;xan dng
+Bālurghāt|IN||25.221|88.777|153|Balurgkhat;RGH
+Pomona|US|CA|34.055|-117.752|153|Pamona;Pomon;bo mo na;bwmwna;peameana;pwmwna;pwmwna  kalyfrnya;pwmwna  kalyfwrnya;pwmwna  kylyfwrnya;pwmwnh
+Valle de La Pascua|VE||9.216|-66.007|153|VDP;Val'e-de-La-Paskua;Valle de Pascua
+Chincha Alta|PE||-13.410|-76.132|153|Chincha;Cinca Alta;Hanan Chincha;chyncha alta;shang qin cha
+Cairns|AU||-16.924|145.766|153|CNS;Cuirn;Kehrns;Kens;Kenz;Kerns;Kernsa;Kernsas;kai en si;kairns;kairnsa;karnz;ke'irnsa;keanzu;keeonjeu;keeonseu;keyarnasa;keyrns;knz;kreyins;kyrnz;kyrnz  kwynzland;qyyrns
+Fyzābād|IN||26.775|82.150|153|Faizabad;Fajzabad
+Thị Trấn Thuận Châu|VN||21.438|103.690|153|Ban Chieng Ly;Ban Dhieng Ly;Thuan Chau;Ti Tran Tuan Chau
+Dinapore|IN||25.637|85.048|153|Danapur
+Dingzhou|CN||38.515|114.987|153|Dinchzhou;Dingxian;Dinsyan;T'ang-hsien;Ting;Ting-hsien;Ting-hsien-ch'eng-kuan;Tingchow
+Kansas City|US|KS|39.114|-94.627|153|Fort Cavagnolle;KCK;Kansas City i Kansas;Kanzas-Siti;kan sa si cheng
+As Samawah|IQ||31.332|45.294|153|Es-Samava;Samava;Samawa;Samawah;Semave;alsmawh;smawh
+Porbandar|IN||21.642|69.609|153|PBD;Poorbunder;Porbandarom;Port Porbandar;Purbandar;bo er ben de er;bwrbndr;poleubandaleu;porabandara;porpantar
+Sinp’o|KP||40.040|128.194|153|Shimpo;Shinho;Sinpkho
+Pengpu|CN||31.285|121.437|153|P'eng-p'u-chen;Pehnpu
+Wazirabad|PK||32.443|74.120|153|Ouazirampant;Vazirabad;Vazirabadas;vacirapat;vazirabada;wajilabadeu;wazuirabado;wo ji la ba de;wzyr abad;wzyrabad  pakstan
+Lakewood|US|CO|39.705|-105.081|153|Lehjkvud;Lejkud;Lejkvud;lai ke wu de;leikeuudeu;lekavuda;lykwwd;lykwwd  klradw;lyyqwwd;reikuuddo
+Baqubah|IQ||33.754|44.605|153|Ba'quba;Baakuba;Bakouba;Bakuba;Baqubeh;XQV;ba gu bai
+Sumayl|IQ||36.858|42.848|153|Samil;Saymayl;Semel;Simayl;Simel;Sumajl;Sumel;Summail;Summayl;Summel;smyl;symyl
 Simele|IQ||36.858|42.850|153|
-Neuss|DE||51.198|6.685|152|
-Chenghua|CN||23.461|116.770|152|
-Songnim-ni|KP||38.763|125.641|152|
-Bānda|IN||25.478|80.335|152|
-Cần Giuộc|VN||10.609|106.671|152|
-Longfeng|CN||46.532|125.104|152|
-Beining|CN||41.596|121.793|152|
-Gonbad-e Kāvūs|IR||37.250|55.167|152|
-Etwatwa|ZA||-26.125|28.455|152|
-Higashimurayama|JP||35.755|139.469|152|
-Garanhuns|BR||-8.882|-36.502|152|
-Hindupur|IN||13.828|77.491|152|
-Stavanger|NO||58.970|5.733|152|
-Bintulu|MY||3.167|113.033|152|
-Poole|GB||50.714|-1.985|152|
-Akhmīm|EG||26.562|31.746|151|
-Kohat|PK||33.582|71.449|151|
-Regensburg|DE||49.015|12.102|151|
-Layyah|PK||30.961|70.939|151|
-Girga|EG||26.337|31.893|151|
-Koforidua|GH||6.094|-0.259|151|
-Logroño|ES||42.466|-2.451|151|
-Beāwar|IN||26.101|74.320|151|
-Shujaabad|PK||29.881|71.293|151|
-Escondido|US|CA|33.119|-117.086|151|
-Ṣuwayliḥ|JO||32.022|35.844|151|
-Erzincan|TR||39.739|39.490|151|
-Kırşehir|TR||39.146|34.164|151|Kirsehir
+Neuss|DE||51.198|6.685|152|Neuß;Noisas;Nojs;Novaesium;Nuess;Nueuess;Nuus;Nüss;Nüüß;noiseu;noisi;noisu;nuo yi si;nwys;nyws
+Chenghua|CN||23.461|116.770|152|Ch'eng-hai-hsien;Chehnkhua;Chengcheng;Chenghai;Ching hai;Tenghai;Tenghai-hsien;Tsai-ch'eng-chen
+Songnim-ni|KP||38.763|125.641|152|Kenjiho;Kenjiko;Kenniho;Kenziho;Kyomip'o;Shorin;Songnim;Sonnim;songlimli
+Bānda|IN||25.478|80.335|152|Banda (gorod)
+Cần Giuộc|VN||10.609|106.671|152|Can Duoc;Can Gioc;Kan Giuok
+Longfeng|CN||46.532|125.104|152|Longfeng Jiedao;Longfeng Qu;Lunfehn;Lung-feng;Lung-feng-shan
+Beining|CN||41.596|121.793|152|Behjchzhehn';Beizhen;Ch'eng-hsiang;Guangning;Kuang-ning;Kuang-ning-chen;Pechen;Pehchen;Pei-chen;Pei-chen-hsien
+Gonbad-e Kāvūs|IR||37.250|55.167|152|Dashte Gorgan;Gombede-Kavus;Gonbad Qabus;Gonbad Qavoos;Gonbad-e Qabus;Gunbad-i-Kawas;Gunbad-i-Kawus;Gunbad-i-Qabus;gnbd kawws;gnbd qabws
+Etwatwa|ZA||-26.125|28.455|152|Etuatua
+Higashimurayama|JP||35.755|139.469|152|Higashi-Murayama-shi;Khigasimurajama;dong cun shan;dong cun shan shi
+Garanhuns|BR||-8.882|-36.502|152|Garan'juns;QGP
+Hindupur|IN||13.828|77.491|152|Khindupur
+Stavanger|NO||58.970|5.733|152|SVG;Stafangur;Stavangera;Stavenger;astawnjr;satavenjara;sitavanigeri;stabhanjara;stafanjr;stavenjara;sutavuangeru
+Bintulu|MY||3.167|113.033|152|BTU;bintullu;byntwlw;min dou lu
+Poole|GB||50.714|-1.985|152|POQ;Pul;Pulas;Puul;pu er;puru;pwl  anglstan
+Akhmīm|EG||26.562|31.746|151|Akhmun;Ekhmin;Khemmis;Paloupolis;Panopolis;Panospolis;akhmym
+Kohat|PK||33.582|71.449|151|Kokhat;OHT
+Regensburg|DE||49.015|12.102|151|Ratisbon;Ratisbona;Ratisbonne;Ratyzbona;Regensboerj;Regensburga;Regensburgas;Regensburgo;Regensbörj;Regenzburg;Rehgensburg;Rengschburg;Renkensmpournk;Rezno;ZPM;legenseubuleukeu;lei gen si bao;regensburgi;regensuburuku;rgnsbwrg;ryghnsbwrgh;rygnzbrg
+Layyah|PK||30.961|70.939|151|Leiah;Lejakh
+Girga|EG||26.337|31.893|151|Jirja;jrja
+Koforidua|GH||6.094|-0.259|151|ke fu li du ya;kopolidua;kwfwrydwa;kwfwrydwya
+Logroño|ES||42.466|-2.451|151|Lagron'ja;Logron'jo;Logronh;Logronio;Logronjas;Logronu;Logronyo;Lucronium;RJL;lgrnyw;lo koryo;logeulonyo;luo ge luo ni ao;lwghrwnyw;lwgrwnw;lwgrwnyw;roguronyo
+Beāwar|IN||26.101|74.320|151|Beavar
+Shujaabad|PK||29.881|71.293|151|Shujabad
+Escondido|US|CA|33.119|-117.086|151|Apex;Ehskandyda;Ehskondido;Eskondida;Eskondidas;Eskondido;Eskontinto;ai si kong di duo;askandydw  kalyfrnya;askwndydw;eseukondido;eskanadido;eskandido;eskeantidea;eskontito;esukondido;xe s khxn di do;yskwndydw;zkwndydw  kalyfwrnya
+Ṣuwayliḥ|JO||32.022|35.844|151|Suvajlikh;Sweileh;swylh
+Erzincan|TR||39.739|39.490|151|Arzanjan;Arznkay;Aziris;ERC;Ehrzindzhan;Ehrzinzhan;Eriza;Ersindjan;Ersingan;Ersingjan;Erzinca;Erzincam;Erzindjan;Erzindzan;Erzindzanas;Erzindzhan;Erzingan;Erzinjan;Erzinzhan;Erznka;Erzıngan;Ezirgan;Eznkay;Jerznka;Yerznka;ai er jin zhan;arznjan;arzynjan;eleujinjan;erajikana;erajinajana;erjinajana;eruzuinjan;erzinjani;xer sin can;Ərzincan
+Kırşehir|TR||39.146|34.164|151|Kirsehir;Justinianopolis;Kirsechir;Kirshahr;Kirshehr;Kirshekhir;Kurshekhir;Kyrshehkhir;Kyrshekhir;Kyryshekhir;Mocissus;Mokissus;Qirseher;Qırşeher;ke er xie xi er;kileusyehileu;kirasehara;kirasehira;kirishehiri;kirshehiri;krshhr;kurushehiru;qr shhr
 La Laguna|ES||28.485|-16.320|151|
-Kokshetau|KZ||53.284|69.394|151|
+Kokshetau|KZ||53.284|69.394|151|KOV;Keksetau;Kochetayev;Koekschetau;Koeksetaw;Koeksjetau;Kokcetau;Kokchetaou;Kokchetar;Kokchetau;Kokchetav;Kokczetaw;Koksetau;Koksjetau;Kokxetau;Koshetau;Kökschetau;Kökşetaw;ke ke she tao;kogsyetau;kokaseta'u;kokushetau;kwkshytaw;kwkshytw
 Eminabad|PK||32.042|74.260|151|
-Anantnag|IN||33.731|75.154|151|
-Kukichūō|JP||36.067|139.675|151|
-Badajoz|ES||38.878|-6.971|151|
-Serilingampalle|IN||17.493|78.302|151|
-Talcahuano|CL||-36.725|-73.117|150|
-Chillán|CL||-36.607|-72.103|150|
-Jaranwala|PK||31.333|73.419|150|
-Kỳ Anh|VN||18.062|106.298|150|
-Nong Khaem|TH||13.706|100.349|150|
-Piedras Negras|MX||28.700|-100.524|150|
-Kızıltepe|TR||37.188|40.577|150|Kiziltepe
-Musashino|JP||35.706|139.559|150|
-Paranaguá|BR||-25.516|-48.525|150|
-Balashikha|RU||55.795|37.948|150|
-Raigarh|IN||21.898|83.397|150|
-Gloucester|CA||45.350|-75.633|150|
-Vryheid|ZA||-27.770|30.792|150|
-Malkajgiri|IN||17.448|78.526|150|
-Gimcheon|KR||36.122|128.120|150|
-Bercham|MY||4.641|101.139|150|
+Anantnag|IN||33.731|75.154|151|Anantnagas;Islamabad;a nen de na ge;anantanag;anantanaga;anantanak;ananteulageu;anantnaj;anantonaggu;anatanaga;annt nag;xnantnakh
+Kukichūō|JP||36.067|139.675|151|Kuki;jiu xi;jiu xi zhong yang;kukichuuou
+Badajoz|ES||38.878|-6.971|151|Ara Pacis Augustalis;BJZ;Badahozo;Badajos;Badakhos;badahosu;badakhws;badakhwz;btlyws
+Serilingampalle|IN||17.493|78.302|151|Serilingampally
+Talcahuano|CL||-36.725|-73.117|150|Tal'kauana;Tal'kauano;Talkahuanas;Talkavano;Talkawanu;ta er ka wa nuo;tal kaxaw no;talkahwanw;tarukawano
+Chillán|CL||-36.607|-72.103|150|Chil'jan;Cillan;YAI;chiryan;chylan;cilana;cilani;tshylan
+Jaranwala|PK||31.333|73.419|150|Dzaranvala;Dzharanvala;Garanvala;Jaranvala;Jarnawala;Tzaran'gouala;ca ran wa la;caranvala;gu lan wa la;jalan-walla;jarana'oyala;jaranavala;jaranwara;jarhamvala;jarhanvala;jie lan wa la;jranwala;jranwalh  pakstan
+Kỳ Anh|VN||18.062|106.298|150|Kij Ankh
+Nong Khaem|TH||13.706|100.349|150|Ban Nong Khaem;King Amphoe Nang Khaem;Naung Khaem;hnxngkhæm
+Piedras Negras|MX||28.700|-100.524|150|P'edras-Negras;PDS;Pjedras Negras
+Kızıltepe|TR||37.188|40.577|150|Kiziltepe;Kochisar;Kochkhisar;Kyzyltepe;Tell Ermen
+Musashino|JP||35.706|139.559|150|Musasinas;Musasino;Musasino-chhi;mu sa chi noa;musasino si;mwsashynw;mwsashynw  twkyw;wu cang ye shi;wu zang ye;wu zang ye shi
+Paranaguá|BR||-25.516|-48.525|150|PNG;Paranankoua;ba la na gua
+Balashikha|RU||55.795|37.948|150|Balachikha;Balaschicha;Balashikhae;Balashikhe;Balashykha;Balasicha;Balasiha;Balasihha;Balasixa;Balasjicha;Balasjikha;Balaszycha;Balishikha;Bałaszycha;ba la xi ha;balashyka;ballasiha;barashiha
+Raigarh|IN||21.898|83.397|150|Rajgarh;Rajgarkh;lai ge er;laigaleu;raigaru;rayagadha;rayagara;rayagarha;rayaghar;raygadh;rayjarh;raykar
+Gloucester|CA||45.350|-75.633|150|Gloster
+Vryheid|ZA||-27.770|30.792|150|Frejkhejd;VYD
+Malkajgiri|IN||17.448|78.526|150|ma er ka jie ji li;makajgyry;malakajagiri;malkajaganja;malkajkiri;mlkajgyry
+Gimcheon|KR||36.122|128.120|150|Gimcheon-si;Kimcchon;Kimch'on-si;Kimchkhon;Kumch'on-si;gmchywn;gymchywn;jin quan shi
+Bercham|MY||4.641|101.139|150|Taman Bercham Aman
 Setia Alam|MY||3.102|101.456|150|
-Bandar Tasik Puteri|MY||3.285|101.474|150|
-Tordher|PK||33.990|72.286|150|
+Bandar Tasik Puteri|MY||3.285|101.474|150|Puteri Lake City;Tasik Puteri;bndr tasyq vwtry
+Tordher|PK||33.990|72.286|150|Tordkher;twrdhr
 Dili|TL||-8.559|125.574|150|DIL;Delhi;Dilhi;Dilis;Dilium;Dilli;Dilly;Dilo;Dily;Dyli;Nova Dili;Ntili;diri;dly;dyly;tili
-Shāntipur|IN||23.247|88.433|150|
-Chishtian|PK||29.797|72.858|150|
-Playa del Carmen|MX||20.627|-87.080|150|
+Shāntipur|IN||23.247|88.433|150|Santipur
+Chishtian|PK||29.797|72.858|150|Chishtian Mandi;Chishtijan;Chistian;Cistian;chshtya;chshtyan;chshtyan  pakstan;shshtyan shryf
+Playa del Carmen|MX||20.627|-87.080|150|PCM;Plagia ntel Karmen;Plaja del Karmen;Plaja del Karmena;Playa del Karmen;blaya dyl karmn;peullayadelkaleumen;pilaya tel karmen;pla'iya dela karamena;playa dela karamena;playya dyl karmyn;pu la ya de er ka man;pyalaya dela kamena
 Santa Rita|BR||-7.114|-34.978|150|
-Split|HR||43.509|16.439|150|
-Ursynów|PL||52.151|21.050|150|
-Hollywood|US|FL|26.011|-80.149|150|
-Harunabad|PK||29.612|73.138|150|
-Shūnan|JP||34.081|131.826|150|
-Agadez|NE||16.973|7.991|150|
-Burnley|GB||53.800|-2.233|149|
-Watampone|ID||-4.539|120.328|149|
-Sabha|LY||27.038|14.428|149|
-Disūq|EG||31.133|30.648|149|
-Cagliari|IT||39.231|9.119|149|
-Harrow|GB||51.578|-0.332|149|
-Berrechid|MA||33.266|-7.588|149|
-Queimados|BR||-22.716|-43.555|149|
-Tambacounda|SN||13.771|-13.667|149|
-Huddersfield|GB||53.649|-1.784|149|
+Split|HR||43.509|16.439|150|SPU;Spalato;Spalatro;Spalatum;Splita;Splitas;Spljet;aspalathos;asplyt;sblyt;seupeulliteu;si pu li te;splyt;supurito
+Ursynów|PL||52.151|21.050|150|Ursinuv;Ursynov
+Hollywood|US|FL|26.011|-80.149|150|Gollivud;HWO;Hollywood by the Sea;Kholivud;Khollivud;halivuda;halliudeu;halywwd  flwryda;hao lai wu;hariuddo;hwlywwd
+Harunabad|PK||29.612|73.138|150|Badruwala Mandi;Haroonabad Municipality;Haru Zbad;Kharunabad
+Shūnan|JP||34.081|131.826|150|zhou nan
+Agadez|NE||16.973|7.991|150|AJY;Agades;Agadesas;Ankantez;a jia de zi;agadeja;agadejeu;agadesi;agadesu;agadeza;agadyz;agadz;aghadys
+Burnley|GB||53.800|-2.233|149|Bernlei;Bernli;Bernlis;Burnli;ban ni;banri;beonli;bo en li;brnly
+Watampone|ID||-4.539|120.328|149|Bone;Boni;Vatampone
+Sabha|LY||27.038|14.428|149|El-Gedid;Fort Leclerc;SEB;Sabhaa;Sabhah;Sabkha;Saebha;Saebhiaen;Sebha;Sebhah;Säbhiän;sabaha;sabiha;sabuha;sai bo ha;sbha;sbht
+Disūq|EG||31.133|30.648|149|Dasuq;Dessouk;Disuk;dswq
+Cagliari|IT||39.231|9.119|149|CAG;Cajari;Caliari;Caller;Caralis;Casteddu;Castel;Kagliari;Kal'jari;Kal'jary;Kalari;Kaliari;Kaljaris;Kaljaro;Kalyari;Lungsod ng Cagliari;ka li ya li;kagali'ari;kagliyari;kaglyary;kaliyari;kalliali;kalyary;karyari
+Harrow|GB||51.578|-0.332|149|Harrow i London;Kharrou;ha luo;harou;harw  lndn
+Berrechid|MA||33.266|-7.588|149|Barrechid;Bev-rechid
+Queimados|BR||-22.716|-43.555|149|Keimados
+Tambacounda|SN||13.771|-13.667|149|TUD;Tambakunda;Tanbakunda;tambakuda;tambakwnda;tambhkwnda;tmbakwnda
+Huddersfield|GB||53.649|-1.784|149|Chantersfilnt;Gaddersfild;Haddersfild;Hadersfild;Hadersfildas;Khaddersfild;Khadehrsfild;Khadersfild;Khudursfijld;attarcupiltu;ha de si fei er de;hadasufirudo;haderzpildi;hadrzfyld;hdrsfyld;heodeojeupildeu
 Ārabī|ET||9.963|42.493|149|
-Kerch|UA||45.357|36.475|149|
-Saguenay|CA||48.417|-71.066|149|
+Kerch|UA||45.357|36.475|149|Bospor;KHC;Kerc;Kerca;Kercas;Kerce;Kerci;Kerco;Kercs;Kercz;Keric;Keritch;Kerj;Kertch;Kertj;Kerts;Kertsch;Kertschia;Kertsj;Kertx;Panticapaeum;ke chi;keleuchi;kerchi;keruchi;krch;kyrtsh;qrz
+Saguenay|CA||48.417|-71.066|149|Sagene;Sagenej;Sagne;YBG;sa ge nai;sageune;saghynyh;sagune;sagwnh  kbk
 Fazenda Rio Grande|BR||-25.657|-49.308|149|
-Komaki|JP||35.283|136.917|149|
-Marvdasht|IR||29.874|52.803|149|
-Melitopol|UA||46.847|35.382|149|
-Dunhua|CN||43.370|128.229|149|
-Bhuj|IN||23.254|69.669|149|
-Jyväskylä|FI||62.241|25.721|149|Jyvaeskylae
-Yonago|JP||35.433|133.333|149|
-Ruqi|SO||9.973|43.428|149|
-Rimini|IT||44.058|12.565|149|
-Coquitlam|CA||49.285|-122.782|149|
-Aḍ-Ḍawāḥy|EG||31.244|32.277|149|
-Arar|SA||30.975|41.038|149|
-Valencia|US|CA|34.444|-118.610|148|
-Moreno|AR||-34.634|-58.791|148|
-Tama|JP||35.644|139.468|148|
-Rockford|US|IL|42.271|-89.094|148|
-El Limón|VE||10.306|-67.632|148|
-Nîmes|FR||43.837|4.358|148|
-Dundee|GB||56.469|-2.975|148|
-Bārākpur|IN||22.766|88.363|148|
-Sujiatun|CN||41.659|123.339|148|
-Astanajapura|ID||-6.802|108.631|148|
-Ciudad Delicias|MX||28.190|-105.470|148|
-Siguiri|GN||11.423|-9.169|148|
-Mbanza Kongo|AO||-6.267|14.238|148|
-Kamsar|GN||10.650|-14.617|148|
-East Hampton|US|VA|37.037|-76.332|148|
-Honggang|CN||46.397|124.884|148|
-Kiambu|KE||-1.171|36.836|148|
-Clermont-Ferrand|FR||45.780|3.087|148|
-Joliet|US|IL|41.525|-88.083|148|
-Barrie|CA||44.400|-79.666|148|
-Yima|CN||34.738|111.884|148|
-Bang Kapi|TH||13.765|100.647|148|
-Savannah|US|GA|32.084|-81.100|148|
-Paterson|US|NJ|40.917|-74.172|148|
-Kolomna|RU||55.071|38.784|148|
-Hājīpur|IN||25.685|85.210|148|
-Rafsanjān|IR||30.407|55.994|148|
-Hòa Thành|VN||11.287|106.129|148|
-Mestre|IT||45.492|12.245|148|
-Bridgeport|US|CT|41.179|-73.189|148|
-Kragujevac|RS||44.017|20.917|147|
-Aktau|KZ||43.661|51.174|147|
-Nusantara|ID||-0.973|116.709|147|
+Komaki|JP||35.283|136.917|149|Komaki-chhi;NKM;gomaki si;khoa maki;kwmaky;kwmaky  aychy;kwmaky  aytshy;xiao mu;xiao mu shi
+Marvdasht|IR||29.874|52.803|149|Mervdesht;mrwdsht
+Melitopol|UA||46.847|35.382|149|Kiz-Jar;Kyzyl-Yar;Melitopil';Melitopoli;Melitopolj;Novoalexandrovka;Novooleksandrivka;OOX;Qiz Yar;Qız Yar;mellitopol;mellletopol;meritopori
+Dunhua|CN||43.370|128.229|149|Ao-tung-ch'eng;Dun'khua;Tun-hua;Tun-hua-chen;Tun-hua-hsien;Tung Hua;Tunhwa
+Bhuj|IN||23.254|69.669|149|BHJ;Bhooj;Bhug;Bkhudzh;bhoja;bhuja;bhuji;bhwy;buji;buju;bwj;phuch;pu jie;pu jie shi;puj
+Jyväskylä|FI||62.241|25.721|149|Jyvaeskylae;Granivicus;Gyvaskyla;JYV;Jiveskile;Jjuvjaskjulja;Juevaeskuelae;Juvaskula;Juveskiule;Juvjaskjulja;Jyvaeskylae linn;Jyväskylä linn;iwibeseukwille;jywaskyla;yu wei si qu lai;yuvuasukyura;ywaskwla;ywfaskwla;yybsqylh;yywaskyla
+Yonago|JP||35.433|133.333|149|Jonagas;Jonago;YGJ;Yonago-chhi;ionago;mi zi;mi zi shi;yonago si;ywnaghw;ywnaghw  twtwry;ywnagw  twtwry
+Ruqi|SO||9.973|43.428|149|Ruki
+Rimini|IT||44.058|12.565|149|Ariminum;RMI;Remin;rymyny
+Coquitlam|CA||49.285|-122.782|149|Kokuitlam;Kokvitlam;gao gui lin;kokittoramu;kokwiteulleom;kwkwytlam;kwkytlam
+Aḍ-Ḍawāḥy|EG||31.244|32.277|149|Ad-Davakhij;Al Dawahi;aldwahy
+Arar|SA||30.975|41.038|149|Ara'ar;Aruar;RAE;arara;araru
+Valencia|US|CA|34.444|-118.610|148|Valensija
+Moreno|AR||-34.634|-58.791|148|mo lei nuo;mwrnw;mwrynw
+Tama|JP||35.644|139.468|148|Tama-chhi;dama si;duo mo;duo mo shi;tama  twkyw;tha ma
+Rockford|US|IL|42.271|-89.094|148|RFD;RMC;Rokfard;Rokford;Rokfordas;The Forest City;ZRK;logpeodeu;luo ke fu de;rakaphorda;rokkufodo;rwkfwrd;rwqpwrd
+El Limón|VE||10.306|-67.632|148|Ehl'-Limon;El Limonas;ai er li meng;el-limoni
+Nîmes|FR||43.837|4.358|148|FNI;Nemausus;Nim;Nima;Nimas;Nime;Nimo;Nismes;nayym;ni mu;nimi;nym
+Dundee|GB||56.469|-2.975|148|DND;Dandi;Dandy;Dun De;Dun Deagh;Dundi;Ntanti;Taodunum;deng de;deng di;deondi;dndy
+Bārākpur|IN||22.766|88.363|148|Barrackpore;Barrakpor;Chanak;North Barrackpore
+Sujiatun|CN||41.659|123.339|148|Hsu-chia-t'un;Ssu-chia-t'un;Su-chia-t'un;Suczjatun';Sukiatun
+Astanajapura|ID||-6.802|108.631|148|Astanadjapura
+Ciudad Delicias|MX||28.190|-105.470|148|Akitakata;Delicias;Delis'jas;Delisijas;Delisijasa;Delisijasas;Las Delicias;Ntelisias;de li xi ya si;deli cheiy s;delisisa;delisiya;delisiyas;delisiyasa;dellikaseu;derishiasu;dlysyas;dylysyas;teliciyas
+Siguiri|GN||11.423|-9.169|148|GII;Sigiri
+Mbanza Kongo|AO||-6.267|14.238|148|Mbanza Congo;SSY;San Salvador;Sao Salvador;Sao Salvador do Congo;emabanaja kango;mabanza kango;mbanja kango;mbanza kangw;mbanza kwnghw;mbanza kwngw;mubanzakongo
+Kamsar|GN||10.650|-14.617|148|Bagataye;Dougofissa;Dougoufissa;Dougouiffissa;Dougouifissa;Kakande;Komsar;Port-Kakande;Port-Kamsar
+East Hampton|US|VA|37.037|-76.332|148|Ist Khampton
+Honggang|CN||46.397|124.884|148|Honggang Jiedao;Honggang Qu;Khungan
+Kiambu|KE||-1.171|36.836|148|Kiambuu
+Clermont-Ferrand|FR||45.780|3.087|148|Augustonemetum;CFE;Clarmont;Clarmont dAlvernia;Clarmont-Ferrand;Clermont;Cllarmont-Ferrand;Klermon Feran;Klermon-Ferran;Klermonas-Feranas;Klermonferana;ke lai meng fei lang;keulleleumongpelang;kleramam feram;kleramam-pheram;klrmwn fran;klymwn-fyrand;klyrmwn fyran;kurerumon=feran
+Joliet|US|IL|41.525|-88.083|148|Dzholiet;JOT;Juliet
+Barrie|CA||44.400|-79.666|148|Bari;Baris;Barri;Berri;YLK;ba li;baeli;bary;bry  antaryw
+Yima|CN||34.738|111.884|148|I-ma;Jimy
+Bang Kapi|TH||13.765|100.647|148|Amphoe Bang Kapi
+Savannah|US|GA|32.084|-81.100|148|SAV;Sarannah;Savana;Savanah;Savanna;Savannah (Georgia);Sawanna;Yamacraw;sa fan na;saban'na;sabhana;safana;savhana;sawana  jwrjya;seobaeneo;sha wa na
+Paterson|US|NJ|40.917|-74.172|148|Great Falls;Manchester;New Manchester;Patehrson;Patersun;Totowa;batrswn;pa te sen;paeteoseun;patason;ptrswn;ptrswn  nywjrsy
+Kolomna|RU||55.071|38.784|148|Columna;Kalomna;Kolomnae;Kolomno;Kołomna;ke luo mu na;kollomna;koromuna;kwlwmna;qwlwmnh
+Hājīpur|IN||25.685|85.210|148|Khadzhipur
+Rafsanjān|IR||30.407|55.994|148|Bahramabad;RJN;Rafsandzhane;Rafsinjan;rfsnjan
+Hòa Thành|VN||11.287|106.129|148|Khoa Tankh
+Mestre|IT||45.492|12.245|148|Mestracum;Mestre bei Venedig;mei si te lei;mesutore;mstrh
+Bridgeport|US|CT|41.179|-73.189|148|BDR;Bricport;Bridzhport;Bridzport;Bridzporta;Bridzportas;Brigporto;Brydzhpart;Newfield;Park City;Stratfield;beulijipoteu;brijaporta;brydgpwrt;brydjbwrt;bryjpwrt  kntykt;bu li qi bo te;burijjipoto
+Kragujevac|RS||44.017|20.917|147|Krabujevac;Kragiyevac;Kraguevac;Kragujevaca;Kragujevacas;Krankougievats;ke la gu ye wa ci;keulaguyebacheu;khra kuye wat s;kraghwyyfats;kragwywats;kragwywts;kragwyywach;kuraguievuatsu;qrgwyybz
+Aktau|KZ||43.661|51.174|147|Akhtau;Aktaou;Aktauskiy;Aktav;Aqtau;Aqtaw;SCO;Shevchenko;a ke tao;agtau;akata'u;aktaw;akutau;aqata'u;yaqtaw
+Nusantara|ID||-0.973|116.709|147|IKN Nusantara;Nusantara Capital City;nu shan ta la
 Sasarām|IN||24.949|84.016|147|
-Iruma|JP||35.818|139.368|147|
-Renca|CL||-33.402|-70.706|147|
-Naperville|US|IL|41.786|-88.147|147|
+Iruma|JP||35.818|139.368|147|Iruma-chhi;arwma;ayrwma  saytama;iluma si;ru jian;ru jian shi
+Renca|CL||-33.402|-70.706|147|Renka
+Naperville|US|IL|41.786|-88.147|147|Fort Naper;Naper Settlement;Napervillium;Napiersville;Napierville;Nejpervil;Nejpervill;Nepervill;QMX;nabrfyl;nei po wei er;neipabiru;neipeobil;neparabhila
 Manama|BH||26.228|50.586|147|Al Manama;Al Manamah;Maenamae;Manaama;Manam;Manamae;Manamah;Manameh;Manamo;Menama;Mename;WGF;aalmanamat;almnamh;almnamt;mai na ma;mai na mai;mnamh
-Colima|MX||19.245|-103.713|147|
-Bhimavaram|IN||16.541|81.523|147|
-Lárisa|GR||39.628|22.421|147|
-Nakhodka|RU||42.844|132.918|147|
-Debre Birhan|ET||9.680|39.533|147|
-Cacuaco|AO||-8.780|13.375|147|
-Aix-en-Provence|FR||43.528|5.450|147|
-Cam Ranh|VN||11.921|109.159|147|
-Jalalpur Jattan|PK||32.641|74.206|147|
-Matanzas|CU||23.044|-81.583|147|
-Beed|IN||18.989|75.756|147|
-Khasnahzān|IQ||36.201|44.142|147|
-Taozhou|CN||30.906|119.409|147|
-Saint-Quentin-en-Yvelines|FR||48.772|2.019|147|
-Bandar Bukit Raja|MY||3.087|101.433|147|
-Blackburn|GB||53.750|-2.483|147|
+Colima|MX||19.245|-103.713|147|CLQ;Kolima;korima;kwelima;kwlyma
+Bhimavaram|IN||16.541|81.523|147|Bheemavaram;Bkhimavaram
+Lárisa|GR||39.628|22.421|147|Larissa;Yenisehir
+Nakhodka|RU||42.844|132.918|147|Langouwai;Nachodka;Nahhodka;Nahodka;Nahotk;Najodka;Nakhodkae;Nakhodko;Nakhotka;Naxodka;na huo de ka;nahoska;nahotoka;nakhwdka
+Debre Birhan|ET||9.680|39.533|147|Dabra Berham;Dabra-Berhan;Debra Berham;Debra Berhan;Debra Birhan;Debra Brehan;Debre Berhan;Debre Birhana;Debre Birhanas;Debre Byrhan;Debre-Berkhan;Dehbreh-Byrkhan;Ntempre Berchan;dbrh brhan;de bao bei er han;de bo lei bo er han;de bri ba han;debeule beleuhan;debre bar'han;debre berahana;debri beraha;dybry byrhan;tepre per'han
+Cacuaco|AO||-8.780|13.375|147|Bengo;Kakuako
+Aix-en-Provence|FR||43.528|5.450|147|AEx-in-Profentse;Aikso Provenca;Ais de Provenca;Aix;Aix-an-Provans;Aquae Sextiae;Ehks-an-Provans;Eks an Provans;Eksanprovansa;Provanso Eksas;QXB;aks awn brwfans;aks-an-prwans;ayks ayn prwns;egsangpeulobangseu;ekusu=an=purovuansu;ya sang pu fang;Æx-in-Profentse
+Cam Ranh|VN||11.921|109.159|147|CXR;Cam Linh;Cam Ranh Port;Kamran';Thon Cam Ranh;cheng bu gan ling;jin lan shi
+Jalalpur Jattan|PK||32.641|74.206|147|Dzhalalpur;Jalalpur
+Matanzas|CU||23.044|-81.583|147|Matansas;Matansasas;QMA;VRO;ma tan sa si;matanizasi;matanjasa;matansasu;mtanzas;myatanajasa
+Beed|IN||18.989|75.756|147|Bhir;Bid;Bid Rural;Bidh;Bir;Mahboobganj;Mahbubganj;bida;bira
+Khasnahzān|IQ||36.201|44.142|147|Kasnazan;Kasnazan Asmaail;Kasnazan Isma'il;Kasnazan Sin Isma'il;Kasnazan Tahsin;Kastran Siti Isma'il;Kesnezan Tehsin;Kesnezan-i Isma'il;Khasnakhzan;Markaz Kasnazan;ksnzan;mrkz ksnzan
+Taozhou|CN||30.906|119.409|147|Guangde;Kuang-te;Kuang-te-hsien;Kwangteh;Kwangteh-hsien;Kwangtenchow;Lang-kuang;Taozhou Zhen
+Saint-Quentin-en-Yvelines|FR||48.772|2.019|147|Sen-Kanten-an-Ivelin
+Bandar Bukit Raja|MY||3.087|101.433|147|Bukit Raja
+Blackburn|GB||53.750|-2.483|147|Blakbernas;Blakboern;Blakbörn;Blehkbern;Blekbern;Blekburn;beullaegbeon;blqbrn;bu lai ke ben;bu li ban;burakkuban
 Rosemont–La Petite-Patrie|CA||45.537|-73.607|147|
-Colina|CL||-33.204|-70.675|146|
+Colina|CL||-33.204|-70.675|146|Kolina;ke li na;kollina;korina;kwlyna;qwlynh
 Burāri|IN||28.756|77.199|146|
-Ruda Śląska|PL||50.258|18.856|146|
-Nouadhibou|MR||20.942|-17.038|146|
-Puerto Plata|DO||19.793|-70.688|146|
-Urdaneta|PH||15.976|120.571|146|
-Krishnanagar|IN||23.406|88.491|146|
-Xinji|CN||37.926|115.219|146|
-Jutiapa|GT||14.285|-89.888|146|
-Chitradurga|IN||14.223|76.400|146|
-Bueng Kum|TH||13.785|100.670|146|
-Cambridge|GB||52.200|0.117|146|
-Kampung Pasir Gudang Baru|MY||1.473|103.878|146|
-Kampung Sungai Glugur|MY||5.370|100.314|146|
-Dibrugarh|IN||27.480|94.908|145|
-Médéa|DZ||36.264|2.754|145|
-Taishan|CN||22.251|112.780|145|
-El Eulma|DZ||36.153|5.690|145|
-Pécs|HU||46.076|18.228|145|
-Giá Rai|VN||9.234|105.458|145|
-Abohar|IN||30.145|74.196|145|
-Tiruvannamalai|IN||12.227|79.075|145|
-Teixeira de Freitas|BR||-17.535|-39.742|145|
-Gainesville|US|FL|29.652|-82.325|145|
-Concordia|AR||-31.392|-58.017|145|
-Botucatu|BR||-22.886|-48.445|145|
-Fujieda|JP||34.867|138.267|145|
-Spanish Town|JM||17.991|-76.957|145|
-Blackpool|GB||53.817|-3.050|145|
-Urganch|UZ||41.552|60.631|145|
-Bukoba|TZ||-1.332|31.812|145|
-Kaithal|IN||29.802|76.400|145|
-Ingombota|AO||-8.818|13.229|145|
-Brest|FR||48.390|-4.486|145|
-Basildon|GB||51.568|0.458|145|
-Franco da Rocha|BR||-23.322|-46.727|145|
-Salamanca|ES||40.969|-5.664|145|
+Ruda Śląska|PL||50.258|18.856|146|Ruda;Ruda O.S.;Ruda Silezka;Ruda Slonska;Ruda-Shl'ons'ka;Ruda-Slenska;Ruda-Sljonskaja;Silezijos Ruda;Slunsko Ruda;lu da xi long si ka;ludasillongseuka;ru das lxn ska;rwda shlwska
+Nouadhibou|MR||20.942|-17.038|146|NDB;Nawazibu;Nouadibou;Nuadibu;Port Etienne;Port Ettienne;nu'adhibu;nuwadibu;nuyadhibu;nwadhybw;nwadybw
+Puerto Plata|DO||19.793|-70.688|146|POP;Port Plata;Puehrto-Plata;San Antonio de Guerra;Vilojati Puehrto Plata;bwyrtw blata;pu'erato palata;pueleutopeullata;puyerto plata;pwrtw plata;pwyrtw plata;pyurto plata;pywrtw plata;sheng fei li-yin gang
+Urdaneta|PH||15.976|120.571|146|Kota Urdaneta;Urdaneta Lakanbalen;Urdaneta de Pangasinan
+Krishnanagar|IN||23.406|88.491|146|Krishnagar;Krishnagar City;Krishnagiri;Krishnigar;kirusnanakar;krsnanagara
+Xinji|CN||37.926|115.219|146|Hsin-chi;Hsin-chi-chen;Shu-lu-hsien;Shulu;Sin'tszi;Sinczi
+Jutiapa|GT||14.285|-89.888|146|Juliapa;Khutiapa
+Chitradurga|IN||14.223|76.400|146|Chitaldroog;Chitaldrug;Chitaldurg;Chitradurg;Chitrakaldurga;Chitteldrug;citradurga;citradurga nagara;citradurgam;citraturka
+Bueng Kum|TH||13.785|100.670|146|Ban Bueng Kum;Ban Cum;ban kum;banbung kum;bungkum
+Cambridge|GB||52.200|0.117|146|CBG;Caergrawnt;Cantabrigia;Grantanbrycg;Kambrij;Kejmbridzh;Kembric;Kembridz;Kembridza;Kembridzas;Kembridzh;Kembrigo;Kembrydzh;Kempritz;Kiam-khiau;jian qiao;kambrydj;keimbeuliji;kembridj;kembrij;kembrija;kenburijji;khem bridc;kmbryj;kyamabrija;kymbrj;qyymbrydg'
+Kampung Pasir Gudang Baru|MY||1.473|103.878|146|Kampung Pasir Gudang
+Kampung Sungai Glugur|MY||5.370|100.314|146|Glugor;Kampong Glugor;Kampong Sungai Gelugor
+Dibrugarh|IN||27.480|94.908|145|DIB;Dibrugarkh;Lakhinpur;di bu lu jia er;dibraugara;dibrgara;dibrugadh;dibrugadha;dibrugara;dibrugara-nagaram;dibrugarha;dybrwjarh;tiprukar
+Médéa|DZ||36.264|2.754|145|Al-Madijja;Lambdia;Lemdiyyet;Medeah;Medeja;almdyh  aljzayr;almdyt;mai di ya;medi'a;mediya
+Taishan|CN||22.251|112.780|145|GJai Son;Hsin-ning;Sunning;Sunninghsien;Taicheng;Taicheng Jiedao;Taishan Shi;Tajshan';Thoi-san-su;Toi San;Toishan;Toyshan;ZCA;taisan si;tayshan;tayyshan;Đài Sơn
+El Eulma|DZ||36.153|5.690|145|Ehl'-Ehulma;Saint-Arnaud;ZAE
+Pécs|HU||46.076|18.228|145|Cinquechiese;Fuenfkirchen;Funfkirchen;Hird;Magyarurugy;Malom;Meced Sabolc;Mecek Sabolc;Mecsekalja;Mecsekszabolcs;Nadapipad;Nadarpad;Nagyarpad;PEV;Paetkostolie;Patacs;Pec;Peca;Pecas;Pech;Pechuj;Pechukh;Pecuh;Pecuj;Pecuy-;Pecz;Pets;Päťkostolie;Quinque Ecclesiae;Racvaros;Somogy;Sopianae;Vasas;bytsh;pch;pechi;pei qi;pych
+Giá Rai|VN||9.234|105.458|145|Xom Gia Rai
+Abohar|IN||30.145|74.196|145|Abokhar;a bo he er;abohara;abwhar;apohar
+Tiruvannamalai|IN||12.227|79.075|145|Tirruvannamalai;Tiruvannamalaj;tiruvuan'namarai
+Teixeira de Freitas|BR||-17.535|-39.742|145|TXF;Teikseira De Freitas;Tejshejra de Frejtas
+Gainesville|US|FL|29.652|-82.325|145|GNV;Gainesopolis;Geinsvilis;Gejnsvil;Gejnsvill;Hog Town;ga'insabhila;gai en si wei er;geinjeubil;geinzubiru;ghynzfyl;gynzwyl  flwryda;gyynswwyl
+Concordia|AR||-31.392|-58.017|145|COC;Konkordia;Konkordija;Konkordiya;kanakardiya;kang ke di ya;knkwrdya;konakoradi'a;konakordiya;kongkoleudia;konkorudia;kwenikweridiya;kwnkwrdya;kwnkwrdya  antry ryws;qwnqwrdyh
+Botucatu|BR||-22.886|-48.445|145|Botukatu;QCJ
+Fujieda|JP||34.867|138.267|145|Fudziehda;teng zhi;teng zhi shi
+Spanish Town|JM||17.991|-76.957|145|Hispanurbo;Saint Jago de la Vega;Spanis Taoun;Spanis Taunas;Spanish-Taun;sbanysh tawn;seupaenisitaun;xi ban ya zhen
+Blackpool|GB||53.817|-3.050|145|BLK;Blakpul;Blakpulas;Blehkpul;Blekpul;beullaegpul;blakbwl;blyakapula;burakkupuru;hei tan
+Urganch|UZ||41.552|60.631|145|Novo-Urgench;Ourguentch;UErgenc;UGC;Urgench;Urgentj;Yrgench;arjnch;arjnj;awrjynj;uleugenchi;uragenca;urgenca;urugenchi;Ürgenç
+Bukoba|TZ||-1.332|31.812|145|BKZ;Bukhoba;Bukobo;bu ke ba;bukweba;bwkwba
+Kaithal|IN||29.802|76.400|145|Kajtkhal;ka'ithala;kai ta er;kaisaru;kaital;kaittal;kethala;kythal
+Ingombota|AO||-8.818|13.229|145|ingonbota
+Brest|FR||48.390|-4.486|145|BES;Brestia;Bresto;braista;bu lei si te;buresuto
+Basildon|GB||51.568|0.458|145|Bazildan;Bazildon;Bazildonas;Bazildono;Bazildun;ba xi er deng;baejildeon;bajirudon;bzyldwn
+Franco da Rocha|BR||-23.322|-46.727|145|Francisco da Rocha;Franko Da Rocha
+Salamanca|ES||40.969|-5.664|145|Helmantica;SLM;Salamanka;Salamanko;Salamanque;Salmantica;saramanka;slmnqt
 Villeray–Saint-Michel–Parc-Extension|CA||45.559|-73.605|145|
-Mesquite|US|TX|32.767|-96.599|145|
-Ashikaga|JP||36.333|139.450|145|
-Huyện Lâm Hà|VN||11.816|108.214|145|
-Acheng|CN||45.546|126.952|145|
-Kelowna|CA||49.883|-119.486|145|
-Umarkot|PK||25.363|69.742|145|
-León|NI||12.435|-86.879|145|
-Kakamigahara|JP||35.417|136.867|145|
-Le Mans|FR||48.002|0.203|145|
-Lodhran|PK||29.534|71.632|145|
-Campo Largo|BR||-25.460|-49.530|145|
-Trois-Rivières|CA||46.345|-72.548|144|
-Hailin|CN||44.571|129.385|144|
-Tsuchiura|JP||36.090|140.210|144|
-Elektrostal’|RU||55.786|38.457|144|
-Balasore|IN||21.493|86.933|144|
-Yong’an|CN||31.019|109.459|144|
-Kampong Pasir Ris|SG||1.378|103.932|144|
-Huelva|ES||37.266|-6.940|144|
-Navoiy|UZ||40.084|65.379|144|
-Syracuse|US|NY|43.048|-76.147|144|
-Pinetown|ZA||-29.821|30.887|144|
-Kusatsu|JP||35.017|135.967|144|
-Nanjin|CN||29.985|106.265|144|
-Guelph|CA||43.546|-80.256|144|
-Qianjiang|CN||29.533|108.775|144|
-Godhra|IN||22.775|73.615|144|
-Khemisset|MA||33.824|-6.066|144|
-Çanakkale|TR||40.156|26.413|144|
-Torrance|US|CA|33.836|-118.341|144|
-Três Lagoas|BR||-20.788|-51.703|144|
-San Jose|PH||12.353|121.068|143|
-Ladysmith|ZA||-28.559|29.779|143|
-Lévis|CA||46.803|-71.178|143|
-Heidelberg|DE||49.408|8.691|143|
-Fresnillo|MX||23.175|-102.868|143|
-Touggourt|DZ||33.111|6.070|143|
-Shillong|IN||25.569|91.883|143|
-Surprise|US|AZ|33.631|-112.333|143|
-Norwich|GB||52.628|1.298|143|
-Tịnh Biên|VN||10.596|104.937|143|
-Moriguchi|JP||34.733|135.567|143|
-Amiens|FR||49.900|2.300|143|
-Cai Lậy|VN||10.400|106.117|143|
-Rewāri|IN||28.199|76.618|143|
-Basirhat City|IN||22.661|88.855|143|
-Aalborg|DK||57.048|9.919|143|
-La Trinidad|PH||16.455|120.588|143|
-Ghardaïa|DZ||32.491|3.673|143|
-Timika|ID||-4.614|136.677|143|
-Pyatigorsk|RU||44.050|43.050|143|
-Teófilo Otoni|BR||-17.858|-41.505|143|
-Mbanza-Ngungu|CD||-5.258|14.858|143|
+Mesquite|US|TX|32.767|-96.599|145|Meskit;Meskvit;mei si ji te;meseukiteu;meskvirr;mesukito;mskyt  tgzas;mwskw
+Ashikaga|JP||36.333|139.450|145|Ashikaga - zu li shi;Asikaga;Asikaga-chhi;ashykaga  twchygy;ashykagha;asikaga si;zu li;zu li shi
+Huyện Lâm Hà|VN||11.816|108.214|145|Khuen Lam Kha;Lam Ha;Lam Ha District
+Acheng|CN||45.546|126.952|145|A-ch'eng-chen;A-ch'eng-hsien;A-shih-ho;A-shih-ko;Acheng Shi;Akheng;Asche-ho;Ashiho;achyng;akng;atshngh
+Kelowna|CA||49.883|-119.486|145|Kelouna;YLW;ji long na;kellona;kerouna;klwna;kylwna;kylwwna;qlwnh
+Umarkot|PK||25.363|69.742|145|Amarkot;Umerkot
+León|NI||12.435|-86.879|145|Leonas;lai ang;le'ona;leoni;li'ona;liyona;lywn;lywn  nkaragwa;reon
+Kakamigahara|JP||35.417|136.867|145|Kagamigahara;Kagamihara;Kakamigahara-chhi;Kakamigakhara;gakamigahala si;ge wu yuan;ge wu yuan shi;kakamygahara  gyfw;kakamyghhara
+Le Mans|FR||48.002|0.203|145|Ar Mans;Cenomanum;L'Unite-sur-Sarthe;L'o Man;LME;Le Man;Le Manas;Lemana;Lo Mans;le mam;le-mani;lei mang;leumang;lw man;ly mans;lya mamsa
+Lodhran|PK||29.534|71.632|145|Lodkhran
+Campo Largo|BR||-25.460|-49.530|145|Kampu-Largu;kampo largo;kan pu la gu
+Trois-Rivières|CA||46.345|-72.548|144|Troa Rivier;Troa Rivjer;Trua Rivjeras;Trua-Riv'er;Trua-Ryuer;Urbs Trifluvianensis;YRQ;san he shi;teulualibieleu;torowaribieru;torowarivuieru;trw-rywyayr;trwa ryfyyr;trwa rywyr
+Hailin|CN||44.571|129.385|144|Hai-lin-chen;Hai-lin-ts'un;Hailin Shi;Khajlin
+Tsuchiura|JP||36.090|140.210|144|Cuchiura;tu pu
+Elektrostal’|RU||55.786|38.457|144|Ehlektrostal';Elektrostalj;yellegteuloseutal
+Balasore|IN||21.493|86.933|144|Balasor;Baleshwar;Baleswar;ba la suo er;balaswr;balesbara;balesvara;bareshuwaru;palesvar
+Yong’an|CN||31.019|109.459|144|Feng-Chieh;Feng-chieh-hsien;Feng-chien;Fengjie;Fengjie Xian;Fengkieh;Fengkieh-hsien;Jongan;K'uei-chou;Kwei-chow-fu;Kweichow;Yong'an Zhen
+Kampong Pasir Ris|SG||1.378|103.932|144|Baisha;Baxili;Pacir ris;Pasir Ris
+Huelva|ES||37.266|-6.940|144|HEV;Onuba;Onubo;Uehl'va;ueruba
+Navoiy|UZ||40.084|65.379|144|Kermene;Kermine;NVI;Nabajy;Nauaj;Nava;Navai;Navoi;Navojis;Navojo;Navoy;Nawayi;Nawayı;Nawoi;Nawoiy;Nazoy;Nevai;na wo yi;nabho'i;naboi;navoyi;navuai;nawayy;nwawy;nwayy
+Syracuse|US|NY|43.048|-76.147|144|Bogardus Corners;Cossitts Corners;Kah-ya-hoo-neh;Ken-tue-ho-ne;Milan;Na-ta-dunk;SYR;Siracusa;Sirak'jus;Sirakjuz;Sirakuso;Sirakuz;South Salina;Sy-kuse;Syracusae;Syracuse i New York;Tu-na-ten-tonk;sayrakywz;shirakyusu;shirakyuzu;sileokyuseu;sirekyuja;syrakywz;syrakywz  nyw yark;syrakywz  nywywrk;syrqywz;xi la qiu ci
+Pinetown|ZA||-29.821|30.887|144|Pajntaun
+Kusatsu|JP||35.017|135.967|144|Kusacu;Kusatsu-cho;Kusatu;Susatsu;cao jin
+Nanjin|CN||29.985|106.265|144|Hechuan Qu;Nanczin;Nanjin Jiedao
+Guelph|CA||43.546|-80.256|144|Guehlf;Guelfas;Gvelf;The Royal City;XIA;gerufu;ghwylf;gui hu;gwelpeu;gwlf;gwylf;gywlf
+Qianjiang|CN||29.533|108.775|144|Chengxi;Chengxi Jiedao;Cjan'czjan;JIQ;qian jiang qu
+Godhra|IN||22.775|73.615|144|Godhr;Godkhra;Godkhre;gadhara;ge de la;ge te la;goddora;godeula;godhara;godra;kotara
+Khemisset|MA||33.824|-6.066|144|Al Khmissat;Kimisset
+Çanakkale|TR||40.156|26.413|144|Abydus;CKZ;Canakale;Canaqqala;Canaxqele;Chanak;Chanakale;Chanakkale;Chanaq;Dardanel;Dardanelles;Kale-Sultanie;Tartanel;Tsanakkale;canaqale;chanakalle;chanakkare;janakaly;qia na ka lai;qia na ka lai sheng;znqlh
+Torrance|US|CA|33.836|-118.341|144|TOA;Torans;Torensas;Torrans;Torrens;Torrensa;Toruns;tarans;tarensa;tarrens;toleonseu;toransa;toransu;torarensa;torensa;tuo lan si;tuo lun si;twrans  kalyfrnya;twrans  kalyfwrnya;twransy;twrns;twrransy
+Três Lagoas|BR||-20.788|-51.703|144|Lagoas;TJL;tresa lagoyasa;trys laghwas
+San Jose|PH||12.353|121.068|143|Pandurucan;SJI;San Dzhose
+Ladysmith|ZA||-28.559|29.779|143|LAY;Ladijsmis
+Lévis|CA||46.803|-71.178|143|Levi;li wei;lwy  kbk;lyfys;lyws;revui
+Heidelberg|DE||49.408|8.691|143|Chaidelvergi;Edelberga;Gajdel'berg;Gejdehl'berg;Gejdel'berg;HDB;Haidlbaersch;Haidlbärsch;Hajdelberg;Hajdelbergo;Heidelbaerg;Heidelbarg;Heidelberch;Heidelberga;Heidelbergas;Heidelburg;Heidlbeag;Heidlberg;Hejdelbergo;Heydelberg;Heydelberq;Khajdel'berg;hai de bao;haidelbeleukeu;haidelbergi;haideruberuku;hayadelabarga;haydlbrg;haydlbrgh;hyydlbrg
+Fresnillo|MX||23.175|-102.868|143|Fresnil'o;Fresniljas;frsnylw;frysnyw;fu lei si ni yue
+Touggourt|DZ||33.111|6.070|143|TGR;Tougourt;Tuggurt;Tugurtas;Tukkurt;tauggaurata;tauggaurta;tougura;tqrt;tqwrt  aljzayr;tu gu er te;tuguleuteu;twqrt
+Shillong|IN||25.569|91.883|143|SHL;Shilong;Silongas;cillan;shilongi;shiron;shylang;shylwngh;silam;silamga;silanga;sillang;silleann;sillong;silonga;xi long
+Surprise|US|AZ|33.631|-112.333|143|Ennis;Serprajz;Sjurprajz;Sjurpriz;Surprajz;sapuraizu;sarpra'ija;se pu lai si;seopeulaijeu;swpryyz;swrbrayz;swrprayz  aryzwna
+Norwich|GB||52.628|1.298|143|NWI;Nordovicum;Norgouits;Norich;Noridzas;Noridzh;Norvic;Norvich;Norvico;narwch;nolichi;noritchi;nuo li qi;nwrwych;nwrwytsh;nx rich
+Tịnh Biên|VN||10.596|104.937|143|Tinkh Bien
+Moriguchi|JP||34.733|135.567|143|Moriguci;Moriguti;Moriguti-chhi;Morigutsi;QGT;moa ringu ci;moliguchi si;mwryghwtshy  awsaka;mwrygwchy  awsaka;shou kou;shou kou shi
+Amiens|FR||49.900|2.300|143|Am'en;Amian;Amians;Amien;Amijen;Amjen;Amjena;Amjenas;Amjenso;Amyen;Anmyin;QAM;Samarobriva;amiaeng;amieni;amiyam;amyan;xa meiyng;ya mian
+Cai Lậy|VN||10.400|106.117|143|Kai Laj;Khiem Ich
+Rewāri|IN||28.199|76.618|143|Revari
+Basirhat City|IN||22.661|88.855|143|Basirhat;Basirkhat
+Aalborg|DK||57.048|9.919|143|AAL;Alaborg;Alborg;Almpornk;Ol'barg;Ol'borg;Olbor;Olborga;Olborgas;aalabaraga;alabarga;alaborga;albrg;albw;albwrg;albwrgh;ao er bao;olboleu;olborgi;orubo;xx lb xr
+La Trinidad|PH||16.455|120.588|143|Trinidad;lateulinidadeu
+Ghardaïa|DZ||32.491|3.673|143|GHA;Gardaia;Gardaja;Gardaya;Ghardaja;Jimbo ya Ghardaia;Qardaya;Rhardaia;Tagerdayt;gai er da ye;galeudaia;garidaya;garudaia;gharada'i'a;gharadaya;ghardaya;ghrdayh;ghrdayt;wlayt ghrdayt
+Timika|ID||-4.614|136.677|143|Timoeka;Timuka
+Pyatigorsk|RU||44.050|43.050|143|Five Mountains;Piatigorsk;Pjatigors'k;pyachigorusuku;pyatigoleuseukeu;wu shan cheng
+Teófilo Otoni|BR||-17.858|-41.505|143|TFL;Teofilu-Otoni;Theophilo Ottoni;te ao fei lu ao tuo ni;te xxfi lu xo to ni;te'ophilo otoni;tywfylw awtwny
+Mbanza-Ngungu|CD||-5.258|14.858|143|Thystad;Thysville
 Mercier–Hochelaga-Maisonneuve|CA||45.572|-73.546|143|
-Okinawa|JP||26.336|127.801|143|
-Middlesbrough|GB||54.576|-1.235|143|
-Shahrisabz|UZ||39.058|66.834|143|
+Okinawa|JP||26.336|127.801|143|Lungsod ng Okinawa;OKA;Okinava;Okinawa-chhi;awkynawa;chong sheng shi;chong ying;chong ying shi;mdynt awkynawa;okinawa si;xoa kin a wa
+Middlesbrough|GB||54.576|-1.235|143|Middlebrough;Middlesborough;Midlsbra;Midlsbro;Midulzbro;Mintlesmpro;mi de er si bo lei;mid deilsbe rx;midalsabro;mideuljeubeuleo;midlzbro;midoruzubura;mydlsbrw;mydlzbrt;mydlzbwrw
+Shahrisabz|UZ||39.058|66.834|143|Chakhrisabz;Sachrisabz;Sachrizabz;Sahrisabz;Sahrisabzas;Schachrissjabs;Sehr-i-Sebz;Shahri-i-Sabz;Shakhrisab;Shakhrisabz;Shakhrisabzs;Shakhrisyabz;Shakhrysabz;Sjachrisabz;Xahrisabz;cakaricapcu;chah rux saps;ke shi;saharisabaja;saharisabaza;sakhrisabja;sha he li sa bu zi;shafurisabusu;shahrisabzi;shhrsbz
 Moro|PK||26.663|68.000|143|
-Ch’ŏngdan-ŭp|KP||37.970|125.938|143|
-Rybnik|PL||50.097|18.542|143|
-Saïda|DZ||34.830|0.152|142|
-Tuzla|BA||44.538|18.667|142|
-eMbalenhle|ZA||-26.533|29.067|142|
-Trindade|BR||-16.649|-49.489|142|
+Ch’ŏngdan-ŭp|KP||37.970|125.938|143|Ch'ondan;Ch'ongdan;Changdan;Cheongda-eup;Seitan;cheongdan-eub
+Rybnik|PL||50.097|18.542|143|Ribnik;Ribnika;Rimpnik;Rybnikas;lei bu ni ke;libeunikeu;rbnyk;ribuniku;rybnyk
+Saïda|DZ||34.830|0.152|142|Sajda;sai yi da;sayida
+Tuzla|BA||44.538|18.667|142|Donja Tuzla;Soli;TZL;Tuzl;touzura;tu ci la;tujala;tujeulla;tuzala;twzla;tzla
+eMbalenhle|ZA||-26.533|29.067|142|Embalenkhle
+Trindade|BR||-16.649|-49.489|142|Trindadi;te lin da di
 Khanpur|PK||28.647|70.657|142|
-Columbia|US|SC|34.001|-81.035|142|
-Inezgane|MA||30.355|-9.536|142|
-Puerto Cortez|HN||15.826|-87.930|142|
-Pasadena|US|CA|34.148|-118.145|142|
+Columbia|US|SC|34.001|-81.035|142|CAE;Columbia i Sor-Carolina;Columbia i Sør-Carolina;Kalumbija;Kolambija;Koloumpia;Kolumbi;Kolumbia;Kolumbija;Kolumbiya;Kuolumbeje;ge lun bi ya;kalambiya;keolleombia;klmbya  karwlynay jnwby;kolabi'a;kolambiya;kolampiya;koronbia;kwlmbya;kwlwmbya;qwlwmbyh
+Inezgane|MA||30.355|-9.536|142|Imezgane;Inezgan;Insgane
+Puerto Cortez|HN||15.826|-87.930|142|Port Cortez;Puehrto-Kortes;Puerto Caballo;Puerto Cortes;Puerto de Caballos
+Pasadena|US|CA|34.148|-118.145|142|Indiana Colony;JPD;Pasadehna;Pasadina;Pasantina;Pasedena;basadyna;paeseodina;pasadyna  kalyfrnya;psdynh
 Kāsipur|BD||23.612|90.483|142|
-Toowoomba|AU||-27.561|151.954|142|
-Paderborn|DE||51.719|8.754|142|
-Misato, Saitama|JP||35.844|139.883|142|
-Chhatarpur|IN||24.918|79.589|142|
-Kimberley|ZA||-28.732|24.762|142|
-Alto Hospicio|CL||-20.269|-70.105|142|
-Ciego de Ávila|CU||21.842|-78.760|142|
-Samālūţ|EG||28.312|30.710|142|
-Jieshou|CN||33.263|115.361|142|
-Maykop|RU||44.608|40.102|142|
-Attock City|PK||33.767|72.360|142|
-Kisaran|ID||2.985|99.616|142|
-Mojokerto|ID||-7.466|112.434|142|
-Facatativá|CO||4.814|-74.355|142|
-Masai|MY||1.491|103.879|142|
-Punto Fijo|VE||11.692|-70.199|142|
-Myingyan|MM||21.460|95.388|142|
-Kamālshahr|IR||35.862|50.874|142|
-Mandsaur|IN||24.072|75.070|142|
-Zheleznodorozhnyy|RU||55.744|38.017|142|
-Chas|IN||23.636|86.167|142|
-Jahrom|IR||28.500|53.560|142|
-Tours|FR||47.395|0.704|142|
+Toowoomba|AU||-27.561|151.954|142|TWB;Tuuomba;Tuvumba;teoumba;tounba;tu wen ba;tuvumpa;twwmba;twwwmba
+Paderborn|DE||51.719|8.754|142|PAD;Padehrborn;Paderborna;Paderbornas;Paderbronna;Patterbuorn;badrbwrn;pa de bo en;pa de xr bxrn;padaborun;padeoboleun;padrbwrn
+Misato, Saitama|JP||35.844|139.883|142|Misato;Misato-chhi;misato si;mysatw;mysatw  saytama;san xiang;san xiang shi
+Chhatarpur|IN||24.918|79.589|142|Catarpur;Chantarpur;Chhattarpur;Chkatarpur;Chkhatarpur;cattar pur;chataleupuleu;chatarapura;chatarapura rajya;chatarapuram;chatarupuru;chatrapura;chattarapura;chhatarpwr;qie de er bu er
+Kimberley|ZA||-28.732|24.762|142|KIM;Kimberli;Kimberlis;Kimburli;jin bo li;kibarali;kimbarali;kimbeolli;kinbari;kmbrly;kmbrly  shmaly kyp;kymbrly;qymbrly
+Alto Hospicio|CL||-20.269|-70.105|142|Al'to-Ospisio;altooseupisio;altw haspykyw;altw hwsbykyw;shang huo si pi xi ao
+Ciego de Ávila|CU||21.842|-78.760|142|AVI;S'ego-de-Avila;Siebo de Avila;Siego de Avila;si'ego de evila;siyego de ebhila;sygw dy awyla;syyghw dy afyla
+Samālūţ|EG||28.312|30.710|142|smalwt
+Jieshou|CN||33.263|115.361|142|Chieh-shou;Chieh-shou-chen;Chieh-shou-chi;Chieh-shou-shih;Chiehshow;Czeshou;Shou-t'ai;jie shou shi
+Maykop|RU||44.608|40.102|142|Maikop;Maikopas;Majkop;Majkopo;Majkuop;Myekuuapeh;ma'ikopa;maikopeu;maikopu;mayakapa;mayakopa;maykwb;maykwp;myyqwp
+Attock City|PK||33.767|72.360|142|Attock;Attok;Campbellpore;Campbellpur
+Kisaran|ID||2.985|99.616|142|Kisaran Baru
+Mojokerto|ID||-7.466|112.434|142|Kota Mojokerto;Madjakerta;Modjokerto;Modzhokerto
+Facatativá|CO||4.814|-74.355|142|Fakatativa;fa ka ta di wa;fakatatywa
+Masai|MY||1.491|103.879|142|Kangkar Masai
+Punto Fijo|VE||11.692|-70.199|142|LSP;Punto-Fikho;peng tuo fei huo
+Myingyan|MM||21.460|95.388|142|M'indzhan;Mgin'nkgian;Mijngjan;Mjindzana;Mjindzanas;Myingan;Myringyan;m yi n chan;ma'in'gyana;ma'inyana;maiyinkiyan;mayajina;mayingyan;maynghyan;maynjyan;min jian;mindjan;myynjyan;yinajnana
+Kamālshahr|IR||35.862|50.874|142|Kamalabad;Kemal'shekhr;Qarantineh-ye Kamalabad;kmal abad;kmal shhr
+Mandsaur|IN||24.072|75.070|142|Mandasor;man de shao er;mandasaura;mandosauru;mndswr
+Zheleznodorozhnyy|RU||55.744|38.017|142|Obiralovka;Zheleznodorozhny;Zheleznodorozhnyj;Zjeleznodorozjnyj
+Chas|IN||23.636|86.167|142|casa;qia si
+Jahrom|IR||28.500|53.560|142|Dzhekhrom;JAR;Jahrum;jhrm
+Tours|FR||47.395|0.704|142|Augusta-Turonum;La Reunion-du-Nord;TUF;Teurgn;Tors;Tour;Tur;Tura;Turas;Turones;touru;tu er;tuleu;twr
 Pālanpur|IN||24.171|72.438|142|
-Bondoukou|CI||8.040|-2.800|142|
-Chichicastenango|GT||14.943|-91.111|142|
-Tarragona|ES||41.119|1.245|142|
-Cachoeirinha|BR||-29.951|-51.094|142|
-Tobruk|LY||32.090|23.954|141|
-Sinch’ŏn-ŭp|KP||38.353|125.484|141|
-Abbotsford|CA||49.058|-122.253|141|
-Bolton|GB||53.583|-2.433|141|
-Yushu|CN||33.001|97.009|141|
-Piteşti|RO||44.850|24.867|141|
-Fukayachō|JP||36.200|139.283|141|
-Potosí|BO||-19.584|-65.753|141|
-Limoges|FR||45.834|1.248|141|
-Salto|BR||-23.201|-47.287|141|
-Asaka|JP||35.805|139.602|141|
-Ghazni|AF||33.554|68.421|141|
-Orange|US|CA|33.788|-117.853|141|
-Wola|PL||52.235|20.960|141|
-Sanhe|CN||29.869|107.730|141|
-Īlām|IR||33.637|46.423|141|
-Shimotoda|JP||35.815|139.685|141|
-Comodoro Rivadavia|AR||-45.863|-67.494|141|
-Kampung Sungai Ara|MY||5.327|100.273|141|
-Fullerton|US|CA|33.870|-117.925|141|
-Killeen|US|TX|31.117|-97.728|141|
-Norilsk|RU||69.353|88.203|141|
-Lleida|ES||41.617|0.622|141|
-Coimbra|PT||40.207|-8.420|141|
-Mtwara|TZ||-10.267|40.183|141|
-Manjhand|PK||25.908|68.237|141|
-Beni|CD||0.491|29.473|141|
-Debre Mark’os|ET||10.350|37.733|141|
-Norzagaray|PH||14.911|121.049|141|
-Qeładizê|IQ||36.183|45.130|141|Qeladize
-Nigel|ZA||-26.431|28.477|141|
-Catacamas|HN||14.851|-85.894|141|
-Buea|CM||4.153|9.242|141|
-Shuizhai|CN||23.930|115.765|140|
-Al’met’yevsk|RU||54.904|52.318|140|
+Bondoukou|CI||8.040|-2.800|142|BDK;Bondoukau;Bonduku;Boudoukou;Gontoukou;bandauku;bang du ku;bondauku;bondo'uku;boniduku;bwndwkw;bwndwqw;bwnwdwkw
+Chichicastenango|GT||14.943|-91.111|142|Chichikastenango
+Tarragona|ES||41.119|1.245|142|QGN;Taragono;Tarraco;Tarrago;Tarragone;taragona;taragwna;trgwnh
+Cachoeirinha|BR||-29.951|-51.094|142|Kachoeirin'ja
+Tobruk|LY||32.090|23.954|141|Antipyrgos;Antipyrgus;TOB;Tabruk;Thubruq;Tobroek;Tobrouk;Tobruch;Tobruck;Tobruuk;Tomprouk;Tubruk;Tubrukas;Tubruq;tbrq;tobaruka;tobiruki;tobruka;toburuku;tu bo lu ge;tubeulukeu;tupruk;twbrwq
+Sinch’ŏn-ŭp|KP||38.353|125.484|141|Shinsen;Sinch'on;Sinch'on-ni;Sincheoneup;sincheon-eub
+Abbotsford|CA||49.058|-122.253|141|Abotsford;Abotsfordas;YXX;abottsufodo;abwtsfwrd;aebeocheupeodeu;ya bo si fu
+Bolton|GB||53.583|-2.433|141|Boltonas;Boltonium;Boltun;bao dun;bo er dun;bol tan;bolteon;boruton;bwltn;bwltwn
+Yushu|CN||33.001|97.009|141|Chieh-ku;Chieh-ku-chen;Chieh-ku-shih;Chieh-ku-to;Dzhekundo;G'egu;Jekundo;Jyekundo;Kai-ku-to;Yargundo;Yu-shu-hsien;yu shu shi
+Piteşti|RO||44.850|24.867|141|Pitesci;Piteshh;Pitesht;Piteshti;Piteshty;Pitesk;Pitest;Piteszt;bytshty;pitesati;piteshuti;pytshty;pytst;pytyshty
+Fukayachō|JP||36.200|139.283|141|Fukaya;shen gu ding
+Potosí|BO||-19.584|-65.753|141|Ciudad Potosi;POI;Putusi;bo tuo xi;bwtwsy;patosi;potoshi;pwtwsy
+Limoges|FR||45.834|1.248|141|Archaia Ismaros;Augustoritum;LIG;Lemojez;Lemotges;Limages;Limogo;Limotges;Limoz;Limoza;Limozas;Limozh;Llemotges;li meng;li mo ri;limoja;limoju;limozhi;lymwj;lymwz;lymwzh;rimoju
+Salto|BR||-23.201|-47.287|141|Salto do Itu;Saltu;sa er tu
+Asaka|JP||35.805|139.602|141|Asaka-chhi;asaka si;asaka  saytama;asaky;chao xia;chao xia shi;xa sa ka
+Ghazni|AF||33.554|68.421|141|GZI;Gazna;Gazni;Qazni;Shahr-e Ghazni;gazani;gazuni;ghajani;ghazani;ghznt;ghzny;ghznyn
+Orange|US|CA|33.788|-117.853|141|JOR;Orandzh;Orange (Kalifornien);Orindz;Orindzh;Richland;arenja;awranj;awrnj  kalyfrnya;awrynj;chen shi;olenji;orenji
+Wola|PL||52.235|20.960|141|Volja
+Sanhe|CN||29.869|107.730|141|Fengdu Xian;Fengtuhein;Sanhe Zhen;Sankhe;feng dou xian
+Īlām|IR||33.637|46.423|141|Elam;IIL;ailam;aylam;ylam
+Shimotoda|JP||35.815|139.685|141|Toda;xia hu tian
+Comodoro Rivadavia|AR||-45.863|-67.494|141|CRD;Comodoro;Kommodoro Rivadavija;Komodoro Rivadavija;Komodoro Rivadaviya;Komorodo Rivadavia;komodololibadabia;komodoro ribhadabhiya;komodoro rivadavi'a;kwemodoro rivadaviya;kwmwdwrw ryfadafya;kwmwdwrw rywadawya;qwmwdwrw rybdbyh
+Kampung Sungai Ara|MY||5.327|100.273|141|Kampong Sungai Ara;Sungei Ara
+Fullerton|US|CA|33.870|-117.925|141|FUL;Fulerton;Fulertonas;Fulurtun;fu lei dun;furaton;fwlrtwn  kalyfrnya;fwlyrtwn;phularatana
+Killeen|US|TX|31.117|-97.728|141|ILE;Kilin;Kilinas;Killean;Killin;ji lin;kaylyn  tgzas;kirin;klyn;kylyn
+Norilsk|RU||69.353|88.203|141|Naryl'sk;Noriljsk;Norilska;Norilskas;Norilsko;Norilskoe;Norilszk;Norylsk;nolilseukeu;noririsuku;nuo li er si ke;nwrlsk;nwrylsk;nwrylsq
+Lleida|ES||41.617|0.622|141|ILD;Ilerda;Ilerdo;Lerida;Lheida;Ljejda;lyydh;rerida;ryeida
+Coimbra|PT||40.207|-8.420|141|CBP;Koimbra;Koimbro;Koimpra;ke ying bu la;ko'imabara;koinbura;kwymbra
+Mtwara|TZ||-10.267|40.183|141|MYW;Mikindani;Mtvara;amtwara;meuteuwala;mta'oyara;mtavara;mutowara
+Manjhand|PK||25.908|68.237|141|Manijkhand
+Beni|CD||0.491|29.473|141|BNC;New Beni;Nouveau Beni
+Debre Mark’os|ET||10.350|37.733|141|DBM;Dabra Marko's;Dabra-7arqos;Debra Marcos;Debra Markos;Debre Marcos;Dehbreh-Markos;Moncorer;Monkorer
+Norzagaray|PH||14.911|121.049|141|Bayan ng Norzagaray;Norzagaraj;Norzugaray
+Qeładizê|IQ||36.183|45.130|141|Qeladize;Dizah;Keladize;Qal'at Dizah;Qala Diza;Qala Dizeh;Qaladiz;Qaladizay;Qaladizi;Qaladza;qladzy
+Nigel|ZA||-26.431|28.477|141|Najdzhel
+Catacamas|HN||14.851|-85.894|141|CAA;Katakamas
+Buea|CM||4.153|9.242|141|Bueha;Bueja;bu ai ya;bu'a;buya;bwya;bwyya
+Shuizhai|CN||23.930|115.765|140|Shui-chai;Shui-chai-chen;Shui-chai-hsu;Shuizhai Zhen;Shujchzhaj;Wuhua
+Al’met’yevsk|RU||54.904|52.318|140|Al'met'evsk;Al'met'yevo;Aljmetjevsk;Almat;Almetjevsk;Almetjewsk
 Motherwell|ZA||-33.794|25.586|140|
-McAllen|US|TX|26.203|-98.230|140|
-Lakhīmpur|IN||27.948|80.779|140|
-Ishinomaki|JP||38.417|141.300|140|
-Mpumalanga|ZA||-29.813|30.636|140|
-Mian Channun|PK||30.441|72.357|140|
-Ji Paraná|BR||-10.885|-61.952|140|
-Zaanstad|NL||52.453|4.814|140|
-Kabin Buri|TH||13.951|101.717|140|
-Kuwana|JP||35.052|136.670|140|
-Ayacucho|PE||-13.164|-74.223|140|
-Torbat-e Ḩeydarīyeh|IR||35.274|59.219|140|
-Shanhaiguan|CN||40.001|119.754|140|
-Chamartín|ES||40.462|-3.677|140|
-Şaḩam|OM||24.172|56.889|140|
-Abéché|TD||13.829|20.832|140|
-Peristéri|GR||38.015|23.692|140|
-Amersfoort|NL||52.155|5.388|140|
-Darwin|AU||-12.461|130.842|140|
-Jeongeup|KR||35.600|126.917|140|
-Bellevue|US|WA|47.610|-122.201|140|
-Korolev|RU||55.914|37.826|140|
-Valsād|IN||20.610|72.934|140|
-Shinyanga|TZ||-3.664|33.421|140|
+McAllen|US|TX|26.203|-98.230|140|MFE;Mak-Allen;Makalen;maekaelleon;mai ka lun;makalyn;makkaren
+Lakhīmpur|IN||27.948|80.779|140|Lakkhimpur
+Ishinomaki|JP||38.417|141.300|140|Ishinomachi;Isinomaki;Isinomaki-chhi;Isyinomaki;ayshynwmaky;ayshynwmaky  myagy;isinomaki si;shi juan;shi juan shi;xi chi noa maki
+Mpumalanga|ZA||-29.813|30.636|140|Epumalanga;Hammarsdale
+Mian Channun|PK||30.441|72.357|140|Mian Channu
+Ji Paraná|BR||-10.885|-61.952|140|JPR;Zhi Parana
+Zaanstad|NL||52.453|4.814|140|Zanstad
+Kabin Buri|TH||13.951|101.717|140|Amphoe Kabin Buri;Ban Kabin Buri;Mong Krabin;Mueang Kabin Buri;kbinthrburi
+Kuwana|JP||35.052|136.670|140|Kuvana;sang ming;sang ming shi
+Ayacucho|PE||-13.164|-74.223|140|AYP;Ajakucas;Ajakucha;Ajakucho;Ajakuco;Ayakuco;Ayaquchu;Vamanga;Wamanqa;a ya ku qiao;aya kwchw;ayakucho;ayakwtshw
+Torbat-e Ḩeydarīyeh|IR||35.274|59.219|140|Torbat-e-Heydari;Torbete-Khejderie;Turbat-i-Haidari;Turbet-i-Haidari;trbt hydryh
+Shanhaiguan|CN||40.001|119.754|140|Lin-yu;SHF;Shan'khajguan';Shan-hai-kuan;Shanhaikwan
+Chamartín|ES||40.462|-3.677|140|Camartino;Chamartin de la Rosa;Chamartin distritu;Distrito Chamartin;Tsamartin;cha ma ding qu;chamaleutin;chamartyn;chamarutin
+Şaḩam|OM||24.172|56.889|140|As Saham;Saham Town;Sahb;Sahm;Salam
+Abéché|TD||13.829|20.832|140|AEH;Abacher;Abecher;Abese;Abeshe;Abesheh;a bei xie;abesye;abshy;abyshy
+Peristéri|GR||38.015|23.692|140|Peristeri Attikes;Peristerion
+Amersfoort|NL||52.155|5.388|140|Amersfort;Amersforto;QYM
+Darwin|AU||-12.461|130.842|140|DRW;Daarwin;Darvin;Darvina;Darvinas;Darvino;Ntargouin;Palmerston;Port Darwin;da er wen;da er wen gang;dara'u'ina;daravina;dariwini;darvini;darwyn;dauin;dawin;drwwyn;tarvin
+Jeongeup|KR||35.600|126.917|140|Dzheongeup;Jeongeup-si;jeong-eubsi;jing yi shi
+Bellevue|US|WA|47.610|-122.201|140|Belv'ju;balfyw;bei er wei you;belavhyu;belbyu;berubyu;blwyw  washyngtn
+Korolev|RU||55.914|37.826|140|Kaliningrad;Kalininskiy;Karaljou;Korol'ov;Koroliov;Koroliovas;Koroljov;Koroljow;Korolova;Korolow;Korolyov;karwlyw;ke luo liao fu;kolollyopeu;kororyofu;kwrwlywf;kwrwlyww;qwrwlywb
+Valsād|IN||20.610|72.934|140|Bulsar;Walsad
+Shinyanga|TZ||-3.664|33.421|140|SHY;Schinjanga;Shin'janga;Sinjanga;shiniyaniga;shnyanga;shynyanga;shynyanja;sin'yanga;siniang-ga;siniyanga;xin yan jia
 Sollentuna|SE||59.428|17.951|140|
-Al Hindīyah|IQ||32.542|44.225|140|
-Yaizu|JP||34.869|138.320|140|
-Payakumbuh|ID||-0.216|100.633|140|
-Damoh|IN||23.833|79.442|140|
-Āsela|ET||7.950|39.133|140|
-Haldwani|IN||29.223|79.529|139|
-Irewe|NG||6.417|3.141|139|
+Al Hindīyah|IQ||32.542|44.225|140|Ehl'-Khindija;Hindiya;Qada' al Hindiyah;Tuwairij;Tuwairji;Tuwayrij;alhndyt
+Yaizu|JP||34.869|138.320|140|Jaidzu;Jaizu;Jajdzu;Yaidu;Yaisu;Yaizu Mati;Yaizu-chhi;shao jin;shao jin shi;yaijeu si;yayzw;yayzw  shyzwywka;yyzw  shzwka
+Payakumbuh|ID||-0.216|100.633|140|Kota Payakumbuh;Paja Kombo;PajaKumbuh;Pajakoemboeh;Pajakumbukh;Rayakumbuh
+Damoh|IN||23.833|79.442|140|Damokh;da mo;dameah;damoha
+Āsela|ET||7.950|39.133|140|Asala;Asehlla;Asella;Aselle;Assela;Asselle
+Haldwani|IN||29.223|79.529|139|Chalntvani;Haldvani;Haldvanis;Haldwani-Kathgodam;Haldwani-cum-Kathgodam;Khaldvani;haladavani;haladwani;haldavani;haldeuwani;haldvani-kathagodama;haldvani-va-kathagodama;haldwany;haltavani;harudowani
+Irewe|NG||6.417|3.141|139|Ir'jue
 Batang|ID||-6.485|110.708|139|
 Gbongan|NG||7.477|4.354|139|
 Gama|BR||-16.025|-48.071|139|
-Siem Reap|KH||13.362|103.861|139|
-Anaco|VE||9.430|-64.464|139|
-Purwodadi|ID||-7.087|110.916|139|
-Koga|JP||36.183|139.717|139|
-Yuepu|CN||31.427|121.421|139|
-Hābra|IN||22.842|88.656|139|
-Sidoarjo|ID||-7.448|112.718|139|
-Şabāḩ as Sālim|KW||29.257|48.057|139|
-Balneário Camboriú|BR||-26.991|-48.635|139|
-Lausanne|CH||46.516|6.633|139|
+Siem Reap|KH||13.362|103.861|139|Ciudad de Siem Riep;Khett Siem Reab;SAI;Siem Reab;Siemrap;Siemreabas;Sijem Reap;Sziemreap;Xiem Riep;ciyem rip;seiy mrath;shemuriappu;si'ama ri'apa;siemleapeu;siemlib;sima ripa;siyema ripa;ssiemlib;syam ryb;sym ryp;syym ryp;syym ryyp;xian li sheng;xian li shi
+Anaco|VE||9.430|-64.464|139|AAO;Anako
+Purwodadi|ID||-7.087|110.916|139|Poerwadadi;Poerwodadi;Purvodadi;Purwadadi;Purwodadi Grobogan
+Koga|JP||36.183|139.717|139|Koga-chhi;goga si;gu he;gu he shi;kwga  aybaraky;kwgha
+Yuepu|CN||31.427|121.421|139|Juepu;Yueh-p'u;Yueh-p'u-chen
+Hābra|IN||22.842|88.656|139|Khabra
+Sidoarjo|ID||-7.448|112.718|139|Sidaardja;Sidoardio;Sidoardja;Sidoardjo;Sidoarijo;Sidohardjo
+Şabāḩ as Sālim|KW||29.257|48.057|139|Sabah Al Salem;Sabakh As Salim;sabah aalsaalim
+Balneário Camboriú|BR||-26.991|-48.635|139|Balneario;Balneariu-Kamboriu;Camboriu;balane'ari'o kamabori'u
+Lausanne|CH||46.516|6.633|139|Lausana;Lausonium;Lauzano;Losanna;Losena;Lozan;Lozana;Lozane;Lozanna;QLS;la'usaina;lajana;lo san;lozani;luo sang;lwzan;rozan'nu
 Choloma|HN||15.614|-87.953|139|
-Barcarena|BR||-1.506|-48.626|139|
-Kairouan|TN||35.678|10.096|139|
-Stockport|GB||53.410|-2.158|139|
-Huadian|CN||42.972|126.741|139|
-Crato|BR||-7.234|-39.409|139|
-Kousséri|CM||12.077|15.031|139|
-Weru|ID||-6.711|108.504|139|
-Al-'Ubūr|EG||30.229|31.481|139|
-Kolpino|RU||59.751|30.589|139|
-Itapipoca|BR||-3.494|-39.579|139|
-Conselheiro Lafaiete|BR||-20.660|-43.786|139|
-Sarh|TD||9.146|18.383|139|
-Gingoog|PH||8.828|125.100|139|
-San Juan del Río|MX||20.389|-99.996|139|
-Sekondi-Takoradi|GH||4.927|-1.758|139|
+Barcarena|BR||-1.506|-48.626|139|Barkarena
+Kairouan|TN||35.678|10.096|139|Al Qayrawan;Al-Kayrawan;Cairuao;Kairuan;Kairuanas;Kairwan;Kajruan;Kajruano;Kayravan;Keruan;QKN;Qairawan;Qairouan;Qairwan;Qayravan;Qayrawan;Qayruvon;alqyrwan;kai lu wan;kaileuwan;kairauna;kairu'ana;kayaroyana;kayirowani;qyrwan
+Stockport|GB||53.410|-2.158|139|Stokpart;Stokport;Stokportas;Stokporto;XVA;seutogpoteu;si tuo ke bo te;st xk phxrt;stwkbwrt;sutokkupoto
+Huadian|CN||42.972|126.741|139|Hua-tien;Hua-tien-chen;Hua-tien-hsien;Huen-tien;Hwatien;K'uang-kai;Khuadjan';Koangai;Kuan-chieh
+Crato|BR||-7.234|-39.409|139|Kratu;Vila Real do Crato;ke la tu
+Kousséri|CM||12.077|15.031|139|Fort Fureau;Fort-Foureau;Kusseri;fwr fwrw;kwsyry;qswr
+Weru|ID||-6.711|108.504|139|Veru
+Al-'Ubūr|EG||30.229|31.481|139|Al Ubour;El Ubour
+Kolpino|RU||59.751|30.589|139|Koljpino;Kolpina;Kolpinas;Kolppina;Kołpino;ke er pi nuo;kwlbynw;kwlpynw
+Itapipoca|BR||-3.494|-39.579|139|Imperatriz;Itapipoka
+Conselheiro Lafaiete|BR||-20.660|-43.786|139|Conselheiro Lafayete;Konsel'ejru-Lafaeti;Konseljeiro Lafajete;Lafaiete;QDF
+Sarh|TD||9.146|18.383|139|Archambault;Fort-Archambault;SRH;Sagh;Sahr;Sarkh;Shar;fwr arshambw;sar;sara;sari;sart;saru
+Gingoog|PH||8.828|125.100|139|Dakbayan sa Gingoog;Gingoog City;Gingug
+San Juan del Río|MX||20.389|-99.996|139|San-Khuan-del'-Rio
+Sekondi-Takoradi|GH||4.927|-1.758|139|Sekandy-Takarady;Sekondi;Sekondis-Takoradis;se kan di-ta ko ra di;sekonditakoladi;skwndy-takwrady;sqwndy-tqwrdy;sykwndy takwrady
 Liuzhi|CN||26.234|105.426|139|
-Altamira|BR||-3.203|-52.206|139|
-Naga|PH||10.209|123.758|139|
-Fuyu|CN||45.183|124.817|139|
-Wūdān|CN||42.934|119.024|139|
+Altamira|BR||-3.203|-52.206|139|ATM;Altamira vald;a er ta mi la;altmyra  para
+Naga|PH||10.209|123.758|139|City of Naga;Kota Naga;Lungsod ng Naga;Naga City;naga  sybw
+Fuyu|CN||45.183|124.817|139|Betuna;Bodune;Fu-yu-chen;Fu-yu-hsien;Fuju;Hsin-ch'eng;Hsin-ch'eng-hsien;Petuna;Po-tu-na;Po-tu-no;Sincheng
+Wūdān|CN||42.934|119.024|139|Ch'uan-ning;Ongniud Qi;Onnjud-Ci;Vennyutetsi;Weng-niu-t'e-ch'i;Wengniute Qi;Wu-tan;Wu-tan-ch'eng;Wudan Zhen
 Vespasiano|BR||-19.692|-43.923|139|
-Whitby|CA||43.883|-78.933|139|
-Metairie|US|LA|29.984|-90.153|138|
-Chaohu|CN||31.600|117.867|138|
+Whitby|CA||43.883|-78.933|139|Uitbi;Vitbi;hui te bi;hwiteubi;uittobi;wytby
+Metairie|US|LA|29.984|-90.153|138|Maiterie;Metairieburgh;Metairieville;Metari;metali;meteri;mitiry  lwyyzyana
+Chaohu|CN||31.600|117.867|138|Ch'ao;Ch'ao-hsien;Chaokhu;Chaoxian;Sao Ho;Ts'ao-chen;chao hu shi
 Kolār|IN||13.138|78.130|138|
-Bizerte|TN||37.274|9.874|138|
+Bizerte|TN||37.274|9.874|138|Banzart;Biserta;Bizert;Bizerta;Hippo Diarrhytus;Hippou Aksa;QIZ;bi sai da;bijarata;bijarte;bijeleute;bizariti;bizarta;bizeruto;bnzrt;byzrth
 Táriba|VE||7.821|-72.223|138|
-Ejigbo|NG||7.903|4.314|138|
-Santa Cruz do Sul|BR||-29.718|-52.426|138|
-Ksar El Kebir|MA||35.000|-5.904|138|
-Paris 11 Popincourt|FR||48.857|2.380|138|
-Dabou|CI||5.326|-4.377|138|
-Bukit Panjang New Town|SG||1.380|103.765|138|
-Paris 12 Reuilly|FR||48.841|2.388|138|
-Bertoua|CM||4.577|13.685|138|
-Jacmel|HT||18.236|-72.537|138|
-Srikakulam|IN||18.299|83.898|138|
-Candelaria|PH||13.931|121.423|138|
-Araruama|BR||-22.873|-42.343|138|
-Vĩnh Long|VN||10.254|105.972|138|
+Ejigbo|NG||7.903|4.314|138|Ehdzhigbo
+Santa Cruz do Sul|BR||-29.718|-52.426|138|CSU;Santa Cruz;Santa-Krus-du-Sul;nan sheng ke lu si;santa kruja do sula
+Ksar El Kebir|MA||35.000|-5.904|138|Alcazarquebir;Alcazarquivir;Alcazquivir;Ehl'-Ksar-ehl'-Kebir;El Ksar El Kbir;El Ksar El Kebir
+Paris 11 Popincourt|FR||48.857|2.380|138|11e Arrondissement;11eme Arr;Paris 11e;Parizh 11 Popenkur;Popincourt;XIe
+Dabou|CI||5.326|-4.377|138|Dab;Dabu
+Bukit Panjang New Town|SG||1.380|103.765|138|Bt Panjang;Bukit Panjang;Wujibanrang;pukkittu pancan
+Paris 12 Reuilly|FR||48.841|2.388|138|12e Arrondissement;12eme Arr;12eme arrondissement;Paris 12e;Parizh 12 Reji;Reuilly;XIIe
+Bertoua|CM||4.577|13.685|138|BTA;Bertua;Bertva;Gamane;baratu'a;bartu'a;bartuya;bei er tu a;beleutua;berituwa;berutoua;brtwa;byrtwa;bytwa
+Jacmel|HT||18.236|-72.537|138|JAK;Jakmel;Yaquimo;Zhakmel';Zhakmele;jakeumel;jakumeru;jkml;ya ke mei lei
+Srikakulam|IN||18.299|83.898|138|Chicacole;Shrikakulam;Srikakoulam;Srikakulama;Srikakulamas;seulikakullam;si li jia gu lan;sri kh khu lam;srykakwlm;surikakuramu;syrkakwlm
+Candelaria|PH||13.931|121.423|138|Kandelaria
+Araruama|BR||-22.873|-42.343|138|a la lu a ma;raararu'ama
+Vĩnh Long|VN||10.254|105.972|138|Vin' Long;XVL;bhinaha lam;binron;fyn lwnj;vina langa;vinha langa;wynh lang
 Praia|CV||14.932|-23.513|138|Braia;Cidade da Praia;Municipio da Praia;Nossa Senhora da Graca;Pragia;Praja;Praje;Prajo;Praya;RAI;braya;pei ya;peulaia;pirxa;pra'iya;prayya;puraia
-Resende|BR||-22.469|-44.447|138|
-Liangping|CN||30.661|107.766|138|
-Kirdāsah|EG||30.031|31.111|138|
-Ponce|PR||18.010|-66.624|137|
-Doilungdêqên|CN||29.655|90.992|137|
-Jieshi|CN||22.810|115.831|137|
-Hejiang|CN||28.812|105.834|137|
-Pasir Puteh|MY||5.833|102.400|137|
-Mandya|IN||12.522|76.897|137|
-Xiayang|CN||31.150|121.116|137|
-Bhisho|ZA||-32.847|27.442|137|
-Subang|ID||-6.570|107.757|137|
-Madhurampur Dehri|IN||24.969|84.196|137|
-Negombo|LK||7.208|79.836|137|
-Irákleion|GR||35.328|25.143|137|
-Hampton|US|VA|37.030|-76.345|137|
-Wuyishan|CN||27.760|118.031|137|
-Miramar|US|FL|25.987|-80.232|137|
-Jiagedaqi|CN||50.417|124.117|137|
-Bilqās|EG||31.215|31.358|137|
-Rangkasbitung|ID||-6.359|106.249|137|
-Odintsovo|RU||55.670|37.277|137|
-Foggia|IT||41.458|15.552|137|
-Antsiranana|MG||-12.317|49.292|137|
-Kānchrāpāra|IN||22.960|88.428|137|
-San Juan Sacatepéquez|GT||14.719|-90.644|137|
-Minoh|JP||34.827|135.471|137|
-Funtua|NG||11.524|7.312|137|
-St. Catharines|CA||43.171|-79.243|137|
-Dawei|MM||14.082|98.192|137|
-Igboho|NG||8.838|3.756|137|
-Gunungsitoli|ID||1.289|97.614|137|
-Apeldoorn|NL||52.210|5.969|137|
-Marīvān|IR||35.518|46.183|137|
-Phủ Lý|VN||20.545|105.912|137|
-Divo|CI||5.837|-5.357|137|
-Huinong|CN||39.233|106.769|137|
-Ebina|JP||35.381|139.397|137|
-Larache|MA||35.193|-6.156|137|
-Varginha|BR||-21.551|-45.430|136|
-Paris 14 Observatoire|FR||48.833|2.326|136|
-Būsh|EG||29.148|31.127|136|
+Resende|BR||-22.469|-44.447|138|QRZ;REZ;Rezende;Rezendi;hejenji;lei sen di;rysndy
+Liangping|CN||30.661|107.766|138|Ljanpin
+Kirdāsah|EG||30.031|31.111|138|Kerdasa;Kerdasah;Kirdasa;krdast
+Ponce|PR||18.010|-66.624|137|La Ciudad Senorial;La Perla del Sur;PSE;Ponce Senorial;Ponse;Porto 4 e Ponce;The Pearl of the 54 uth;bwnthy;pang sai;pansa;ponase;ponsa;pwnsh
+Doilungdêqên|CN||29.655|90.992|137|Doilungdecen;Dongga;Duilongdeqing Qu
+Jieshi|CN||22.810|115.831|137|Chieh-shih;Chieh-shih-ch'eng;Czieshi;Jieshi Zhen;Kitchioh
+Hejiang|CN||28.812|105.834|137|Ho-chiang;Ho-chiang-hsien;Hokiang;Hokianghsien;Kheczjan
+Pasir Puteh|MY||5.833|102.400|137|Pasir Putekh;Pasir Putih
+Mandya|IN||12.522|76.897|137|Mand'ja;man di ya;mandaya;mandia;mantiya;men di ya
+Xiayang|CN||31.150|121.116|137|Qingpu Qu;Siajang;Xiayang Jiedao
+Bhisho|ZA||-32.847|27.442|137|BIY;Bisho;Biso;bhiso;bi shao;bisyo;byshw
+Subang|ID||-6.570|107.757|137|Soebang
+Madhurampur Dehri|IN||24.969|84.196|137|Dehri;Madkhurampur Dekhri
+Negombo|LK||7.208|79.836|137|Negombas;Negumbo;Neqombo;Nirkolumpu;ne kxm bo;nei gong bo;nghwmbw;ngwmbw;nigonbo;njwmbw;nygwmbw
+Irákleion|GR||35.328|25.143|137|Candia;Candie;Erakleion;HER;Heracleum;Heracliao;Heraclion;Herakleion;Heraklion;Iraclio;Iraclion;Irakleio;Irakleio Kritis;Iraklija;Iraklio;Iraklion;Kandiye;Khandax;Megalokastro;Megalokastron;hrqlywn;irakurion;yi la ke li weng
+Hampton|US|VA|37.030|-76.345|137|Elizabeth City;Gempton;Hampton City;Hampton Town;Hamptonas;Kecoughtan;Khamptun;Khehmpton;Khempton;Kiccowtan;Kichotan;LFI;PHF;Southampton;haempeuteon;hambtwn;han pu dun;hanputon;hmptwn  wyrjynya
+Wuyishan|CN||27.760|118.031|137|Ciudad de Wuyishan;U-i-sang-che;Uishan';Vu Di Son;Vu-yi-san-su;WUS;Wuyishan City;u-isan si;wayshan;wu yi shan shi;wwyyshan;wwyyshan  fwjyan
+Miramar|US|FL|25.987|-80.232|137|mi la ma er;mirama;miramara;myramar;myramar  flwryda
+Jiagedaqi|CN||50.417|124.117|137|Chia-ko-ta-ch'i;Dzhagdachi;JGD;Jagdaqi;K'u-erh-ch'i;K'u-lu-ch'i;Kurchi;jageodachi gu;jia ge da qi qu
+Bilqās|EG||31.215|31.358|137|Balqas;Bilkas;Bilqas Qism Auwal;Bilqas Qism Awwal;blqas
+Rangkasbitung|ID||-6.359|106.249|137|Rangkas Betung;Rangkasbitoeng;Rangkasibitoeng
+Odintsovo|RU||55.670|37.277|137|Adzincova;Odincova;Odincovas;Odincovo;Odincowo;Odintovo;Odinzowo;ao jin zuo wo;awdynstww;awdyntswfw;odinchobo;ojintsuobo;xo din t so wo
+Foggia|IT||41.458|15.552|137|FOG;Fodzha;Fovea;byrwdja;fojja;fwdja;fwja
+Antsiranana|MG||-12.317|49.292|137|Anceranana;Antseranana;Antsirana;Antsirane;DIE;Diego Soarez;Diego-Suarez;antasiranana;antsuiranana;antsyranana;atasiranana
+Kānchrāpāra|IN||22.960|88.428|137|Kachrapara;Kancharapara;Kanchrapura
+San Juan Sacatepéquez|GT||14.719|-90.644|137|San Khuan Sakatepekez
+Minoh|JP||34.827|135.471|137|Mino-shi;Minoh City;Minoo;ji mian;ji mian shi
+Funtua|NG||11.524|7.312|137|Puntua
+St. Catharines|CA||43.171|-79.243|137|Sainte-Catharine;Sankta Katarino;Sent Katerinsas;Sent Ketrins;Sent-Katarins;Sent-Kataryns;Sent-Keterins;YCM;sant kathrynz;seinteukaeseolinseu;sentokyasarinzu;sheng kai se lin si;snt katrynz  antaryw
+Dawei|MM||14.082|98.192|137|Davei;Davejus;TVY;Tavoj;Tavoy;Tawe;da'oya'i;dauei;dave;dawi;dawy;dawyy;thway;tu wa
+Igboho|NG||8.838|3.756|137|Igbokho
+Gunungsitoli|ID||1.289|97.614|137|GNS;Goenoengsitoli;Goenoensitoli;Gunongsitoli;Omositoli
+Apeldoorn|NL||52.210|5.969|137|Apeldoarn;Apeldoorne;Apeldorn;Apeldornas;QYP;a po er duo lun;abldwrn;apeldoleun;aperudorun;apldwrn;epeladorna;xa phel dorn
+Marīvān|IR||35.518|46.183|137|Dezh Shahpur;Dezh Shapoor;Merivan;Qal'eh-ye Marivan;dizh shahpwr;mrywan
+Phủ Lý|VN||20.545|105.912|137|Fu Li;Ha-Nam;Phu-li;Thanh Pho Phu Ly;furi;fw ly
+Divo|CI||5.837|-5.357|137|Boudougou;DIV;Divas;di wo
+Huinong|CN||39.233|106.769|137|Shiczujshan';hui nong qu
+Ebina|JP||35.381|139.397|137|Ebina-chhi;Ehbina;abyna;abyna  kanagawa;ebina si;hai lao ming;hai lao ming shi;xea bi na
+Larache|MA||35.193|-6.156|137|Al 'Ara'ish;Al-Araisz;El Aaraich;El Araish;Larasas;Larash;Larasha;Laraso;Laraxe;Larraix;Lavache;araishu;la la shen;la rach;lalasyu
+Varginha|BR||-21.551|-45.430|136|VAG;Varzhin'ja;bharginaha;wa er ren a
+Paris 14 Observatoire|FR||48.833|2.326|136|14e Arrondissement;14eme Arr;Observatoire;Paris 14e;Parizh 14 Observatuar;XIVe
+Būsh|EG||29.148|31.127|136|Naser;Nasir Bush;nasr-bwsh sabqa
 Mlolongo|KE||-1.396|36.940|136|
-Guarapari|BR||-20.672|-40.502|136|
+Guarapari|BR||-20.672|-40.502|136|GUZ
 Tương Mai|VN||20.989|105.855|136|
-San José del Cabo|MX||23.054|-109.704|136|
-West Valley City|US|UT|40.692|-112.001|136|
-Kisarazu|JP||35.383|139.933|136|
-Gejiu|CN||23.361|103.154|136|
-Bacău|RO||46.567|26.914|136|
-Saaba|BF||12.371|-1.415|136|
+San José del Cabo|MX||23.054|-109.704|136|SJD;San Khose del Kabo;sana hoje dela kabo
+West Valley City|US|UT|40.692|-112.001|136|Granger-Hunter;Uehst-Valli-Siti;Uest Vali Siti;Vest Vali Siti;Vest-Velli-Siti;Wast Valley Ceety;West Valley;uesutobareshiti;wst wly syty  ywta;wyst faly syty;xi wa li cheng
+Kisarazu|JP||35.383|139.933|136|Kisaradu;Kisaradzu;Kisarazu-chhi;Kizarazu;gisalajeu si;khi sa rasu;ksarazw  chyba;kysarazw;kysarazw  chyba;mu geng jin;mu geng jin shi
+Gejiu|CN||23.361|103.154|136|Gehczju;Ko-chiu;Ko-chiu-hsien;Ko-chiu-shih;Kokiu;Kokiu-hsien;Kokiuchang;Ku-chiu;ge jiu shi;xi cheng
+Bacău|RO||46.567|26.914|136|BCM;Bakehu;Bakeu;Bako;Bakuu
+Saaba|BF||12.371|-1.415|136|Saba
 Mingaladon|MM||16.924|96.098|136|
-Dimāpur|IN||25.912|93.722|136|
+Dimāpur|IN||25.912|93.722|136|DMU;Dampur
 Sasolburg|ZA||-26.814|27.817|136|
-Cheras|MY||3.108|101.726|136|
-Tasek Glugor|MY||5.480|100.498|136|
-Osorno|CL||-40.574|-73.133|136|
-Araras|BR||-22.357|-47.384|136|
-Tumxuk|CN||39.870|79.061|136|
-Kushtia|BD||23.903|89.119|136|
-Pitalito|CO||1.854|-76.051|136|
-Baliuag|PH||14.955|120.897|136|
-Hoàn Kiếm|VN||21.029|105.851|136|
-Isahaya|JP||32.841|130.043|136|
+Cheras|MY||3.108|101.726|136|Chiau-nai;Tsiau-lai;Ziu Laai;ceras;jiao lai
+Tasek Glugor|MY||5.480|100.498|136|Gelugor;Gelugor  Seberang Perai;Tasek Gelugor;Tasek Gelugur;da xi niu ru e;tacek kulukor
+Osorno|CL||-40.574|-73.133|136|ZOS
+Araras|BR||-22.357|-47.384|136|a la la si;raararasa
+Tumxuk|CN||39.870|79.061|136|TWC;Tumsuk;Tumushuke;tu mu shu ke shi
+Kushtia|BD||23.903|89.119|136|Khustia;Kushtija
+Pitalito|CO||1.854|-76.051|136|PTX;Pitalitas;pi ta li tuo
+Baliuag|PH||14.955|120.897|136|Baliwag
+Hoàn Kiếm|VN||21.029|105.851|136|Khoan Kiem
+Isahaya|JP||32.841|130.043|136|Isahaja;Isahara;Isahaya-chhi;Isakhaja;aysahaya;aysahaya  nagazaky;dong zao;dong zao shi;isahaya si;jian zao;jian zao shi
 San Juan|PH||14.564|121.134|136|
-Dayton|US|OH|39.759|-84.192|136|
-Cẩm Phả Mines|VN||21.017|107.300|135|
-Petapa|GT||14.502|-90.562|135|
+Dayton|US|OH|39.759|-84.192|136|Cabintown;DAY;Dajtono;Dehjton;Deitonas;Dejton;Dejtun;Venice;dai dun;daytwn  awhayw;deiteon;deiton;detana;dytwn;dyytwn
+Cẩm Phả Mines|VN||21.017|107.300|135|Cam Pha;Kam Fa Mines
+Petapa|GT||14.502|-90.562|135|San Miguel Petapa
 Māler Kotla|IN||30.531|75.879|135|
-Buguma|NG||4.736|6.862|135|
-Itaituba|BR||-4.276|-55.984|135|
-Shiqiao|CN||22.946|113.358|135|
-Pyay|MM||18.820|95.216|135|
-Rabak|SD||13.181|32.740|135|
-Tây Ninh|VN||11.310|106.098|135|
-Tyre|LB||33.273|35.194|135|
-Kutaisi|GE||42.268|42.695|135|
-Andīmeshk|IR||32.462|48.354|135|
-Siwān|IN||26.221|84.356|135|
-Madrid|CO||4.732|-74.264|135|
+Buguma|NG||4.736|6.862|135|Bugama
+Itaituba|BR||-4.276|-55.984|135|ITB;Itajtuba
+Shiqiao|CN||22.946|113.358|135|P'an-yu-hsien;Pan'juj;Panyu;Shekkiu;Shih-ch'iao;Shih-ch'iao-chen;Shikiu;Shiqiao Jiedao;fan yu
+Pyay|MM||18.820|95.216|135|PRU;Pjaj;Pjajus;Pji;Prome;Pyain;Pye;Pyei;Pyit;bei miu shi;bei miu zhen;peulom;pii;proma
+Rabak|SD||13.181|32.740|135|KST;Rabaq;rabaka;rabaki;rabaku;rbak;rbk
+Tây Ninh|VN||11.310|106.098|135|Tai nin;Taj Nin';Tehjnin';Tei Nin;Vilojati Tej Nin;tay nynh;tay nynha;taya ninaha;taya ninha;tayi ninihi;te nina;tteoinin;xi ning shi
+Tyre|LB||33.273|35.194|135|Es Sur;Sor;Sour;Sur;Surru;Tir;Tiro;Tyr;Tyras;Tyros;Tyrus;Tyuros;alswr;swr;tai er;tirusu;zwr
+Kutaisi|GE||42.268|42.695|135|KUT;Khuthaisi;Koetaisi;Koutaissi;Kutais;Kutaisk;Kutaiso;Kutaissi;Kutayis;Kutayıs;kutaishi
+Andīmeshk|IR||32.462|48.354|135|Andimeshg;Andimishk;Andremeshl;Ehndimeshk;Salehabad;andymshk
+Siwān|IN||26.221|84.356|135|Savan;Sivan
+Madrid|CO||4.732|-74.264|135|Serrezuela
 Angono|PH||14.527|121.154|135|
-Cartago|CO||4.745|-75.912|135|
-Shahreẕā|IR||32.009|51.864|135|
-Hinthada|MM||17.649|95.457|135|
-Apucarana|BR||-23.551|-51.461|135|
-Cap-Haïtien|HT||19.759|-72.198|135|
-Baturaja|ID||-4.129|104.167|135|
-Inazawa|JP||35.250|136.783|135|
-Rodriguez|PH||14.760|121.200|134|
+Cartago|CO||4.745|-75.912|135|CRC;Kartago
+Shahreẕā|IR||32.009|51.864|135|Qomisheh;Qomsheh;Qowmsheh;Qumisheh;Shahriza;Shekhreza;qmshh;shhrda
+Hinthada|MM||17.649|95.457|135|Chinthanta;HEB;Henzada;Hintada;Hithada;Khintada;Khintkhada;hinttata;hnthada;xing shi da;xuan hua da
+Apucarana|BR||-23.551|-51.461|135|APU;Apukarana
+Cap-Haïtien|HT||19.759|-72.198|135|CAP;Cabo Haitiano;Cap-Francais;Cape Haitien;Cape Haytien;Guarico;Haitia Kabo;Kap Ayisyen;Kap-Ait'en;Kap-Ait'ene;Kap-Aitien;Le Cap;Okap;Ville du Cap-Haitien;hai de jiao;kap-hayytyn;kapaishan;kapeuaisiaeng
+Baturaja|ID||-4.129|104.167|135|Batoeradja;Batoerradja;Batu Radia;Baturadja
+Inazawa|JP||35.250|136.783|135|Inadzava;Inasawa;Inasawacho;Inazava;Inazawa-chhi;Inazawacho;anazawa;anazawa  aychy;aynazawa  aychy;dao ze;dao ze shi;inajawa si
+Rodriguez|PH||14.760|121.200|134|Montalban;Rodriges;luo de li ge si
 Kalol|IN||23.247|72.495|134|
-Mīāndoāb|IR||36.967|46.110|134|
-São Mateus|BR||-18.720|-39.859|134|
-Laghouat|DZ||33.800|2.865|134|
-Nevinnomyssk|RU||44.633|41.944|134|
+Mīāndoāb|IR||36.967|46.110|134|Meyandoab;Miandow Ab;Mianduab;Miyandoab;Miyanduab;Qosacay;myandwab;qwshachay
+São Mateus|BR||-18.720|-39.859|134|SBJ;San-Mateus;Sao Matheus
+Laghouat|DZ||33.800|2.865|134|Al-Aghwat;LOO;Lagoat;Lagouat;Laguat;Laguatas;Lagvat;Larhouat;aghwat;ai ge wa te;alaghwat  aljzayr;lagaweti;lagho'ata;lagoyata;ragoatto
+Nevinnomyssk|RU||44.633|41.944|134|Nevinnomis'k;Nevinnomissk;Nevinnomossk;Nevinnomyskaya;Nevinnomysskaya;Nevinnomıssk;Nevinnonyssk;Nevinomisk;Nevinomysk;Nevinomyskas;Nevinomısk;Newinnomyssaja;Newinnomyssk;Newinnomysskaja;Niewinnomyssk;Njavinnamysk;Njewinnomyssk;nafynwmysk;nebinomiseukeu;nevuin'nomuisuku;nie wen nuo mei si ke;nwynwmysk;nywynwmysk
 San Mateo|PH||14.698|121.124|134|
-Ţahţā|EG||26.769|31.502|134|
-San Juan|PH||14.600|121.033|134|
-Sibiu|RO||45.800|24.150|134|
-Olathe|US|KS|38.881|-94.819|134|
-El Geneina Fort|SD||13.475|22.457|134|
+Ţahţā|EG||26.769|31.502|134|Takhta;thta
+San Juan|PH||14.600|121.033|134|San Juan City;San Juan del Monte;San-Khuan
+Sibiu|RO||45.800|24.150|134|Cibinium;Haermeschtat;Hermannstadt;Hermanstat;Hermestatt;Härmeschtat;Nagy-Szeben;SBZ;Sibin;Simpiou;Sybin;Szeben;shibiu;sibi xu;sibiva;sybw;sybyw;xi bi wu
+Olathe|US|KS|38.881|-94.819|134|Olat;Olejt;Olejte;ao la xi;awlath;awlyta  kanzas;oreisa
+El Geneina Fort|SD||13.475|22.457|134|Al Junaynah Fort;El Geneina;Geneina Fort
 Ikirun|NG||7.913|4.667|134|
-Shenglilu|CN||29.350|105.877|134|
-San Nicolás de los Arroyos|AR||-33.334|-60.211|134|
-Léogâne|HT||18.511|-72.633|134|
-Adiwerna|ID||-6.938|109.132|134|
-Cametá|BR||-2.244|-49.496|134|
-Al Qurnah|IQ||31.015|47.434|134|
-Abakaliki|NG||6.325|8.114|134|
-Vitória de Santo Antão|BR||-8.118|-35.291|134|
-Warren|US|MI|42.490|-83.013|134|
-Cizre|TR||37.330|42.185|134|
+Shenglilu|CN||29.350|105.877|134|Shehnlilu;Shenglilu Jiedao
+San Nicolás de los Arroyos|AR||-33.334|-60.211|134|San Nicolas;sheng ni gu la si
+Léogâne|HT||18.511|-72.633|134|Leogan;Leyogan;Ville de Leogane;Yaguana;lai ao gan;reogan
+Adiwerna|ID||-6.938|109.132|134|Adiverna;Adiwerno
+Cametá|BR||-2.244|-49.496|134|CMT;Kameta
+Al Qurnah|IQ||31.015|47.434|134|Al Qurna;Ehl'-Kurna;Qurnah;alqrnt
+Abakaliki|NG||6.325|8.114|134|a ba ka li ji;abakariki;abkalky;abkalyky
+Vitória de Santo Antão|BR||-8.118|-35.291|134|Victoria;Vitoria;Vitorija-de-Santu-Antan
+Warren|US|MI|42.490|-83.013|134|Gouoren;Oworen;Uarren;Uorehn;Uorren;Uorun;Voren;Vorena;Vorenas;Vorren;Warren i Michigan;oyarena;uoren;varan;varen;warn  mshy gn;warn  myshygan;warn  myshyqan;waryn;wo lun;woleon;wwrn;wxrren
+Cizre|TR||37.330|42.185|134|Beit Zabde;Bezabde;Dzhizre;Jazirhe-a-ibn-a Omar;Jesiret ibn Omar;Jesıret ibn Omar;NKT
 Bānkura|IN||23.232|87.072|134|
-İnegol|TR||40.078|29.513|134|
-Ebetsu|JP||43.108|141.551|134|
-Anyama|CI||5.495|-4.052|134|
-Jiawang|CN||34.433|117.442|134|
-Singaraja|ID||-8.112|115.088|134|
+İnegol|TR||40.078|29.513|134|Inegeul;Inegjol';Inegoel;Iynekeol
+Ebetsu|JP||43.108|141.551|134|Ebecu;Ebetu-chhi;Ehbecu;abtsw  hwkaydw;abytsw;ebesseu si;jiang bie;jiang bie shi
+Anyama|CI||5.495|-4.052|134|An'jame;Aniama;Anyama Sossokoua
+Jiawang|CN||34.433|117.442|134|Chia-chia-wang;Chia-wang;Cziavan;Kuwang
+Singaraja|ID||-8.112|115.088|134|Boeleleng;Singaradja;Singaradzha;shigaraja
 Pātan|IN||23.851|72.130|134|
-Würzburg|DE||49.794|9.951|134|Wuerzburg
-Barysaw|BY||54.228|28.505|134|
-Đồng Hới|VN||17.469|106.622|134|GJong Hoi
-Randfontein|ZA||-26.184|27.702|134|
-Pervouralsk|RU||56.905|59.944|134|
-Gondā City|IN||27.132|81.953|134|
-Madīnat Ḩamad|BH||26.115|50.507|134|
-Ōme|JP||35.784|139.243|134|
+Würzburg|DE||49.794|9.951|134|Wuerzburg;Birtsmpournk;Herbipolis;Herbopolis;QWU;Vircburg;Vircburga;Virteburh [a. 704];Virtibriga;Viurcburgas;Vjurcburg;Vuirziburga [a. 779];Wiazburg;Wirciburc;Wirzaburg [a. 742];Wirziburg [a. 779];Wuerzboerj;Wurtzbourg;Wurtzburgo;Wurzburgo;Würzbörj;bwileucheubuleukeu;fwrtsbwrgh;viurtsburgi;vuyurutsuburuku;wei er ci bao;weu xr sburk;wrzbrg;wwrtsbwrg;wyrzbwrg
+Barysaw|BY||54.228|28.505|134|Barysau;Borisov;Borissow;Horad Barysaw
+Đồng Hới|VN||17.469|106.622|134|GJong Hoi;Dong Hoi;Dongkhoj;Kwang Binh;VDH;tong hai shi
+Randfontein|ZA||-26.184|27.702|134|Randfontejn;lan de fang tan
+Pervouralsk|RU||56.905|59.944|134|Pervoural'skiy;Pervouraljsk;Pervouralszk;Perwouralsk;byrfwralsk;di yi wu la er si ke
+Gondā City|IN||27.132|81.953|134|Gonda;Gonda Oudh
+Madīnat Ḩamad|BH||26.115|50.507|134|Hamad Town;Hamad by;Khamad;Madinat Hamadas;Mantinat Chamant;ha ma de zhen;hamada sahara;hamadeutaun;hmd;mdynh hmd;mdynt hmd
+Ōme|JP||35.784|139.243|134|Ome-chhi;Oume;awmh;awmh  twkyw;ome si;qing mei;qing mei shi;xo mea
 Sinnūris|EG||29.413|30.866|134|
-Votorantim|BR||-23.547|-47.438|134|
-Milagro|EC||-2.134|-79.593|134|
-Jaú|BR||-22.296|-48.558|133|
-Thandwe|MM||18.465|94.366|133|
-Thornton|US|CO|39.868|-104.972|133|
-Valdivia|CL||-39.814|-73.246|133|
-Olmaliq|UZ||40.845|69.598|133|
+Votorantim|BR||-23.547|-47.438|134|Voturantim
+Milagro|EC||-2.134|-79.593|134|Milagras;Milankro;mi la ge luo;mi la kor;milakiro;millageulo;miraguro;myl;mylaghrw;mylagrw;mylajrw
+Jaú|BR||-22.296|-48.558|133|Jahu;Zhau;ya wu
+Thandwe|MM||18.465|94.366|133|SNW;Sandoway;Tkhandve;dan dui;e bu li hai tan;sandoue
+Thornton|US|CO|39.868|-104.972|133|Sorton;Tornton;Torntun;sang dun;sonton;swrntwn  klradw;tharnatana;thwrntwn;twrntwn
+Valdivia|CL||-39.814|-73.246|133|Ciudad de Valdivia;Val'divija;Val'dyvija;Valdeveje;ZAL;bal di beiy;baldibia;baldybya;barudibia;bhaladibhiya;faldyfya;valadivi'a;valdiviya;wa er di wei ya;waldywya
+Olmaliq|UZ||40.845|69.598|133|Almalik;Almaliq;Almalyk;Almalykas;Almalık;Almalıq;Olmalik;a er ma lei ke;almallikeu;almalyq;almalyq  azbkstan;arumariku;yalmalyq
 Okrika|NG||4.742|7.084|133|
-High Wycombe|GB||51.629|-0.749|133|
-Carrollton|US|TX|32.954|-96.890|133|
-Talisay|PH||10.245|123.849|133|
-Gao|ML||16.272|-0.045|133|
-Dhaulpur|IN||26.693|77.880|133|
+High Wycombe|GB||51.629|-0.749|133|Chai Ouikam;Chepping;HYC;Khaj Uikumb;Khaj Vikam;Khaj Vikom;Khaj-Uikam;Khaj-Uikom;Magna Wycombe;Wycombe;hai wei gan bi;hai wei ke mu;haiwikeom;hay waykam;hay wykam;hi wi khamb;hyy wyyqwmb
+Carrollton|US|TX|32.954|-96.890|133|Karolton;Karoltonas;Karrolton;Kerrolton;ka luo er dun;kaeleolteon;karwltwn;krwltwn  tgzas;kyaroruton
+Talisay|PH||10.245|123.849|133|Ciudad ti Talisay;Talisay City;Talisej;tarisai
+Gao|ML||16.272|-0.045|133|GAQ;Gawo;Nkao;gaw;gayw;ghaw;jaw;jia ao;ka xo
+Dhaulpur|IN||26.693|77.880|133|Dholpur;Dkholpur
 Tarime|TZ||-1.350|34.367|133|
-Milton|CA||43.517|-79.883|133|
-M'Sila|DZ||35.709|4.537|133|
-Narita|JP||35.783|140.317|133|
-Franceville|GA||-1.633|13.584|133|
-Puqi|CN||29.717|113.883|133|
-Tondabayashichō|JP||34.501|135.602|133|
-Sandachō|JP||34.884|135.227|133|
-Gondiā|IN||21.460|80.192|133|
-Dunedin|NZ||-45.874|170.504|133|
-Kislovodsk|RU||43.913|42.721|133|
-Kyauktan|MM||16.637|96.325|133|
-Schaerbeek|BE||50.869|4.377|133|
-Hoofddorp|NL||52.303|4.689|133|
-Machiques|VE||10.061|-72.552|133|
-Palakkad|IN||10.773|76.654|133|
-Silifke|TR||36.378|33.934|133|
-Charleston|US|SC|32.776|-79.933|133|
-Langley|CA||49.101|-122.659|133|
-Midland|US|TX|31.997|-102.078|133|
-Fujinomiya|JP||35.217|138.617|133|
-Mingala Tangnyunt|MM||16.789|96.172|132|
-Innsbruck|AT||47.263|11.395|132|
-Bragança|BR||-1.054|-46.766|132|
-Kingston|CA||44.230|-76.481|132|
-Wugang|CN||26.728|110.632|132|
-Gloucester|GB||51.866|-2.243|132|
+Milton|CA||43.517|-79.883|133|Miltan;mi er dun;miruton;myltwn
+M'Sila|DZ||35.709|4.537|133|ZZS;aima'sila;almsylt;ema'sila;mosila;msylh;mushira
+Narita|JP||35.783|140.317|133|NRT;Narita-chhi;cheng tian;cheng tian shi;nalita si;naryta;naryta  chyba
+Franceville|GA||-1.633|13.584|133|Fransvil;Fransvilis;MVB;Masuku;fransfyl;franswyl;fu lang si wei er;furansuvuiru;peulangseubil
+Puqi|CN||29.717|113.883|133|P'u-ch'i;P'u-ch'i-hsien;Puchihhsien;Puci
+Tondabayashichō|JP||34.501|135.602|133|Tondabajashicho;Tondabayashi;fu tian lin;fu tian lin ding;fu tian lin shi
+Sandachō|JP||34.884|135.227|133|Sanda;san tian ding;sandachou
+Gondiā|IN||21.460|80.192|133|GDB;Gondija;Gondiya;gonadiya;gondiya jila;gondiya jille;gong di ye
+Dunedin|NZ||-45.874|170.504|133|DUD;Danidin;Danidn;Dunidin;Otepoti;Taieri;dan ni ding;danedina;daniden;danydyn;dnydyn;duniedni
+Kislovodsk|RU||43.913|42.721|133|Kislavodsk;Kislovodsk - Kislovodsk;Kislovodskas;Kislowodsk;Kislowodzk;Kisslowodsk;Kisłowodzk;Nartsaneh;ji ci luo wo ci ke;kiseullobocheukeu;kisurovuotsuku;kslwwwdsk;kyslwfwdsk;qyslwbwdsq
+Kyauktan|MM||16.637|96.325|133|Kjauktan
+Schaerbeek|BE||50.869|4.377|133|Sarbeko;Scarbeca;Schaarbeek;Schaerbeek - Schaarbeek;Skharbek;seuhaleubeikeu;sharbyk;shyrbyk;si ha er bei ke;ska rbek;sukarubeku
+Hoofddorp|NL||52.303|4.689|133|Khofddorp;QHZ
+Machiques|VE||10.061|-72.552|133|Machikes
+Palakkad|IN||10.773|76.654|133|Palakad;Palakkat;Palghat;blkad;pa la ka de;palaghata;palakkada;palakkara;palakkatu;pallakadeu;parakaddo
+Silifke|TR||36.378|33.934|133|Selefke;Selefkeh;Seleucia;Seleucia ad Calycadnum;Silifka;Sılıfka;shirifuke;slwkyh;sylyfky;xi li fu kai
+Charleston|US|SC|32.776|-79.933|133|Carlstono;Carolopolis;Charles Town;Charles Towne;Charlston;Charlstoun;Charlstown;Charlstun;Tsarleston;cha er si dun;chalseuteon;charusuton;tsharlstwn
+Langley|CA||49.101|-122.659|133|Ciudad de Langley;Langley City;Langli;YLY;laeng-geulli;lan li shi;lyngly;ranguri
+Midland|US|TX|31.997|-102.078|133|MAF;Midlend;Midway;mdland;mi de lan;middorando;mideullaendeu;mydlnd;mydlnd  tgzas
+Fujinomiya|JP||35.217|138.617|133|Fudzinomija;Fujimiya;Fujinomija;Huzinomiya-chhi;Omiya;Pudyinomiya;fu ci noa mi ya;fu shi gong;fu shi gong shi;fwjynwmya;hujinomiya si
+Mingala Tangnyunt|MM||16.789|96.172|132|Mingala Tangnjunt
+Innsbruck|AT||47.263|11.395|132|INN;Innschbruck;Insbruc;Insbruk;Insbruka;Insbrukas;Insmprouk;Inzbruk;Oenipontum;Pons Aeni;ansbrwk;anzbrk;aynsbrwk;inasabruka;insabruka;inseubeulukeu;insuburukku;xin s brukh;yin si bei lu ke;yin si bu lu ke
+Bragança|BR||-1.054|-46.766|132|Braganka
+Kingston|CA||44.230|-76.481|132|Cataraqui;Kingstan;Kingstonas;Kingstun;YGK;jin si dun;jing shi dun;kingseuteon;kingusuton;kynghstwn;kyngstwn  antaryw
+Wugang|CN||26.728|110.632|132|Ugan;WGN;Wu-kang;Wu-kang-hsien;Wu-kang-hsien-ch'eng;Wukangchow
+Gloucester|GB||51.866|-2.243|132|Caerloyw;GLO;Glevum;Glostehr;Gloster;Glosteris;Glostur;Glutsester;gao luo shi da;ge luo si te;geulloseuteo;ghlwstr;glastr;glwstr;gurosuta;jlwstr;klxs texr
 Kabal|PK||34.792|72.285|132|
-Waco|US|TX|31.549|-97.147|132|
-Zama|JP||35.488|139.391|132|
-Manokwari|ID||-0.863|134.064|132|
-Valinhos|BR||-22.971|-46.996|132|
-Dimitrovgrad|RU||54.214|49.618|132|
-Zhalantun|CN||48.009|122.737|132|
-Bettiah|IN||26.802|84.503|132|
-Maijdi|BD||22.867|91.100|132|
-São Félix do Xingu|BR||-6.645|-51.995|132|
-San Pedro Garza García|MX||25.662|-100.403|132|
-Sapucaia do Sul|BR||-29.818|-51.146|132|
-Kombolcha|ET||11.082|39.743|132|
-Muricay|PH||7.827|123.478|132|
-Sterling Heights|US|MI|42.580|-83.030|132|
-Surat Thani|TH||9.140|99.333|132|
-Fürth|DE||49.476|10.989|132|Fuerth
-Ferrara|IT||44.838|11.621|132|
-Quận Đức Thịnh|VN||10.310|105.739|132|Quan GJuc Thinh
-Isidro Casanova|AR||-34.700|-58.587|132|
-Ōmuta|JP||33.033|130.450|132|
-Villa Mercedes|CL||-37.404|-71.979|132|
-Fuji|CN||29.148|105.374|132|
-Palwal|IN||28.145|77.325|132|
-Bielany|PL||52.292|20.935|132|
-Dawukou|CN||39.042|106.396|132|
-Bulaon|PH||15.083|120.663|132|
-Garut|ID||-7.245|107.921|132|
-Ajdabiya|LY||30.755|20.226|132|
-Abiko|JP||35.867|140.017|132|
-Kadoma|JP||34.738|135.574|132|
-Majie|CN||25.032|102.638|132|
-Bhakkar|PK||31.627|71.065|132|
-Kāshmar|IR||35.238|58.466|132|
-Jijel|DZ||36.821|5.764|132|
-Martapura|ID||-3.411|114.864|131|
-Villeurbanne|FR||45.766|4.880|131|
-Hải Châu|VN||15.917|108.133|131|
-Limbe|CM||4.024|9.206|131|
-Rānīganj|IN||23.616|87.131|131|
-Hepo|CN||23.431|115.830|131|
-Iranshahr|IR||27.202|60.685|131|
-Soubré|CI||5.784|-6.594|131|
-Onomichi|JP||34.417|133.200|131|
-Denton|US|TX|33.215|-97.133|131|
-Etah|IN||27.559|78.657|131|
-Pīlibhīt|IN||28.631|79.804|131|
-Shangzhi|CN||45.206|128.002|131|
-Lashio|MM||22.936|97.750|131|
-Novomoskovsk|RU||54.011|38.291|131|
-Matsubara|JP||34.567|135.550|131|
-Abengourou|CI||6.730|-3.496|131|
-Al Bāb|SY||36.371|37.516|131|
-Shuangcheng|CN||45.380|126.307|131|
-Exeter|GB||50.724|-3.528|131|
-Ho|GH||6.601|0.471|131|
-Narowal|PK||32.102|74.873|131|
-Lào Cai|VN||22.486|103.971|131|
-Al Ajaylat|LY||32.757|12.376|131|
-Udon Thani|TH||17.416|102.786|131|
-Baḥarkah|IQ||36.316|44.035|131|
-Bayan Lepas|MY||5.300|100.261|130|
-Rajapalayam|IN||9.453|77.553|130|
-Zipaquirá|CO||5.022|-74.005|130|
-Jīroft|IR||28.678|57.741|130|
-Cedar Rapids|US|IA|42.008|-91.644|130|
-Dongyang|CN||29.268|120.225|130|
-Nantou|CN||22.722|113.293|130|
+Waco|US|TX|31.549|-97.147|132|ACT;Uehjko;Uejkou;Vako;Vejko;ueko;veko;wakw;wei ke;weiko;wykw;wykw  tgzas;wyyqw
+Zama|JP||35.488|139.391|132|Dzama;Sama;Zama-chhi;jama si;zama  kanagawa;zuo jian;zuo jian shi
+Manokwari|ID||-0.863|134.064|132|Kabupaten Manokwari;Kutha Manokwari;MKW;Manokvari;Manokvaris;Menoekwari;man nuo wa li;manokuwari;manokwali;manwkwary
+Valinhos|BR||-22.971|-46.996|132|Valin'jus;Vallinhos;bhala'inahosa;wa li ni wu si
+Dimitrovgrad|RU||54.214|49.618|132|Dimitrovgrad i Russland;Dimitrovgradas;Dimitrovqrad;Dimitrowgrad;Dzimitraugrad;Melekes;Melekess;Mitreen' osh;dimiteulobeugeuladeu;dimitorofugurado;dymytrwfghrad;dymytrwfgrad  rwsyh;dymytrwwgrad;ji mi te luo fu ge lei
+Zhalantun|CN||48.009|122.737|132|Butha Qi;Cha-lan-tun;Chzhalan'tun';Cjalanjtunj;NZL;Pu-t'e-ha-ch'i;Tsa-lan-t'un;Xinghua;Xinghua Jiedao;Ya-lu;Ya-lu-hsien;Zalantun;Zhalantun Shi;bu te ha qi
+Bettiah|IN||26.802|84.503|132|Betiakh;Bettiakh;bei te di ya;betia;betiya;betti'a;bettiya;petti'ah
+Maijdi|BD||22.867|91.100|132|Maijdee Court;Maijdi Court;Makjdi
+São Félix do Xingu|BR||-6.645|-51.995|132|SXX;Sao Feliks Do Ksingu;Sao Felix
+San Pedro Garza García|MX||25.662|-100.403|132|Garza Garcia;San Pedro;San Pedro Garza Garkia
+Sapucaia do Sul|BR||-29.818|-51.146|132|Acapucai;Guianuba;Sapucaia;Sapukaja
+Kombolcha|ET||11.082|39.743|132|Cambolcia;Combolcha;Combolcia;DSE;Kambolcha;Kembolcha;Kembolcza;Kombolca;Kombolcah;Kompoltsa;kambalakha;khm bxl sa;komabolaca;kompolcca;komuborucha;kong bo lei cha;kwmbwlcha;kwmbwlsha;kwmbwlz'h
+Muricay|PH||7.827|123.478|132|Murikaj
+Sterling Heights|US|MI|42.580|-83.030|132|Stehrling-Khajts;Sterling Khajts;Sterling-Gajts;Sturling Khajts;seuteollinghaicheu;si te ling hai ci;strlyng hyyts;styrlyngh hayts;styrlynj hayts;sutaringuhaitsu
+Surat Thani|TH||9.140|99.333|132|Amphoe Ban Don;Ban Dohn;Ban Don;Ban Makham Tia;Ban Makham Tir;Bandaun;Changwat Surat;Changwat Surat Thani;Makham Tia;Mueang Surat Thani;Suras;Surashtradhani;Surat Tani;Surathanis;Surattkhani;Szuratthani;URT;su le ta ni;sulastani;surata thani;surati tani;suratotani;swrat tany;swrt tany
+Fürth|DE||49.476|10.989|132|Fuerth;Firt;Fiurtas;Fjurt;fei er te;fuyuruto;fwrt;fwrth;pwileuteu
+Ferrara|IT||44.838|11.621|132|Ferrare;fei la la
+Quận Đức Thịnh|VN||10.310|105.739|132|Quan GJuc Thinh;GJuc Thinh Sa GJec;Kuan Zuk Tinkh;Đức Thịnh Sa Đéc
+Isidro Casanova|AR||-34.700|-58.587|132|Isidro Kazanova;Isidro-Kasanova;Isıdro Casanova;aysydrw kasanwfa;aysydrw kasanwwa;isideulo kasanoba;isidra kasanobha;isidro kesanovha;isidro kyasanova;isitra kasanova;xisi dor ka sa nowa
+Ōmuta|JP||33.033|130.450|132|Omuda;Omuta-chhi;awmwta;awmwta  fwkwywka;da mou tian;da mou tian shi;omuta si
+Villa Mercedes|CL||-37.404|-71.979|132|Vil'ja Merkedes
+Fuji|CN||29.148|105.374|132|Fu-chi;Fudzhi
+Palwal|IN||28.145|77.325|132|Palval;balwal;pa er wa er;pal-wol;pala'oyala;palaraala;palavala;palavala zila;palawala;paruwaru;plwl
+Bielany|PL||52.292|20.935|132|Beljani;Beljany;Belyani;Bielani;beliani;bie la nei qu;bierani;bylanh
+Dawukou|CN||39.042|106.396|132|Davukou;Shih-tsui-shan;Shizuishan;Ta-wei-k'ou;Ta-wu-k'ou
+Bulaon|PH||15.083|120.663|132|Bulaun
+Garut|ID||-7.245|107.921|132|Garoet
+Ajdabiya|LY||30.755|20.226|132|AEcdabiya;Adjadabia;Adjdabia;Adschdabiya;Adzdabija;Adzedabija;Adzhdabija;Adzsdabija;Agdabija;Agedabia;Ajdabiyaa;Ajdabiyah;Azhdabija;Corniclanum;Ecdebiye;Laecdabiaen;Läcdabiän;QGG;ai ji da bi ye;ajadabi'a;ajadabiya;ajdabia;ajdabya;ajidabiya;ajudabiya;Äcdabiya
+Abiko|JP||35.867|140.017|132|abykw  chyba;wo sun zi;wo sun zi shi
+Kadoma|JP||34.738|135.574|132|Kadoma-chhi;Kadome;gadoma si;kadwma  awsaka;kha doa ma;men zhen;men zhen shi
+Majie|CN||25.032|102.638|132|Ma-chieh;Maczie;Majiezi
+Bhakkar|PK||31.627|71.065|132|Bkhakkar
+Kāshmar|IR||35.238|58.466|132|Kashmer;Khashmar;Soultanabad;Torshiz;Turshiz;kashmr;trshyz
+Jijel|DZ||36.821|5.764|132|Cical;Djedjelli;Djidjelli;Dzhidzhel';Dzidzelis;Dzidzili;GJL;Giger;Igilgili;Jijelli;Yiyel;ji jie lei;jijela;jijeru;jyjl;jyjl  aljzayr
+Martapura|ID||-3.411|114.864|131|Martapoera
+Villeurbanne|FR||45.766|4.880|131|Vijjorban;Vijorban;Vilerban;Vilerbana;Vilerbanas;Viljurban;Villerbann;billoeleuban;fylwrban;vilerbani;vuiruruban'nu;wei lei ban;wei lei he peng na;wywrbn
+Hải Châu|VN||15.917|108.133|131|Khai Chau
+Limbe|CM||4.024|9.206|131|VCC;Victoria;lin bei;rinbe
+Rānīganj|IN||23.616|87.131|131|Ranigandzhe
+Hepo|CN||23.431|115.830|131|Chieh-hsi;Ho-p'o;Ho-p'o-hsu;Jiexi;Khehpo
+Iranshahr|IR||27.202|60.685|131|Fahrej;Fehruj;IHR;Iranshekhr;Qal'eh-ye Naseri;ayranshhr
+Soubré|CI||5.784|-6.594|131|Subre
+Onomichi|JP||34.417|133.200|131|Onomici;Onomiti;Onomiti-chhi;awnwmychy  hyrwshyma;awnwmytshy;onomichi si;wei dao;wei dao shi
+Denton|US|TX|33.215|-97.133|131|Dentonas;Dentono;Dentun;deng dun;dentana;denteon;dntwn  tgzas;dyntwn
+Etah|IN||27.559|78.657|131|Ehtakh;eta;eta jilla;etaha
+Pīlibhīt|IN||28.631|79.804|131|Pilibhhit;Pilibkhit
+Shangzhi|CN||45.206|128.002|131|Chu-he;Chu-ho;Chu-ho-hsien;Shanchzhi;Shang-chih;Shang-chih-chen;Shangzhi Shi;Uchzukhe;Wu-chi-mi-ho;Wu-chu-ho;Wukimichan;Wukimiho
+Lashio|MM||22.936|97.750|131|LSH;Lasha;Lasho;Lasijas;Lasio;la seiyw;la shu;lashyw;lashyyw;lasiyo;rasho
+Novomoskovsk|RU||54.011|38.291|131|Bobriki;Novamaskousk;Novomoskovsk i Russland;Novomoskovskas;Nowomoskowsk;Stalinogorsk;Stalinogorsk Pervyy;Stalinogorsk Severnyy;Stalinogorsk Vtoroy;Stalinogorsk Yuzhnyy;nobomoseukobseukeu;novuomosukofusuku;nwfwmwskwfyk;nwwmaskwwsk;nwwwmwskwfsk  rwsyh;xin mo si ke si ke
+Matsubara|JP||34.567|135.550|131|Macubara;song yuan
+Abengourou|CI||6.730|-3.496|131|Abenguru;OGO;a ben gu lu;abang-gulu;abenaguru;abengoru;abenguro;abngwrw;abnqwrw
+Al Bāb|SY||36.371|37.516|131|Al Balo;Bab;Ehl'-Bab;El Bab
+Shuangcheng|CN||45.380|126.307|131|Schwang-tschong-ting;Schwangcheng;Shuanchehn;Shuang-ch'eng-chen;Shuang-ch'eng-hsien;Shuang-ch'eng-pao;Shwangcheng
+Exeter|GB||50.724|-3.528|131|Caerwysg;EXT;Ehkseter;Ekseter;Eksetera;Ekseteris;Eksetero;Eksetur;Exanceaster;Exonia;Karesk;ai ke sai te;akstr;akztr;egseoteo;ekuseta;xek se texr;xek si texr;ya xi te
+Ho|GH||6.601|0.471|131|Hohoe;Kho;hw. ghna
+Narowal|PK||32.102|74.873|131|Naroval
+Lào Cai|VN||22.486|103.971|131|Lao Cai Lalawigan;Lao Kaj;Lao Kay;Laokai;Laokajus;Laos;Lo-kie-su;Vilojati Lao Kai;hla wkay;lao jie shi;laokkai;law kay;law kayy;lawa kayi;layw kay;raokai
+Al Ajaylat|LY||32.757|12.376|131|Agelat;Al Ajajlat;Al 'Ujaylat;El Agelat;El Ajelat;alnqat alkhms
+Udon Thani|TH||17.416|102.786|131|Ban Dua Makeng;Ban Ma Keng;Ban Mak Khaeng;Bar Deua Ma Khong;Changwat Udaunthani;Changwat Udon Thani;Mak Khaeng;Mueang Udon Thani;UTH;Udaun Thani;Udon;Udon Tani;Udon-Tkhani;Udonthanis;Udorn;Udorndhani;Udornthani;awdwn tany;thesbal nkhr xudrthani;udana thani;udona thani;wdwn tany;wu long ta ni;xudrthani
+Baḥarkah|IQ||36.316|44.035|131|Bahirka;Bahirkah;Bakharkakh;Barkah;Behirke;Bharka;Markaz Bahirkah;bhrkt;brkh;mrkz bhrkt
+Bayan Lepas|MY||5.300|100.261|130|Bajan-Lepas;Mukim 12
+Rajapalayam|IN||9.453|77.553|130|Rajapalaiyam;Rajapalajam
+Zipaquirá|CO||5.022|-74.005|130|Sipakira;sipakila;sypagyra;xi pa ji la
+Jīroft|IR||28.678|57.741|130|Dzhiroft;JYR;Sabzawaran;Sabzevaran;Sabzevaran-e Jiroft;Sabzvaran;jyrft
+Cedar Rapids|US|IA|42.008|-91.644|130|CID;Sehdar Rapids;Sidar Rapids;Sidur Rapids;sdar rapydz  aywwa;shidarapizzu;sidara repidsa;sideolaepijeu;sydar rabydz;sydr rpyds;xi da la pi zi
+Dongyang|CN||29.268|120.225|130|Dongyang City;Dongyang Shi;Dunujan;Tung-yang;Tung-yang-hsien;Tung-yang-hsien-ch'eng;Wuning
+Nantou|CN||22.722|113.293|130|Nantou Zhen
 Botad|IN||22.169|71.667|130|
-Nablus|PS||32.221|35.254|130|
-New Haven|US|CT|41.308|-72.928|130|
-Arcahaie|HT||18.770|-72.512|130|
-Jiazi|CN||22.879|116.073|130|
-Foumban|CM||5.727|10.899|130|
-Roseville|US|CA|38.752|-121.288|130|
-Quilpué|CL||-33.048|-71.442|130|
-Rawson|AR||-31.582|-68.542|130|
-Sīdī Ḥusayn|TN||36.756|10.118|130|
-Kati|ML||12.741|-8.068|130|
-Seri Kembangan|MY||3.033|101.717|130|
-Colchester|GB||51.889|0.904|130|
-Umeå|SE||63.828|20.260|130|
-Din Daeng|TH||13.790|100.570|130|
-Chaman|PK||30.918|66.453|130|
-Sennar|SD||13.569|33.567|130|
-Masaya|NI||11.973|-86.096|130|
-Visalia|US|CA|36.330|-119.292|130|
-Nankana Sahib|PK||31.450|73.707|130|
-Caála|AO||-12.852|15.561|130|
+Nablus|PS||32.221|35.254|130|Flavia Neapolis;Nablusas;Nablusz;Nabulus;Namplous;Naplouse;Naplusa;Napouse;Neapolis;Schechem;Shechem;Shekhem;Sichem;Sihhem;Siquem;Sychem;Sykhem;ZDF;na bu lu si;nabeulluseu;nabls;nablws;naburusu;skm
+New Haven|US|CT|41.308|-72.928|130|HVN;N'ju Khehven;N'ju-Gehjvehn;N'ju-Gejven;N'ju-Khehjven;N'ju-Khejven;Niou Cheiven;Niu Heivenas;Nju Khejvun;Novus Portus;Nuheivena;Nyu Heyven;Queenapick;Quillipiack;Quinnepyooghq;Quinnipiac;Quinnypiock;Quinopiocke;Rodeberg;Rodenburg;n'yu haivana;n'yu haven;n'yu hevana;n'yu hyabhena;n'yu hyaven;ni'u hyabhena;niu ha fen;niu hei wen;niu xi yun;niu-heiveni;niw he wen;niyu hevan;nyuheibeon;nyw hawn  kantykt;nyw hyfn;nyw hyybn;nywhywn  kantykt
+Arcahaie|HT||18.770|-72.512|130|Akaye;Archaie;Arkakhaie;L'Arcahaie;Lakaye;Ville de l'Arcahaie
+Jiazi|CN||22.879|116.073|130|Chia-tzu;Cziazi;Jiazi Zhen;Kapchi;Kapohi
+Foumban|CM||5.727|10.899|130|FOM;Foumbam;Fumban;feng ban
+Roseville|US|CA|38.752|-121.288|130|Griders;Roseville Junction;Rouzvil;Rouzvill;Rozvell;Rozvil;Rozvill;lojeubil;luo si wei er;rojabhila;rozuvuiru;rwzfyl;rwzwwyl;rwzwyl  kalyfwrnya;rwzwyl  kylyfwrnya;rzwyl  kalyfrnya
+Quilpué|CL||-33.048|-71.442|130|Kil'pueh;ji er pu ai;kirupue
+Rawson|AR||-31.582|-68.542|130|Ravson
+Sīdī Ḥusayn|TN||36.756|10.118|130|As Sijumi;Sedjoumi;Sejoumi;Sidi Khusajn
+Kati|ML||12.741|-8.068|130|Kati Ville;Katis;ka di;katy
+Seri Kembangan|MY||3.033|101.717|130|Serdang
+Colchester|GB||51.889|0.904|130|CLB;Camulodunum;Colneceaster;Kolcestera;Kolcesteris;Kolchehstehr;Kolchestr;Kolchester;Koltsester;Kulchester;gao che shi da;kalcestar;ke chi si te;ke er qie si te;khol ches texr;kolacestara;kolcheseuteo;koruchesuta;kwlchstr;kwlshystr;kwltshystr;qwlz'str;villinton
+Umeå|SE||63.828|20.260|130|Oumeo;Owmeo;UME;Ubmi;Uma;Umeo;Uumaja;awmyw;umi'o;xu me xo;yu mo ao;ywmya
+Din Daeng|TH||13.790|100.570|130|dindæng
+Chaman|PK||30.918|66.453|130|Caman;Camanas;camana;chmn
+Sennar|SD||13.569|33.567|130|Sannar;Senar;Sinnar;snar
+Masaya|NI||11.973|-86.096|130|Masaja;masaia
+Visalia|US|CA|36.330|-119.292|130|Buena Vista;VIS;Vajsejlija;Vajselija;Vicealia;Visaija;Visejlija;baiseiria;bhisaliya;fysalya;wei sai li ya;wysalya;wysalya  kalyfrnya
+Nankana Sahib|PK||31.450|73.707|130|Nan'kana Sachib;Nanakana Sahib;Nankana Municipality;Nankana Sachibas;Nankana Sahiba;Nankana-Sakhib;nalangka syabib;nan ka na sa xi bu;nan ka na sha xi bu;nan kha na sa hib;nanakana sahaba;nanakana sahiba;nanakana sahiba jilla;nankana cakip;nankana sahb;nnkanh sahb
+Caála|AO||-12.852|15.561|130|Cahala;Kaala;Kaale;Robert Williams;Roberto Williams;Vila Robert Williams
 Sonārgaon|BD||23.650|90.617|130|
-Dongxing|CN||21.550|107.967|130|
-Tottenham|GB||51.604|-0.068|130|
-Aley|LB||33.805|35.600|130|
+Dongxing|CN||21.550|107.967|130|Dunghhingh;Dunsin;GJong Hung;Shih-wan-shan;Tong Hing;Tung-hsing;Tung-hsing-chen;Tung-hsing-shih;Tunghing;Đông Hưng
+Tottenham|GB||51.604|-0.068|130|TTK;Totenamas;Tottenem;Tottenhem;tatnham;toteuneom;tottenamu;tuo te na mu;twtnham
+Aley|LB||33.805|35.600|130|Aaley;Alajkh;Alayh;Alei;Alej;Alia;Aliye;Alley;'Aleih;'Aliyah
 San Martin|PE||-5.186|-80.669|130|
-Tychy|PL||50.137|18.966|130|
-Cambridge|CA||43.360|-80.313|130|
-Mardin|TR||37.313|40.744|130|
-Pingxiang|CN||22.097|106.757|130|
-Zwolle|NL||52.513|6.094|130|
-Baidoa|SO||3.114|43.650|130|
+Tychy|PL||50.137|18.966|130|Tichau;Tihi;Tikhi;Tychos;Tykhy;Tıhı;di hei;thi khi;tixa;tyshy
+Cambridge|CA||43.360|-80.313|130|Kejmbridzh;Kembridz;Kembridzh;Kembrigo;jian qiao;kambrydj;keimbeuliji;kenburijji;kmbryj  antaryw;kymbrj
+Mardin|TR||37.313|40.744|130|MQM;Marde;Marntin;Merdin;ma er ding;maleudin;mardini;mardn;mardyn;marudin;mrdyn
+Pingxiang|CN||22.097|106.757|130|Bang Tuong;Bang Tuong thi;Chiu-p'ing-hsiang;P'ing-hsiang;P'ing-hsiang-hsien;P'ing-hsiang-shih;Pingsiang;Pingsiang-hsien;Pinsjan;Thi xa Bang Tuong
+Zwolle|NL||52.513|6.094|130|Gemeen Zwolle;Svolla;Swol;Zolle;Zvole;Zvolle;ci wo lei;jabhola;jeubolleo;jhvola;jvolle;s wol lex;zavola;zfwlh;zi wo lei;zuvuore;zwwlh
+Baidoa|SO||3.114|43.650|130|BIB;Baidabho;Baidabo;Bajdabo;Bajdoa;Baydhabo;Iscia Baidoa;Isha Baydabo;Isha Baydhaba;Isha Baydhabo;ba'idoya;bai duo ya;bydwa;bydwh;ri ben yu
 Sầm Sơn|VN||19.733|105.900|130|
-Santo António|CN||22.202|113.544|130|
-Lugazi|UG||0.368|32.938|130|
-Salford|GB||53.488|-2.290|130|
-Mandi Bahauddin|PK||32.587|73.491|130|
-Tokat|TR||40.314|36.554|130|
-Ô Môn|VN||10.110|105.623|130|
-Gapan|PH||15.307|120.946|130|
-Deoria|IN||26.502|83.779|130|
-Bayambang|PH||15.813|120.456|130|
-Mianwali|PK||32.578|71.528|130|
-Bat Yam|IL||32.018|34.750|129|
-Coral Springs|US|FL|26.271|-80.271|129|
-Sherbrooke|CA||45.400|-71.899|129|
-Al Bayḑā’|LY||32.763|21.755|129|
-Sabará|BR||-19.886|-43.807|129|
+Santo António|CN||22.202|113.544|130|hua wang tang qu;sheng an duo ni tang qu
+Lugazi|UG||0.368|32.938|130|Lugazis;lwgazy
+Salford|GB||53.488|-2.290|130|Salfordas;Solfard;Solford;salfwrd;sarufodo;solpeodeu;suo er fu de
+Mandi Bahauddin|PK||32.587|73.491|130|Bahauddin;Mandi-Bakhauddin
+Tokat|TR||40.314|36.554|130|Dazimon;Eudoxia;Evdokia;Ewdokia;Provincia de Tokat;TJK;Takat;Tocat;Tokat Province;Tokatas;Tokatiaen;Tokatiän;Tokatska provincie;Tokhuat;Toqat;Tukat;tokata;tokateu;tokati;tokatto;tuo ka te;twkat;twqat;twqt
+Ô Môn|VN||10.110|105.623|130|Phong Phu
+Gapan|PH||15.307|120.946|130|Capan
+Deoria|IN||26.502|83.779|130|Deorija;de ao li ya;de'uriya;devariya;dywrya;dywrya  atrprdysh
+Bayambang|PH||15.813|120.456|130|Bajambang;Bayembang
+Mianwali|PK||32.578|71.528|130|MWD;Mianvali
+Bat Yam|IL||32.018|34.750|129|Bat Giam;Bat Jam;Bat Jamas;ba te ya mu;baita yama;bat-iami;bateuyam;bt yam;bt ym
+Coral Springs|US|FL|26.271|-80.271|129|Koral Springs;Koral Springsas;ke lei er si pu lin si;koleolseupeulingseu;korala springas;korarusupuringusu;kwral aspryngz  flwryda;kwral sbrnghz
+Sherbrooke|CA||45.400|-71.899|129|Serbrukas;Shehrbruk;Sherbruk;YSC;she bu lu;she bu lu ke;sheruburukku;shrbrwk;shyrbrwk;syeleubeulukeu
+Al Bayḑā’|LY||32.763|21.755|129|Al-Baida;Az Zawiyah al Bayda';Baida;Balagrae;Balis;Bayda;Beda;Beida;Ehl'-Bajda;El Beida;El Beyda;LAQ;White Monastery;Zauia el Beda;Zawiat al-Baida;Zawiyat al Bayda';Zawiyat el-Beda';ala bayada;Əl-Bajda
+Sabará|BR||-19.886|-43.807|129|sa ba la
 Acilia-Castel Fusano-Ostia Antica|IT||41.763|12.331|129|
-Thousand Oaks|US|CA|34.171|-118.838|129|
-Columbia|US|MO|38.952|-92.334|129|
-Colatina|BR||-19.539|-40.631|129|
-Győr|HU||47.683|17.635|129|
-Copiapó|CL||-27.367|-70.332|129|
-Kokubunji|JP||35.702|139.476|129|
-Quibdó|CO||5.692|-76.658|129|
-Guelmim|MA||28.987|-10.057|129|
-Charallave|VE||10.242|-66.857|129|
-Shahr-e Kord|IR||32.326|50.857|129|
+Thousand Oaks|US|CA|34.171|-118.838|129|Tauzand Ouks;Tauzend-Ouks;Tauzund Ouks;qian xiang shi;saujeondeuokeuseu;sauzandookusu;tawznd awks;tha'ujenda oksa;thwsnd awks
+Columbia|US|MO|38.952|-92.334|129|COU;Kolambija;Kolumbia;Kolumbija;ge lun bi ya;keolleombia;klmbya  myzwry;koronbia;kwlmbya  mswry;kwlwmbya
+Colatina|BR||-19.539|-40.631|129|Collatina;Kolatina;QCH;qwltynh
+Győr|HU||47.683|17.635|129|Arrabona;D'er;D'jor;D'or;Deras;Dz'jor;GJer;Gera;Gjur;Gyirmot;Gyoer;Gyorszentivan;Iaurinum;Javarin;Jura;Menfocsanak;Pinnyed;QGY;Raab;cexr;diori;dywr;gywr;jeru;jie er;joeleu;Đer
+Copiapó|CL||-27.367|-70.332|129|CPO;Kop'japo;Kopiapo;Kopijapo;Kuopejapa;Qhupiyapu;ke pi ya bo;kopiyapo;kwbyabw;kwpyapw;kwpyapw  shyly
+Kokubunji|JP||35.702|139.476|129|Kokubundzi;Kokubundzis;Kokubungi;Kokubunzi-chhi;gokubunji si;guo fen si;guo fen si shi;khoa ku bun ci;kwkwbwnjy;kwkwbwnjy  twkyw
+Quibdó|CO||5.692|-76.658|129|Kibdo;Kimpdo;UIB;ji bu duo;kibeudo;kibudo;ku'ibado;kubido;kvibdo;kwbdw;kwybdw;kybdw;qybdw
+Guelmim|MA||28.987|-10.057|129|GLN;Gel'mim;Gelmima;Gelmimas;Goulimine;Gulimin;Kulmim;gai lei min;gerumin;gu'elamima;gulimimi;guyelamima;gwlmym;klmym;nglmym
+Charallave|VE||10.242|-66.857|129|Charal'jave
+Shahr-e Kord|IR||32.326|50.857|129|CQD;QHK;Shahr Kord;Shahr Kurd;Shakhre-Kord;shhr krd
 Malambo|CO||10.860|-74.774|129|
-Tatuí|BR||-23.356|-47.857|129|
-Iwakuni|JP||34.163|132.220|129|
-Leiyang|CN||26.402|112.859|129|
-Białołeka|PL||52.321|20.972|129|Bialoleka
-Cadiz|PH||10.947|123.288|129|
-Carnot|CF||4.943|15.877|129|
-Zacatecas|MX||22.768|-102.581|129|
-Elizabeth|US|NJ|40.664|-74.211|129|
+Tatuí|BR||-23.356|-47.857|129|Tatuhy;ta tu yi
+Iwakuni|JP||34.163|132.220|129|IWK;Ivakuni;Iwakuni-chhi;Ngam-koet-su;awakwny;aywakwny  yamagwchy;iwakuni si;yan guo;yan guo shi
+Leiyang|CN||26.402|112.859|129|Lehjjan;Lei-yang-hsien
+Białołeka|PL||52.321|20.972|129|Bialoleka;Bjalolenka
+Cadiz|PH||10.947|123.288|129|Cadiz Viejo;Kadiz
+Carnot|CF||4.943|15.877|129|CRF;Karno;karano;karino;karnata;karnw;karuno
+Zacatecas|MX||22.768|-102.581|129|Altepetl Zacatecah;Sakatekas;ZCL;Zacatecas City;jakatekasa;sa ka te ka si;sakatekaseu;sakatekasu;sakatykas;sqtqs;zakatekasa;zakatekasi;zakatkas .zakatkas;zakatykas
+Elizabeth|US|NJ|40.664|-74.211|129|Ehlizabeht;Ehlizabet;Elizabet;Elizabetas;Elizabeth Town;Elizabeth Towne;Elizabets Towne;alyzabt  nywjrsy;alyzabyth;ellijabeseu;erizabesu;yi li sha bai
 Daur|PK||26.455|68.318|129|
-Bingöl|TR||38.885|40.494|129|Bingoel
-Sātkhira|BD||22.708|89.072|129|
-Parung|ID||-6.421|106.733|129|
+Bingöl|TR||38.885|40.494|129|Bingoel;BGG;Badlis;Binđol;Capakcur;Cevlik;Dzabakchur;bingola;bingyoru;bngwl;bynghwl
+Sātkhira|BD||22.708|89.072|129|Satkkhira;Shatkhira
+Parung|ID||-6.421|106.733|129|Paroeng
 Palo Negro|VE||10.174|-67.542|129|
-Stamford|US|CT|41.053|-73.539|129|
-Idlib|SY||35.931|36.634|129|
-Moanda|CD||-5.928|12.371|129|
-Sīnah|IQ||36.809|43.039|129|
-Ōsaki|JP||38.589|140.973|129|
-Magelang|ID||-7.471|110.218|129|
-Concord|US|CA|37.978|-122.031|129|
-Leiria|PT||39.744|-8.807|129|
-Puno|PE||-15.840|-70.022|129|
-Kamyshin|RU||50.089|45.413|129|
-Shuanglonghu|CN||29.716|106.607|129|
-Nimach|IN||24.459|74.866|129|
-Kafr ad Dawwār|EG||31.134|30.130|129|
-Águas Claras|BR||-15.840|-48.027|128|
-Novocheboksarsk|RU||56.111|47.478|128|
-Besançon|FR||47.249|6.018|128|
-Thành phố Sông Công|VN||21.477|105.841|128|
-Rosario|PH||13.632|121.221|128|
-Khardah|IN||22.719|88.378|128|
-Sakakah|SA||29.970|40.206|128|
-Khenifra|MA||32.935|-5.662|128|
-Al Manāqil|SD||14.246|32.989|128|
-Rustavi|GE||41.563|44.979|128|
-Manzanillo|CU||20.342|-77.119|128|
-Yavatmāl|IN||20.393|78.132|128|
-Hālīsahar|IN||22.932|88.419|128|
-Serpukhov|RU||54.920|37.416|128|
-Rionegro|CO||6.155|-75.374|128|
-Shache|CN||38.417|77.241|128|
-Khanna|IN||30.705|76.222|128|
-Koidu|SL||8.644|-10.971|128|
-Norman|US|OK|35.223|-97.439|128|
-Mosquera|CO||4.706|-74.230|128|
-Bento Gonçalves|BR||-29.171|-51.519|128|
-Buôn Hồ|VN||12.952|108.296|128|
+Stamford|US|CT|41.053|-73.539|129|Rippowams;Stamfordas;Stehmford;Stemford;ZTF;astmfwrd  kntykt;seutaempeodeu;si tan fu;stamfwrd;stemapharda;stmpwrd;styamapharda;sutanfodo
+Idlib|SY||35.931|36.634|129|Idleb;Idlibas;Idlip;Intlib;adlb;idaliba;ideullibeu;idoribu;yi de li bo
+Moanda|CD||-5.928|12.371|129|MNB;Muanda
+Sīnah|IQ||36.809|43.039|129|Sina;Sinakh;Sine;synt
+Ōsaki|JP||38.589|140.973|129|Osaki-chhi;awsaky;awsaky  myagy;da qi;da qi shi;osaki si
+Magelang|ID||-7.471|110.218|129|Kota Magelang;Kutha Magelang;magelangi;maglang
+Concord|US|CA|37.978|-122.031|129|CCR;Drunken Indian;Konkord;kang ke de;kankarda;kankwrd  kalyfrnya;konkodo;kwnkwrd;qwnqwrd
+Leiria|PT||39.744|-8.807|129|Lejrija;QLR;Vieira de Leiria;le'iriya;leri'a;leriya;lyrya;lyyrya;lyyryh;reiria
+Puno|PE||-15.840|-70.022|129|Pouno;Puna;Punas;Punjo;Punu;Punum;San Carlos de Puno;bwnw;pu nuo;pwnw
+Kamyshin|RU||50.089|45.413|129|Kamishin;Kamisin;Kamixin;Kamosin;Kamychine;Kamyschin;Kamyshyn;Kamysin;Kamysinas;Kamysjin;Kamyszyn;ka mei shen;kamuishin;kamyshn
+Shuanglonghu|CN||29.716|106.607|129|Shvanlunkhu
+Nimach|IN||24.459|74.866|129|Neemuch;Nimakkh
+Kafr ad Dawwār|EG||31.134|30.130|129|Kafr al-Dawar;Kafr ed-Dauwar;Kafr el Dawdar;Kafr el-Dauwar;Kafr-ehd-Davvar;kfr aldwar
+Águas Claras|BR||-15.840|-48.027|128|Aguas Klaras
+Novocheboksarsk|RU||56.111|47.478|128|Cene Shupashkar;Novoceboksarsk;Novotseboksarsk;Novotsjeboksarsk;Nowotscheboksarsk;nobochebogsaleuseukeu;novuochebokusarusuku
+Besançon|FR||47.249|6.018|128|Becoinson;Beisangsong;Besancao;Besanson;Besanzon;Besanzone;Besontio;Bezanson;Bezansona;Bezansonas;Bezansono;Bisanz;Bisontion;Bysantium;Chrysopolis;Vesancao;Vesontio;Vesuntio;bejhamsom;beujangsong;bexs xngsng;bezansoni;buzanson;byzanswn;byznswn;bzanswn
+Thành phố Sông Công|VN||21.477|105.841|128|Song Cong;Tankh Fo Song Kong
+Rosario|PH||13.632|121.221|128|Lagadlanin;Lagadlarin;Lagadlaun
+Khardah|IN||22.719|88.378|128|Khardaha;Khardakh
+Sakakah|SA||29.970|40.206|128|AJF;Sakaka;Skaka;sai ka kai;sakakaha;sakakahi;skakh
+Khenifra|MA||32.935|-5.662|128|Chenifra;Chunajfira;Jenifra;Xnifra;hai ni fu la;khnyfrh;khnyfrt
+Al Manāqil|SD||14.246|32.989|128|Ehl'-Menakil;El Managil;El Manaqil;Manaqil
+Rustavi|GE||41.563|44.979|128|Roustavi;Rustavis;Rustawi;Rusthavi;rwstwwy
+Manzanillo|CU||20.342|-77.119|128|MZO;Mansanil'o;Mansaniljas;Manzanilo;man sa ni yue;mansanilio;mansaniyo;mnsnyw;mnzanylw  kywba
+Yavatmāl|IN||20.393|78.132|128|Javatmal;Yeotmal
+Hālīsahar|IN||22.932|88.419|128|Halishahar;Khalisakhar
+Serpukhov|RU||54.920|37.416|128|Serpoechov;Serpuchov;Serpuchow;Serpuhhov;Serpuhov;Sierpuchow;Sierpukhovo;seleupuhopeu
+Rionegro|CO||6.155|-75.374|128|li ao nei ge luo;lionegeulo;rywngrw
+Shache|CN||38.417|77.241|128|Jarkend;QSZ;So-ch'e;So-ch'e-chen;So-ch'e-hsien;So-ch'e-shih;Yangi-shahr;Yarkand;Yarkand New City;Yarkand Yangi-shahr;Yarkant;Yarkend;Yarkent;Yeken
+Khanna|IN||30.705|76.222|128|Hanna;Kkhana;ka na;kan'na;khana
+Koidu|SL||8.644|-10.971|128|Koidu Taunas;Koidu Town;Koidu-Sefadu;Koidutauna;Koidutown-Sefadu;Kointou;Kojdu-Sefadu;Kojdutaun-Sefadu;Koldu;Sefadu;ka'iduta'una- sephadu;kao du;ke yi du;khxy du thaw se fadu;ko'iduta'una-sephadu;koidou;koy du pattanam;koyidutaun-sephud;koytutaun-cepatu;koyunuta'una-sephyudu;kwadytwn syfadw;kwydw
+Norman|US|OK|35.223|-97.439|128|OUN;noman;nomeon;normana;nuo man;nwrmn  aklahma
+Mosquera|CO||4.706|-74.230|128|Moskera
+Bento Gonçalves|BR||-29.171|-51.519|128|BGV;Bento Gonkalves
+Buôn Hồ|VN||12.952|108.296|128|Ban Ho;Buon Kho
 Chũ|VN||21.374|106.566|128|
-Västerås|SE||59.616|16.553|128|Vaesteras
-Seto|JP||35.233|137.100|128|
-Titāgarh|IN||22.743|88.373|128|
-Newcastle under Lyme|GB||53.000|-2.233|128|
-Opole|PL||50.671|17.926|128|
-Worcester|ZA||-33.647|19.449|128|
-Elbląg|PL||54.152|19.409|128|
-Gaojing|CN||31.322|121.475|128|
-Sirajganj|BD||24.458|89.708|127|
-Jequié|BR||-13.859|-40.085|127|
-Płock|PL||52.547|19.706|127|Plock
-Siguatepeque|HN||14.597|-87.831|127|
-Wałbrzych|PL||50.771|16.284|127|Walbrzych
-Yevlakh|AZ||40.618|47.150|127|
-Al Manzalah|EG||31.158|31.936|127|
-Wau|SS||7.701|27.990|127|
-Songnan|CN||31.350|121.482|127|
-Athens|US|GA|33.961|-83.378|127|
-Amaigbo|NG||5.789|7.838|127|
-Chiang Mai|TH||18.790|98.985|127|
-Lafia|NG||8.494|8.515|127|
-Jiangyou|CN||31.767|104.717|127|
-Cikampek|ID||-6.420|107.456|127|
-Tengyue|CN||24.995|98.513|127|
-Shajing|CN||22.746|113.819|127|
-Jinfeng|CN||28.238|116.601|127|
-Sancti Spíritus|CU||21.934|-79.440|127|
-Mataró|ES||41.542|2.445|127|
-Barretos|BR||-20.557|-48.568|127|
-Kent|US|WA|47.381|-122.235|127|
-Pakokku|MM||21.335|95.084|127|
-Murom|RU||55.569|42.024|127|
-Daska|PK||32.324|74.350|127|
-Sertãozinho|BR||-21.138|-47.990|127|
-Hāthras|IN||27.596|78.052|127|
-Pulong Santa Cruz|PH||14.273|121.076|127|
-Klaten|ID||-7.706|110.606|127|
-Khasavyurt|RU||43.249|46.586|127|
-Neftekamsk|RU||56.089|54.264|127|
-Simi Valley|US|CA|34.269|-118.781|127|
-Bayawan|PH||9.365|122.804|127|
-Shakargarh|PK||32.264|75.160|127|
-Jorhat|IN||26.758|94.203|127|
-La Victoria|VE||10.227|-67.331|127|
+Västerås|SE||59.616|16.553|128|Vaesteras;Arosia;VST;Vestehros;Vesteros;Vesterosa;Vesterosas;beseuteloseu;bhesterasa;fystyrws;vaisatarasa;vesiterasi;vestarasa;vuesuterosu;wei si te luo si;wes te ros;wstrws;wystyrws
+Seto|JP||35.233|137.100|128|Seto-chhi;Setu;lai hu;lai hu shi;seto si;stw  aychy;sytw;sytw  aychy
+Titāgarh|IN||22.743|88.373|128|Titagarkh
+Newcastle under Lyme|GB||53.000|-2.233|128|N'jukasl-ander-Lajm
+Opole|PL||50.671|17.926|128|Apole;Opoli;Oppein;Oppeln;QPM;Uopole;abwlwsky;ao bo lai;awpwl;awpwlh;opola;opolle;opore;xx pxle
+Worcester|ZA||-33.647|19.449|128|Vustehr;Vuster;usuta;wu si te
+Elbląg|PL||54.152|19.409|128|Ehl'bljong;Ehl'blong;El'bleng;El'blong;Elbing;Elbinga;Elbingas;Elblonga;Elmplon'nk;Elwing;Ilfingburg;ZBG;ai er bu long ge;alblng;alblngh;elbeullongkeu;eruburonku;xe lb lxng k
+Gaojing|CN||31.322|121.475|128|Gaoczin
+Sirajganj|BD||24.458|89.708|127|SAJ;Serajganj Municipality;Siradzhgandzh;Siranganj;sirajaganja
+Jequié|BR||-13.859|-40.085|127|JEQ;Jiquie;Jiquy;Zhekie;jekie;jeku'iye;re ji ye
+Płock|PL||52.547|19.706|127|Plock;Plocka;Plockas;Plotsk;QPC;bwtsk;peuwocheukeu;plwzq;pu wo ci ke;puuotsuku;pwtsk
+Siguatepeque|HN||14.597|-87.831|127|Siguatepeke
+Wałbrzych|PL||50.771|16.284|127|Walbrzych;Valbzhikh;Valbzhykh;Valbziha;Valbzychas;Waldenburg;Waldenburg in Schlesien;baubeujiheu;vuaubujifu;wa lb cik;wa wu bu ri he;wawb jykh;wawb zhykh;wlbzyk
+Yevlakh|AZ||40.618|47.150|127|Avlakh;Evlak;Evlakh;Evlokh;Jewlach;YLV;Yevlax;ievurafu;iyebhalakha;yevalakha;yevilaki;yflakh;ywlakh
+Al Manzalah|EG||31.158|31.936|127|Al Manzilah;Ehl'-Manzala;El-Manzala;almnzlt
+Wau|SS||7.701|27.990|127|Uau;Vau;Vav;WUU;Waw;oya'u;wa wu
+Songnan|CN||31.350|121.482|127|Sunnan
+Athens|US|GA|33.961|-83.378|127|AHN;Atens;Atensas;Athens i Georgia;Athens-Clarke County;Atina;Atuns;Cedar Shoals;aeseonseu;asenzu;athensa;athyna;atn  jwrjya;atynz  jwrjya;ethensaklarka ka'unti;ya dian
+Amaigbo|NG||5.789|7.838|127|amaigubo;amaygbw;amayqbw
+Chiang Mai|TH||18.790|98.985|127|Amphoe Muang Chiang Mai;CNX;Changwat Chiang Mai;Chiang-Maj;Chiengmai;Cian May;Cziang Maj;Kiangmai;Muang Chieng Mai;Muang Jieng Hmai;Mueang Chiang Mai;Xieng Mai;Zimme;cheiynghım;chienmai;chyang may;chyang mayy;ci'anga ma'i;ci'enga ma'i;ciyam ma'i;qing mai
+Lafia|NG||8.494|8.515|127|Lafia Beriberi;Lafija;lafya;laphi'a;laphiya;rafia
+Jiangyou|CN||31.767|104.717|127|Czjanjou
+Cikampek|ID||-6.420|107.456|127|Chikampek;Kikampek;Tjikampek
+Tengyue|CN||24.995|98.513|127|Momein;T'eng-ch'ung-hsien;Tehnchun;Tengchong;Tengyueh
+Shajing|CN||22.746|113.819|127|Sha-ching;Shaczin;Shajing Jiedao;Shatsing
+Jinfeng|CN||28.238|116.601|127|Czinfehn;Dongxiang;Tung-hsiang;Tung-hsiang-hsien;Tungsiang;Tungsianghsien;Xiaogang
+Sancti Spíritus|CU||21.934|-79.440|127|Sankti Spiritus;USS;sainkti spiritasa;sankati sapiritasa;sankti spiritasa;sankty aspyrytws;sankty sbyrytws;sankty spyrytws
+Mataró|ES||41.542|2.445|127|Iluro;ma ta luo;matalo;matarw  brshlwnt
+Barretos|BR||-20.557|-48.568|127|BAT;Baretosas;Barretus;ba lei tu si;barretosa;barrytws
+Kent|US|WA|47.381|-122.235|127|Titusville;ken te;kenteu;kento;knt  washyngtn;knt  washynqtwn;kynt;qnt
+Pakokku|MM||21.335|95.084|127|PKK;Pagukku;Pakkoku;pahkukkuumyahoet
+Murom|RU||55.569|42.024|127|Moerom;Mourom;Muram;Murom am Oka;Muromas;Muromum;mu luo mu;mulom;muromu;mwrwm
+Daska|PK||32.324|74.350|127|Daska Kalan
+Sertãozinho|BR||-21.138|-47.990|127|Sertaozin'jo
+Hāthras|IN||27.596|78.052|127|Khatkhras
+Pulong Santa Cruz|PH||14.273|121.076|127|Pulong Santa Kruz;Pulong Santa Rosa;Santa Cruz
+Klaten|ID||-7.706|110.606|127|Kabupaten Klaten;Klathen
+Khasavyurt|RU||43.249|46.586|127|Chassaw-Jurt;Hasavjurt;Khasav;Khasav-jurt;Staro Khasav-Yurt;Xasavyurt
+Neftekamsk|RU||56.089|54.264|127|Kasevo;Kaseyevo;NEF;Nefcjakamsk;Neftekama;Neftekamska;Neftekamskas;Nieftiekamsk;Njeftekamsk;Nyeftyekamszk;nebtekamseukeu;nftkamsk;nie fu jie ka mu si ke;nyftykamsk
+Simi Valley|US|CA|34.269|-118.781|127|Chimii;Simi;Simi Vali;Simi-Vehlli;Simi-Velli;Simih;Simiopolis;shimibare;simi bhyali;simibaelli;smy wyly;symy faly;symy wly  kalyfrnya;xi mi gu
+Bayawan|PH||9.365|122.804|127|Bagiavan;Bajavan;Bajavana;Bajavanas;City of Bayawan;Dakbayan sa Bayawan;Tolong;Tolong Nuevo;Tulong;ba wan wan;baiavani;bayana;bayavam;bayavan;beiwan;bevan;bevhana;beyavana;payavan
+Shakargarh|PK||32.264|75.160|127|Shakargarkh;Shakargarr
+Jorhat|IN||26.758|94.203|127|Dzhorkhat;JRH;Sibsagar
+La Victoria|VE||10.227|-67.331|127|La Viktorija;la wei duo li ya;la wyktwrya  aragwa
 Pakpattan|PK||30.343|73.389|127|
-Jingzhi|CN||36.310|119.388|127|
-Danshui|CN||22.798|114.467|127|
-Solihull|GB||52.414|-1.781|127|
-East Los Angeles|US|CA|34.024|-118.172|126|
-Lalitpur|IN||24.690|78.419|126|
-Jombang|ID||-7.546|112.233|126|
-Maxixe|MZ||-23.860|35.347|126|
-Nakhon Ratchasima|TH||14.971|102.102|126|
-Chinandega|NI||12.630|-87.131|126|
-Al Jadīd|LY||27.050|14.400|126|
-Lambaré|PY||-25.347|-57.606|126|
-Iizuka|JP||33.637|130.687|126|
-Hua Hin|TH||12.571|99.959|126|
-San Carlos del Zulia|VE||9.001|-71.927|126|
-Rafaḩ|PS||31.297|34.244|126|
-Ampang|MY||3.150|101.767|126|
-Guntakal|IN||15.171|77.362|126|
-Ālā'ĕr|CN||40.542|81.266|126|
-Santa Clara|US|CA|37.354|-121.955|126|
-Pithampur|IN||22.602|75.696|126|
-Paseh|ID||-7.068|107.794|126|
-Mothīhāri|IN||26.649|84.917|126|
-Koganei|JP||35.700|139.511|126|
-Nossa Senhora de Fátima|CN||22.208|113.548|126|
-Topeka|US|KS|39.048|-95.678|126|
-Orléans|CA||45.457|-75.504|126|
-Paek'ak|KP||39.463|125.606|126|
-Huicheng|CN||23.038|116.290|126|
-Puerto Ayacucho|VE||5.660|-67.583|126|
+Jingzhi|CN||36.310|119.388|127|Ching-chih;Ching-chih-chen;Czinzhi;Wei-an
+Danshui|CN||22.798|114.467|127|Dan'shuem;Danshui Jiedao;Huiyang Qu;Huiyangshi;Tamshui;Tamshuihu;Tan-shui;Tanshuihu
+Solihull|GB||52.414|-1.781|127|Solihalas;Solikhal;Solikhall;solliheol;sorifuru;suo li he er;swlyhal;swlyhl
+East Los Angeles|US|CA|34.024|-118.172|126|Arevelyan Los Anjeles;Dogu Los Angeles;Este de Los Angeles;Ist Los Andzeles;Ist-Los-Andzheles;Orienta Losangeleso;ayst ls anjls;ayst lws anjyls;dong luo shan ji;iseuteuloseuaenjelleseu;ista lasa enjelsa;isutorosanzerusu
+Lalitpur|IN||24.690|78.419|126|lalipura;lalitapura;lalitapuram;lallispuleu;lei li de bu er;rarittopuru
+Jombang|ID||-7.546|112.233|126|Djombang;Dzhombang;Kabupaten Jombang
+Maxixe|MZ||-23.860|35.347|126|Mashishe;Masise;ma xi xie;maiksiksa;maksi mocampik;maksy  mwzambyk;maksyksy;masiseu;mazyzy   mwzambyqwy;meksi'eksa;meksiksa;myaksiks;myaksikse;myasise-mojambika
+Nakhon Ratchasima|TH||14.971|102.102|126|Corat;Khorat;Korat;Koyat;Muang Nakawn Rachasima;NAK;Nagara Rajasima;Nagor Rajashima;Nagor Rajasima;Nakhaun Rachasima;Nakhon Ratcasima;Nakhon Ratchasim;Nakhon Ratchsima;Nakhon Ratcsaszima;Nakhon Ratczasima;Nakhonratcasim;Nakhonratsima;Nakkhonratchasima;Nakonrajsima;Nakonratchasima;Nakorn Rajsima;a le;nakhona racasima;nakhona rajasima;nakhwn rachasyma;nakhwn ratshasyma;nakonlaschasima;nakonrachashima;naxoni rachasima;nkhrrachsima
+Chinandega|NI||12.630|-87.131|126|Chinandege;cinandega;cinanidega;tshynandyja
+Al Jadīd|LY||27.050|14.400|126|Al'-Dzhadid;El-Gedid;aljdyd
+Lambaré|PY||-25.347|-57.606|126|lambale;lambarh;lambary;lan ba lei;ranbare
+Iizuka|JP||33.637|130.687|126|Iidzuka;Iisuka;Iizuka-chhi;Izuka;ayzwka  fwkwywka;fan zhong;fan zhong shi;ijeuka si;lyzwka
+Hua Hin|TH||12.571|99.959|126|Amphoe Hua Hin;Ban Hua Hin;HHQ;Hau Hin;Khua Khin;King Amphoe Ban Hua Hin;King Amphoe Hua Hin;fuwahin;hawhin-pranburi;hwa hyn;xaphex hawhin
+San Carlos del Zulia|VE||9.001|-71.927|126|Del Zulia;San Carlos;San Karlos Del Zulia
+Rafaḩ|PS||31.297|34.244|126|Er Rafa;Rafa;Rafaa;Rafakh;Rafia;Rafiah;Raphia;Rifah;la fa shi;rfh;rpyh
+Ampang|MY||3.150|101.767|126|Ampang Hilir;Ampang Jaya;Empangan;ampan;an bang
+Guntakal|IN||15.171|77.362|126|Guntakai;Guntakal Junction;Guntakul;gantalaka;gong ta ka er;guntakala;guntakallu;kuntakkal
+Ālā'ĕr|CN||40.542|81.266|126|A-la-erh;ACF;Ala'er Shi;Aral;Aral'skoe;yaral
+Santa Clara|US|CA|37.354|-121.955|126|Santa Klara;saentakeullaela;santa klara  kalyfrnya;santakurara;sheng ke la la;snth qlrh;syanta klera
+Pithampur|IN||22.602|75.696|126|Pisampur
+Paseh|ID||-7.068|107.794|126|Pasekh
+Mothīhāri|IN||26.649|84.917|126|Motihan;Motihari;Motikhari
+Koganei|JP||35.700|139.511|126|xiao jin jing
+Nossa Senhora de Fátima|CN||22.208|113.548|126|hua de ma tang qu
+Topeka|US|KS|39.048|-95.678|126|Google;Mid-Continent;Pomme de Terre;TOP;To-poo-ka;Too Beega;Topage;Topeca;Topika;Topikachu;Topikae;tuo pi ka;twbyka  kansas;twpyka;twpyqh
+Orléans|CA||45.457|-75.504|126|Orlean
+Paek'ak|KP||39.463|125.606|126|Baekak;Paekhang-ni;baeghag
+Huicheng|CN||23.038|116.290|126|Hui-ch'eng-chen;Hui-lai-hsien;Huilai;Hweilai;Hweilai-hsien;Khujchehn
+Puerto Ayacucho|VE||5.660|-67.583|126|PYH;Pouerto Agiakoutso;Puehrto-Ajakucho;Puerto Ajakucas;Puerto-Ayakucho;a ya ku qiao gang;bwyrtw ayakwtshw;pu'erato ayakuco;pu'erto ayakuco;pueleutoayakucho;puyerto ayakuco;pwyr to xi xa kucho;pwyrtw ajakwchw;pwyrtw ayakwchw
 Gashua|NG||12.874|11.041|126|
-Les Cayes|HT||18.192|-73.749|126|
-Salerno|IT||40.675|14.793|126|
-Savannakhet|LA||16.570|104.762|126|
-Munūf|EG||30.466|30.932|126|
-Watford|GB||51.655|-0.396|126|
+Les Cayes|HT||18.192|-73.749|126|Aux Cayes;CYA;Cayes;Le Kajus;Le-Ke;Los Cayos;Okay;Ville des Cayes;lai kai;leukaye;rekai
+Salerno|IT||40.675|14.793|126|Irna;QSR;Salern;Salernas;Salerne;Salernon;Salernu;Salernum;Salernus;Salierno;Sałerno;salyrnw;sareruno
+Savannakhet|LA||16.570|104.762|126|Kaysone Phomvihane;Khwaeng Savannakhet;Muang Savannaket;Savannaket;Savannakkhet;Suvannakhet;Suwanakhet;Svannakhet;ZVK;sabhannakheta;safan nakhyt;savanakheta;savanakhti;savannakheta;sawan nakht;sawan'naketo xian
+Munūf|EG||30.466|30.932|126|MINUF;Manuf;Menouf;Menoufis;Menuf;mnwf
+Watford|GB||51.655|-0.396|126|Uotford;Votford;Votfordas;WXF;waspeodeu;watfwrd;watofodo;wo te fu de;wtpwrd;wwtpwrd
 Guará|BR||-15.810|-47.972|126|
-Giresun|TR||40.917|38.387|126|
-Xiazhen|CN||34.802|117.112|126|
-Chaeryŏng-ni|KP||38.736|125.231|126|
-Kastamonu|TR||41.378|33.775|126|
-Kanhangad|IN||12.308|75.106|126|
-‘Ajlūn|JO||32.333|35.753|126|
-Derince|TR||40.757|29.815|125|
-Sukawati|ID||-8.491|115.046|125|
-Jagdalpur|IN||19.081|82.021|125|
-Kuopio|FI||62.892|27.677|125|
-Bang Sue|TH||13.811|100.531|125|
-Mailsi|PK||29.801|72.174|125|
-Los Ángeles|CL||-37.470|-72.354|125|
-Haimen|CN||23.193|116.612|125|
-Karabük|TR||41.205|32.628|125|Karabuek
+Giresun|TR||40.917|38.387|126|Cerasus;Choerades;Gireson;Giresunas;Kerasounta;Kerassunde;Kerasun;Kerasunda;Kerasunt;Kiresun;OGU;Pharnacia;ghyrswn;gilesun;giresuna;giresuni;grysn;gryswn;ji lei song
+Xiazhen|CN||34.802|117.112|126|Hsia-chen;Siazhen;Weishan;Xiazhencun
+Chaeryŏng-ni|KP||38.736|125.231|126|Chaerjong-Ni;Jaeryeongni;jaelyeongli
+Kastamonu|TR||41.378|33.775|126|Castamena;Castamon;Castamoni;Castamonu;Castamuni;KFS;Kastambul;Kastamoni;Kastamouni;Kastamuni;Kastamuniyah;Qastamuni;Qestamonu;ka si ta mo nu;kasatamonu;kaseutamonu;kastamanw;kastamwnw;kasutamonu;qstmwny
+Kanhangad|IN||12.308|75.106|126|Kankhangad;Kannangad
+‘Ajlūn|JO||32.333|35.753|126|Adjlun;Adzhlun;Ajloun
+Derince|TR||40.757|29.815|125|Derindzhe;Derinji
+Sukawati|ID||-8.491|115.046|125|Sukavati
+Jagdalpur|IN||19.081|82.021|125|Dzhagdalpur;JGB;gu ge da er pu er;jagadalapura;jagadalpura;jgdlpwr
+Kuopio|FI||62.892|27.677|125|KUO;Kouopio;Kuopijas;Kuopio linn;ko peiyw;ku ao pi ao;kwwbyw;kwwpyw;qwpyw
+Bang Sue|TH||13.811|100.531|125|bangsux
+Mailsi|PK||29.801|72.174|125|mylsy;tsyl mylsy
+Los Ángeles|CL||-37.470|-72.354|125|Angeles;Angelopolis;Ciudad de Los Anjeles;LSQ;Los Anceles;Los Anjeles;Los-Andzheles;Los-Ankheles;lo sxang heles;loseuanghelleseu;luo sang he lai si;lws ankhls
+Haimen|CN||23.193|116.612|125|Hai-men-so;Haimen Zhen;Haimun;Haimung;Hoimoon;Khaimen
+Karabük|TR||41.205|32.628|125|Karabuek;Karabiukas;Karabjuk;Karampouk;Qarabuek;Qarabuk;Qerebuk;ka la bi ke;ka la bi ke sheng;kalabwikeu;karabuka;karabuki;karabwk;karabyukku;qrh bwk
 Ntuzuma|ZA||-29.739|30.949|125|
-Tsuruoka|JP||38.722|139.822|125|
-Saint Peters|GB||51.367|1.417|125|
-Barbacena|BR||-21.226|-43.774|125|
-Uruma|JP||26.376|127.859|125|
-Debre Tabor|ET||11.850|38.017|125|
-Sakiet ed Daier|TN||34.794|10.806|125|
+Tsuruoka|JP||38.722|139.822|125|Curuoka;Turuoka;Turuoka-chhi;he gang;he gang shi;sseuluoka si;tswrwawka  yamagata;tswrwka
+Saint Peters|GB||51.367|1.417|125|Saint Peter Extra;Thanet
+Barbacena|BR||-21.226|-43.774|125|Barbakena;QAK
+Uruma|JP||26.376|127.859|125|Uruma-chhi;awrwma  awkynawa;uluma si;uruma shi;xuru ma;yu liu ma shi;ywrwma  awkynawa
+Debre Tabor|ET||11.850|38.017|125|DBT;Dabra-Tabor;Debra Tabor;Debre Taboras;Samara;dbrh tabwr;dbrh tbwr;de bo lei ta bo er;de bu lei ta bo er;dybry tabwr
+Sakiet ed Daier|TN||34.794|10.806|125|Sakiet ed Dair;Saqiyat ad Da'ir
 Nzega|TZ||-4.217|33.183|125|
-Abilene|US|TX|32.449|-99.733|125|
-Ban Samae Dam|TH||13.590|100.387|125|
-Shahecheng|CN||36.938|114.506|125|
+Abilene|US|TX|32.449|-99.733|125|ABI;Abilenas;Abilin;Abilina;Abulijn;abirin;abylyn;abylyn  tgzas;aebillin
+Ban Samae Dam|TH||13.590|100.387|125|Ban Same Dam;Samae Dam
+Shahecheng|CN||36.938|114.506|125|Sha-ho;Sha-ho-ch'eng-kuan;Sha-ho-hsien;Shahe;Shahhsien;Shakhe;Shakhechehn
 Kumbo|CM||6.200|10.667|125|
-Ottawa South|CA||45.392|-75.687|125|
+Ottawa South|CA||45.392|-75.687|125|Ottaua Saut
 Willemstad|CW||12.122|-68.886|125|Vilemstad;Vilemstadas;Vilemstade;Vilemstado;Villemstad;Villemstant;Willemsted;billemseutateu;uiremusutatto;vilemastada;villemstatu;wei lian si ta de;wylmstad
-Bălţi|MD||47.763|27.929|125|
-Dokri|PK||27.374|68.097|125|
-Az Zulfī|SA||26.299|44.815|125|
-Sultan Kudarat|PH||7.229|124.258|125|
-Jagādhri|IN||30.167|77.304|125|
-Huixquilucan|MX||19.360|-99.350|125|
-Arapongas|BR||-23.419|-51.424|125|
-Semnan|IR||35.577|53.392|125|
-León|ES||42.600|-5.570|125|
-San Francisco de Macorís|DO||19.294|-70.253|125|
-Yushu|CN||44.828|126.541|125|
-Yuanlin|TW||23.957|120.576|125|
-Santa Tecla|SV||13.677|-89.283|125|
-Sorriso|BR||-12.545|-55.711|125|
-Ciudad Valles|MX||21.996|-99.011|125|
-Ouahigouya|BF||13.577|-2.418|125|
-Poblacion|PH||14.379|121.025|125|
-Kashihara-shi|JP||34.509|135.793|125|
-Ashmūn|EG||30.297|30.976|124|
-Ağrı|TR||39.715|43.040|124|Agri
-Leeuwarden|NL||53.203|5.810|124|
-Bến Tre|VN||10.241|106.376|124|
-Monza|IT||45.580|9.272|124|
-New Mirpur City|PK||33.148|73.752|124|
+Bălţi|MD||47.763|27.929|125|BZY;Baltsy;Bel'cy;Bel'tsy;Belcai;Belci;Beltsi;Bielce;Byelcy;Municipalite de Balti;balati;balty;baruti;blzy
+Dokri|PK||27.374|68.097|125|Dakri;dkry;dokari
+Az Zulfī|SA||26.299|44.815|125|Az Zilfi;ZUL;Zilfi;alzulfi
+Sultan Kudarat|PH||7.229|124.258|125|Nuling;sltan qdrt  magwyndanaw
+Jagādhri|IN||30.167|77.304|125|Dzhagadkhari
+Huixquilucan|MX||19.360|-99.350|125|Khuikskilukan
+Arapongas|BR||-23.419|-51.424|125|APX;Araponga;a la peng jia si;raarapongasa
+Semnan|IR||35.577|53.392|125|SNX;smnan
+León|ES||42.600|-5.570|125|Ciuda de Llion;LEN;Leono;Lleo;Lleon;lywn;reon
+San Francisco de Macorís|DO||19.294|-70.253|125|san fransskw dy makwrys;san fransyskw dmakwrys
+Yushu|CN||44.828|126.541|125|Jujshu;Ku-yu-shu;Yu-shu-chen;Yu-shu-hsien
+Yuanlin|TW||23.957|120.576|125|Juanlin;T'ai-chung;T'ai-chung-hsien
+Santa Tecla|SV||13.677|-89.283|125|Nuehva-San-Sal'vador;Nueva San Salvador;Santa Tekla;sanita tekila;santa tekala;santa tkla;santa tykla;santatekeulla;santatekura;sheng te ke la
+Sorriso|BR||-12.545|-55.711|125|SMT
+Ciudad Valles|MX||21.996|-99.011|125|Ciudad de Valles;Kiudad Val'es;Valles
+Ouahigouya|BF||13.577|-2.418|125|OUG;Uahiguja;Uakhiguja;Vakhiguja;Waiguya;o'ahigoya;oyahigoya;wa xi gu ya;wahigoya;wahiguya;wahyghwya;wahygwya
+Poblacion|PH||14.379|121.025|125|Poblakion
+Kashihara-shi|JP||34.509|135.793|125|Kashihara;Kasikhara;jiang yuan;jiang yuan shi
+Ashmūn|EG||30.297|30.976|124|ashmwn
+Ağrı|TR||39.715|43.040|124|Agri;AJI;Aari;Aarı;Agiri;Agr;Agry;Agury;Agıri;Ahras;Garagilise;Karakilise;Karakose;Provinsi Agri;Provinsi Ağrı;Qerekose;a lei;aghri;aghry;ali;ari;aru
+Leeuwarden|NL||53.203|5.810|124|L'ovet;LWR;Leewarden;Leuvardehn;Leuvarden;Leuvardena;Leuvardenas;Leuwarden;Leyvarden;Lieuwarden;Liewarde;Liwwadden;Ljouwert;leiualeudeon;lew ar dein;li'u'oyardena;livaradena;livardana;liyuvardena;lu fa deng;lywwardn;rewaruden
+Bến Tre|VN||10.241|106.376|124|Truc Giang;bena tare;bena tre;beni tire;bentore;bn trh;bn try
+Monza|IT||45.580|9.272|124|Modicia;Monca;Monsa;Munscia;meng zha;mnza;montsua;mwnzh
+New Mirpur City|PK||33.148|73.752|124|Mirpur;mi er bu er;mirapura;myrpwr
 Chía|CO||4.859|-74.059|124|
-Olanchito|HN||15.481|-86.574|124|
-Targówek|PL||52.292|21.048|124|
-Lecheng|CN||25.128|113.350|124|
-Nancun|CN||36.533|120.134|124|
-Marand|IR||38.433|45.775|124|
-As Sinbillāwayn|EG||30.883|31.463|124|
-Crawley|GB||51.113|-0.183|124|
-Rudnyy|KZ||52.972|63.111|124|
-Magangué|CO||9.242|-74.755|124|
-Itaguaí|BR||-22.852|-43.775|124|
-Bemowo|PL||52.255|20.908|124|
-Metz|FR||49.119|6.173|124|
-Jiupu|CN||41.067|122.950|124|
-Dārjiling|IN||27.033|88.267|124|
-Baoshan|CN||46.575|131.393|124|
-Salvaleón de Higüey|DO||18.615|-68.708|124|Salvaleon de Higueey
-Thaton|MM||16.919|97.370|124|
-Kurichchi|IN||10.961|76.974|124|
-Lumajang|ID||-8.133|113.225|124|
-Ise|JP||34.483|136.700|124|
-Hagonoy|PH||14.834|120.733|124|
-Samandağ|TR||36.080|35.976|123|
-Caraguatatuba|BR||-23.620|-45.413|123|
-Birigui|BR||-21.289|-50.340|123|
-Pinsk|BY||52.122|26.067|123|
-Telde|ES||27.992|-15.419|123|
-Indramayu|ID||-6.326|108.320|123|
-Relizane|DZ||35.737|0.556|123|
-Bordj el Kiffan|DZ||36.749|3.192|123|
-Manas|KG||40.945|72.993|123|
-Kirishima|JP||31.741|130.763|123|
-Orizaba|MX||18.852|-97.100|123|
-Luoyang|CN||23.162|114.273|123|
-Toba Tek Singh|PK||30.971|72.483|123|
-Honmachi|JP||32.504|130.600|123|
-Wolfsburg|DE||52.424|10.776|123|
-Umuarama|BR||-23.766|-53.325|123|
-Niihama|JP||33.960|133.305|123|
-Jiaohe|CN||43.721|127.335|123|
-Igarassu|BR||-7.834|-34.906|123|
-Dos Hermanas|ES||37.283|-5.921|123|
+Olanchito|HN||15.481|-86.574|124|OAN;Olanchita
+Targówek|PL||52.292|21.048|124|Targuvek
+Lecheng|CN||25.128|113.350|124|Lechang;Lechehn;Lecheng Jiedao;Lo-ch'ang;Lo-ch'ang-hsien;Loh Ch'ang;Lohchong-hsien;Lokcheon;Lokchong
+Nancun|CN||36.533|120.134|124|Nan-ts'un;Nan-ts'un-chen;Nankun
+Marand|IR||38.433|45.775|124|Morand;mrnd
+As Sinbillāwayn|EG||30.883|31.463|124|As Sunbullawayn;Ehs-Sinbillavejn;El-Simbillawein;Es Simbillawein;alsnblawyn
+Crawley|GB||51.113|-0.183|124|Krolis;Krouli;ke lao li
+Rudnyy|KZ||52.972|63.111|124|Rudnyj
+Magangué|CO||9.242|-74.755|124|MGN;Magange;Manague;Mangue
+Itaguaí|BR||-22.852|-43.775|124|Itaquahy;itaguraa'i;yi ta gua yi
+Bemowo|PL||52.255|20.908|124|Bemovo
+Metz|FR||49.119|6.173|124|Divodurum;ETZ;Mec;Meca;Mecas;Meco;Mediomatricum;Meds;Mets;Mettis;Mety;mei si;mesa;meseu;mesu;metcu;metsi;mtz;mytz
+Jiupu|CN||41.067|122.950|124|Cziupu
+Dārjiling|IN||27.033|88.267|124|Dardzhiling;Dardzilingas;Dargiling;Darjeeling;Rdorje gling;da ji ling;daleujilling;dar jylng;darjilim;drgylyng
+Baoshan|CN||46.575|131.393|124|Pao-shan
+Salvaleón de Higüey|DO||18.615|-68.708|124|Salvaleon de Higueey;Higueey;Higuey;Sal'valeon-de-Iguehj;salabhali'ona de higuye;salavali'ona de higu'i;salfalywn dy hyghwyy;salwalywn dhyghwyy
+Thaton|MM||16.919|97.370|124|Taton;Tha-tun;Thadon
+Kurichchi|IN||10.961|76.974|124|Kurichi;Kurikkhkkhi
+Lumajang|ID||-8.133|113.225|124|Kabupaten Lumajang;Loemadjang;Lumadjang;Lumadzhang
+Ise|JP||34.483|136.700|124|Ise-chhi;Iseh;Udiyamada;Uji;Uji-Yamada;Uziyamada;Yamada;aysh;aysh  myh;ise si;yi shi;yi shi shi
+Hagonoy|PH||14.834|120.733|124|Hagony;Hagunoy;Khagonoj
+Samandağ|TR||36.080|35.976|123|Alevisik;Alevışık;As Suwaydiyah;Saman Daghi;Samandagi;Samandağı;Seleucia;Seleucia Pieria;Seleukeia;Suwaydiyah;Yukari Alevisik;Yukarı Alevışık;Zeugma;alswydyt;sman daghy;swydyt
+Caraguatatuba|BR||-23.620|-45.413|123|Caragua;Karaguatatuba;QCQ
+Birigui|BR||-21.289|-50.340|123|Biriguei;Biriguy;QCF;bi li ji
+Pinsk|BY||52.122|26.067|123|Pinscum;Pinska;Pinskas;Pinszk;ping si ke;pinseukeu;pinsuku;pynsq
+Telde|ES||27.992|-15.419|123|te er de;tyldy
+Indramayu|ID||-6.326|108.320|123|Indramajoe;Indramaju
+Relizane|DZ||35.737|0.556|123|Ighil Izane;Prowincja Relizane;QZN;Relizan;ghlyzan;relijena;relizani;rerizan;wlayt ghlyzan
+Bordj el Kiffan|DZ||36.749|3.192|123|Bordj El Kifan;Burdzh-ehl'-Kiffan;Fort de l'Eau;brj alkyfan
+Manas|KG||40.945|72.993|123|Celal-Abad;Djalalabad;Dschalalabat;Dzalal Abad;Dzalal Abadas;Dzalalabada;Dzalalabat;Dzhalal Abad;Dzjalal-Abad;Dzsalalabad;Jalal-Abad;Jalalabat;Jalolobod;Zalal-Abad;Zalalabat;Zhalal-Abad;Zhalal-Abad shaary;Zhalalabat;Zhalol-Abod;gu la la ba de;jalala-abada;jalalabada;jallal-abateu;jararabado;jlal abad
+Kirishima|JP||31.741|130.763|123|wu dao
+Orizaba|MX||18.852|-97.100|123|Orisaba;ao li sa ba
+Luoyang|CN||23.162|114.273|123|Boluo;Fu-ch'eng;Fu-ch'eng-chen;Hsien-ch'eng-chen;Lojan;Luoyang Zhen;Po-ch'eng-chen;Po-lo;Po-lo-hsien;Poklo;Poklohsien
+Toba Tek Singh|PK||30.971|72.483|123|Toba-Tek-Singkh
+Honmachi|JP||32.504|130.600|123|Jacushiro;Jacusiro;Jatsushiro;Yatsushiro;Yatsusiro;Yatusiro;Yatusiro-chhi;ba dai shi;ben ding;iatsusiro;yasseusilo si;yatswshyrw;yatswshyrw  kwmamwtw
+Wolfsburg|DE||52.424|10.776|123|BWE;Vol'fsburg;Volfsburgas;Volfsmpournk;Wolfsboerj;Wolfsbourg;Wolfsburgo;Wolfsbuurich;Wolfsbörj;Wulfsborg;bolpeuseubuleukeu;fwlfsbwrgh;volpsburgi;vuorufusuburuku;wlfzbrg;wo er fu si bao;wwlfsbwrg;wwlfzbwrg;wwlpsbwrg
+Umuarama|BR||-23.766|-53.325|123|UMU
+Niihama|JP||33.960|133.305|123|Niihama-chhi;Niikhama;Nijihama;Nikhama;niihama si;nyhama;xin ju bang;xin ju bang shi;xin ju bin shi
+Jiaohe|CN||43.721|127.335|123|Chiacho;Chiao-ho;Chiao-ho-chen;Chiao-ho-hsien;Czjaokheh;Kiaoho;Minzhu;O-mu-hsien;Omu;Ta-chiao-ho;Tachiaho;Takiaoho
+Igarassu|BR||-7.834|-34.906|123|Igaracu;Igarasu;Iguaracu;Iguarassu;igarasasu;yi jia la su
+Dos Hermanas|ES||37.283|-5.921|123|Dos Ermanas
 Tabuk|PH||17.415|121.442|123|
-Dam Dam|IN||22.633|88.423|123|
-Hoima|UG||1.433|31.352|123|
-Wuda|CN||39.499|106.712|123|
-Az Zubayr|IQ||30.392|47.702|123|
-Beppu|JP||33.279|131.498|123|
-Hardoī|IN||27.395|80.132|123|
-Behbahān|IR||30.596|50.242|123|
+Dam Dam|IN||22.633|88.423|123|Dum Dum;Dum-Dum (Indija)
+Hoima|UG||1.433|31.352|123|Khoima
+Wuda|CN||39.499|106.712|123|Bayinsai;Uda;Wu-ta;Wu-ta-shih;Wuda Qu
+Az Zubayr|IQ||30.392|47.702|123|Az Zubair;Az Zuhair;Ehz-Zubajr;El Zubair;Zobier;Zubair;alzbyr
+Beppu|JP||33.279|131.498|123|BPU;Behppu;Beppu-chhi;Bepu;bespu si;bie fu;bie fu shi;bpw  awyyta;bybw
+Hardoī|IN||27.395|80.132|123|Khardoj
+Behbahān|IR||30.596|50.242|123|Behbehan;Bekhbekhan;bhbhan
 Itatiba|BR||-23.006|-46.839|123|
-Huangzhou|CN||30.450|114.800|123|
-Puruliya|IN||23.331|86.363|123|
-Ubon Ratchathani|TH||15.238|104.849|123|
-Virginia|ZA||-28.104|26.866|123|
-Brits|ZA||-25.635|27.780|122|
-Recklinghausen|DE||51.614|7.197|122|
-Zhoucun|CN||36.817|117.817|122|
-Cherkessk|RU||44.224|42.046|122|
-Haveli Lakha|PK||30.451|73.694|122|
-Al Maḩmūdīyah|IQ||33.062|44.366|122|
-Maastricht|NL||50.848|5.689|122|
-Amherst|US|NY|42.978|-78.800|122|
-Tekirdağ|TR||40.978|27.511|122|
-Shahr-e Ṣadrā|IR||29.800|52.502|122|
-Victorville|US|CA|34.536|-117.291|122|
-Burton upon Trent|GB||52.807|-1.643|122|
-Calumpit|PH||14.916|120.766|122|
-Lat Phrao|TH||13.803|100.607|122|
-Göttingen|DE||51.534|9.932|122|Goettingen
-Titiwangsa|MY||3.178|101.703|122|
-Phasi Charoen|TH||13.715|100.437|122|
-Zābol|IR||31.031|61.495|122|
-Kaya|BF||13.088|-1.084|122|
-Xiangcheng|CN||25.467|100.562|122|
-Dharmavaram|IN||14.414|77.720|122|
-Ādīgrat|ET||14.277|39.462|122|
-Kotamobagu|ID||0.742|124.312|122|
-Carora|VE||10.173|-70.081|122|
-Vallejo|US|CA|38.104|-122.257|122|
-Bhadreswar|IN||22.824|88.338|122|
-Dorūd|IR||33.492|49.062|122|
+Huangzhou|CN||30.450|114.800|123|Huang-chou;Huang-chou-chen;Huang-chou-fu;Huang-kang;Huang-kang-hsien;Huang-kang-ku-chih;Huanggang;Hwangchow;Hwangchow-fu;Hwangkang;Hwangkang-hsien;Khuanchzhou;Wongkong
+Puruliya|IN||23.331|86.363|123|Purulia;Purulija
+Ubon Ratchathani|TH||15.238|104.849|123|Changwat Muang Ubon;Muang Ubol;Muang Ubon;Muang Ubon Ratcha-Thani;Muang Ubun;Mueang Ubon Ratchathani;Oubon;UBP;Ubol;Ubol Rachatani;Ubol Rajadhani;Ubolrajdhani;Ubon;Ubon Racatani;Ubon Rachatani;Ubon Rachpani;Ubon Ratczathani;Ubon-Rachatkhani;Ubonrajathani;Ubonrajdhani;Ubonrajthani;Ubonratcathanis;Ubonratchatkhani;awbwn ratshathany;awbwn rchatany;ubana racathani;ubona racathani;ubonlaschatani;wu wen le cha ta ni;xublrachthani;ywbwn ratchatany
+Virginia|ZA||-28.104|26.866|123|Virdzhinija
+Brits|ZA||-25.635|27.780|122|Britancy;bu li ci
+Recklinghausen|DE||51.614|7.197|122|Recklinghusium;Reklinghauzenas;Reklingkhauzen;Riaekelhusen;Riäkelhusen;ZPL;lei ke lin hao sen;lekeullinghaujen;rekkuringuhauzen;rklynghawzn
+Zhoucun|CN||36.817|117.817|122|Chou-lin-chen;Chou-ts'un;Chou-ts'un-chen;Chowtsun;Zhoukun
+Cherkessk|RU||44.224|42.046|122|Batalpashinsk;Cerkessk;Cherkes kuala;Cherkesk;Cherkessk shakhar;Czerkiesk;Shehrdzhehs kualeh;Sherkesh shakhar;Tcherkessk;Tscherkessk;Tserkessk;Tsjerkessk;Yezhovo-Cherkessk;Zhezhoro-Cherkessk;carakesaka;cerikesiki;cerkeska;cheleukeseukeu;cherukesuku;chrksk;chrkysk;tshrkysk;zrqsq
+Haveli Lakha|PK||30.451|73.694|122|Haveli;Khaveli Lakha
+Al Maḩmūdīyah|IQ||33.062|44.366|122|Al Mahmudiya;Al Makhmudijakh;Mahmudie;Mahmudiya;Mahmudiyeh;almhmwdyt
+Maastricht|NL||50.848|5.689|122|MST;Maastrikht;Maastrixt;Maastrykht;Maestricht;Mastrichtas;Mastrihta;Mastrikht;Mastrique;Mastrixt;Mestreech;Traiectum Mosae;ma si te li he te;ma'estrikhta;mas thrichth;masatrikhata;maseuteuliheuteu;masitirikiti;mastrikhata;mastrikhta;mastrikt;mastrkht;mastrsht;mastrykht;masutorihito
+Amherst|US|NY|42.978|-78.800|122|Amkherst;amhrst  nywywrk;amuhasuto
+Tekirdağ|TR||40.978|27.511|122|Bisanthe;Raedestum;Raidestos;Rhaedestus;Rodoscuk;Rodosto;TEQ;Tegizdag;Tehkirdag;Tekfur Dagh;Tekfur Dagi;Tekfur Dağı;Tekfurdag;Tekirdaa;Tekirdagh;Tekirdahas;tai ji er da;teki r dak;tekileuda;tekiradaga;tekirdaghi;tekiruda;tkr dagh;tkyrdagh;tykrdagh
+Shahr-e Ṣadrā|IR||29.800|52.502|122|Sadra;Shahre Jadide Sadra;Shakhrak-eh-Shedra;sdra shyraz;shhr jdyd sdra;shhr sdra
+Victorville|US|CA|34.536|-117.291|122|Mormon Crossing;VCV;Victor;Viktorvil;Viktorvile;Viktorvilis;Viktorvill;Vikturvil;bhiktarabhila;bhiktobhila;bigteobil;fyktwrfyl;fyktwrfyly;vhiktoravile;viktarville;viktoravila;viktoravile;viktoriville;viktorvilli;vuikutavuiru;wei ke duo wei er;wik te xr will;wyktwr wyl  kalyfrnya;wyktwrwyl  kalyfwrnya;wyqtwrwwyl
+Burton upon Trent|GB||52.807|-1.643|122|Berton-apon-Trent;Bertonas prie Trento;Burton-on-Trent;Burtun upon Trent;bartwn apwn trnt;beoteon-eoponteulenteu;te lun he pan bo dun
+Calumpit|PH||14.916|120.766|122|Kalumpit
+Lat Phrao|TH||13.803|100.607|122|Lat Frao;ladphraw
+Göttingen|DE||51.534|9.932|122|Goettingen;Choettingen;Chöttingen;G'otingen;Getingen;Getingenas;Getingene;Getynga;Gjottingen;Gjotyngen;Gotinga;Gottinga;Nketin'nken;ZEU;gatingen;ge ting gen;gettingen;ghwtynghn;goeting-gen;gtyngn;gwtyngn;gyotingana;keiththing ngein
+Titiwangsa|MY||3.178|101.703|122|Titivangsa
+Phasi Charoen|TH||13.715|100.437|122|Amphoe Phasi Charoen;Bhasi Chareun;Fasi Charoen;Paseecharoen
+Zābol|IR||31.031|61.495|122|ACZ;zabl
+Kaya|BF||13.088|-1.084|122|Kaja;XKY;kaya  brkyna fasw
+Xiangcheng|CN||25.467|100.562|122|Hsiang-ch'eng-chen;Hsiang-yun;Hsiang-yun-hsien;Siangyun;Sjanchehn;Xiangyun;Yun-nan;Yunnanhsien;Yunnansen
+Dharmavaram|IN||14.414|77.720|122|Dkharmavaram
+Ādīgrat|ET||14.277|39.462|122|Addi-Grat
+Kotamobagu|ID||0.742|124.312|122|Kotamobago;Kotamobagoe;Kotamobogoe
+Carora|VE||10.173|-70.081|122|Karora;VCR
+Vallejo|US|CA|38.104|-122.257|122|VLO;Val'ekho;Val'jo;Valejo;balleio;bhaleyo;falyjw;vuareho;wa lie huo;walhw  kalyfrnya;walyjw
+Bhadreswar|IN||22.824|88.338|122|Bkhadresuar
+Dorūd|IR||33.492|49.062|122|Dorood Garan;Dow Rud;Durud;dwrwd
 Bern|CH||46.948|7.447|122|BRN;Bann;Beirn;Ben;Bern osh;Berna;Bernas;Berne;Berno;Bundesstadt;atharvaveda;ban he na;barana;barna;beleun;berni;berun;bo en;bo er ni;byrn;pern
-San Pedro de la Paz|CL||-36.839|-73.100|122|
-Nagaon|IN||26.350|92.667|122|
-Lahti|FI||60.983|25.662|122|
+San Pedro de la Paz|CL||-36.839|-73.100|122|San Pedro de la Pas;Sanpedro de la Pasa;sanpedeulodelapaseu;sn pdrw dlapaz
+Nagaon|IN||26.350|92.667|122|Nowgong;nakon
+Lahti|FI||60.983|25.662|122|Lachti;Laht;Lahtis;Lakhti;Lakhty;Laxti;QLF;la he di;lahty;lati;rahati
 Vejalpur|IN||22.690|73.563|122|
-Longshui|CN||29.566|105.762|122|
-Siracusa|IT||37.075|15.287|122|
-Mubende|UG||0.558|31.395|122|
-Stara Zagora|BG||42.432|25.643|122|
-Ondjiva|AO||-17.067|15.733|122|
-Alberton|ZA||-26.268|28.122|122|
-Chikmagalūr|IN||13.322|75.774|121|
-Ekibastuz|KZ||51.724|75.323|121|
-Algeciras|ES||36.133|-5.451|121|
-Lafayette|US|LA|30.224|-92.020|121|
-Lianhe|CN||47.133|129.274|121|
-Chico|US|CA|39.728|-121.837|121|
-Bhadrak|IN||21.054|86.516|121|
-Bagé|BR||-31.331|-54.107|121|
-North Stamford|US|CT|41.138|-73.543|121|
-Bergamo|IT||45.696|9.667|121|
-Ruse|BG||43.849|25.953|121|
-Sawai Madhopur|IN||26.023|76.344|121|
-Chơn Thành|VN||11.428|106.635|121|
-Ambikāpur|IN||23.119|83.195|121|
+Longshui|CN||29.566|105.762|122|Longshui Zhen;Lung-shui;Lung-shui-chen;Lunshuj
+Siracusa|IT||37.075|15.287|122|Lungsod ng Siracusa;QIC;Sarausa;Sioracus;Siracuesa;Siracuxa;Siracuza;Sirakueza;Sirakusa;Sirakuz;Sirakuza;Sirakuzae;Sirakuzai;Sirakuzas;Sirakuze;Sirakuzo;Sirakuzy;Syracusae;Syracuse;Syrakouses;Syrakus;Syrakusa;Syrakusy;Syrakuzy;sayrakwz;shirakusa;silakusa;srqwst;syrakwz;syrqwzh;xi la ku zha
+Mubende|UG||0.558|31.395|122|Mubendi
+Stara Zagora|BG||42.432|25.643|122|Eski Zagra;SZR;Stara Sagora;Stara-Zagorae;astara zagwra;jiu zha ge la;satara zagora;seutalajagola;sitara zagora;stara jagora;stara zaghwra;stara zagwra
+Ondjiva|AO||-17.067|15.733|122|N'Giva;N'Jiva;Ondyiva;Ondzhiva;Ondzhive;Ondziva;Ongiva;Onjiva;Pereira d'Eca;Pereira de Eca;VPE;Vila Pereira d'Eca;Vila Pereira de Eca;Vila Pereira de Eco;andjywa;andzhywa  angwla;awndjyfa;ondajibha;ondajiva;onjiba;weng ji wa
+Alberton|ZA||-26.268|28.122|122|ai bo dun;albrtwn  gawtng;arubaton
+Chikmagalūr|IN||13.322|75.774|121|Chickmagalur;Chikkamagaluru;Chikmanglur;Chikmugalur;cikkamagaluru
+Ekibastuz|KZ||51.724|75.323|121|EKB;Ehkibastuz;Ekibastouz;Ekibastus;Ekibastuza;Ekibastuzas;Ekibastuzugol';Energograd;Jekibastuz;Jekybastuz;ai ji ba si tu zi;akybastwz;akybastwz  qzaqstan;ekibaseutujeu;ekibasutosu;xe khi bas tus
+Algeciras|ES||36.133|-5.451|121|AEI;Al Jezita;Al'khesiras;Alchesirasas;Alchethiras;Alchezira;Algecires;Algesiras;Algesires;Alxeciras;a er he xi la si;alghykras;alhesilaseu;alkhythyras;aruheshirasu
+Lafayette|US|LA|30.224|-92.020|121|LFT;Lafajet;Lafejet;Lafejett;Little Manchac;Pinhool;Vermilion;Vermilionville;Vermillion Bridge;Vermillionville;la fa ye;lafayt  lwyyzyana;lafayyt;lapies;rafaietto
+Lianhe|CN||47.133|129.274|121|Lianhe Jiedao;Ljan'khe;Nan-ch'a-t'un;Nancha;Nancha Qu
+Chico|US|CA|39.728|-121.837|121|CIC;Chiko;chykw;chykw  kalyfrnya;ciko;qi ke;tshykw
+Bhadrak|IN||21.054|86.516|121|Bhadrakh;Bkhadrak;Bkhadrakkh;ba de la ke;baddorakku;badeulag;bhadraka;patrak
+Bagé|BR||-31.331|-54.107|121|BGX;Bag;Baje;Baze;Bazhe;ba re
+North Stamford|US|CT|41.138|-73.543|121|Nort Stamford;bei shi dan fu;nwrt astamfwrd;nwrt aystamfwrd
+Bergamo|IT||45.696|9.667|121|Bergam;Bergame;Berghem;Bergomum;bei er jia mo;berugamo;byrghamw
+Ruse|BG||43.849|25.953|121|ROU;Roese;Rouse;Rousse;Roustchouk;Ruschuk;Ruschuq;Rusciuk;Rusclink;Ruscuk;Rushchuk;Rushtuk;Russe;Rustcuk;Rustschuk;Rusze;Ruzo;Saray-Makhle;Sexantaprista;lu sai;luse;rwsh;rwsh  blgharstan
+Sawai Madhopur|IN||26.023|76.344|121|Savai Madhopur;Savaj-Madkhopur;cavay matopur;sa'oya'i madhopura;saraa'i madhupura;sava'i madhopura;sava'i madhopuram;savay madhopur;sawa'i madhopura;sawai madeuhopuleu;se wa yi ma tuo bu er
+Chơn Thành|VN||11.428|106.635|121|Ap Chon Thanh;Chon Tankh;Thanh Ghon
+Ambikāpur|IN||23.119|83.195|121|AHA;Surguja;Surquja
 Eunápolis|BR||-16.378|-39.580|121|
 Apalit|PH||14.953|120.770|121|
-Hartford|US|CT|41.764|-72.685|121|
-Bukittinggi|ID||-0.309|100.371|121|
-Dolisie|CG||-4.198|12.667|121|
-Ejido|VE||8.547|-71.241|121|
-Berkeley|US|CA|37.872|-122.273|121|
+Hartford|US|CT|41.764|-72.685|121|Chartfornt;Gartford;HFD;Halakepoka;Hartforda;Hartfordas;Hartfordia;Hartfords;Kharford;Khartfard;Khartford;Newtown;Siti of Khartford;Suckiag;ha te fu;harataphorada;hartafard;hartaforda;hartapharda;hartaphorda;hartfwrd;hartfwrd  kntykt;hartpart;hateupeodeu;hatofodo;hrtpwrd
+Bukittinggi|ID||-0.309|100.371|121|Bukittingi;Fort de Kock;Fort de Rock;Kota Bukittinggi;Kutha Bukittinggi;bukitingi;wu ji ding yi
+Dolisie|CG||-4.198|12.667|121|DIS;Dolisi;Dolisje;Dolizi;Dolosie;Loubomo;Lubomo;dolliji;dorishi;duo li xi;dwlysy
+Ejido|VE||8.547|-71.241|121|Egido;Ehkhido
+Berkeley|US|CA|37.872|-122.273|121|Behrkli;Berkeleia;Berkli;Berklis;Burkli;JBK;Tsiiyog Hadahodiildladi;Tsiiyog Hadahodííłdládí;bai ke lai;bakure;bakuri;barkale;barkali;barkeli;barkili;barkily;barkli;beirk liy;beokeulli;bo ke li;brkly;brkly  kalyfrnya;brklyy  kalyfwrnya;brqly;byrkyly;byrykly;perkli
 Nova Lima|BR||-19.986|-43.847|121|
-Plaridel|PH||14.887|120.857|121|
-West Palm Beach|US|FL|26.715|-80.053|121|
-Kashiwara|JP||34.450|135.767|121|
-Uruguaiana|BR||-29.755|-57.088|121|
-Ikoma|JP||34.683|135.700|121|
-Heilbronn|DE||49.140|9.221|121|
+Plaridel|PH||14.887|120.857|121|Pandi;Quingua;Quinqua
+West Palm Beach|US|FL|26.715|-80.053|121|DJT;Okcidenta Palm Beach;PBI;Uehst-Palm-Bich;Vest Palm Bich;uesutopamubichi;vesta pama bica;weseuteupambichi;wst palm bych  flwryda;wyst balm bytsh;xi zong lu tan
+Kashiwara|JP||34.450|135.767|121|Kashihara;Kashivara;Kashiwabara
+Uruguaiana|BR||-29.755|-57.088|121|URG;Uruguajana;Uruguayana;Urugvajana;uruguraa'iyana;wu lu gua ya na
+Ikoma|JP||34.683|135.700|121|Ikoma-chhi;Ikuma;akwma;aykwma  nara;ikoma si;sheng ju;sheng ju shi;xi koa ma
+Heilbronn|DE||49.140|9.221|121|Chailmpron;Gajl'bronn;Hailprunna;Hajlbrono;Heilbronas;Heilbronn Neckar;Khajl'bronn;Khajlbron;hai er bu long;hailbeulon;hailbroni;hairuburon;haylbrwn;hyylbrwn
 El Mourouj|TN||36.714|10.210|121|
-Ţūz Khūrmātū|IQ||34.888|44.633|121|
-Trento|IT||46.068|11.121|121|
-Shahdad Kot|PK||27.847|67.907|121|
-Catchiungo|AO||-12.566|16.226|121|
-Ingolstadt|DE||48.765|11.424|121|
-Lichuan|CN||30.300|108.850|121|
-Bukit Bintang|MY||3.147|101.710|121|
-La Concepción|VE||10.619|-71.838|120|
-Ulm|DE||48.398|9.992|120|
+Ţūz Khūrmātū|IQ||34.888|44.633|121|Khurmati;Touz Hourmato;Tozkhurmato;Tozkhurmatu;Tuz;Tuz Kermatli;Tuz Khurmatli;Tuz Khurmatu District;Tuz Xurmatu;twz;twz khwrmatw
+Trento|IT||46.068|11.121|121|Treant;Trehnta;Trent;Trentas;Trente;Trentu;Trident;Tridentum;Trient;Trionta;Trydent;ZIA;te lun tuo;teulento;torento;trntw;tryntw
+Shahdad Kot|PK||27.847|67.907|121|Shahdadpur;Shakhdadkot
+Catchiungo|AO||-12.566|16.226|121|Bela Vista;Cachiungo;Katchiungo;Vila-Nova
+Ingolstadt|DE||48.765|11.424|121|IGS;Ingol'shtadt;Ingolshhat;Ingolshtat;ingorushutatto
+Lichuan|CN||30.300|108.850|121|Li-ch'uan-hsien;Lichwan-hsien
+Bukit Bintang|MY||3.147|101.710|121|Star Hill
+La Concepción|VE||10.619|-71.838|120|La Konkepkion
+Ulm|DE||48.398|9.992|120|Oulm;Owlm;QUL;Ulma;Ulmas;alm;awlm;ulleum;ulmi;urumu;wu er mu;xulm
 Mandoli|IN||28.703|77.310|120|
-San Carlos|VE||9.664|-68.587|120|
-Włocławek|PL||52.648|19.068|120|Wloclawek
-Allentown|US|PA|40.608|-75.490|120|
+San Carlos|VE||9.664|-68.587|120|San Karlosas;San-Karlos;saina karalosa;saina karlosa;san karlws;san karlws  kwkhydys;sana karlosa;sani karilosi;sankaleulloseu;sheng ka luo si
+Włocławek|PL||52.648|19.068|120|Wloclawek;Leslau;QWK;Ulaclavak;Vloclavek;Vloclaveka;Vloclavekas;beuwocheuwabekeu;fu wo ci wa wei ke;fwtswafk;vuuotsuwavueku;w wxts wa wek
+Allentown|US|PA|40.608|-75.490|120|ABE;Alentaun;Alentaunas;Alentauno;Allenschteddel;Allentaun;Allentoun;Aluntaun;Northampton;Northamptontown;a lun dui;aelleontaun;alyntawn;arentaun
 Satara|IN||17.686|73.993|120|
 Bao'an Centre|CN||22.580|113.916|120|
 Charsadda|PK||34.148|71.741|120|
-Fernando de la Mora|PY||-25.339|-57.522|120|
+Fernando de la Mora|PY||-25.339|-57.522|120|Fernando-de-la-Mor;frnandw dla mwra;fyrnandw dy la mwra;pernando-de-la-mora
 Chūru|IN||28.304|74.967|120|
-Perugia|IT||43.112|12.389|120|
+Perugia|IT||43.112|12.389|120|PEG;Perosa;Perouse;Perudzha;Perusa;Perusia;byrwdja;pei lu jia;peruja;prwg'h
 Gangāpur|IN||26.472|76.717|120|
-Zhujing|CN||30.901|121.160|120|
-Guelma|DZ||36.462|7.426|120|
-Zhaoyuan|CN||37.365|120.410|120|
-Nabatîyé et Tahta|LB||33.379|35.484|120|
-Rustaq|OM||23.391|57.424|120|
-Orekhovo-Zuyevo|RU||55.812|38.992|120|
-Gereida|SD||11.275|25.140|120|
-Cabudwaaq|SO||6.246|46.225|120|
-Cheremushky|UA||46.433|30.712|120|
-Madhyapur Thimi|NP||27.681|85.388|120|
+Zhujing|CN||30.901|121.160|120|Chin-shan;Chin-shan-hsien;Chu-ching;Chu-ching-chen;Chuking;Jinshan;Kinshan;Zhuczin;Zhujing Zhen
+Guelma|DZ||36.462|7.426|120|Calama;Galma;Gel'ma;Kalima;QGE;gai lei ma;gu'elama;gueruma;guyelama;qalmh  aljzayr;qalmt;valmt
+Zhaoyuan|CN||37.365|120.410|120|Chao-yuan;Chao-yuan-hsien;Chzhaojuan';Luofeng;Zhaocheng;Zhaoyuan Shi
+Nabatîyé et Tahta|LB||33.379|35.484|120|An Nabatiyah at Tahta;NABATIEH TAHTA;Nabatieh;Nabatija i Takhta;Nabatija va Takhta;Nabatija zhana Takhta;Nabatiye va Tahta;Nabatiye ve Tahta;alnbtyt walthta;nabati'e eta tahata;nabatiye eta tahata;nabatiye ke tahita;nbtyh w thta;nbtyh walthta
+Rustaq|OM||23.391|57.424|120|Ar Rustaq;MNH;Qal'at Kasra;Rostak;Rustaka;alrstaq
+Orekhovo-Zuyevo|RU||55.812|38.992|120|Arehkhava-Zueva;Orechovas-Zujevas;Orechovo-Zoejevo;Orechovo-Zuevo;Orechovo-Zujevo;Orechowo-Sujewo;Orehhovo-Zujevo;Orehovo-Zuevo;Orehovo-Zujevo;Orehovo-Zuyevo;Orehovozujeva;Orejovo-Zuyevo;Orekhovo;Orekhovo-Zouievo;Orekhovo-Zuevo;Orekhovo-Zujevo;Orexovo-Zuyevo;Oriechowo-Zujewo;Orjechowo Sujewo;Oryekhovo;ao lie huo wo-zu ye wo;arykhwfw-zwyfw;awrkhwfw-zwyfw;awrykhwfw-zwyfw;awrykhww zwyyww;olehobojuyebo;orehovuo=zuevuo
+Gereida|SD||11.275|25.140|120|Gerejda;qrydh;qrydt
+Cabudwaaq|SO||6.246|46.225|120|Abduuch;Abduuk;Abduwak;Abudvak;Abudwaaq;Abudwak;Abudwaq;Caabudwaaq;Cabuud Waaq
+Cheremushky|UA||46.433|30.712|120|Cheremushki
+Madhyapur Thimi|NP||27.681|85.388|120|Madkhjapur Timi;Thimi;madhyapura thimi
 Saint-Louis-de-Terrebonne|CA||45.702|-73.787|120|
-Evansville|US|IN|37.975|-87.556|120|
+Evansville|US|IN|37.975|-87.556|120|EVV;Ehvansvil;Ehvansvill;Evansvil;Evansvilis;ai wen si wei er;awanzwyl  ayndyana;ayfansfyl;ebanzubiru;ebeonjeubil;evhansavhila;evuanzuvuiru;ivansavila;xe wan s will
 Bonon|CI||6.927|-6.049|120|
-Bottrop|DE||51.524|6.928|120|
-Ghotki|PK||28.004|69.316|120|
-Kwekwe|ZW||-18.928|29.815|120|
-Malindi|KE||-3.218|40.117|120|
-Ban I Chang|TH||13.711|99.896|120|
-Rize|TR||41.021|40.522|120|
-Almirante Tamandaré|BR||-25.325|-49.310|120|
-Palm Bay|US|FL|28.034|-80.589|120|
-Ann|MM||19.795|94.048|120|
-Leiden|NL||52.158|4.493|120|
-Thon Buri|TH||13.725|100.485|120|
-Ajax|CA||43.850|-79.033|120|
-Sambrial|PK||32.478|74.353|120|
-Pescara|IT||42.458|14.203|120|
+Bottrop|DE||51.524|6.928|120|Botrop;Botropas;Botropo;ZCJ;bo te luo pu;boteulopeu;botoroppu;bttrwp
+Ghotki|PK||28.004|69.316|120|Gotki
+Kwekwe|ZW||-18.928|29.815|120|Hwe Hwe;Kvekve;Que Que;kui kui shi;kwykwy;kwyykwyy
+Malindi|KE||-3.218|40.117|120|MYD;Malindis;Malinti;Melinde;malinadi;mallindi;malyndy;malyndy  knya;marindi;milindi
+Ban I Chang|TH||13.711|99.896|120|I-Chang;ban xi cang
+Rize|TR||41.021|40.522|120|Bechirias;Corum;Provinsi Rize;QRI;RZV;Rhizus;Rizeh;Rizenska provincie;Rizounta;li ze;lije;rije;ryzh
+Almirante Tamandaré|BR||-25.325|-49.310|120|Almiranti-Tamandare;Tamandare;Timaneira;Timoneira;alamirante tamandare;almyranth tamandarh
+Palm Bay|US|FL|28.034|-80.589|120|Palm Bej;balm bay;palm by  flwryda;pama be;pamubei;zong lu wan
+Ann|MM||19.795|94.048|120|Ann Town
+Leiden|NL||52.158|4.493|120|Lajden;Leida;Leidenas;Leidene;Leie;Leien;Leinten;Lejda;Lejdehn;Lejden;Lejdeni;Leyde;Leyden;Lugdunum;Lugdunum Batavorum;la'idena;lai dun;laitan;laydn;laydyn;leideni;leideon;li dein;lydn;lyydn;raiden
+Thon Buri|TH||13.725|100.485|120|Amphoe Thon Buri;Changwat Thon Buri;Dhonburi;Dhonhuri;Thonhuri;Ton Buri;thnburi
+Ajax|CA||43.850|-79.033|120|Adzhaks;Ehjdzhaks;Ejdzaks;ajaks;ajaks  antaryw;eijaegseu;eijakkusu;ya ji shi
+Sambrial|PK||32.478|74.353|120|sa mu bo li a er;sabari'ala;smbryal
+Pescara|IT||42.458|14.203|120|PSR;Peskara;byskara;pesukara
 Modakeke|NG||7.383|4.260|120|
-Nobeoka|JP||32.583|131.667|120|
+Nobeoka|JP||32.583|131.667|120|Nobeoka-chhi;nobe-oka si;nwbywka;yan gang;yan gang shi
 Silang|PH||14.216|120.971|119|
-Amanfrom|GH||5.535|-0.398|119|
+Amanfrom|GH||5.535|-0.398|119|Amanfro
 Marituba|BR||-1.355|-48.342|119|
-Paulo Afonso|BR||-9.406|-38.215|119|
-Moḩammad Shahr|IR||35.763|50.917|119|
-Īẕeh|IR||31.830|49.868|119|
-Nazilli|TR||37.916|28.322|119|
-Daitō|JP||34.714|135.620|119|
-Hòa Cường|VN||16.043|108.182|119|
-Lira|UG||2.250|32.900|119|
-Pforzheim|DE||48.884|8.699|119|
-Salihli|TR||38.483|28.148|119|
-Port Dickson|MY||2.525|101.797|119|
-Berkane|MA||34.920|-2.320|119|
-Catanduva|BR||-21.138|-48.973|119|
-Dordrecht|NL||51.810|4.674|119|
-Battambang|KH||13.103|103.198|119|
-Offenbach|DE||50.101|8.766|119|
-Kitami|JP||43.803|143.891|119|
-Vĩnh Yên|VN||21.309|105.605|119|
-Madhavaram|IN||13.148|80.231|119|
-Cagua|VE||10.186|-67.459|119|
-Fujairah|AE||25.116|56.341|119|
+Paulo Afonso|BR||-9.406|-38.215|119|Barra;Brejo;PAV;Paulu-Afonsu;pa'ulo aphonso
+Moḩammad Shahr|IR||35.763|50.917|119|Mohammadabad;Mokhammad Shakhr;mhmd abad;mhmd shhr
+Īẕeh|IR||31.830|49.868|119|Ize;Malamir;aydhh
+Nazilli|TR||37.916|28.322|119|Nasly;Nazili;Nazilis;Pazarkoy;na ji li;nazyly
+Daitō|JP||34.714|135.620|119|da dong;daitoushi
+Hòa Cường|VN||16.043|108.182|119|Binh Thuan;Khoa Kuong
+Lira|UG||2.250|32.900|119|lyrh
+Pforzheim|DE||48.884|8.699|119|Pforcheimas;Pforckhajm;Pfortschaim;Phorca;Porta Hercyneae;bfwrtshaym;fwrtshaym;poleucheuhaim;pu fu er ci hai mu;puforutsuhaimu
+Salihli|TR||38.483|28.148|119|Salikhly
+Port Dickson|MY||2.525|101.797|119|Arang Arang Anchorage;Arang-Arang;Port-Dikson
+Berkane|MA||34.920|-2.320|119|Berkan;Berkawe;Birkani;bai er kan;brkan
+Catanduva|BR||-21.138|-48.973|119|Katanduva;katanadubha
+Dordrecht|NL||51.810|4.674|119|Doardt;Dordracum;Dordrech;Dordrechtas;Dordrehta;Dordrehto;Dordrekht;Dordreque;Dordt;Dort;Ntorntrecht;dorutorehito
+Battambang|KH||13.103|103.198|119|BBM;Bat Dambang;Batambang;Batambangas;Batdamban;Battamban;Battampan'nk;Ciudad de Battambang;Khett Batdambang;Phratabong;batamabanga;batambanj;batanban;battamabanga;btam bang;byatamabam;ma de wang;pattampan;phra tabxng
+Offenbach|DE||50.101|8.766|119|Frankfurt-Offenbach;Offenbach am Main;Offenbakh
+Kitami|JP||43.803|143.891|119|Kitami-chhi;Kitamis;Kity;Nokkeushi;Nokkeusi;Notsukeushi;Nupukeushi-mura;bei jian;bei jian shi;gitami si;khi ta mi;kytamy;kytamy  hwkaydw
+Vĩnh Yên|VN||21.309|105.605|119|Vieh Yen;Vin'jen;Yen
+Madhavaram|IN||13.148|80.231|119|Madavaram;Madkhavaram;ma da wa la mu;madabaramu;madavarama;madhabarama;madhavarama;matavaram
+Cagua|VE||10.186|-67.459|119|Kagua
+Fujairah|AE||25.116|56.341|119|Al Fujairah City;Al Fujayrah;Al-Fudjayra;Al-Fujayrah' emiraat;El'-Fudzhajra;FJR;Fudschaira;Fudzajra;Fudzejra;Fudzhejra;Fueceyre;Fujaira;Fujajro;Fujayrah;Fuzhajra;Füceyre;alfjyrt;fjyrh;fjyrt;fu ji la;mdynt alfjyrt;phuja'ira;phujairaha;pwg'yyrh
 Mandimba|MZ||-14.352|35.651|119|
 Reykjavík|IS||64.135|-21.895|119|REK;Recwic;Refkiavik;Rehjkjavik;Reiciavicia;Reicivic;Reikiavik;Reikiavike;Reikjaveks;Reikjavik;Reikjavika;Reikjavikas;Reiquiavik;Reiquiavique;Rejk'javik;Rejkijavik;Rejkjaviko;Rekyavik;Reykiavica;Reykjavikur;Reykjawik;Reykyabik;Reykyavik;kartuli;lei ke ya wei ke;leikyabikeu;re'ikiyabhika;reikyavuiku;rekavik;rekh ya wik;reki'avika;rekjabhika;rekjavika;rekyavika;reyikyavik;rykjawk;rykyafyk;rykyawk;rykyawyk
-Dohad|IN||22.833|74.260|119|
-Cheltenham|GB||51.900|-2.080|119|
-Huaraz|PE||-9.526|-77.529|119|
-Santa Coloma de Gramenet|ES||41.452|2.208|119|
-Santana|BR||-0.038|-51.175|119|
-Araxá|BR||-19.593|-46.941|119|
-Piraquara|BR||-25.442|-49.068|119|
-Barshi|IN||18.235|75.693|119|
-Bắc Quang|VN||22.483|104.867|119|
-Xunchang|CN||28.454|104.715|119|
-Hưng Yên|VN||20.646|106.051|119|
+Dohad|IN||22.833|74.260|119|Dahod;Dakhod
+Cheltenham|GB||51.900|-2.080|119|CHW;Celtnamas;Celtnamo;Chehltnehm;Cheltenam;Cheltenhamia;Cheltnem;Cheltnum;Tseltenam;celatenahyama;celtenahama;celtenham;celtinham;che dun xian;chelteuneom;cheltnam;cherutonamu;chltnham;qie er teng na mu;shltnham;zhuo te xian
+Huaraz|PE||-9.526|-77.529|119|Guaras;Huaras;Huarasas;Uaras;Uaraz;Varas;Waras;awaraz;hu'araza;huraza;huyaraja;hwraz;ualaseu;uarasi;wa la si;warasu
+Santa Coloma de Gramenet|ES||41.452|2.208|119|Santa Coloma
+Santana|BR||-0.038|-51.175|119|Porto;Porto de Santana
+Araxá|BR||-19.593|-46.941|119|AAX;Arasha;Ouro Minas Araxa;a la sha;raaraksa
+Piraquara|BR||-25.442|-49.068|119|Piraguara;Pirakara
+Barshi|IN||18.235|75.693|119|Barsi;ba er si xi;baleusi;barshy;barsy;bashi;brshy  hnd;parsi
+Bắc Quang|VN||22.483|104.867|119|Bac Kwang;Bac Quong;Bak Kang;Bak Kuang;Ban Kwang;Ban Quong;Tan Quang
+Xunchang|CN||28.454|104.715|119|Sunchan
+Hưng Yên|VN||20.646|106.051|119|Hong-Yen;Khungjen;fun'ien;ham iyena;huga i'ana;hunga yena;hwng yn;hwnj yn
 Miramar|MX||22.361|-97.900|119|
-Bremerhaven|DE||53.554|8.576|119|
-Queenstown|ZA||-31.898|26.875|119|
-Nanbin|CN||29.999|108.109|119|
-Bandar-e Anzalī|IR||37.473|49.458|119|
-Khlong Luang|TH||14.065|100.646|119|
-Ādilābād|IN||19.672|78.536|119|
-Fargo|US|ND|46.877|-96.790|119|
-Brugge|BE||51.209|3.224|119|
-Jhunjhunūn|IN||28.126|75.398|118|
-Iguala de la Independencia|MX||18.345|-99.538|118|
+Bremerhaven|DE||53.554|8.576|119|BRV;Bremergafen;Bremerhafenas;Bremerhafene;Bremerhoawen;Bremerhoben;Bremerhuuwen;Bremerkhafen;Wesermuende;Wesermunde;beulemeohapen;bremerhaveni;brmrhafn;bu lai mei ha fen;buremahafen
+Queenstown|ZA||-31.898|26.875|119|EKomani;Kuinstaun;Kvinstaun;UTW;kun shi dui
+Nanbin|CN||29.999|108.109|119|Nanbin Zhen;Shih-chu;Shih-chu-hsien
+Bandar-e Anzalī|IR||37.473|49.458|119|Bandar Anzali;Bandar Pahlavi;Bandar Pahlevi;Bandar-e Pahlavi;Bender-Ehnzeli;Enceli;Enzeli;Pahlavi;Pahlevi;Pehlevi;bndr anzly
+Khlong Luang|TH||14.065|100.646|119|Amphoe Bang Wai;Amphoe Khlong Luang;Ban Bang Wai;Ban Khlong Song (3);Bang Wai;khlxnghlwng
+Ādilābād|IN||19.672|78.536|119|Edlabad;adilabadu;atilapat
+Fargo|US|ND|46.877|-96.790|119|Centralia;FAR;Fago;Farga;Fargas;fa ge;farghw;fargw;fargw  dakwtay shmaly;pago;pargo;phargo
+Brugge|BE||51.209|3.224|119|Brige;Briuge;Briz;Brizh;Brjuge;Brjugge;Broegge;Brudje;Bruegge;Brugae;Brugeh;Bruges;Bruggy;Brugia;Brugo;Bruhhe;Brujas;Bruxas;Bruza;Brycg;Brygge;Bryugge;Bryz;Brögge;beulwiheo;bruch;bruja;brwj;brwkhh;brwyz;brwz;bu lu he;buruhhe
+Jhunjhunūn|IN||28.126|75.398|118|Dzhkhundzhkhunu;Jhunjhunu
+Iguala de la Independencia|MX||18.345|-99.538|118|Iguala;aygwala;yi gua la zi zhi shi
 Sarandi|BR||-23.444|-51.874|118|
-Zomba|MW||-15.386|35.319|118|
-Sepatan|ID||-6.119|106.575|118|
-Malita|PH||6.415|125.612|118|
-Zielona Góra|PL||51.935|15.506|118|
-Luodian|CN||31.416|121.334|118|
-Jetpur|IN||21.755|70.623|118|
-Uppal Kalan|IN||17.406|78.559|118|
-São Lourenço da Mata|BR||-8.002|-35.018|118|
-Maghāghah|EG||28.648|30.841|118|
+Zomba|MW||-15.386|35.319|118|jomba;song ba;zonba;zwmba  malawy
+Sepatan|ID||-6.119|106.575|118|Sepaitan
+Malita|PH||6.415|125.612|118|Malit;malyta  dawayw ghrby
+Zielona Góra|PL||51.935|15.506|118|Gruenberg;Grunberg;IEG;Prasia Elysiorum;Zelena Gura;Zeliona Gura;Zeljona-Gura;Zeloena Gur;Zelona Gura;Zelona Qura;Zelono Gora;Zelöna Gur;Zhel'ona Gora;Zielona Gura;Zielona Nkora;Zjaljona-Gura;Zjelona Gora;ji'elona gora;jiellonagula;jiyelona gora;jlwna ghwra;lu shan cheng;zhlwna gwra;zhylwna gwra;zilona gora;zylwna gwra
+Luodian|CN||31.416|121.334|118|Lo-tien;Lo-tien-chen;Luodjan'
+Jetpur|IN||21.755|70.623|118|Dzhetpur;Jetpur Navagadh;jie pu er
+Uppal Kalan|IN||17.406|78.559|118|Oopal;Pedda Uppal;Upal;Uppal
+São Lourenço da Mata|BR||-8.002|-35.018|118|San-Lorensu-da-Mata;Sao Lourenco;Sao Lourenco da Matta
+Maghāghah|EG||28.648|30.841|118|Magaga;Magagha;Maghagha;mghaght
 Pita Kotte|LK||6.891|79.901|118|
 Guiguinto|PH||14.833|120.883|118|
 Gudivāda|IN||16.435|80.996|118|
-Setúbal|PT||38.524|-8.888|118|
-Torrejón de Ardoz|ES||40.455|-3.470|118|
-Aizu-Wakamatsu|JP||37.491|139.945|118|
+Setúbal|PT||38.524|-8.888|118|Caetobriga;Setoumpal;Setubala;Setubalis;sai tu ba er;setoubaru;stwbal;stwbl;sux tu bal;sytwbal
+Torrejón de Ardoz|ES||40.455|-3.470|118|Torechon de Ardosas;Torekhon de Ardos;Torrekhon-de-Ardos;Turricula Ardozensis
+Aizu-Wakamatsu|JP||37.491|139.945|118|Aidzuvakamacu;hui jin ruo song
 Bama|NG||11.521|13.690|118|
 Ilobu|NG||7.839|4.487|118|
-Manolo Fortich|PH||8.370|124.864|118|
-Itabira|BR||-19.619|-43.227|118|
+Manolo Fortich|PH||8.370|124.864|118|Maluko
+Itabira|BR||-19.619|-43.227|118|Itabira de Mato Dentro;Itabira de Matto Dentro;Presidente Vargas;yi ta bi la
 Kiến An|VN||20.805|106.626|118|
-Jandira|BR||-23.527|-46.903|118|
-Guaratinguetá|BR||-22.816|-45.193|118|
-San Rafael|AR||-34.615|-68.332|118|
-Shaoshan|CN||27.917|112.517|118|
-Troparëvo|RU||55.656|37.485|118|
+Jandira|BR||-23.527|-46.903|118|Zhandira
+Guaratinguetá|BR||-22.816|-45.193|118|GUJ;Guaratingeta;guraaratinguyeta
+San Rafael|AR||-34.615|-68.332|118|AFA;San Rafaelis;San-Rafaehl';saina raiphela;saina raphela;san rafayl;san rafayyl  mndwza;san rafyl;san-rapaeli;sana raphayela;sanrafaeru;sheng la fei er
+Shaoshan|CN||27.917|112.517|118|shao shan shi
+Troparëvo|RU||55.656|37.485|118|Troparjovo
 Bārān|IN||25.100|76.517|118|
-Narmadapuram|IN||22.747|77.727|118|
-Amreli|IN||21.600|71.212|118|
-Nakhon Pathom|TH||13.820|100.044|118|
-Manfalūţ|EG||27.313|30.970|118|
-Kakegawa|JP||34.767|138.017|118|
-Handa|JP||34.883|136.933|118|
-Wushan|CN||31.077|109.876|118|
-Abomey|BJ||7.183|1.991|118|
-Sokodé|TG||8.983|1.133|118|
-Araguari|BR||-18.647|-48.187|118|
-Tarnów|PL||50.014|20.987|118|
-Bangkok Noi|TH||13.763|100.478|118|
-Jalingo|NG||8.894|11.360|118|
-Saanich|CA||48.550|-123.369|118|
+Narmadapuram|IN||22.747|77.727|118|Hoshangabad;Husengabad;Khoshangabad;fushangabado;hosangabad;hosangabada;hosankapat;hosyangabadeu;huo si hang ge a ba de;husangabada;narmadapurama
+Amreli|IN||21.600|71.212|118|Amrelis;amareli;amrly;amryly;an lei li
+Nakhon Pathom|TH||13.820|100.044|118|Changwat Nakhon Chai Si;Changwat Nakhon Pathom;Monthon Nakhon Chai Si;Mueang Nakhon Pathom;Nagara Pathom;Nagorn Pathom;Nakawn Patom;Nakhaun Pathom;Nakhon Chai Si;Nakkhonpatkhom;Nakon Patom;fu tong;nakhona pathama;nakhona pathoma;nakhwn batwm;nakhwn patwm;nakonpatomu;nakonppatom;nkhrpthm;thesbal nkhr nkhrpthm
+Manfalūţ|EG||27.313|30.970|118|Monfalut;mnflwt
+Kakegawa|JP||34.767|138.017|118|Kakegaua;Kakegava;Kakegawa-chhi;Kakehgava;gakegawa si;gua chuan;gua chuan shi;kakyghawa
+Handa|JP||34.883|136.933|118|Handa-chhi;Khanda;Manda;ban tian;ban tian shi;handa si;handa  aychy
+Wushan|CN||31.077|109.876|118|Ushan';WSK;wu shan xian;wu xia;wu xia zhen
+Abomey|BJ||7.183|1.991|118|Abome;Abomei;Abomej;abomaya;abwmy;abwmyy
+Sokodé|TG||8.983|1.133|118|Sokonte;sokwede;suo ke de;swkwdh;swkwdyh
+Araguari|BR||-18.647|-48.187|118|Araguar;Araguary;Aragvaris;a la gua li;raaraguraari
+Tarnów|PL||50.014|20.987|118|Tarnov;Tarnova;Tarnuu;Tarnuv;Tarnuvas;Tarnuw;ta er nu fu;taleunupeu;tarnwf;tarunufu;trnwb
+Bangkok Noi|TH||13.763|100.478|118|Amphoe Bangkok Noi;Khet Bangkok Noi;bangkxknxy
+Jalingo|NG||8.894|11.360|118|Dzhalingo;jaligo;jalinigo;jalngw;jalyngw;jalynjw;jaringo
+Saanich|CA||48.550|-123.369|118|Sanich;Sanytsh;Sha ni zhi
 Ibanda|UG||-0.134|30.496|118|
-Nyíregyháza|HU||47.955|21.717|118|
-Sano|JP||36.317|139.583|118|
-Karatsu|JP||33.443|129.970|118|
-Achinsk|RU||56.268|90.501|118|
-Pudukkottai|IN||10.381|78.821|118|
-Shunyi|CN||40.122|116.648|118|
-Rotherham|GB||53.430|-1.357|118|
-Ciudad de Villa de Álvarez|MX||19.267|-103.738|118|
-Rouiba|DZ||36.738|3.281|118|
-Banyuwangi|ID||-8.232|114.358|118|
+Nyíregyháza|HU||47.955|21.717|118|N'ired'gaza;N'ired'khaza;N'irehdz'khaza;Nireghaza;Njiredhaz;Njireghaza;Njiregkhaza;Njiređhaza;Nyirszollos;Nyirszolos;Nyredhaza;Níreďháza;ni lai ji ha zuo;nilejihajeo;nirejihaza;nyrghhaza;nyrghza
+Sano|JP||36.317|139.583|118|Sana;Sano-chhi;sano si;sanw;sanw  twchygy;zuo ye;zuo ye shi
+Karatsu|JP||33.443|129.970|118|Karacu;Karatu;Karatu Si;Karatu-chhi;galasseu si;karatsw;karatsw  saga;tang jin;tang jin shi
+Achinsk|RU||56.268|90.501|118|ACS;Achynsk;Acinsk;Acinska;Acinskas;Aczynsk;Atchinsk;Atjinsk;Atschinsk;Atsinsk;Atsjinsk;Atxinsk;a qin si ke;achinseukeu;achinsuku;akisaka;atshynsk
+Pudukkottai|IN||10.381|78.821|118|Poodoocottah;Puducotai;Pudukattai;Pudukkottaj;Pudukotah;Pudukottai;pu du ke tai;pudoukottai;purukkotta'i;putukkottai
+Shunyi|CN||40.122|116.648|118|Shun'i;Shun-i-ch'u;Shun-i-hsien
+Rotherham|GB||53.430|-1.357|118|Roderamas;Rodurum;Roteram;Roterem;Rotergem;Rotherdam;lodeoleom;luo se lei mu;ratrham;rozaramu
+Ciudad de Villa de Álvarez|MX||19.267|-103.738|118|Vil'ja-de-Al'vares;Villa de Alvarez
+Rouiba|DZ||36.738|3.281|118|alrwybt
+Banyuwangi|ID||-8.232|114.358|118|BWX;Banjoewangi;Banjuvangi;Banjuwangi
 Tebingtinggi|ID||3.329|99.162|118|
-Tigwav|HT||18.431|-72.865|118|
-Narasaraopet|IN||16.235|80.049|117|
-Lisala|CD||2.151|21.517|117|
-Badin|PK||24.656|68.837|117|
-Banfora|BF||10.641|-4.753|117|
-Punta Arenas|CL||-53.163|-70.909|117|
-Kadoma|ZW||-18.333|29.915|117|
-Midsayap|PH||7.191|124.530|117|
-Camboriú|BR||-27.025|-48.654|117|
-Pyin Oo Lwin|MM||22.035|96.457|117|
-Clearwater|US|FL|27.966|-82.800|117|
-Himamaylan|PH||10.099|122.871|117|
-Independence|US|MO|39.091|-94.416|117|
-Heroica Guaymas|MX||27.920|-110.899|117|
-Kedungwuni|ID||-6.970|109.648|117|
-Ilebo|CD||-4.331|20.586|117|
-Kristiansand|NO||58.147|7.996|117|
-Longjing|CN||42.771|129.423|117|
-Kroonstad|ZA||-27.650|27.235|117|
-Remscheid|DE||51.180|7.192|117|
-Billings|US|MT|45.783|-108.501|117|
-Möng Yang|MM||21.848|99.677|117|Moeng Yang
-Čačak|RS||43.891|20.350|117|
-Ann Arbor|US|MI|42.278|-83.741|117|
+Tigwav|HT||18.431|-72.865|118|Petit Goave;Tigvav;Ville de Petit Goave
+Narasaraopet|IN||16.235|80.049|117|na la sa la ao pei te;narasara'opeta;narasaravupeta
+Lisala|CD||2.151|21.517|117|LIQ;Lisale;Lizala
+Badin|PK||24.656|68.837|117|BDN
+Banfora|BF||10.641|-4.753|117|BNR;Banforu;banaphora;banfwra;bang fu la;bangpola
+Punta Arenas|CL||-53.163|-70.909|117|Magallanes;PUQ;Ponta Arenasos;Pounta Arenas;Promontorium Arenosum;Punta Arehnas;Punta Arenasas;Puntaarenasa;bwnta aryns;peng ta a lei na si;pun ta xa renas;puntaalenaseu;puta arenasa;pwnta arnas;pwnta arynas;pwnta aryns
+Kadoma|ZW||-18.333|29.915|117|Gatooma;Kadome;Katoma;ka duo ma
+Midsayap|PH||7.191|124.530|117|Midsajap
+Camboriú|BR||-27.025|-48.654|117|Kamboriu;kan bo li wu
+Pyin Oo Lwin|MM||22.035|96.457|117|Maymo;Maymyo;Meimyu;Mem'o;Memyo
+Clearwater|US|FL|27.966|-82.800|117|CLW;Clearwater Harbor;Kliruoter;Klirvoter;Klirvoteris;Kliuruotur;ke li er wo te;keullieowoteo;kliyaravatara;klyrwatr;klyrwatr  flwryda;kuriauota
+Himamaylan|PH||10.099|122.871|117|City of Himamaylan;Khimamejlen
+Independence|US|MO|39.091|-94.416|117|Bristol;Indehpendehns;Indehpendens;Indenpendens;Independence i Missouri;Independens;Independensa;Independensas;Indipenduns;Intipentens;andybndns;ayndypndns  myzwry;du li cheng;indipendannsa;indipendens;indipendensa;indipendensu;indipendeonseu;xin di phen den s
+Heroica Guaymas|MX||27.920|-110.899|117|GYM;Guajmas;Guaymas;gua yi ma si;gwaymas
+Kedungwuni|ID||-6.970|109.648|117|Kedoengwoeni;Kedungvuni
+Ilebo|CD||-4.331|20.586|117|Franqui;PFR;Port-Francqui
+Kristiansand|NO||58.147|7.996|117|Christiansand;KRS;Krisjansanna;Kristiansand S;Kristiansand Sor;Kristiansand Sør;Kristiansann;Kryscijansan;ke li si di an sang;kirisitiyanisanidi;krisi'anasainda;kristiyanasanda;krystyansand;krystyansnd;kurisutiansando
+Longjing|CN||42.771|129.423|117|Liu-tao-kou;Lunczin;Lung-ching;Lung-ching-chen;Lung-ching-chieh;Lung-ching-shih;Lung-ching-ts'un;Luntszintsun;Ryuseison;Yanji;Yen-chi-hsien;Yonjontsuon
+Kroonstad|ZA||-27.650|27.235|117|Krunstad;ke long si ta de;krwnstad
+Remscheid|DE||51.180|7.192|117|Remsaint;Remsayd;Remseidas;Remshajd;ZPN;lei mu sha yi de;lemsyaiteu;remshaidi;remushaito;rmshayd;rmsyyd
+Billings|US|MT|45.783|-108.501|117|BIL;Belinum;biringusu
+Möng Yang|MM||21.848|99.677|117|Moeng Yang;Moeng Jang;mineyaannmyahoet
+Čačak|RS||43.891|20.350|117|Cacakas;Chachak;Gradac;Tsatsak;cha cha ke;chachakeu;chachaku;tshatshak
+Ann Arbor|US|MI|42.278|-83.741|117|ARB;An Arboras;An Arbur;Ann Armpor;Arbaro de Ana;Ehnn-Arbor;En Arbor;Enarbora;Enn Arbor;aen-abeo;aena arbara;aina arbara;an arbr;an arbr  myshygan;an nuo bao;anaba;ayn arbr  mshy gn;en arpar;ena arbar
 Los Baños|PH||14.170|121.242|117|
-Duekoué|CI||6.742|-7.349|117|
-Higashikurume|JP||35.752|139.512|117|
+Duekoué|CI||6.742|-7.349|117|Duehkueh
+Higashikurume|JP||35.752|139.512|117|Khigashikurume;dong jiu liu mi
 Rishra|IN||22.724|88.346|117|
-Pinhais|BR||-25.445|-49.193|117|
-Kyzyl|RU||51.711|94.438|117|
-Cadiz|ES||36.527|-6.289|117|
-Dąbrowa Górnicza|PL||50.334|19.205|117|
-Passos|BR||-20.719|-46.610|117|
-Fāqūs|EG||30.728|31.797|117|
-Tacurong|PH||6.692|124.676|117|
-Hōfu|JP||34.050|131.567|117|
-Gabela|AO||-10.851|14.380|117|
+Pinhais|BR||-25.445|-49.193|117|Pin'jais
+Kyzyl|RU||51.711|94.438|117|Belotsarsk;Bielorsarsk;Chi-ch'i-erh;K'en-mu-pi-ch'i-erh;KYZ;Kezelli;Khem Belder;Kizil;Kizil Khoto;Kizila;Kozol;Krasni;Krasnij;Krasny;Krasnyy;Kysyl;Kyzyl Khoro;Kyzyl Khoto;Kyzyl shaary;Kyzylas;Kyzył;Kızıl;Qizil;kayzl;ke zi lei;kijil;kijila;kuzuru;kyzl;qyzyl
+Cadiz|ES||36.527|-6.289|117|CDZ;Cadice;Cadis;Cadix;Cai;Gadeira;Gades;Gadir;Gaðes;Iungadir;Kadis;Kadisas;Kadiz;Kadizo;Kadyks;Kantith;La tacita de plata;jia de si;kadiseu;kadisu;kads;kadydh;kadys;qads;qdys
+Dąbrowa Górnicza|PL||50.334|19.205|117|Dombrova Gurnica;Dombrova Gurnicha;Dombrowa;Dumbrowa;dongbeulobaguleunicha;dwmbrwbh;dwmbrwwh gwrnycha
+Passos|BR||-20.719|-46.610|117|PSW;Pasus;pa su si;pasasosa
+Fāqūs|EG||30.728|31.797|117|Fakous;Fakus;faqws
+Tacurong|PH||6.692|124.676|117|Kota Tacurong;Tacorong;Tacurong City;Tacurong Lakanbalen;Takrong;Takurong
+Hōfu|JP||34.050|131.567|117|Bofu;Bohu;Khofu;fang fu
+Gabela|AO||-10.851|14.380|117|Amboim;Cabela
 Funza|CO||4.716|-74.212|117|
-Merauke|ID||-8.500|140.406|117|
-Baripāda|IN||21.935|86.729|117|
-Kōnosu|JP||36.069|139.517|117|
-Soreang|ID||-7.033|107.518|117|
-Dinaig|PH||7.170|124.208|117|
-Manp’o|KP||41.155|126.289|117|
-Muktsar|IN||30.474|74.517|117|
-El Monte|US|CA|34.069|-118.028|117|
-Tubarão|BR||-28.467|-49.007|117|
-Forlì|IT||44.222|12.041|117|
-Azamgarh|IN||26.068|83.184|117|
+Merauke|ID||-8.500|140.406|117|MKQ;ma lao qi;myrwky
+Baripāda|IN||21.935|86.729|117|Mayurbhanj
+Kōnosu|JP||36.069|139.517|117|hong chao;kounosu
+Soreang|ID||-7.033|107.518|117|Sereang
+Dinaig|PH||7.170|124.208|117|Ara Rancheria
+Manp’o|KP||41.155|126.289|117|Mampochin;Manhochin;Manp'o-up;Manp'ojin;Manpkho;Manpochin;Nanpaojin
+Muktsar|IN||30.474|74.517|117|Shri-Muktsar-Sakhib
+El Monte|US|CA|34.069|-118.028|117|EMT;Ehl'-Monte;Ehl'-Monteh;El Monti;Monte;ai er meng de;al mwnth  kalyfrnya;al mwnth  kalyfwrnya;al mwnty;el mante;ela mante;ela monte;he lmxnd
+Tubarão|BR||-28.467|-49.007|117|Tubaran;tu ba lang
+Forlì|IT||44.222|12.041|117|FRL;Forum Livii;foruri
+Azamgarh|IN||26.068|83.184|117|AZH;Azamgarkh;a zha mu jia er;ajamagadha;ajamagadha jilla;ajamagadha-nagaram;ajamagara;ajhamagadha;azamagarha;azamugaru
 Santa Maria|BR||-16.031|-48.029|117|
-Masaka|UG||-0.334|31.734|117|
-Cờ Đỏ|VN||10.094|105.429|117|Co GJo
-Taldykorgan|KZ||45.016|78.374|117|
-Gulin|CN||28.042|105.810|117|
-Thung Khru|TH||13.628|100.510|116|
-Barnāla|IN||30.375|75.549|116|
-Yelahanka|IN||13.101|77.596|116|
-Pattaya|TH||12.933|100.883|116|
-Chittorgarh|IN||24.890|74.624|116|
-Chenggu|CN||33.149|107.326|116|
-Orléans|FR||47.902|1.904|116|
-Rouen|FR||49.443|1.099|116|
-Tinsukia|IN||27.489|95.360|116|
-Westminster|US|CO|39.837|-105.037|116|
-Dasha|CN||23.110|113.442|116|
-Yakeshi|CN||49.283|120.733|116|
-Makumbako|TZ||-8.850|34.833|116|
-Khargone|IN||21.823|75.614|116|
+Masaka|UG||-0.334|31.734|117|Masaki
+Cờ Đỏ|VN||10.094|105.429|117|Co GJo;Co Do;Ko Zo
+Taldykorgan|KZ||45.016|78.374|117|Gavrilovka;Gavrilovskoye;TDK;Taldi Kurgan;Taldikorgan;Taldiqo'rg'an;Taldokorgan;Taldukorgan;Taldy-Korgon;Taldy-Kurgan;Taldykargan;Taldykorganas;Taldykourgan;Taldyqorghan;Taldıqorğan;Talto-Kurgan;Tałdykorgan;ta er di ku er gan;taladikoragana;taldikoleugan;taldikorgana;taldykwrghan;taldyqwrghan;taldyqwrghan  qzaqstan;tarudikorugan;tldykwrghan
+Gulin|CN||28.042|105.810|117|Ku-lin;Ku-lin-hsien
+Thung Khru|TH||13.628|100.510|116|Tung Khru
+Barnāla|IN||30.375|75.549|116|Anahadgarh
+Yelahanka|IN||13.101|77.596|116|Elakhanka;yalahanka
+Pattaya|TH||12.933|100.883|116|Ban Hat Phatthaya (2);Ban Phatthaya;PYX;Pataja;Pattajja;Phattaya;Phatthaya;Port Phattaya;ba da ya;pataya;phathya
+Chittorgarh|IN||24.890|74.624|116|Chitor;Chitorgarh;Chittaurgarh;Chittor;Chittorgarkh;Citorgar;Csitorgarh;Tsitornkarth;chittorugaru;cit tea rkhrh;citaura;citoragara;cittaudagadha;cittauragadha;cittauragara;cittauragarha;cittodagadha;cittorkar;ji duo er ge er;shytwrgharh;shytwrjarh;z'ytwrgr
+Chenggu|CN||33.149|107.326|116|Ch'eng-ku;Ch'eng-ku-hsien;Chehngu;Chengu
+Orléans|FR||47.902|1.904|116|Arlean;Aurelianum;ORE;Orleaes;Orlean;Orleana;Orleanas;Orleani;Orleano;Orliens;ao er liang;awrlyan;awrlynz;oleulleang;orleyom;orurean;xxr lex xng
+Rouen|FR||49.443|1.099|116|Erruan;Roan;Rodem;Roeaan;Rothomagus;Rouan;Rovan;Roðem;Ruan;Ruana;Ruanas;Ruano;Ruao;Ruduborg;Rueno;Rúðuborg;URO;lu ang;ro'am;ru x xng;ru'am;ruani;rwan;rwn
+Tinsukia|IN||27.489|95.360|116|Tinsukija
+Westminster|US|CO|39.837|-105.037|116|Harris Park;Uehstminster;Uestminstur;Vestminster;uesutominsuta;vestaminstara;wei si min si te;wstmnstr;wstmynstr;wstmynstr  klradw;wztmynztr  kwlwradw
+Dasha|CN||23.110|113.442|116|Dasha Jiedao;Huangpu;Whampoa
+Yakeshi|CN||49.283|120.733|116|Hsi-kuei-t'u;Jakehshi;Shih-k'o-ya;Xingong Jiedao;Xuguit Qi;Ya-k'o-shih;Yakeshi Shi;xi gui tu qi
+Makumbako|TZ||-8.850|34.833|116|Makambako
+Khargone|IN||21.823|75.614|116|Khargon
 Mariara|VE||10.295|-67.718|116|
-Digos|PH||6.750|125.357|116|
+Digos|PH||6.750|125.357|116|Digos City;Digos Lakanbalen;Kota Digos;dygws
 Tshilenge|CD||-10.967|22.900|116|
-Aïn Beïda|DZ||35.796|7.393|116|
-Shahre Jadide Andisheh|IR||35.680|51.019|116|
-Breves|BR||-1.682|-50.480|116|
-Alcobendas|ES||40.547|-3.642|116|
-Kissidougou|GN||9.185|-10.100|116|
-San Tung Chung Hang|HK||22.279|113.943|116|
-Round Rock|US|TX|30.508|-97.679|116|
-Noginsk|RU||55.865|38.449|116|
-Tinaquillo|VE||9.919|-68.305|116|
-Wilmington|US|NC|34.236|-77.946|116|
-Cavite City|PH||14.484|120.899|116|
-Formosa|BR||-15.537|-47.334|116|
-Tandil|AR||-37.329|-59.137|116|
-Zoetermeer|NL||52.057|4.493|116|
-São Gonçalo do Amarante|BR||-5.793|-35.329|116|
-Sri Jayewardenepura Kotte|LK||6.883|79.907|116|
-Nasushiobara|JP||36.977|140.066|116|
-Várzea Paulista|BR||-23.211|-46.828|116|
-Baisha|CN||29.062|106.119|116|
-Banī Mazār|EG||28.495|30.805|116|
+Aïn Beïda|DZ||35.796|7.393|116|Aine Beida;Ajn-Bejda;QBP
+Shahre Jadide Andisheh|IR||35.680|51.019|116|Andishe;Shahrak-e Andisheh;shhr jdyd andyshh
+Breves|BR||-1.682|-50.480|116|BVS
+Alcobendas|ES||40.547|-3.642|116|Al'kobendas;Alcovendae;Alkobendasas;a er ke wen da si;alkobendaseu;alkwbyndas;arukobendasu
+Kissidougou|GN||9.185|-10.100|116|KSI;Kisidugu;Kissidugu
+San Tung Chung Hang|HK||22.279|113.943|116|New Tung Chung Hang;Old Tung Chung Hang;San Tung Chung Khang;Tung Chung;Tung Chung Hang;Xindongchongkeng;xin dong yong keng
+Round Rock|US|TX|30.508|-97.679|116|Raount Rok;Raund Rok;Raund Rokas;Raundroka;lang de luo ke;laundeulog;ra wnrxkh;ra'unda raka;ra'unda roka;rand rak  tgzas;rand rak  tkzas;raund rak;raundorokku;ravuntu rak;rawnd rwk;rawnd rwks
+Noginsk|RU||55.865|38.449|116|Naginsk;Noghinsk;Noginska;Noginskas;Noguinsk;Noqinsk;noginseukeu;noginsuku;nuo jin si ke;nwgnsk;nwgynsk;nwjynsk
+Tinaquillo|VE||9.919|-68.305|116|Tinakil'o;di na ji yue
+Wilmington|US|NC|34.236|-77.946|116|ILM;New Carthage;New Liverpool;New Town;Newton;Uilmington;Uilmingtun;Vilmington;uiruminton;wei er ming dun;wilmingteon;wylmynghtwn;wylmyngtwn
+Cavite City|PH||14.484|120.899|116|Bandar Cavite;Cavite;Cavite Lakanbalen;Ciudad ti Cavite;Dakbayan sa Cavite;Kavite;Lungsod ng Kabite;Siyudad na Cavite;Syudad han Cavite;jia mi de;kabite;kavuite
+Formosa|BR||-15.537|-47.334|116|fu mo sa;poleumoja
+Tandil|AR||-37.329|-59.137|116|TDL;Tandilis;tan di er;tandila;tandiru;tandyl;tndyl
+Zoetermeer|NL||52.057|4.493|116|Zeutermaer;Zutermer;zwtrmyyr
+São Gonçalo do Amarante|BR||-5.793|-35.329|116|Felipe Camarao;Filipe Camarao;Sao Goncalo;Sao Gonkalo Do Amarante
+Sri Jayewardenepura Kotte|LK||6.883|79.907|116|DWO;Kolompo;Kotte;New Capital Territory;Sri Dzajavardenepura;Sri Jayavardhanapura;Sri Jayawardenapura;Sri Jayawardenepura;Sri Jayewardanepura;seulijayawaleudanapula
+Nasushiobara|JP||36.977|140.066|116|Nasu-Siobara;Nasusiobara-chhi;na xu yan yuan;na xu yan yuan shi;naseusiobala si;naswshywbara;naswshywbara  twchygy
+Várzea Paulista|BR||-23.211|-46.828|116|Secundino Veiga
+Baisha|CN||29.062|106.119|116|Baisha Zhen;Pai-sha
+Banī Mazār|EG||28.495|30.805|116|Beni Mazar;bny mzar
 Taunsa|PK||30.704|70.651|116|
-Urasoe|JP||26.259|127.730|116|
-Yelets|RU||52.614|38.509|116|
-Suan Luang|TH||13.730|100.651|116|
-Parla|ES||40.236|-3.768|116|
-Mỹ Hào|VN||20.917|106.083|116|
-Anliu|CN||23.698|115.680|116|
+Urasoe|JP||26.259|127.730|116|Urasoeh;pu tian
+Yelets|RU||52.614|38.509|116|Elec;Elecum;Elet;Ielets;Jalec;Jelec;Jelecas;Jelets;Jelez;eretsu;ye lie ci;yellecheu;ylts;yylyts;yylz
+Suan Luang|TH||13.730|100.651|116|swnhlwng
+Parla|ES||40.236|-3.768|116|barla;pa er la
+Mỹ Hào|VN||20.917|106.083|116|Mij Khao
+Anliu|CN||23.698|115.680|116|An-liu-hsu;Anliu Zhen;Heng-liu-tu;Wongliutu
 Ribeirão Pires|BR||-23.711|-46.413|116|
-Recanto das Emas|BR||-15.909|-48.064|116|
-Chunga|ZM||-15.317|28.269|116|
-Bīshah|SA||20.001|42.605|116|
-Novo-Peredelkino|RU||55.645|37.336|116|
-Baidyabāti|IN||22.785|88.326|116|
-Okigwe|NG||5.829|7.351|115|
-Ar Rifā‘|BH||26.130|50.555|115|
-Kasese|UG||0.183|30.083|115|
-Tianfu|CN||37.264|122.052|115|
-Arvada|US|CO|39.803|-105.087|115|
-Otaru|JP||43.189|141.002|115|
-Tayabas|PH||14.026|121.593|115|
+Recanto das Emas|BR||-15.909|-48.064|116|Rekanto Das Emas
+Chunga|ZM||-15.317|28.269|116|Kkhunga
+Bīshah|SA||20.001|42.605|116|BHH;Bisha;Bishakh;Qal'at Bishah;bysht
+Novo-Peredelkino|RU||55.645|37.336|116|Peredelkino
+Baidyabāti|IN||22.785|88.326|116|Baidjabati
+Okigwe|NG||5.829|7.351|115|Okigue;Okigwi
+Ar Rifā‘|BH||26.130|50.555|115|Al-Riffa;Er Rifaa;Rifa;Riffa;Ryfa;li fa;lipa;ri fi na;rihpa;ripha;riphpha;Ər-Rifa
+Kasese|UG||0.183|30.083|115|KSE;ka sai sai;qssh
+Tianfu|CN||37.264|122.052|115|Chiu-wen-teng;K'un-yu;Tianfu Jiedao;Tjan'fu;Wen-teng;Wen-teng-ch'eng;Wen-teng-hsien;Wencheng;Wendeng;Wendeng Shi
+Arvada|US|CO|39.803|-105.087|115|Arvadae;Arvado;Arveda;Ralston Point;Ralston Station;a wa da;abada;abaeda;arbhada;arfada;arvada  kwlwradw;arvhada;arwada  klradw;arwada  kwlwradw
+Otaru|JP||43.189|141.002|115|Otaru-chhi;QOT;awtarw;awtarw  hwkaydw;otalu si;xiao zun;xiao zun shi;xoa ta ru
+Tayabas|PH||14.026|121.593|115|City of Tayabas;Lungsod ng Tayabas;Tajabas
 Inkisi|CD||-5.131|15.054|115|
-Iriga City|PH||13.432|123.412|115|
-Thornhill|CA||43.815|-79.424|115|
-Vacoas|MU||-20.298|57.478|115|
-Beaumont|US|TX|30.086|-94.102|115|
-Vlorë|AL||40.470|19.484|115|
-Sanxia|TW||24.934|121.371|115|
-Provo|US|UT|40.234|-111.659|115|
-Tucuruí|BR||-3.766|-49.679|115|
+Iriga City|PH||13.432|123.412|115|Iriga
+Thornhill|CA||43.815|-79.424|115|Tornkhill
+Vacoas|MU||-20.298|57.478|115|Phoenix;Vacoa;Vacoas-Phoenix;Vakoas
+Beaumont|US|TX|30.086|-94.102|115|BPT;Bomont;Bomontas;Cow Bayou;Jefferson City;Neches River Settlement;Tevis Bluff;bo meng te;bomamta;bomonteu;bomonto;bwmant  tgzas;bwmwnt
+Vlorë|AL||40.470|19.484|115|Au'lon;Avlon;Avlona;Avlonas;Avlonya;VLO;VRR;Vallona;Valona;Vl'ora;Vliore;Vljora;Vlona;Vlone;Vlyora;Wlora;beulloleo;bhlore;fa luo la;flwrh;valore;vurora;wlo rex;wlwrh
+Sanxia|TW||24.934|121.371|115|Sam-hiap-khi;Sam-kiap-khu;San'sja;San-chiao-yung;San-hsia;San-hsia-chen;Sanshjia;Sansia;Sansija;Sanxia District;Sanxia Zhen;Tam Hap;san xia qu;ssansyagu
+Provo|US|UT|40.234|-111.659|115|Fort Utah;PVU;Provas;Provo City;Provou;brwfw;peulobo;prwbw;prwww;prwww  ywta;pu ruo fu;purobo
+Tucuruí|BR||-3.766|-49.679|115|Alcobaca;TUR;Tukurvi
 Bastī|IN||26.788|82.716|115|
-Peoria|US|IL|40.694|-89.589|115|
-Ezeiza|AR||-34.854|-58.525|115|
-Xiva|UZ||41.386|60.364|115|
-Amasya|TR||40.653|35.833|115|
-Mendoza|AR||-32.889|-68.846|115|
-Balkh|AF||36.756|66.897|115|
-Cubatão|BR||-23.895|-46.425|115|
-Mingshui|CN||36.717|117.500|115|
-Phong Điền|VN||16.583|107.364|115|Phong GJien
-Nova Serrana|BR||-19.876|-44.984|115|
-Wang Thonglang|TH||13.785|100.612|115|
-Carlsbad|US|CA|33.158|-117.351|115|
-Mandera|KE||3.937|41.857|115|
-Qiaotou|CN||36.935|101.674|115|
-Gyumri|AM||40.793|43.846|115|
-Silopi|TR||37.244|42.463|115|
-Gangavati|IN||15.431|76.529|115|
-Ambur|IN||12.792|78.716|115|
-Tangará da Serra|BR||-14.619|-57.486|115|
-Gorzów Wielkopolski|PL||52.734|15.225|115|
-Simões Filho|BR||-12.784|-38.404|115|
-Giridih|IN||24.186|86.309|115|
-Phool Nagar|PK||31.202|73.949|115|
-Quezon|PH||7.730|125.099|115|
-Aryanah|TN||36.860|10.193|114|
-Tungipara|BD||22.900|89.903|114|
-Ichinoseki|JP||38.917|141.133|114|
-Khenchela|DZ||35.436|7.143|114|
-Khon Kaen|TH||16.447|102.833|114|
-Odessa|US|TX|31.846|-102.368|114|
-Catalão|BR||-18.166|-47.946|114|
-Tando Muhammad Khan|PK||25.124|68.537|114|
-Springfield|US|IL|39.802|-89.644|114|
-Somaroboro|ZA||-25.346|28.834|114|
-Guadalajara de Buga|CO||3.901|-76.298|114|
-Pamanukan|ID||-6.284|107.811|114|
-Codó|BR||-4.455|-43.886|114|
-Pardīs|IR||35.747|51.812|114|
-Pleiku|VN||13.983|108.000|114|
-Downey|US|CA|33.940|-118.133|114|
-Lower Hutt|NZ||-41.217|174.917|114|
-Yuyao|CN||30.050|121.149|114|
-Rānyah|IQ||36.255|44.882|114|
-Hatsukaichi|JP||34.350|132.333|114|
-Tung Chung|HK||22.288|113.942|114|
-Salto|UY||-31.388|-57.960|114|
-Siirt|TR||37.929|41.941|114|
-Zhaozhou|CN||45.706|125.266|114|
-Punta Cardón|VE||11.658|-70.215|114|
-Akishima|JP||35.721|139.380|114|
-Itacoatiara|BR||-3.143|-58.444|114|
-Chililabombwe|ZM||-12.365|27.823|114|
+Peoria|US|IL|40.694|-89.589|115|Au Pay;Au Pe;Le Pe;Opq;PIA;Peorija;Pimitoui;Piorias;Piorija;bywrya;pi ao li ya;piolia;pioria;piyoriya;pywrya;pywrya  aylynwy
+Ezeiza|AR||-34.854|-58.525|115|EZE;Ehseisa;Jose Maria Ezeiza;Ministro Pistarini;ai sai sa;asysa;ayzyza;eje'ija;eseisa;izi'a
+Xiva|UZ||41.386|60.364|115|Chiva;Chiwa;Hiiva;Hiva;Jiva;Khiva;Khiwa;Khorezm;khywa;khywh;khywt
+Amasya|TR||40.653|35.833|115|Amas'ja;Amasea;Amaseia;Amasia;Amasija;Amasiyah;Amasya ringkond;MZH;a ma xi ya;amasuiya;amasyh;yamasya
+Mendoza|AR||-32.889|-68.846|115|Capital megye;Ciuda de Mendoza;Ciudad de Mendoza;MDZ;Mendos;Mendosa;Mendosae;Mentosa;Vila de Mendoza;men duo sa;mendoja;menidoza;mndwsh;mndwza;myndwza
+Balkh|AF||36.756|66.897|115|Bactra;Bactresh;Bakhtar;Balch;Balchas;Balh;Balhika;Balho;Balj;Balx;Bamik;Bazirabad;Belh;Belx;Bkahdi;Daerah Balkh;Quan Balkh;Vazirabad;ba er he;balakha;balheu;balkha;barufu;blk;blkh
+Cubatão|BR||-23.895|-46.425|115|Ciwbao;Koumpatao;Kuba;Kubatao;ku ba tang
+Mingshui|CN||36.717|117.500|115|Chang-ch'iu;Ming-shui-chen;Minshuj;Zhangqiu
+Phong Điền|VN||16.583|107.364|115|Phong GJien;Fong Zien;Phong Dien
+Nova Serrana|BR||-19.876|-44.984|115|Cercado;tito pinto
+Wang Thonglang|TH||13.785|100.612|115|Vang Tonglang;wangthxnghlang
+Carlsbad|US|CA|33.158|-117.351|115|Frazier's Station;Karlsbad;ka er si ba de;kaljeubaedeu;karlsabada;karusubaddo
+Mandera|KE||3.937|41.857|115|Madera;Mandere;NDE
+Qiaotou|CN||36.935|101.674|115|Ch'iao-t'ou;Ch'iao-t'ou-chen;Cjaotou;Hsiang-shan;Ta-t'ung;Ta-t'ung-hsien
+Gyumri|AM||40.793|43.846|115|Alek'pol;Alek'sandrapol;Alek'sandrobol;Aleksandropol';Alexandropol';Ghiumri;Gimri;Giumri;Giwmri;Gjoemri;Gjumri;Gjumry;Guemrue;Gumbri;Gumri;Gumru;Gumry;Kumajri;Kumayri;Kumri;Kyumayri;Kyumri;LWN;Leninakan;gayumari;ghywmry;gi'umari;gyumari;gyumeuli;gyumuri;gywmry;jiu mu li
+Silopi|TR||37.244|42.463|115|Girgimac;Girikamo;Girikoma
+Gangavati|IN||15.431|76.529|115|Gangawati
+Ambur|IN||12.792|78.716|115|a mu bu er;ambura;amburu;ambwr;ampur
+Tangará da Serra|BR||-14.619|-57.486|115|TGQ
+Gorzów Wielkopolski|PL||52.734|15.225|115|Gorzow Velikopolski;Gorzuw Wjelgopolski;Gozhau Vel'kapol'ski;Gozhov Velkopolski;Gozhov Vjelkopolski;Gozhuv-Vel'kopol's'kij;Gozhuv-Vel'kopol'ski;Gozhuv-Velikopol'skij;Gozova Velkopolska;Gozuv-Velkopolski;Gozuvas;Ladzbarg;Landsberg;Landsberg an der Warthe;Landsbergum;ghwrjwf wylkwbwlsky;gojupeubielkopolseuki;gorajo bhiyelakopalaski;gorajo vi'alakopolasaki;gorajova vi'elakopolski;gwrzhwf wylkwpwlsky;gwrzhww wyylwpwlsky;gwrzw wylkwpwlsky;gwzwb wyylqwpwlsqy
+Simões Filho|BR||-12.784|-38.404|115|Simoes Fil'jo
+Giridih|IN||24.186|86.309|115|Giridikh;girid'iha;girid'iha jila;giridi
+Phool Nagar|PK||31.202|73.949|115|Bhai Pheru;Bhar Pheru;Ful Nagar;Mian-ki-Maur;Mianke Mor;Mianwala
+Quezon|PH||7.730|125.099|115|Keson;Kiokong
+Aryanah|TN||36.860|10.193|114|Ar'jana;Ariana;Aryana;El Ariana;L'Ariana;ai er ya nai;aliana;ariyana;ariyanaha;aryanh;aryant
+Tungipara|BD||22.900|89.903|114|Tongipara
+Ichinoseki|JP||38.917|141.133|114|Icinoseki;Icinosekis;Itinoseki;Itinoseki-chhi;Itschinoseki;atshynwsyky;aychynwsky  aywath;ichinoseki si;yi guan;yi guan shi
+Khenchela|DZ||35.436|7.143|114|Jenchela;Krenchela;QKJ;Xencela;kenchera;khencela;khnshlh;khnshlt;qinithela
+Khon Kaen|TH||16.447|102.833|114|Amphoe Muang Khon Kaen;Amphoe Phralap;Amphoe Pralap;Changwat Khon Kaen;KKC;Kawn Ken;Khohn Ken;Khon Kan;Khon Khen;Khonkean;Khonken;Khonkenas;Khonkhaen;Kkhonkehn;Konkahen;Muang Kaun Gean;Muang Khaunkaen;Muang Khon Kaen;Mueang Khon Kaen;khona ka'ena;khona kaina;khona kayena;khwn kayn;khwn kayyn;khxnkæn;kong jing;konken;konkkaen;kun jing shi
+Odessa|US|TX|31.846|-102.368|114|ODT;Odesa;ao de sa;awdsa;awdysa
+Catalão|BR||-18.166|-47.946|114|Katalao;TLZ
+Tando Muhammad Khan|PK||25.124|68.537|114|Tando Mohammad Khan;Tando-Mukhammad-Khan
+Springfield|US|IL|39.802|-89.644|114|Campifons;SPI;Sprin'nkfilnt;Sprinfield;Springfijld;Springfild;Springfilda;Springfildas;Springfilds;Sprinqfild;Spryngfild;icuppirinhpilt;saprigaphilada;sbrynj fyld  alynwy;seupeulingpildeu;si pu lin fei er de;sprimphilda;springaphilda;spryngpyld;supuringufirudo
+Somaroboro|ZA||-25.346|28.834|114|Tweefontein
+Guadalajara de Buga|CO||3.901|-76.298|114|Buga;bu jia;bwga
+Pamanukan|ID||-6.284|107.811|114|Pamanoekan
+Codó|BR||-4.455|-43.886|114|Kodo;Urubu
+Pardīs|IR||35.747|51.812|114|Jadid Pardis;Shahr-e Jadid-e Pardis;jdyd prdys;prdys;shhr jdyd prdys
+Pleiku|VN||13.983|108.000|114|Gia Lai;PXU;Play Cu;Play Ku;Plei Cu;Plejku;Po-loi-ku;Tinh Pleiku;blykw;bo lai gu shi;paleku;pel yku;plykw;ppeullaeikku;pureiku
+Downey|US|CA|33.940|-118.133|114|Dauni;Daunis;Davni;Davnija;Ntaouni;da wniy;dawny;deni;dovani;dwny  kalyfrnya;dwny  kalyfwrnya;tang ni;tauni
+Lower Hutt|NZ||-41.217|174.917|114|Awakairangi;Dolen Khat;Ha Hutt;Hutt Bawah;Loouer Chat;Louehr-Khatt;Louer Hatas;Lover-Gatt;Loverhata;Lower Hutt City;Te Awakairangi;lo wexr hath;lo'ara hata;lo-eoheos;lovar hat;lovara hatta;loyar hat;loyara hata;loyer hatt;lwr hwt;lwwr hwtt;rowahatto;xia ha te
+Yuyao|CN||30.050|121.149|114|Ju-kao;Jujao;YYP
+Rānyah|IQ||36.255|44.882|114|Ran'ja;Rania;Raniya;Raniyah;Raniye;Raniyeh;Ranya;ranyt
+Hatsukaichi|JP||34.350|132.333|114|Hacukaici;Hatukaiti;Hatukaiti-chhi;Khacukaichi;Khacukaiti;hasseukaichi si;hasu ki chi;hatswkaaychy  hyrwshyma;hatswkayjy;nian ri;nian ri shi shi
+Tung Chung|HK||22.288|113.942|114|dong yong
+Salto|UY||-31.388|-57.960|114|Ciudad del Salto;STY;Salta;Saltas;sa er tuo;salato;saltw;saltw  arwgwyh;saltw  awrwghway;saruto;sltw
+Siirt|TR||37.929|41.941|114|SXZ;Sairt;Sert;Sgerd;Sirtas;Sugert;siileuteu;siirti;suiiruto;syrt;xi er te
+Zhaozhou|CN||45.706|125.266|114|Chao Chow;Chao-chi;Chao-chou;Chao-chou-chen;Chao-chou-hsien;Chzhaochzhou;Lao-ch'eng-chi;Lao-chieh-chi
+Punta Cardón|VE||11.658|-70.215|114|Cardon;Cordon;El Cardon;Puerto Cardon;Punta-Kardon
+Akishima|JP||35.721|139.380|114|Akisima;Akisima-chhi;akisima si;akyshyma;akyshyma  twkyw;xaki chi ma;zhao dao;zhao dao shi
+Itacoatiara|BR||-3.143|-58.444|114|ITA;Itakoatiara;Serpa
+Chililabombwe|ZM||-12.365|27.823|114|Bancroft;Chilabombwe;Chiliabombwe;Chiliadomewe;Chililabombve
 Rivière-des-Prairies–Pointe-aux-Trembles|CA||45.641|-73.585|114|
-Worthing|GB||50.818|-0.375|114|
-Navojoa|MX||27.071|-109.443|114|
+Worthing|GB||50.818|-0.375|114|Vorting;Vortingo;wajingu;wwrtyng
+Navojoa|MX||27.071|-109.443|114|NVJ;Navoioa;Navokhoa;na wo hua;nawwkhwa;nawwywa
 Offa|NG||8.149|4.721|114|
-Tobolsk|RU||58.198|68.255|114|
-Tōkai|JP||35.023|136.909|114|
-Wardha|IN||20.739|78.598|114|
-Wansheng|CN||28.963|106.928|114|
-Pattoki|PK||31.020|73.853|114|
-Wayaobu|CN||37.136|109.660|114|
-Hikone|JP||35.250|136.250|114|
-Nagahama|JP||35.383|136.267|114|
-Pingshan|CN||22.994|114.713|114|
-Songyuan|CN||45.129|124.828|114|
-Maba|CN||24.684|113.598|114|
-Fujimino|JP||35.902|139.525|114|
-Doncaster|GB||53.523|-1.131|114|
-Bình Thủy|VN||10.074|105.740|114|
-Dumaguete|PH||9.306|123.308|114|
-Jaén|ES||37.769|-3.790|113|
-Chengqiao|CN||31.631|121.393|113|
-Chorzów|PL||50.306|18.974|113|
-Louga|SN||15.619|-16.224|113|
-Hoàng Mai|VN||19.268|105.716|113|
-Yaritagua|VE||10.081|-69.124|113|
-Shahdadpur|PK||25.925|68.623|113|
-Itumbiara|BR||-18.419|-49.215|113|
-Khwisero|KE||0.171|34.595|113|
-Costa Mesa|US|CA|33.641|-117.919|113|
-Jauharabad|PK||32.290|72.282|113|
-Miami Gardens|US|FL|25.942|-80.246|113|
-Bagrām|AF||34.967|69.265|113|
-Chesterfield|GB||53.250|-1.417|113|
-North Peoria|US|IL|40.718|-89.584|113|
-Shchyolkovo|RU||55.925|37.972|113|
-Al Fashn|EG||28.823|30.899|113|
-Fairfield|US|CA|38.249|-122.040|113|
-Guanabacoa|CU||23.125|-82.301|113|
-Hammanskraal|ZA||-25.409|28.287|113|
-Ōshū|JP||39.139|141.168|113|
-Taourirt|MA||34.407|-2.897|113|
-Ţalkhā|EG||31.054|31.378|113|
+Tobolsk|RU||58.198|68.255|114|TOX;Toboljsk
+Tōkai|JP||35.023|136.909|114|dong hai
+Wardha|IN||20.739|78.598|114|Vardha;Vardkha;Varntcha;oyaradha;raaradha;varta;waruda;wo er ta
+Wansheng|CN||28.963|106.928|114|Vanshehn;Wan-sheng-chen;Wan-shou-ch'ang;Wansheng Qu;Wanshengchang;Wanshengcheng
+Pattoki|PK||31.020|73.853|114|Mandi Pattoki;Patoki;ptwky
+Wayaobu|CN||37.136|109.660|114|An-ting;An-ting-hsien;Tzu-ch'ang;Vajaobu;Vayaopu;Wa-yao-pao;Wang-yao-pao;Wayaopu;Zichang
+Hikone|JP||35.250|136.250|114|Khikoneh;yan gen;yan gen shi
+Nagahama|JP||35.383|136.267|114|Nagakhama;zhang bang;zhang bang shi
+Pingshan|CN||22.994|114.713|114|Hui-tung;Huidong;Ping-shan-hsu;Pinshan
+Songyuan|CN||45.129|124.828|114|Sunujuan';YSQ;sangywan;song yuan shi;ssung-wian si
+Maba|CN||24.684|113.598|114|Ch'u-chiang;Ma-pa;Ma-pa-hsu;Qujiang
+Fujimino|JP||35.902|139.525|114|Fudzimino;Fujimi;fujimi ye
+Doncaster|GB||53.523|-1.131|114|DSA;Dankastehr;Denocestria;Donkaster;Donkasteris;Donkastur;dongkeoseuteo;donkasuta;dwnkastr;dxng khas texr;tang ka shi da;tang ka si te
+Bình Thủy|VN||10.074|105.740|114|Binkh Tuj
+Dumaguete|PH||9.306|123.308|114|DGT;Dumageta;Dumagetas;Dumagete;Dumageute;Dumaghete;Dumaguete City;Dumaguette;Ntoumankouete;Urbs Dumaguete;doumagete;du ma ke te;dumagate;dumagute;dumaguye;dumaguyete;dwmaghwyty;dwmagwyty;dwmgth;lang mang ya de;tumaku'ete
+Jaén|ES||37.769|-3.790|113|Aurgi;Haeno;JEA;Khaehn;Xaen - Jaen;Xaén;haen;jyan
+Chengqiao|CN||31.631|121.393|113|Ch'ung-ming;Ch'ung-ming-hsien;Chehnciao;Chengqiao Zhen;Chongming;Tsungming;Tsungnanghsien
+Chorzów|PL||50.306|18.974|113|Cherzow;Chorzuw;Chozuvas;Hozova;Khozhau;Khozhov;Khozhuv;Konigshutte;Krolewska Huta;Xozuv;hojufu;hojupeu;huo ru fu;khwjwf;khwzhwf
+Louga|SN||15.619|-16.224|113|Luga;lauga;loga;lwga;lwgha;ruga
+Hoàng Mai|VN||19.268|105.716|113|Khoang Mai;hoanmai
+Yaritagua|VE||10.081|-69.124|113|Jaritagua
+Shahdadpur|PK||25.925|68.623|113|Shakhdadpur;sha he da de bu er;shhdadbwr;shhdadpwr
+Itumbiara|BR||-18.419|-49.215|113|ITR;Paranaiba;Santa Rita;Santa Rita do Paranaib;Santa Rita do Paranaiba;Santa Rita do Paranaiha;itsunbiara;itumabiraara;yi tong bi ya la
+Khwisero|KE||0.171|34.595|113|Khuisero
+Costa Mesa|US|CA|33.641|-117.919|113|Fairview;Goat Hill;Harper;Kosta Mesa;Thurin;ke si ta mei sa;kosutamesa;kwsta msa  kalyfrnya;kwsta mysa
+Jauharabad|PK||32.290|72.282|113|Dzhaukharabad;Joharabad
+Miami Gardens|US|FL|25.942|-80.246|113|Majami Gardens;mai a mi hua yuan;maiaemigadeunseu;maiamigadenzu;mayami gardensa;myamy gardnz  flwryda;myamy ghardnz
+Bagrām|AF||34.967|69.265|113|Bagrami;Begram;OAI;bgram
+Chesterfield|GB||53.250|-1.417|113|Cesterfildas;Chesterfild;Chesturfijld;ZFI;che shi da fei te;cheseuteopildeu;chesutafirudo;chstrfyld
+North Peoria|US|IL|40.718|-89.584|113|Nort Peoria
+Shchyolkovo|RU||55.925|37.972|113|Schtscholkowo;Scolkovo;Shchelkovo;Shcholkovo;Shhelkovo;Shhjolkovo
+Al Fashn|EG||28.823|30.899|113|Al-Fashan;Al-Faszn;Ehl'-Fashn;El Fashn;Fashn;al-Faschn;alfshn
+Fairfield|US|CA|38.249|-122.040|113|Fehrfild;Fejrfild;Ferfild;Ferfildas;Feurfijld;SUU;feafirudo;fei er fei er de;fyrfyld;fyrfyld  kalyfrnya;peeopildeu;pheyaraphilda
+Guanabacoa|CU||23.125|-82.301|113|Guanabakoa
+Hammanskraal|ZA||-25.409|28.287|113|Khammanskraal
+Ōshū|JP||39.139|141.168|113|Osiu;Osju;Osu;Osyu-chhi;ao zhou;ao zhou shi;awshw;awshw  aywath;osyu si
+Taourirt|MA||34.407|-2.897|113|Taurirt
+Ţalkhā|EG||31.054|31.378|113|Talha;tlkha
 Neili|TW||24.973|121.261|113|
-Vihari|PK||30.044|72.356|113|
-Taonan|CN||45.333|122.785|113|
-Youkaichi|JP||35.116|136.198|113|
-Kazo|JP||36.117|139.600|113|
-Santa Lucía Cotzumalguapa|GT||14.335|-91.023|113|
-Jönköping|SE||57.781|14.156|113|Joenkoeping
-Tadepalligudem|IN||16.815|81.527|113|
-Haikou|CN||24.780|102.575|113|
-Lansing|US|MI|42.733|-84.556|113|
-Chanduasi|IN||28.452|78.783|113|
-Bagaha|IN||27.099|84.090|113|
-Nefteyugansk|RU||61.100|72.603|113|
-Reutlingen|DE||48.491|9.204|113|
+Vihari|PK||30.044|72.356|113|Vehari;Vikhari
+Taonan|CN||45.333|122.785|113|Guangming;T'ao-nan-chen;T'ao-nan-fu;T'ao-nan-hsien;Tao'an;Taonan Shi
+Youkaichi|JP||35.116|136.198|113|Higashiomi;Joukaichi;Yokaichi-shi;Yokaichicho;Yokkaichi;ba ri shi shi
+Kazo|JP||36.117|139.600|113|Kadzo;Kaso;Kazo-chhi;gajo si;jia xu;jia xu shi;kazw;kazw  saytama
+Santa Lucía Cotzumalguapa|GT||14.335|-91.023|113|Santa Lucia
+Jönköping|SE||57.781|14.156|113|Joenkoeping;Encheping;Iunecopia;JKG;Jensepinga;Jensheping;Jjonchjoping;Joenkoepings kommuna;Jonchehping;Jonsh'oping;Jonsiopingas;Jönköpings kommuna;Jønkøping;janakopiga;janakopim;jnkwpng;jonakopinga;jwnkwmng;yan xue ping;yein chex ping;yensyeping;yonshopingu shi;ywnshwbyngh;ywnshwpng;ywnshwpyn;ywnshwpyng
+Tadepalligudem|IN||16.815|81.527|113|Tadepallegudem
+Haikou|CN||24.780|102.575|113|Haikou Zhen;Khaikou
+Lansing|US|MI|42.733|-84.556|113|LAN;Lansin'nk;Lansinga;Lansingas;Lansings;Lehnsing;Lensing;laensing;lainasiga;lainasinga;lan xin;lancin;lansin;lansina;lansng;lansng  mshy gn;lansngh;lnsyng;lnsyng  myshygan;lyansim;lyansinga;ranshingu
+Chanduasi|IN||28.452|78.783|113|Chandausi;Kkhanduasi
+Bagaha|IN||27.099|84.090|113|Bagakha
+Nefteyugansk|RU||61.100|72.603|113|NFG;Neftejugansk
+Reutlingen|DE||48.491|9.204|113|Rejtlingen;Roitlingenas;Roitlinken;Rojtlingen;ZPP;loiteulling-gen;luo yi te lin gen;roitoringen;rwytlynghn;rwytlyngn
 Upata|VE||8.016|-62.406|113|
-Shaowu|CN||27.341|117.483|113|
-Mengmao|CN||24.001|97.865|113|
-Lawang|ID||-7.835|112.695|113|
+Shaowu|CN||27.341|117.483|113|Shao-wu-hsien;Shaovu
+Mengmao|CN||24.001|97.865|113|Jui-li;Meng-mao-chen;Mong Mao;Mong Mau;Ruili;Zhujli
+Lawang|ID||-7.835|112.695|113|Lavang
 Bouskoura|MA||33.450|-7.652|113|
-Satu Mare|RO||47.799|22.863|112|
-Itanhaém|BR||-24.183|-46.789|112|
-Kaiyuan|CN||42.533|124.040|112|
-Kisii|KE||-0.682|34.767|112|
-Petržalka|SK||48.123|17.129|112|
-Kāzerūn|IR||29.619|51.654|112|
-Achalpur|IN||21.257|77.510|112|
-Planaltina|BR||-15.453|-47.614|112|
-Guanare|VE||9.039|-69.734|112|
-Wuzhishan|CN||18.782|109.501|112|
-Rochester|US|MN|44.022|-92.470|112|
+Satu Mare|RO||47.799|22.863|112|SUJ;Sathmar;Satmar;Satmarinum;Satou Mare;Satu-Mareh;Satul Mare;Szathmar;Szatmar;Szatmar-Nemeti;sa tu ma lei;satumale;satw mary;stw marh
+Itanhaém|BR||-24.183|-46.789|112|Itan'jaehn;Itanhaen;JTN;itanahayema;yi ta ni ya en
+Kaiyuan|CN||42.533|124.040|112|Jih-pen-tsu-chieh-ti;K'ai-yuan-chen;Kajjuan';Sun-chia-t'ai
+Kisii|KE||-0.682|34.767|112|Kisii town;ji xi;kysy  knya;kysyy  kynya
+Petržalka|SK||48.123|17.129|112|Engerau;Petrzhalka;Pozsonyligetfalu;pei te zha er ka
+Kāzerūn|IR||29.619|51.654|112|Kasrun;Kazarun;Kazeroun;Kazeruna;kazrwn
+Achalpur|IN||21.257|77.510|112|Acalpur;Ellichpur;a qia er pu er;acalapur;acalapura;accalpur;achalpuleu;acharupuru;achlpwr;akalpwr;alacapura;ashlbwr
+Planaltina|BR||-15.453|-47.614|112|Alta Mir;Altamira
+Guanare|VE||9.039|-69.734|112|GUQ;Gvanare;ghwanar;gua na lei;guyanare;gwanale;gwanara;gwanare
+Wuzhishan|CN||18.782|109.501|112|Chongshan;Chongshan Zhen;Uchzhishan';Wuzhishan Shi
+Rochester|US|MN|44.022|-92.470|112|City of Rochester;RST;Rochestur;locheseuteo;luo che si te;rochesuta;rwtshystr;rwzstr
 Gondal|IN||21.961|70.803|112|
-Chichawatni|PK||30.530|72.692|112|
+Chichawatni|PK||30.530|72.692|112|Chichavatni
 Farīdpur|BD||23.606|89.841|112|
 Apopa|SV||13.807|-89.179|112|
-Carmona|PH||14.313|121.058|112|
-Laoag|PH||18.198|120.596|112|
-Elgin|US|IL|42.037|-88.281|112|
-Dharashiv|IN||18.182|76.039|112|
-Xigang|CN||38.553|106.348|112|
-Chóngfú|CN||30.531|120.431|112|
-Taipa|MO||22.156|113.557|112|
-Port Blair|IN||11.666|92.746|112|
-Minatitlán|MX||18.000|-94.557|112|
+Carmona|PH||14.313|121.058|112|Karmona
+Laoag|PH||18.198|120.596|112|Dakbayan sa Laoag;Kota Laoag;LAO;Laoag City;Laoag Lakanbalen;Laoang;Laog;Loag;Lungsod ng Laoag;Siyudad na Laoag;Syudad nin Laoag;lao wo;laoageu;lawag;raoagu
+Elgin|US|IL|42.037|-88.281|112|Ehldzhin;Ehldzhyn;Elcin;Eldzhin;Eldzin;Eldzinas;Elgina;Eltzin;ai er jin;algn  aylynwy;aljyn;alqn  aylynwy;aylgn;elajina;elkin;erujin;ilgina;xel cin
+Dharashiv|IN||18.182|76.039|112|OMN;Osmanabad;Usmanabad;ao si ma na ba de;osamanabada;osmanabada;usamanabada;usmanabada;usumanabado
+Xigang|CN||38.553|106.348|112|Helan;Helan Xian;Ho-lan;Ho-lan-hsien;Hsi-kang;Hsieh-kang-pao;Sigan
+Chóngfú|CN||30.531|120.431|112|Ch'ung-fu-chen;Ch'ung-te;Ch'ung-te-chen;Ch'ung-te-hsien;Ch'ung-te-hsien-ch'eng;Chongde;Chongfu Zhen;Chunfu;Shih-men;Tsungteh
+Taipa|MO||22.156|113.557|112|Dangzai;Lin-chia-ts'un;Nossa Senhora do Carmo;Vila da Taipa;YFT;dang zi
+Port Blair|IN||11.666|92.746|112|IXZ;Port Bler;Port Bleras;Port-Blehr;Portus Blairensis;Sri Vijaya Puram;bu lai er gang;porata bale'ara;port piler;porta blera;porta bleyara;poteubeulleeo;potoburea;pwrt blr;pwrt blyyr
+Minatitlán|MX||18.000|-94.557|112|MTT;mi na di te lan;mynatytlan
 Esuk Oron|NG||4.803|8.253|112|
-Atbara|SD||17.702|33.986|112|
-Vicenza|IT||45.547|11.547|112|
-Ciudad Guzmán|MX||19.704|-103.464|112|
-Ballarat|AU||-37.566|143.850|112|
-Tocoa|HN||15.683|-86.000|112|
-West Jordan|US|UT|40.610|-111.939|112|
-Bagalkot|IN||16.187|75.696|112|
-Lomas de Zamora|AR||-34.757|-58.403|112|
-Yeoju|KR||37.296|127.634|112|
-Dūmā|SY||33.572|36.403|112|
-Winterthur|CH||47.506|8.724|112|
-Novokuybyshevsk|RU||53.097|49.940|112|
-Bou Saâda|DZ||35.209|4.174|112|
-Abnūb|EG||27.269|31.152|112|
-Qūchān|IR||37.106|58.510|112|
-Manacapuru|BR||-3.300|-60.621|112|
-Kuningan|ID||-6.976|108.483|112|
-Suriāpet|IN||17.141|79.620|112|
-Kandy|LK||7.291|80.634|112|
-Zefta|EG||30.714|31.244|112|
-Bangaon|IN||23.046|88.831|112|
-Inglewood|US|CA|33.962|-118.353|112|
-Kilis|TR||36.716|37.115|112|
-Terrebonne|CA||45.700|-73.647|112|
-Set Ka Lay|MM||16.814|96.114|112|
-Chelmsford|GB||51.736|0.470|112|
-Chiquimula|GT||14.801|-89.546|112|
-Cileunyi|ID||-6.939|107.753|111|
-Ashoknagar Kalyangarh|IN||22.864|88.637|111|
-Mongu|ZM||-15.248|23.127|111|
-Mulhouse|FR||47.752|7.329|111|
-Al Fqih Ben Çalah|MA||32.502|-6.688|111|
+Atbara|SD||17.702|33.986|112|ATB;Atbarah;Atbare;Madent Atbara;a te ba la;atobara
+Vicenza|IT||45.547|11.547|112|VIC;Vicence;Vicenzsa;Vicetia;Vichenca;vuichentsua
+Ciudad Guzmán|MX||19.704|-103.464|112|Altepetl Guzman;Cd Guzman;S'judad-Gusman;gu si man cheng;sywdad gwzman;thywdad jwthman
+Ballarat|AU||-37.566|143.850|112|Balarat;Balarata;Balaratas;Ballaarat;ba la la te;ba la rui te;ba xia la;baelleolaes;balart;ballarata;bararatto;belarata;bellarata;blrt;byalareta;pallarat
+Tocoa|HN||15.683|-86.000|112|TCF;Tokoa
+West Jordan|US|UT|40.610|-111.939|112|Okcidenta Jordan;Uehst-Dzhordan;Vest DZordan;Vest-Dzhordan;Zapaden Dzhordan;uesutojodan;weseuteujodeon;wst gwrdn;wst jrdn  ywta;wyst jwrdan;xi qiao dan
+Bagalkot|IN||16.187|75.696|112|Bagalakote;Bagalkota;Bagalkotas;Bankalkot;ba ga ke te;ba jia er ke te;bagakos;bagalakota;bagalakotemandalam;bagarukoto;baghalakwt;bajalakwt;pakalkot;phakhl kot
+Lomas de Zamora|AR||-34.757|-58.403|112|L. de Zamora;lomasa de jamora;lomasa de zamora;lomasi de zamora;lwmas dy zamwra;lwmas dy zamwraa;romasudesamora
+Yeoju|KR||37.296|127.634|112|Jodzhu;Reishu;Rishu;Yeoju-si;Yoju;Yoju-si;li zhou shi
+Dūmā|SY||33.572|36.403|112|Douma;Ntouma;dwma
+Winterthur|CH||47.506|8.724|112|Eulachstadt;Vintehrtur;Vintertour;Vintertur;Vintertura;Vinterturas;Vinterturi;Vinterturo;Vitudurum;Winterthour;ZLI;binteotueo;fyntrtwr;vuintatouru;wen te tu er;wntrtwr
+Novokuybyshevsk|RU||53.097|49.940|112|Navakujbyshehusk;Novo-Kuybuyshev;Novo-Kuybyshevskiy;Novokoejbysjevsk;Novokouibychevsk;Novokuibisevsk;Novokuibosevsk;Novokuibysevsk;Novokuibysevskas;Novokuibyshevsk;Novokujbisevsk;Novokujbisevszk;Novokujbishevs'k;Novokujbysevsk;Novokujbyshevsk;Novokujbysjevsk;Nowokuibyschewsk;Nowokujbysewsk;Nowokujbyszewsk;nwfwkwybyshfsk;nwwkwybyshfsk;nwwkwyybyshywsk;xin gu bi xue fu si ke
+Bou Saâda|DZ||35.209|4.174|112|Bou Sada;Bu Sada;Bu-Saada
+Abnūb|EG||27.269|31.152|112|abnwb
+Qūchān|IR||37.106|58.510|112|Gochan;Kuchan;Qucan;qwchan
+Manacapuru|BR||-3.300|-60.621|112|Manakapuru
+Kuningan|ID||-6.976|108.483|112|Koeningan
+Suriāpet|IN||17.141|79.620|112|Suryapet
+Kandy|LK||7.291|80.634|112|KDW;Kandi;Kandis;Mahanurora;Mahanuvara;Mahanuwara;kaendi;kaindi;kang ti;kanidi;kanti;kendi;kndy;kyandi
+Zefta|EG||30.714|31.244|112|Zifta;zfty
+Bangaon|IN||23.046|88.831|112|Bongaon;banagam;banagamo;banagavam;bang ge a ao en
+Inglewood|US|CA|33.962|-118.353|112|In'nklgount;Ingelvuda;Inglvud;Inglvudas;Ingulud;Inqlvud;anghlywwwd;anjlywwwd;ayngl wwd  kalyfrnya;aynnglwwd;aynqlywwd  kalyfwrnya;in'gelavuda;in'glavuda;ing-geul-udeu;ingalavuda;ingela'uda;ingilvud;inglevud;inguruuddo;injalavuda;inlivut;xin keilwud;ying ge er wu de
+Kilis|TR||36.716|37.115|112|Ciliza;Kilisas;Kilita;Kılis;ji li si;kilisa;kilisi;killiseu;kirisu;kls;kyls;kylys
+Terrebonne|CA||45.700|-73.647|112|Terbon;trbwn  kbk;tyrbwn
+Set Ka Lay|MM||16.814|96.114|112|Set Ka Laj;Setgale
+Chelmsford|GB||51.736|0.470|112|Celmsfordas;Celmsfuords;chelleumseupeodeu;cherumusufodo;chlmzfwrd;qie er mu si fu de;tshylmsfwrd;zlmspwrd
+Chiquimula|GT||14.801|-89.546|112|CIQ;Chikimula;Ciudad Procer;La Perla de Oriente
+Cileunyi|ID||-6.939|107.753|111|Kileunii;Tjileunji;Tjileunji 2
+Ashoknagar Kalyangarh|IN||22.864|88.637|111|Ashoknagar Kaljangarkh
+Mongu|ZM||-15.248|23.127|111|MNR;Monqu;Mungu;monigu;mwnghw;mwngw
+Mulhouse|FR||47.752|7.329|111|EAP;MLH;Milkhauzen;Miluz;Miluza;Miuluzas;Mjuluz;Mueihausn;Muelhausen;Mulhousen;Mulhusia;Muluzo;Mylhuzy;Mylouzi;Müihausn;Mülhausen;mi lu si;miuluzi;mwillujeu;mwlwz;mylwz;myulujha;myuruzu
+Al Fqih Ben Çalah|MA||32.502|-6.688|111|Al Fkikh Ben Kalakh;Fkih Ben Salah;Fquih Ben Salah
 Pulilan|PH||14.902|120.849|111|
-Beau Bassin-Rose Hill|MU||-20.233|57.466|111|
-Tuscaloosa|US|AL|33.210|-87.569|111|
-Sogamoso|CO||5.714|-72.934|111|
-Mbale|UG||1.082|34.175|111|
-Montreuil|FR||48.864|2.443|111|
-Terni|IT||42.563|12.643|111|
-Deesa|IN||24.256|72.179|111|
-Navadwīp|IN||23.407|88.369|111|
-Maran|MY||3.586|102.773|111|
-Nandurbar|IN||21.367|74.241|111|
-Kasuga|JP||33.526|130.461|111|
-Nsukka|NG||6.858|7.396|111|
-Nguru|NG||12.877|10.455|111|
+Beau Bassin-Rose Hill|MU||-20.233|57.466|111|Beau Bassin;Bo Bassen-Roz Khill;Bo Bassin-Roze Kholmi;Villes sœurs;bo basina-roza hila;bo besina-roja hila;bo besina-roza hila;bobassan-rozuhiru;bw basyn - rwz hyl;bw basyn-rz hyl
+Tuscaloosa|US|AL|33.210|-87.569|111|Black Warrior Town;Druid City;Louiseville;Matildaville;Shelbyville;Shelleyville;Shelltown;Shellytown;TCL;Taskalusa;Tuskalloosa;Tuskaloosa;ta si ka lu sa;taskalwsa  alabama;tasukarusa;teoseukeollusa;tsqlwsh;twskalwsa
+Sogamoso|CO||5.714|-72.934|111|SOX;Sogamosas;suo jia mo suo
+Mbale|UG||1.082|34.175|111|mu ba lai
+Montreuil|FR||48.864|2.443|111|Montrej;Montreuil-sous-Bois
+Terni|IT||42.563|12.643|111|Interamna;teruni
+Deesa|IN||24.256|72.179|111|Dis;Disa
+Navadwīp|IN||23.407|88.369|111|Nabadurip;Nabadwip;Nadia;Navadvip
+Maran|MY||3.586|102.773|111|Kampong Maran
+Nandurbar|IN||21.367|74.241|111|nan du er ba er;nandarabara;nandarbar;nandouabaru;nanduleubaleu;nandurabara;nandwrbar;nanturpar;nndwrbar
+Kasuga|JP||33.526|130.461|111|Kasuga-chhi;chun ri;chun ri shi;gaseuga si;kaswga  fwkwywka;kaswgha
+Nsukka|NG||6.858|7.396|111|QNK
+Nguru|NG||12.877|10.455|111|N'gourou
 Mabopane|ZA||-25.509|28.064|111|
-Namur|BE||50.467|4.867|111|
-Cambé|BR||-23.276|-51.278|111|
-Encheng|CN||22.187|112.304|111|
-Herzliya|IL||32.166|34.825|111|
-Turhal|TR||40.388|36.081|111|
+Namur|BE||50.467|4.867|111|Name;Namen;Nameur;Namir;Namira;Namiuras;Namjur;Namouer;Namuer;Namurcum;Namuro;Namyr;Namyur;QNM;namura;namwileu;namwr;namyuru;nmwr  blzhyk
+Cambé|BR||-23.276|-51.278|111|Kambe;Nova Dantzig
+Encheng|CN||22.187|112.304|111|Ehn'pin;En-p'ing-chen;En-p'ing-hsien;Encheng Jiedao;Enping;Yan-ping-hsien;Yanping;Yin Ping;si cheng
+Herzliya|IL||32.166|34.825|111|Gerclija;Herclijja;Herseliya;Hertseliyya;Hertsliyah;Hertsliyya;Hervlia;Hervlia B;Herzlia;Herzlia B;Herzliyah;Herzliyya;Lungsod ng Herzliyya;hrzlyh;hrzlyyh
+Turhal|TR||40.388|36.081|111|Turkhal
 Gò Vấp|VN||10.817|106.683|111|
-Richardson|US|TX|32.948|-96.730|111|
-Bokhtar|TJ||37.837|68.778|111|
-Hadejia|NG||12.453|10.041|111|
-Zhuji|CN||29.719|120.242|111|
-Perpignan|FR||42.698|2.895|111|
-Lowell|US|MA|42.633|-71.316|111|
-Lavras|BR||-21.245|-45.000|111|
-São Pedro da Aldeia|BR||-22.839|-42.103|111|
-Caen|FR||49.186|-0.359|111|
-Açailândia|BR||-4.947|-47.505|111|
-Borāzjān|IR||29.270|51.219|111|
-Yenangyaung|MM||20.465|94.871|111|
-Gresham|US|OR|45.498|-122.431|111|
-Antioch|US|CA|38.005|-121.806|111|
-Paulínia|BR||-22.761|-47.154|111|
-Manzini|SZ||-26.499|31.380|111|
-St. John's|CA||47.565|-52.709|111|
-Masindi|UG||1.674|31.715|110|
-Matsutō|JP||36.517|136.567|110|
-Cambridge|US|MA|42.375|-71.106|110|
-Kuchlagh|PK||30.352|66.940|110|
+Richardson|US|TX|32.948|-96.730|111|Ricardsonas;licheodeuseun;richadoson;rychardswn  tgzas;rytshardswn
+Bokhtar|TJ||37.837|68.778|111|KQT;Kurgan Tjube;Kurgan-Tyube;Qurghan Tyube;Qurghonteppa;bkhtar;bofutaru;bokhatara;bokhtara;bokitari
+Hadejia|NG||12.453|10.041|111|Khadedzhija
+Zhuji|CN||29.719|120.242|111|Chu-chi;Chu-chi-hsien;Chu-chi-hsien-ch'eng;Chuki;Chukihsien;Chzhuczi;Zhuji Shi
+Perpignan|FR||42.698|2.895|111|PGF;Perpignan la Catalane;Perpignano;Perpin'jan;Perpinan;Perpinana;Perpinha;Perpinhan;Perpinia;Perpinian;Perpinianum;Perpinjanas;Perpinjano;Perpinya;Perpinya la Catalana;Perpinyan;Villa Perpiniarum;ban he bi rang;byrbynya;pei pi ni ang;peleupinyang;perpinam;perupinyan;prpynan;prpynya;prpynyan
+Lowell|US|MA|42.633|-71.316|111|Lauehll;Loouel;Louehl;Louehll;Louel;Louela;Louelis;Louell;Louul;Lovel;Lovell;loueli;loval;lovela;lowel;loyela;luo e er;luo wei er;lwwl;lwwl  masachwst;lwwyl;roueru
+Lavras|BR||-21.245|-45.000|111|VRZ;la fu la si;labhrasa;lfras
+São Pedro da Aldeia|BR||-22.839|-42.103|111|San-Pedru-da-Aldeja;Sao Pedro d'Aldeia;sa'o pedro da alade'iya
+Caen|FR||49.186|-0.359|111|CFR;Caam;Cadomum;Cadum;Cadumum;Caem;Cahem;Can;Canz;Caon;Cathim;Catomum;Caðum;Chaam;Chaem;Cham;Kadunum;Kaen;Kan;Kana;Kanas;Quaam;k xng;ka ang;kam;kang;kayn;kyn
+Açailândia|BR||-4.947|-47.505|111|Akailandia;Asajlandija
+Borāzjān|IR||29.270|51.219|111|Borazdjan;Borazdzhan;Borazjun;brazjan;burazdjan
+Yenangyaung|MM||20.465|94.871|111|Enandzhaun;Yaynangyoung;Yenangyoung
+Gresham|US|OR|45.498|-122.431|111|Grehskham;Greshem;ge lei she mu;ge lei si han;geulesyeom;ghrysham;grsham  awrgn;grsm;grysham  awrygwn;gureshamu;qrsham  awrqn
+Antioch|US|CA|38.005|-121.806|111|Antiocheia;Antiohio;Antiok;Antioka;Antiokas;East Antioch;Marshs Landing;Smith's Landing;an tiao ke;antakiya;antiokeu;antiokku;antiyoc;antywch  kalyfrnya;antywch  kalyfwrnya;antywch  kylyfwrnya;antywk;enti'oka;entiyaka
+Paulínia|BR||-22.761|-47.154|111|Paulinija;Pauliniya;Paulinjo;Urbs Paulinia;bao li ni ya;bbawlysta;pa'ula'iniya;paurinia;paywlynya
+Manzini|SZ||-26.499|31.380|111|Bremersdorp;MTS;Maneini;Manzinis;man qi ni;manajini;manazini;manizini;manjini;manzyny;mnzyny
+St. John's|CA||47.565|-52.709|111|Agios Ioannis Neas Gis;Baile Naoimh Eoin;Baile Sheain;Saint John;Saint John's;Saint-Jean;San Juan de Terranova;Sejnt Dzhons;Sent DZons;Sent Dzonsas;Sent-Cons;Sent-Dzhons;Sent-Jons;YYT;ceyint jans;sant jwnz;seinteujonseu;seniti jonisi;senta jansa;senta jaunaza;senta jonsa;sentojonzu;sheng yue han si;snt g'wns;snt janz
+Masindi|UG||1.674|31.715|110|KCU;Masinai;Masindis;masyndy
+Matsutō|JP||36.517|136.567|110|Hakusan;Matto
+Cambridge|US|MA|42.375|-71.106|110|Cantabrigia;Kehmbridzh;Keimbridza;Keimpritz;Kejmbridzh;Kembric;Kembridz;Kembridzas;Kembridzh;Kembrigo;Kembrizh;Kembrydzh;Mishawum;New Town;New Towne;Old Cambridge;jian qiao;kambrydj;kambryj;keimbeuliji;kemabrija;kembridj;kembrija;kempirij;kenburijji;khem bridc;kmbryj;kmbryj  masachwst;qyymbrydg'
+Kuchlagh|PK||30.352|66.940|110|Kuchlak
 Sultānpur|IN||26.258|82.073|110|
-Delhi Cantonment|IN||28.600|77.133|110|
-Firozpur|IN||30.926|74.613|110|
-Bayugan|PH||8.756|125.767|110|
-High Point|US|NC|35.956|-80.005|110|
-Datun|CN||34.809|116.902|110|
-Manchester|US|NH|42.996|-71.455|110|
-Bāneh|IR||35.998|45.885|110|
+Delhi Cantonment|IN||28.600|77.133|110|Delkhi Kantonment;New Cantonment
+Firozpur|IN||30.926|74.613|110|Ferozepore;Ferozepur;Feruzpur
+Bayugan|PH||8.756|125.767|110|Bajugan;City of Bayugan;Dakbayan sa Bayugan;Lungsod ng Bayugan
+High Point|US|NC|35.956|-80.005|110|Khaj Pojnt;hai bo yin te;haipointo;hay bwynt
+Datun|CN||34.809|116.902|110|Ta-t'un
+Manchester|US|NH|42.996|-71.455|110|Derryfield;Harrytown;MHT;Mancester;Mancesteris;Mancestra;Mancestro;Manchehstehr;Manchehster;Manchestur;Mancunium;Mantsester;Namaskeag;Old Harrytown;Tyng's Town;maencheseuteo;mainacestara;mamcestara;man che si te;mancestar;mancestara;manchesuta;manshstr;mantshstr;mnchstr  nywhmpshayr;mnz'str;myanacestara;myancestar
+Bāneh|IR||35.998|45.885|110|Bane;Bani;banh
 Gulshan|BD||23.790|90.410|110|
-Kresek|ID||-6.131|106.380|110|
-Bender|MD||46.832|29.477|110|
-Mbombela|ZA||-25.475|30.969|110|
-Sembawang Estate|SG||1.451|103.829|110|
-Gabès|TN||33.881|10.098|110|
-Orkney|ZA||-26.980|26.673|110|
-Qingnian|CN||36.841|115.711|110|
-Temecula|US|CA|33.494|-117.148|110|
-Lucapa|AO||-8.419|20.745|110|
-Qal‘at Sukkar|IQ||31.863|46.073|110|
-An Nu‘mānīyah|IQ||32.556|45.413|110|
-Kufa|IQ||32.051|44.440|110|
-Ressano Garcia|MZ||-25.443|31.995|110|
-Noyabrsk|RU||63.193|75.437|110|
+Kresek|ID||-6.131|106.380|110|Keresek
+Bender|MD||46.832|29.477|110|Bendary;Bendehr;Bendera;Benderai;Benderi;Bendery;Tighina;Tigina;baindara;bendara;bendeleu;benderu;benideri;bin jie li;bndr;byndr;byndr  maldwwa;tygynh
+Mbombela|ZA||-25.475|30.969|110|NLP;Naspoti;Nel'sprjujt;Nelspreyt;Nelsprojt;Nelspruit;emabombela;mabomabela;mbomabela;mbwmbyla;nei er si pu lei te;nels pirt;nelseupeulu-iteu;nerusupuroito;nlsprwyt;nlspryyt;nylsbrwyt;nylsprwyt
+Sembawang Estate|SG||1.451|103.829|110|Sanbawang;Sembavang Estate;Sembawang;Sembawang Village;Tambuwang
+Gabès|TN||33.881|10.098|110|Abes;GAE;Gabesas;Gabis;Kabis;Nkampes;Qabes;Qabis;Tacapae;Tacape;gabesa;gabeseu;gabesi;gabesu;gebasa;jia bei si;ka bæs;qabs;vabs;wlayt qabs
+Orkney|ZA||-26.980|26.673|110|Eastleigh;Orknejskie
+Qingnian|CN||36.841|115.711|110|Lin'cin;Lin-ch'ing;Lin-ch'ing-hsien;Lin-ch'ing-shih;Linqing;Lintsing;Lintsingchow
+Temecula|US|CA|33.494|-117.148|110|Temecula Station;Temekjula;Temekula;te man ku la;temakula;temekyura;tmwkwla  kalyfrnya;tymykwla
+Lucapa|AO||-8.419|20.745|110|LBZ;Lukapa
+Qal‘at Sukkar|IQ||31.863|46.073|110|Kalat Sukkar;Qal'a Sikar;Qal'at Sikar;Qal'at es Sikkar
+An Nu‘mānīyah|IQ||32.556|45.413|110|Al Bughaylah;Baghailah;Baghela;Bghailah;Bogheileh;Bogheili;Bughaila;Bughaylah;Ehn-Nuumanija;N'amaniya;Na'amiya
+Kufa|IQ||32.051|44.440|110|Al Kufa;Al-Kufah;Cufa;Ehl'-Kufa;Koefa;Koufa;Kufah;Kufe;Qada' al Kufah;alkwfh;alkwft;ku fei;kupa;kupha;kwfh;kwph
+Ressano Garcia|MZ||-25.443|31.995|110|Resano Garcia;Ressano Garkia
+Noyabrsk|RU||63.193|75.437|110|NOJ;Nojabr'sk
 Sengerema|TZ||-2.667|32.650|110|
-Bataysk|RU||47.137|39.757|110|
-Pisa|IT||43.709|10.404|110|
-Linshui|CN||36.425|114.205|110|
-Kamagaya|JP||35.770|140.002|110|
-Sutton Coldfield|GB||52.567|-1.817|110|
-Hailun|CN||47.447|126.925|110|
-Maramag|PH||7.763|125.005|110|
-Kecskemét|HU||46.906|19.691|110|
-Seversk|RU||56.601|84.886|110|
-Ciamis|ID||-7.326|108.353|110|
-Murrieta|US|CA|33.554|-117.214|110|
-Brovary|UA||50.511|30.791|110|
-Santo Antônio de Jesus|BR||-12.969|-39.261|110|
-Lak Si|TH||13.887|100.579|110|
-Wakefield|GB||53.683|-1.498|110|
-Centennial|US|CO|39.579|-104.877|110|
-Shilong|CN||23.114|113.847|110|
-Richmond|US|CA|37.936|-122.348|110|
-Thới Lai|VN||10.065|105.559|110|
-Vilhena|BR||-12.741|-60.146|110|
-Pandit Deen Dayal Upadhyaya Nagar|IN||25.283|83.120|110|
-Didao|CN||45.347|130.837|110|
-Arsuz|TR||36.413|35.890|110|
-Pelabuhanratu|ID||-6.987|106.551|110|
-Marugame|JP||34.283|133.783|110|
-Habikino|JP||34.553|135.591|109|
-Arzamas|RU||55.396|43.838|109|
-Phalaborwa|ZA||-23.943|31.141|109|
-Walthamstow|GB||51.591|-0.021|109|
-Pueblo|US|CO|38.254|-104.609|109|
-Ijebu-Igbo|NG||6.972|3.999|109|
-Sergiyev Posad|RU||56.312|38.139|109|
-Talisay|PH||10.738|122.967|109|
-San Juan|AR||-31.537|-68.526|109|
-Sehore|IN||23.200|77.083|109|
-Jianchang|CN||27.558|116.640|109|
-Hulan|CN||45.893|126.578|109|
-Matagalpa|NI||12.928|-85.919|109|
-Khlong Toei|TH||13.710|100.582|109|
-Leninsk-Kuznetsky|RU||54.657|86.174|109|
-Kamyanets-Podilskyi|UA||48.679|26.585|109|
-Kiryū|JP||36.400|139.333|109|
-Handeni|TZ||-5.433|38.017|109|
-Balombo|AO||-12.354|14.772|109|
-Thunder Bay|CA||48.382|-89.250|109|
-Iwatsuki|JP||35.965|139.696|109|
-Pearland|US|TX|29.564|-95.286|109|
-Dehui|CN||44.537|125.694|109|
-Pangkalanbuun|ID||-2.683|111.626|109|
-Waterbury|US|CT|41.558|-73.052|109|
-Greeley|US|CO|40.423|-104.709|109|
-Boulogne-Billancourt|FR||48.835|2.241|109|
-Warīsān|AE||25.167|55.407|109|
-Kalisz|PL||51.761|18.091|109|
-Baia Mare|RO||47.657|23.568|109|
-Coronel Fabriciano|BR||-19.519|-42.629|109|
-Mascara|DZ||35.397|0.140|109|
+Bataysk|RU||47.137|39.757|110|Bataisk;Batajsk;Gorodovikovsk
+Pisa|IT||43.709|10.404|110|PSA;Pisae;Pise;Piza;Pizo;bi sa;byza;pyzh
+Linshui|CN||36.425|114.205|110|Linshuj
+Kamagaya|JP||35.770|140.002|110|Kamagaja;lianke gu
+Sutton Coldfield|GB||52.567|-1.817|110|Royal Sutton Coldfield;Saton Koldfild;Saton Koldfildas;Satton-Koldfield;Satton-Koldfild;Sutton Magna;cutton koltupi'elt;satana koldaphilda;satn kwldfyld;seoteonkoldeupildeu;suttan kold phild
+Hailun|CN||47.447|126.925|110|Hai-lun-chen;Hai-lun-hsien;Hailun Shi;Hailun Zhen;Khajlun';T'ung-ken;T'ung-ken-ho;Tung-kei
+Maramag|PH||7.763|125.005|110|XMA
+Kecskemét|HU||46.906|19.691|110|Aegopolis;Heteny;Hetenyegyhaza;Kechkemet;Keckemet;Keckemetas;kai qi kai mei te;kchkmyt;kchkymt;kechikemeteu;kechikemeto;khechkhe met;qz'qmt
+Seversk|RU||56.601|84.886|110|Severskas;Sewersk;Sewjersk;Siewiersk;Tomsk-7;sebeleuseukeu;sevuerusuku;swrsk;sywrsk;xie wei er si ke
+Ciamis|ID||-7.326|108.353|110|Chiamis;Kiamis;Tjiamis
+Murrieta|US|CA|33.554|-117.214|110|Mjurijeta;Murieta;Murietta;Murrietta;RBK;marieta;mu lie ta;mwryta  kalyfrnya
+Brovary|UA||50.511|30.791|110|Bravary;Brovarai;Brovari;Brovarı;Browary;beulobali;brwfary;brwwary;bu luo wa li;burovuarui
+Santo Antônio de Jesus|BR||-12.969|-39.261|110|Santo Antonio de Zhesus
+Lak Si|TH||13.887|100.579|110|hlaksi
+Wakefield|GB||53.683|-1.498|110|Uehjkfild;Uejkfijld;Veikfildas;Vejkfild;XWD;ueikufirudo;wei ke fei er de;weikeupildeu;wykfyld
+Centennial|US|CO|39.579|-104.877|110|Sentenial;Sentenijal;Sentennial;sen te ni er;senteniaru;sntnyal  klradw;syntynyal
+Shilong|CN||23.114|113.847|110|Shehlung;Sheklung;Shih-lung;Shilong Zhen;Shilun
+Richmond|US|CA|37.936|-122.348|110|Richmund;Ricmond;Ricmonda;Ricmondas;Ritsmont;Rychmand;li qi meng;li shi man;lichimeondeu;lie zhi wen;ric mand;ricamanda;riccmant;richmxnd;ricmant;ritchimondo;rychmwnd  kalyfrnya;rychmwnd  kalyfwrnya;rytshmwnd;ryz'mwnd
+Thới Lai|VN||10.065|105.559|110|Toi Lai
+Vilhena|BR||-12.741|-60.146|110|BVH;Vilena
+Pandit Deen Dayal Upadhyaya Nagar|IN||25.283|83.120|110|DDU Nagar;Moghal Sarai;Moghulserdai;Mughal Sarai;Mugkhalsarai
+Didao|CN||45.347|130.837|110|Didao Qu;Dongxing;Ti-tao
+Arsuz|TR||36.413|35.890|110|Arsus;Aruz;Kabevli;Kapevli;Rhossus;Ulucinar;Uluçınar
+Pelabuhanratu|ID||-6.987|106.551|110|Palaboehan;Palaboehanratoe;Palabuanratu;Palabuhan;Palabuhanratu;Palakoehanratoe;Pelabuanratu;Pelabukhanratu;Plabuhanratu
+Marugame|JP||34.283|133.783|110|Marugame-chhi;Marukame;Maruqame;malugame si;marwgamh  kagawa;marwghamh;wan gui;wan gui shi
+Habikino|JP||34.553|135.591|109|Habikino-chhi;Khabikino;ha bi ki noa;habikino si;habykynw;yu ye ye;yu ye ye shi
+Arzamas|RU||55.396|43.838|109|Arsamas;Arsamassium;Arzamasas;Arzamass;Arzamasz;a er zha ma si;aleujamaseu;aruzamasu
+Phalaborwa|ZA||-23.943|31.141|109|PHW;Palabora;Palaborva;Pkhalaborva;pa la bo lu wa
+Walthamstow|GB||51.591|-0.021|109|Uoltemstou;Uoltumstou;waltamstw;wo er se mu si tuo
+Pueblo|US|CO|38.254|-104.609|109|Independence;PUB;Puehblo;bwyblw;peblo;phiw bol;pu wei bu luo;puebeullo;pueburo;pwablw  klradw;pyu'eblo;pywblw
+Ijebu-Igbo|NG||6.972|3.999|109|Idzhebu-Igbo
+Sergiyev Posad|RU||56.312|38.139|109|Sergiev Posad;Sergijev Posad;Sergijev Possad;Sergijew Possad;Sergiyev;Sergiyevskiy Posad;Siergijew Posad;Zagorsk
+Talisay|PH||10.738|122.967|109|Dakbanwa sang Talisay;Dakbayan sa Talisay;Lungsod ng Talisay;Talisai;Talisaj;Talisei;Talisej;Taliseja;Talisejus;ta li sa yi;talice;talisaya;talise;tallisai;talysay;tarisai;tha li sey
+San Juan|AR||-31.537|-68.526|109|Ciudad de San Juan;Lalawigan ng San Juan;San Chuanas;San Juan de la Frontera;San Khuan;San Xuan;Sanctus Ioannes a Cuio;UAQ;saina ju'ana;san jwan;san khwan;san khwan  alarjntyn;san khwan  arzhantyn;san-khuani;sana juyana;sanfuan;sanhuan;sani wani;sheng hu an
+Sehore|IN||23.200|77.083|109|Sekhor;cehor;sai huo lei;seho;sehor;shwr;sihora
+Jianchang|CN||27.558|116.640|109|Chien-ch'ang;Jianchang Zhen;Kienchang;Kienchangfu;Nan'chehn;Nan-ch'eng-hsien;Nancheng;Nancheng Xian
+Hulan|CN||45.893|126.578|109|Chu-lan-tschong;Hu-lan-chen;Hu-lan-hsien;Hu-lang-ch'eng;Khulan
+Matagalpa|NI||12.928|-85.919|109|matagalapa;matagarupa;matajalba;myatagalapa
+Khlong Toei|TH||13.710|100.582|109|khlxngtey
+Leninsk-Kuznetsky|RU||54.657|86.174|109|Kuznecko Leninskas;Leninsk Kuznecki;Leninsk Kuznetski;Leninsk Kuzniecki;Leninsk-Koeznetski;Leninsk-Kouznetski;Leninsk-Kusnezki;Leninsk-Kuzneckij;Leninsk-Kuznetki;Leninsk-Kuznetsk;Leninsk-Kuznetskij;Leninsk-Kuznetskiy;Leninska-Kuznecka;Lenjinsk Kuznjecki;lnynsk-kwzntsky;lnynsk-kwzntskyy;lynnsk kwznytsky
+Kamyanets-Podilskyi|UA||48.679|26.585|109|Camenecia;KCP;Kamjanec'-Podil's'kyj;Kam'janec'-Podil's'kij;Kamenec-Podol'skij;Kamenec-Podolski;Kamianets-Podilskyi;Kamieniec Podolski;Kamjanec-Podiljski;Kamjanets-Podilskoi;Kamjanets-Podilskyi;Kamjanets-Podilskyj;Kamjanez-Podilskyj;qmnyz-pwdwlsqy
+Kiryū|JP||36.400|139.333|109|Kiri;Kiriu;Kirju;Kiryu-chhi;gilyu si;kyrw;kyryw  gwnma;tong sheng;tong sheng shi
+Handeni|TZ||-5.433|38.017|109|Khandeni
+Balombo|AO||-12.354|14.772|109|Norton de Matos;Vila Norton de Matos
+Thunder Bay|CA||48.382|-89.250|109|Tander Bej;Tander Bejus;Tundurbej;YQT;sandabei;sang de bei;seondeobei;thandr bay;thandr by
+Iwatsuki|JP||35.965|139.696|109|Ivacuki;yan gui
+Pearland|US|TX|29.564|-95.286|109|Pehrlend;Perland;byrland;pyr lnd  tgzas
+Dehui|CN||44.537|125.694|109|Chang-chia-wan;Dehkhuehj;Te-hui;Te-hui-chen;Tszhantszyavan';Yao-men
+Pangkalanbuun|ID||-2.683|111.626|109|PKN;Pangkalan Bun;Pangkalanboeoen;Soekaboemi;Sukabumi
+Waterbury|US|CT|41.558|-73.052|109|Forest City;The Brass City;Uotrbri;Uoterberi;Vaterbjuri;Voterberi;uotabari;uotaberi;vatarabari;votarabari;watrbry  kntykt;watrbwry;wo te bo li;woteobeli;wwtrbry
+Greeley|US|CO|40.423|-104.709|109|GXY;Greely;Grijli;Grili;ge li li;ghryly;gryly;gryly  klradw;guriri
+Boulogne-Billancourt|FR||48.835|2.241|109|Billancourt;Bononia ad Sequanam;Boulogne;Boulogne e Billancourt;Boulogne-sur-Seine;Bulon Bijankur;Bulona-Bijankura;Bulone-Bijankuras;XBT;bu luo nie-bi yang gu;bullonyubiyangkuleu;buronyu=biyankuru;bwlwn-blankwr;bwlwn-byankwr;bwlwny byankwr
+Warīsān|AE||25.167|55.407|109|Varisan;Warsan;wrsan
+Kalisz|PL||51.761|18.091|109|Kalis;Kalisa;Kalisas;Kalisch;Kalish;ka li shen;kallisi;kalysh;karishu
+Baia Mare|RO||47.657|23.568|109|BAY;Baja Mare;Frauenbach;Nagybanya;Neustadt;Rivulus Dominarum
+Coronel Fabriciano|BR||-19.519|-42.629|109|Koronel-Fabrisianu;Koronelfabrisjanu;koronela phabrisiyano
+Mascara|DZ||35.397|0.140|109|MUW;Maskara;Mu'askar;masakara;maseukala;masikara;masukara;mskrh;mu a si kai er
 Maranguape|BR||-3.891|-38.686|109|
-Uromi|NG||6.700|6.333|109|
-Katumba|TZ||-9.233|33.617|109|
-Móng Cái|VN||21.525|107.966|109|
-Kanpur Cantonment|IN||26.459|80.375|109|
-Komatsu|JP||36.403|136.451|109|
-West Covina|US|CA|34.069|-117.939|108|
-Enterprise|US|NV|36.025|-115.242|108|
-Bānsbāria|IN||22.954|88.401|108|
-Girón|CO||7.068|-73.170|108|
-Baghlān|AF||36.131|68.708|108|
-Muriaé|BR||-21.131|-42.366|108|
-Hanjia|CN||29.295|108.161|108|
-Trincomalee|LK||8.578|81.229|108|
+Uromi|NG||6.700|6.333|109|wu luo mi
+Katumba|TZ||-9.233|33.617|109|Kabumba
+Móng Cái|VN||21.525|107.966|109|Mon Cay;Mon Gay;Mongkaj;Monkai;Wangchieh
+Kanpur Cantonment|IN||26.459|80.375|109|Kanpur Cantt;Kanpur Kantonment
+Komatsu|JP||36.403|136.451|109|KMQ;Komacu;Komatu-chhi;gomasseu si;kwmatsw;kwmatsw  ayshykawa;xiao song;xiao song shi
+West Covina|US|CA|34.069|-117.939|108|Okcidenta Covina;Uehst-Kovina;Vest Kovina;Zapadna Kovina;Zapadnaja Kovina;uesutokobina;vesta kobhina;weseuteukobina;wst kwwyna  kalyfrnya;wst qwbynh;wyst kwfyna;xi ke wen na
+Enterprise|US|NV|36.025|-115.242|108|Ehnterprajz;Enterprajz;antrbrayz;antrprayz  nwada;entapuraizu
+Bānsbāria|IN||22.954|88.401|108|Bansberia
+Girón|CO||7.068|-73.170|108|Khiron
+Baghlān|AF||36.131|68.708|108|Baghlan - bghlan;Baghlan-e Jadid;Baghlin;Baglan;Baglon;Bagolaggo;Sana 'Ati;baghalana;baguran;bghlan;bghlan jdyd
+Muriaé|BR||-21.131|-42.366|108|Muriaeh;Muriahe;Murihe;Murriae;mu li ya ai;muriyaye
+Hanjia|CN||29.295|108.161|108|Han-chia-chen;Hanjia Zhen;Khanczia;P'eng-shui-hsien;Pengshui
+Trincomalee|LK||8.578|81.229|108|TRR;Trikomali;Trikunamalaja;Trincomali;Trinkomale;Trinkomalee;Trinkomali;Trinkomalis;Trinquemalay;Trynkamali;teulingkomalli;ting ke ma li;tirinikwemale;tirukkeanamala;tirukkonamalai;torinkomari;trinakomali;trnkwmaly;trynkwmaly
 Santiago|PH||16.688|121.549|108|
-Taibai|CN||30.825|108.358|108|
-Dagenham|GB||51.550|0.167|108|
-Xuyong|CN||28.170|105.435|108|
-North Charleston|US|SC|32.855|-79.975|108|
-Sohar|OM||24.347|56.709|108|
-Nehe|CN||48.479|124.870|108|
-Abu Gharaq|IQ||32.527|44.344|108|
-Oktyabrsky|RU||54.481|53.471|108|
+Taibai|CN||30.825|108.358|108|Taibai Jiedao
+Dagenham|GB||51.550|0.167|108|Dagenem;da gen lin;daegeoneom;dagenamu;dagnham;dajnham;deganahama
+Xuyong|CN||28.170|105.435|108|Hsu-yung;Hsu-yung-hsien;Sujong;Suyung;Suyung-hsien;Yongning;Yung-ning;Yungninghsien
+North Charleston|US|SC|32.855|-79.975|108|CHS;N. Charleston;Nort Charlston;bei cha er si dun;nosucharusuton;nwrth tsharlstwn
+Sohar|OM||24.347|56.709|108|Al Sohar;As Suhar;OHS;Sahar;Soharas;Sokhar;Suhar;Sukhar;shar;sohaleu;sohara;sohari;soharu;su ha er;wlayt shar
+Nehe|CN||48.479|124.870|108|Bordo;Bordotschan;Na-ho;Ne-ho;Nehkheh;Nekhe;No-ho;No-ho-chen;No-ho-hsien;Po-erh-to;Porto
+Abu Gharaq|IQ||32.527|44.344|108|Abi Gharaq;Abu Gkharak;Nahiyat Abi Gharaq;aby ghrq;nahyt aby ghrq
+Oktyabrsky|RU||54.481|53.471|108|OKT;Oktiabr'skil;Oktjabr'skij;Oktjabrski;Oktyabr'skiy;Oktyabrsk
 Tadpatri|IN||14.908|78.010|108|
-Birnin Kebbi|NG||12.454|4.197|108|
-Santa Cruz|PH||14.281|121.416|108|
-Everett|US|WA|47.979|-122.202|108|
-An Nuhūd|SD||12.700|28.433|108|
-Ŭllyul|KP||38.514|125.190|108|
-Hadera|IL||32.442|34.904|108|
-Rijeka|HR||45.327|14.442|108|
-Douliu|TW||23.709|120.543|108|
-Luis Eduardo Magalhães|BR||-12.091|-45.785|108|
-Catbalogan|PH||11.775|124.886|108|
-College Station|US|TX|30.628|-96.334|108|
-As Salţ|JO||32.039|35.727|108|
-Mishima|JP||35.117|138.917|108|
-Baía Farta|AO||-12.604|13.197|108|
-Jalpāiguri|IN||26.517|88.733|108|
-Jalai Nur|CN||49.450|117.700|108|
-Tajimi|JP||35.317|137.133|108|
-Castelar|AR||-34.651|-58.641|108|
-Pompano Beach|US|FL|26.238|-80.125|108|
-Coronel|CL||-37.034|-73.140|108|
-Bacabal|BR||-4.232|-44.782|108|
+Birnin Kebbi|NG||12.454|4.197|108|biranina kebbi;biranina kebi;birinini kebi;brnn kby;byrnyn kby;byrnyn kyby
+Santa Cruz|PH||14.281|121.416|108|Santa Kruz;santa krwz  lagwna
+Everett|US|WA|47.979|-122.202|108|Ehverett;Everet;Evuret;PAE;ai fu li te;awrt  washyngtn;ayfryt;ebaretto;ebeoles
+An Nuhūd|SD||12.700|28.433|108|Al Nihood;An Nahud;Ehn-Nukhud;Elnihood;En Nachount;En Nahud;En Nahudas;En-Nakhud;Ennahuda;NUD;Nahad;alnhwd;en na hu de;en nahudeu;en nahut;ena na'uda;ena nahuda;nafudo;xen nahad
+Ŭllyul|KP||38.514|125.190|108|Eullyul-eup;Inritsu;Ulljul;Ullyul-up;Unnyul;eunlyul;eunlyul-eub
+Hadera|IL||32.442|34.904|108|Chadera;El Khudeira;Haderah;Hadeyra;Hedora;Hudeira;Khadera;Khederah;hdrh
+Rijeka|HR||45.327|14.442|108|Fiume;Flumen;RJK;Reka;Rieka;Rijeko;Sankt Veit am Flaum;Sankt Veit am Pflaum;Vitipolis
+Douliu|TW||23.709|120.543|108|Douliou;Doulju;GJau Luc;Tau-lak-chhi;Teu-liuk-su;Tou-liou;Tou-liu;Tou-liu-chieh;Yun-lin;Yun-lin-hsien;deoulyu si;dou liu shi;dwlyw;Đấu Lục
+Luis Eduardo Magalhães|BR||-12.091|-45.785|108|Luis Eduardo Magal'jaes
+Catbalogan|PH||11.775|124.886|108|Catbalogan City;Katbalogan;Kota Catbalogan;Lungsod ng Catbalogan;katbalwgan
+College Station|US|TX|30.628|-96.334|108|CLL;Koledz Stejshon;Kolledzh-Stejshen;da xue cheng;kalej stesan;kalj astyshn  tgzas;kallijiseuteisyeon;karejjisuteshon;koleja stesana;kwlyj styshn
+As Salţ|JO||32.039|35.727|108|Al-Salt;Es Salt;Ramoth Gil'ad;Salt;Saltos;alslt
+Mishima|JP||35.117|138.917|108|Misima;Misima-chhi;Misyima;mi chi ma;misima si;myshyma;myshyma  shyzwywka;san dao;san dao shi
+Baía Farta|AO||-12.604|13.197|108|Bahia Farta;Farta
+Jalpāiguri|IN||26.517|88.733|108|Dzhalpajguri;Paiguri
+Jalai Nur|CN||49.450|117.700|108|Cha-lai-no-erh;Chaiainor;Chalainor;Chzhalajnor;Chzhalaynor;Dalainur;Dalaynur;Zhalai Nuo'er
+Tajimi|JP||35.317|137.133|108|Tadimi;Tadzimi;Tajima;Tajumi;Tazimi;Tazimi-chhi;Tađimi;dajimi si;duo zhi jian;duo zhi jian shi;tajymy ghyfw;tajymy  gyfw
+Castelar|AR||-34.651|-58.641|108|Kastehlar;Kastelar;Kastelara;Kastelaras;ka si te la er;kaseutela;kastellar;kastlar;kastylar;kasuteraru;kyastalar;kyastela
+Pompano Beach|US|FL|26.238|-80.125|108|PPM;Pompano;Pompano Bich;Pompano Bits;Pompano Bycas;Pompanobica;bwmbanw syty;pampan bic;pampano bica;pang pa nuo bi qi;pompano bic;pompano pic;pompanobichi;ponpanobichi;pwmpanw bych  flwryda;pwmpnw byz';pxm pa no bich
+Coronel|CL||-37.034|-73.140|108|Koronel;ke luo nei er;koroneru;kwrwnl
+Bacabal|BR||-4.232|-44.782|108|Bakabal
 Novo Gama|BR||-16.059|-48.039|108|
-Dusit|TH||13.777|100.520|108|
-Pishin|PK||30.582|66.994|108|
-Mandurah|AU||-32.527|115.722|108|
-Basingstoke|GB||51.262|-1.087|108|
-Bandırma|TR||40.352|27.977|108|Bandirma
-Maidstone|GB||51.267|0.517|108|
-Tieli|CN||46.975|128.048|108|
-Umm Qaşr|IQ||30.036|47.920|108|
-Butterworth|MY||5.399|100.364|108|
-Shaping|CN||22.770|112.958|108|
-Labé|GN||11.318|-12.283|108|
-Chālūs|IR||36.655|51.420|107|
-Koszalin|PL||54.194|16.172|107|
-Bolzano|IT||46.491|11.340|107|
-South Fulton|US|GA|33.593|-84.673|107|
-Ubá|BR||-21.120|-42.943|107|
+Dusit|TH||13.777|100.520|108|Amphoe Dusit
+Pishin|PK||30.582|66.994|108|pshy
+Mandurah|AU||-32.527|115.722|108|Mandujura;Mandura;Mandzhera;madura;man du la;manduraha;mandwrah;manidurahi;manjura;mndwra;mondurahi;myanduraha
+Basingstoke|GB||51.262|-1.087|108|Behjsingstok;Beizin'nkstoouk;Beizingstokas;Bejsingstok;Bejzingstouk;XQB;basingstok;basinstoka;basyngstwk;basynjstwk;bei xin si tuo ke;beijingusutoku;beisingseutokeu;besingastoka;besingstok;byysyngstwq;byzynqastwk;pacinstak
+Bandırma|TR||40.352|27.977|108|Bandirma;BDM;Banderma;Bandurma;Bandyrma;Panderma;Panormos;Panormus
+Maidstone|GB||51.267|0.517|108|Meintstooun;Mejdston;Mejdstoun;medosuton;mei de si tong;meideuseuton;mydnstwn
+Tieli|CN||46.975|128.048|108|T'ieh-li;T'ieh-li-chen;T'ieh-li-hsien;T'ieh-shan-pao;Teli;Tieli Shi;Tieli Zhen
+Umm Qaşr|IQ||30.036|47.920|108|Omolgasr;Um Kasr;Umm-Kasr;am qsr
+Butterworth|MY||5.399|100.364|108|BWH;Batervortas;Battervort;bat te xrweirth;batawasu;batrwwrt;bei hai;bei hai bin cheng;beoteowoseu;kolappurai
+Shaping|CN||22.770|112.958|108|Gaohe;Hao-shan;Kao-hao;Kao-ho;Sha-p'ing-chen;Sha-p'ing-hsu;Shapin;Shaping Jiedao
+Labé|GN||11.318|-12.283|108|LEK;Laba
+Chālūs|IR||36.655|51.420|107|chalws
+Koszalin|PL||54.194|16.172|107|Kashalin;Kezlin;Koeslin;Kosalina;Kosalinas;Koshalin;Koslin;Koszaleno;OSZ;Scurgum;ke sha lin;kosharin;kosyallin;kshalyn;kx chalin
+Bolzano|IT||46.491|11.340|107|BZO;Bal'cana;Bauzanum;Bocen;Bocenas;Boceno;Bol'cano;Bolzan;Bolzanu;Bozen;Bozen-Bolzano;Bozn;Bulsaun;Buzzanu;Mpoltzano;bo er cha nuo;borutsuano;bwlznw
+South Fulton|US|GA|33.593|-84.673|107|Saut Fulton
+Ubá|BR||-21.120|-42.943|107|wu ba
 Sherpur|BD||25.019|90.018|107|
-Obninsk|RU||55.110|36.612|107|
-Girardot City|CO||4.301|-74.808|107|
-Koblenz|DE||50.354|7.579|107|
-Itaperuna|BR||-21.205|-41.888|107|
-Siegen|DE||50.875|8.024|107|
-Mangalagiri|IN||16.431|80.568|107|
+Obninsk|RU||55.110|36.612|107|Obninskas;ao bu ning si ke;awbnynsk;obeuninseukeu;obuninsuku
+Girardot City|CO||4.301|-74.808|107|GIR;Girardot;Zhirardo
+Koblenz|DE||50.354|7.579|107|Coblenca;Coblence;Coblentz;Coblenz;Coblenza;Confluentes;Koblenc;Koblencas;Koblenci;Koblencja;Koblenco;Koblentza;Komplents;ZNV;ke bu lun ci;kobeullencheu;koburentsu;kwblns;kwblnts;kwblnz;qwblnz
+Itaperuna|BR||-21.205|-41.888|107|ITP;xi tapi ru na;yi ta pei lu na
+Siegen|DE||50.875|8.024|107|SGE;Zigen;jigen
+Mangalagiri|IN||16.431|80.568|107|mang ge a la ji li;mankalakiri
 Taquara|BR||-22.926|-43.380|107|
-Thohoyandou|ZA||-22.946|30.485|107|
-As Suwayq|OM||23.849|57.439|107|
-Norwalk|US|CA|33.902|-118.082|107|
-Yên Vinh|VN||18.667|105.667|107|
-Mitrovicë|XK||42.883|20.867|107|
-Yevpatoriya|UA||45.201|33.367|107|
+Thohoyandou|ZA||-22.946|30.485|107|THY;Tkhokhojandou;suo he yan du
+As Suwayq|OM||23.849|57.439|107|As Suwaiq;Suvejk;Suwaik;Suwayq;alswyq
+Norwalk|US|CA|33.902|-118.082|107|Corvallis;Naruolk;Norgouok;Noruok;Noruolk;Norvok;Norvolk;Norvolka;Norvolkas;nara'oyaka;naravaka;narvak;noravoka;norvak;norvelk;nouoku;nowokeu;nuo wo ke;nwrwak  kalyfrnya;nwrwak  kylyfwrnya;nwrwalk;nwrwalk  kalyfwrnya;nwrwwq;nxr wxlkh
+Yên Vinh|VN||18.667|105.667|107|En Vinkh
+Mitrovicë|XK||42.883|20.867|107|Kosovska Mitrovica;Mitrovica;mitirovice;mitorovuitsue;mitrobhice;mytrwfytsa;mytrwwychh;mytrwwytsa
+Yevpatoriya|UA||45.201|33.367|107|Eupatoria;Eupatorio;Eupatoriya;Evpatorija;Evpatorya;Ewpatoria;Jevpatorija;Jewpatorija;Kezlev;Yevpatoria;ieupatoriya;ybptwryh
 Pati|ID||-6.756|111.038|107|
-Elista|RU||46.308|44.255|107|
-Dera Murad Jamali|PK||28.547|68.223|107|
-Taungoo|MM||18.943|96.434|107|
-Bedford|GB||52.135|-0.466|107|
+Elista|RU||46.308|44.255|107|ESL;Ehlista;Ehlst;Elist;Eliszta;Elst;Stepnoi;Stepnoy;ai li si ta;alsta;alysta;aylysta;elisata;erisuta;yelliseuta
+Dera Murad Jamali|PK||28.547|68.223|107|Dera-Murad-Dzhamali;Temple Dera
+Taungoo|MM||18.943|96.434|107|Taung-ngu;Taungu;Toungoo;txng xu
+Bedford|GB||52.135|-0.466|107|Bedfordia;XQD;bdfwrd  anglstan;bedeupeodeu;bydfwrd
 Bagong Silangan|PH||14.706|121.108|107|
-Kangnyŏng|KP||37.907|125.510|107|
-Catia La Mar|VE||10.605|-67.032|107|
-Boulder|US|CO|40.015|-105.271|107|
-Anning|CN||24.923|102.485|107|
-Ituiutaba|BR||-18.974|-49.462|107|
-Rayong|TH||12.681|101.258|107|
-Sirte|LY||31.209|16.589|107|
-Kotri|PK||25.366|68.308|107|
-Cherëmushki|RU||55.665|37.561|107|
-Broken Arrow|US|OK|36.053|-95.791|107|
-Daly City|US|CA|37.706|-122.462|107|
-Cikarang|ID||-6.261|107.153|106|
-Arlit|NE||18.737|7.385|106|
-Bahārestān|IR||32.488|51.773|106|
-Ba Đồn|VN||17.754|106.424|106|Ba GJon
-Ranebennur|IN||14.622|75.630|106|
-Longjiang|CN||47.336|123.196|106|
-Hwado|KR||37.653|127.308|106|
-Buhe|CN||30.288|112.230|106|
-Hammamet|TN||36.400|10.617|106|
+Kangnyŏng|KP||37.907|125.510|107|Kangnjong;Kangnyong-ni;Kangnyong-up;Kangyong-ni;Kannyon;Korei-ri;ganglyeong
+Catia La Mar|VE||10.605|-67.032|107|Catia de la Mar;Katija-La-Mar
+Boulder|US|CO|40.015|-105.271|107|Bolder;Bouldur;WBU;ba'uldara;bo de;boldara;bolde xr;boldeo;boruda;bwldr;bwldr  klradw
+Anning|CN||24.923|102.485|107|Annin;Anning Shi;Anning-chow;lian ran;lian ran zhen
+Ituiutaba|BR||-18.974|-49.462|107|Itijutaba;Ituyutaba;yi tu you ta ba
+Rayong|TH||12.681|101.258|107|Rajong;Rayaung;Rayohng;layong;luo yong shi;ra'i'onga;rayam;rayon;rayonga;raywng;raywnj;rayxng;thesbal nkhr rayxng
+Sirte|LY||31.209|16.589|107|Gasr Zaafran;Macomades-Euphranta;Qasr Sirt;Qasr Za'faran;SRX;Sert;Siirtee;Sirt;Sirta;Sirto;Surt;Surtaen;Surtas;Surtiaen;Surtiän;Surtän;Syrta;Syrte;Syrti;Szurt;Vilojati Surt;sileute;sirate;sirite;srt;su er te;su te;surti;suruto;syrt
+Kotri|PK||25.366|68.308|107|Koti
+Cherëmushki|RU||55.665|37.561|107|Cherjomushki
+Broken Arrow|US|OK|36.053|-95.791|107|Broken Arou;Broken-Ehrrou;Broken-Errov;Broukehn Arrou;beulokeun-aelo;brwkn arw;brwkn arww  aklahma;burokun'aro
+Daly City|US|CA|37.706|-122.462|107|Dalyurbo;Dejli Siti;Lungsod ng Daly;Thanh pho Daly;dai li cheng;daly syty;deillisiti;deirishiti;deli siti;dyly syty  kalyfrnya
+Cikarang|ID||-6.261|107.153|106|Chikarang;Kikarang;Tjikarang
+Arlit|NE||18.737|7.385|106|Arhli;Arli;Arlitas;RLT;a er li te;aleulliteu;aritto;arlyt
+Bahārestān|IR||32.488|51.773|106|Bahristan;Bekharestan;bharstan
+Ba Đồn|VN||17.754|106.424|106|Ba GJon;Ba Don;Ba Zon;Quang Trach
+Ranebennur|IN||14.622|75.630|106|Ranebennuru;Raneebennur;Ranibennur;Renibennur
+Longjiang|CN||47.336|123.196|106|Chu-chia-k'an;Chukiakan;Lonczjan;Longjiang Xian;Longjiang Zhen;Lung-chiang;Lung-chiang-chen;T'u-erh-ch'ih-ha
+Hwado|KR||37.653|127.308|106|Khvado
+Buhe|CN||30.288|112.230|106|Buhe Zhen;Bukheh;Pu-ho
+Hammamet|TN||36.400|10.617|106|Al Hammamat;Hamametas;Khamamet;Khammamet;alhmamat;ha ma ma te;hammameteu;hanmametto;hmamat  tywns
 Pindiga|NG||9.984|10.952|106|
-Berdyansk|UA||46.756|36.788|106|
-Toufen|TW||24.688|120.909|106|
-Mīāneh|IR||37.421|47.715|106|
-Dakhla|EH||23.685|-15.958|106|
-Paniqui|PH||15.669|120.581|106|
-Novotroitsk|RU||51.201|58.313|106|
-Bergisch Gladbach|DE||50.986|7.133|106|
+Berdyansk|UA||46.756|36.788|106|Berdiansca;Berdiansk;Berdjans'k;ERD;Kutur-Ogly;Novo-Nogaisk;Osipenko;berujanshiku
+Toufen|TW||24.688|120.909|106|T'ou-fen-chen;T'ou-fen-chuang;Toufen Township;tou fen shi;tou fen zhen
+Mīāneh|IR||37.421|47.715|106|Meyaneh;Miane;Miyaneh;myanh
+Dakhla|EH||23.685|-15.958|106|Ad - Dakhla;Dajla;Dakhlah;Factoria Villa Cisneros;VIL;Villa Cisneras;Villa Cisneros;aldakhlt;dakhlh
+Paniqui|PH||15.669|120.581|106|Paniki
+Novotroitsk|RU||51.201|58.313|106|Navatroick;Novo-Troitskiy;Novotroic'k;Novotroickas;Novotroitc;Novotroytsk;Nowotroick;Nowotroizk;nwfwtrwytsk;nwwtrwyytsk;nwwwtrwysk;xin te luo yi ci ke
+Bergisch Gladbach|DE||50.986|7.133|106|Bergish Gladbakh;Jlaebbisch;Jläbbisch;ZCG
 Rangamati|BD||22.643|92.192|106|
-Alchevsk|UA||48.469|38.797|106|
-Sơn La|VN||21.326|103.919|106|
-Mingachevir|AZ||40.764|47.062|106|
-Legnica|PL||51.210|16.162|106|
-Drammen|NO||59.744|10.204|106|
+Alchevsk|UA||48.469|38.797|106|Alcevsk;Alchevskoe;Alcsevszk;Kommunarsk;Voroshilovsk;Woroschilowsk;aruchefusuku
+Sơn La|VN||21.326|103.919|106|SQH;Son La Chau;Son Lu;Thanh Pho Son La;sana la;shan luo shi;sona la;soni la;sonra;swn la
+Mingachevir|AZ||40.764|47.062|106|Mengechaur;Min'nkatsebir;Mingacevir;Mingaecevir;Mingechaur;Mingechaurges;Mingeczaur;Mingelchaur;Mingǝçevir;migacevira;ming gai qia wu er;mingacebhira;mingacevira;mingachevuiru;minigaceviri;mnjachwyr;mynghashwyr;mynjachwyr;mynjchwyr
+Legnica|PL||51.210|16.162|106|Legnicja;Lehnice;Liegnitz;Lignica;Lignitium;Ljagnica;lai ge ni cha;legeunicha;lghnytsa;lgnytsa;lgnyzh;regunitsua
+Drammen|NO||59.744|10.204|106|Dramen;Dramenas;Dramens;Kommun Drammen;Ntramen;XND;de la men;deulammen;dirameni;doranmen;dramana;dramena;dramn
 Pare|ID||-7.768|112.198|106|
 Tokoza|ZA||-26.360|28.129|106|
-Balsas|BR||-7.532|-46.036|106|
-Sydney|CA||46.135|-60.183|106|
-Derbent|RU||42.066|48.288|106|
-Xinghua|CN||32.939|119.834|106|
-Khurja|IN||28.254|77.855|106|
-Mati|PH||6.955|126.217|106|
-Arjawinangun|ID||-6.645|108.410|106|
-Le Plateau-Mont-Royal|CA||45.528|-73.581|106|
-Funchal|PT||32.666|-16.925|106|
-Kishanganj|IN||26.102|87.955|106|
-Yautepec|MX||18.882|-99.067|106|
-Jataí|BR||-17.879|-51.722|106|
+Balsas|BR||-7.532|-46.036|106|BSS;Sant' Antonio de Balsas;Santo Antonio de Balsas
+Sydney|CA||46.135|-60.183|106|Baile Shidni;Shidni;Sidnef;Sidneja;Sidnejus;Sidney;Sidni;Sydney i Nova Scotia;YQY;citni;shidoni;sidani;sideuni;sidnei;sidniy;sydny;sydny. nwa askwshya;xi ni
+Derbent|RU||42.066|48.288|106|Cali;Chjali;Darband;Darbant;Derbend;Derbenta;Derbentas;Derbente;Derbentum;Dzerbent;K'vevar;Temyrkualeh;Terpent;deleubenteu;derubento;drbnd;drbnt;jie er bin te
+Xinghua|CN||32.939|119.834|106|Hsin-hsing;Hsing-hua;Hsing-hua-ch'eng;Hsing-hua-hsien;Sinkhua;Xinxing;Zhaoyang
+Khurja|IN||28.254|77.855|106|Khurga;khuraja;ku er gu;kurja nakaram
+Mati|PH||6.955|126.217|106|Kota Mati;MXI;Mati City;ma di;maty  dawayw shrqy
+Arjawinangun|ID||-6.645|108.410|106|Ardjawinangoen;Ardjawinangoen-Koelan;Ardjawinangun;Arjavinangun
+Le Plateau-Mont-Royal|CA||45.528|-73.581|106|Le Plateau-Mont-Rojal
+Funchal|PT||32.666|-16.925|106|FNC;Funsala;Funsalis;Funshal;Phountsal;feng sha er;fnchal  prtgal;fnchl;fung chal;funsharu;fwnchal;fwnshal;phanasala;phucala;phuncala;phunkala;punshali;punsyal;pwnsl
+Kishanganj|IN||26.102|87.955|106|Kishanganij;Kishanganj Bazar
+Yautepec|MX||18.882|-99.067|106|Jautepek;Yautepec de Zaragoza
+Jataí|BR||-17.879|-51.722|106|JTI;Jatahy;Zhatai
 Azare|NG||11.675|10.191|106|
-Nantou|TW||23.916|120.664|106|
-Ipojuca|BR||-8.399|-35.064|106|
-Lahad Datu|MY||5.023|118.329|106|
+Nantou|TW||23.916|120.664|106|Lam-tau-chhi;Nam GJau;Nam Đầu;Nam-theu-su;Nan-t'ou-chieh;Nan-t'ou-hsien;Nan-t'ou-shih;Nan-tchou;Nantou City;Nantou by;Nantow;nan tou shi;nanteou si;nantw
+Ipojuca|BR||-8.399|-35.064|106|Ipozhuka;Pojuca
+Lahad Datu|MY||5.023|118.329|106|LDU;Lahad Datu Town;Lakhad-Datu;lakat tattu;na du;rahadatou
 Subulussalam|ID||2.662|97.883|106|
-Paragominas|BR||-2.996|-47.355|106|
+Paragominas|BR||-2.996|-47.355|106|JPE
 Bukama|CD||-9.204|25.855|106|
-Ponnāni|IN||10.767|75.925|106|
+Ponnāni|IN||10.767|75.925|106|Ponani
 Tanza|PH||14.675|120.939|106|
-Inzai|JP||35.835|140.164|105|
-Bhairab Bāzār|BD||24.052|90.976|105|
-Hindaun|IN||26.734|77.035|105|
-Jamālpur|IN||25.313|86.489|105|
-Abū Tīj|EG||27.045|31.318|105|
-Coatepeque|GT||14.704|-91.864|105|
-Baraki|DZ||36.667|3.096|105|
-Robāţ Karīm|IR||35.485|51.083|105|
-'Ākra|IQ||36.734|43.880|105|
-Sandy Springs|US|GA|33.924|-84.379|105|
-Burbank|US|CA|34.181|-118.309|105|
-Taling Chan|TH||13.777|100.457|105|
-San Justo|AR||-34.681|-58.564|105|
-Hòa Bình|VN||20.817|105.338|105|
-Saint-Paul|RE||-21.010|55.271|105|
-Ourense|ES||42.337|-7.864|105|
-Nāgaur|IN||27.202|73.734|105|
+Inzai|JP||35.835|140.164|105|Indzaj;Inzai-chhi;anzay;anzayy  chyba;aynzay  chyba;injai si;xin si;yin xi;yin xi shi
+Bhairab Bāzār|BD||24.052|90.976|105|Bhairab;Bhairab Town;Bkhajrab;bhairaba bajara
+Hindaun|IN||26.734|77.035|105|Hindaun City;Khindaun;hinda'una;hindauna siti;hindaunanagaram;hindona;xin dao en
+Jamālpur|IN||25.313|86.489|105|Dzhamalpur
+Abū Tīj|EG||27.045|31.318|105|Abu Tig;Abu Tik;Apotheke;abw tyj
+Coatepeque|GT||14.704|-91.864|105|CTF;Coatepec;Koatepeke;ke a te pei ke
+Baraki|DZ||36.667|3.096|105|braqy
+Robāţ Karīm|IR||35.485|51.083|105|Rebate-Kerim;Shahriar;Shahryar;rbat krym
+'Ākra|IQ||36.734|43.880|105|Biuk;Biyuk;Byok;bywk
+Sandy Springs|US|GA|33.924|-84.379|105|Burdal;Sandi-Springs;Sendi Springs;sandisupuringusu;sandy sbrynghz;sang di si pu lin si;sndy aspryng  jwrjya;syandi springas
+Burbank|US|CA|34.181|-118.309|105|Brbank;BUR;Berbank;Berbanka;Berbankas;Bermpan'k;babanku;barbyanka;beobaengkeu;bo ban ke;brbnk;brbnk  kalyfrnya;brbnq;brbynk  kylyfwrnya
+Taling Chan|TH||13.777|100.457|105|Amphoe Taling Chan;Tahng Jan;tlingchan
+San Justo|AR||-34.681|-58.564|105|San-Khusto;saim jasato;saina justo;san khwstw;sana justo;sanfusuto;sn khwstw
+Hòa Bình|VN||20.817|105.338|105|Hao Binh;Hoa Bin;Khoabin';Thanh Pho Hoa Binh
+Saint-Paul|RE||-21.010|55.271|105|Sen-Pol'
+Ourense|ES||42.337|-7.864|105|OUQ;Orance;Orense;Orenso;Ovrense
+Nāgaur|IN||27.202|73.734|105|Nagaur Marwar
 Riacho Fundo II|BR||-15.898|-48.047|105|
-Green Bay|US|WI|44.519|-88.020|105|
-Mityana|UG||0.417|32.023|105|
-Jizan|SA||16.889|42.551|105|
-Texcoco de Mora|MX||19.514|-98.882|105|
-Bang Bon|TH||13.662|100.396|105|
-Nikopol|UA||47.568|34.391|105|
-Santa Maria|US|CA|34.953|-120.436|105|
-San Francisco De Borja|PE||-12.089|-76.999|105|
-Yidu|CN||36.771|118.425|105|
-Nancy|FR||48.684|6.185|105|
-Kuala Krai|MY||5.531|102.199|105|
-Zhonghe|CN||28.450|108.989|105|
-Puyang Chengguanzhen|CN||35.706|115.028|105|
-Ikeda|JP||34.822|135.430|105|
-Waterloo|CA||43.467|-80.516|105|
+Green Bay|US|WI|44.519|-88.020|105|GRB;Grijn Bej;Grin Bej;Grin Bejus;Grin Bey;Nkrin Bei;ge lin bei;geulinbei;ghryn bay;grin-bei;grina be;gryn byy;gurinbei;kri nbey
+Mityana|UG||0.417|32.023|105|Mit'jana;Mitiyana
+Jizan|SA||16.889|42.551|105|Cizan;Cızan;Djayzan;Djazan;Dzhizan;GIZ;Gazan;Gizan;JAZ;Jaizan;Jazan;Jezan;Jizon;Qizan;jijana;jizana;jizani;jyzan
+Texcoco de Mora|MX||19.514|-98.882|105|Teksoko;Texcoco;Tezcoco;tesukoko
+Bang Bon|TH||13.662|100.396|105|bang bxn
+Nikopol|UA||47.568|34.391|105|Mikitin Rig;Mikitins'ka Sich;Mikopil';Mykopil;Mykytyn Rih;Mykytynska Sich;Nicopoli;Nikopil';Nikopolis;Nikopolj;Nyikopol;Nykopil;Slov'iansk;Slov'jans'k;Slov'yansk;nikopori
+Santa Maria|US|CA|34.953|-120.436|105|Central City;Central Valley;Grangeville;SMX;Santa Marija;Santa-Mariya;Santa-Maryja;canta mariya;saentamalia;santa marya;santa marya  kalyfrnya;santa marya  kalyfwrnya;santa marya  kylyfwrnya;sheng ma li ya;snth mryh;syanta mariya
+San Francisco De Borja|PE||-12.089|-76.999|105|San Frankisko De Borkha
+Yidu|CN||36.771|118.425|105|Czidu
+Nancy|FR||48.684|6.185|105|ETZ;Nanceium;Nancio;Nansi;Nansy;Nanzeg;Nanzig;nan xi;nanshi
+Kuala Krai|MY||5.531|102.199|105|Kuala Kerai;Kuala Krail;Kuala Lebir
+Zhonghe|CN||28.450|108.989|105|Hsiu-shan;Hsiu-shan-hsien;Siushan;Siushan-hsien;Zhonghe Zhen;Zhunkhe
+Puyang Chengguanzhen|CN||35.706|115.028|105|K'ai-chou;Kaichow;P'u-yang-hsien;Pujang Chehnguan'zhen;Puyan';Puyang
+Ikeda|JP||34.822|135.430|105|chi tian;chi tian shi
+Waterloo|CA||43.467|-80.516|105|Uoterlu;Vaterloo;Voterlu;YKF;hua tie lu;uotaru;watrlw;watrlw  antaryw;woteollu
 Ambala Sadar|IN||30.335|76.863|105|
-Chinautla|GT||14.703|-90.500|105|
-Salzgitter|DE||52.157|10.415|105|
+Chinautla|GT||14.703|-90.500|105|Chignautla;Santa Cruz de Chinautla
+Salzgitter|DE||52.157|10.415|105|ZPU;Zal'cgitehr;Zal'cgitter;Zalcgiter;Zalcgiteris;jalcheugiteo;sa er ci ji te;zaltsghytr;zaltsgytr;zarutsugitta
 Ville-Marie|CA||45.499|-73.570|105|
-Bhiwadi|IN||28.210|76.861|105|
-Būndi|IN||25.439|75.637|105|
-Miryalaguda|IN||16.872|79.562|105|
-Daxing|CN||39.740|116.327|105|
-Assis|BR||-22.662|-50.412|105|
-Santa Cruz do Capibaribe|BR||-7.957|-36.205|105|
-Yezhou|CN||30.604|109.723|105|
-Hidalgo del Parral|MX||26.930|-105.666|105|
-Saijō|JP||33.917|133.183|105|
-Jena|DE||50.929|11.590|105|
-Wichita Falls|US|TX|33.914|-98.493|105|
-Brantford|CA||43.133|-80.266|105|
-Gera|DE||50.880|12.082|105|
-Tuyên Quang|VN||21.824|105.214|105|
-Al Fāw|IQ||29.974|48.473|105|
-Angoche|MZ||-16.233|39.909|105|
+Bhiwadi|IN||28.210|76.861|105|Bhivadi;Bkhiuadi;bhiraadi;bhivari;bhywady;bi wa di;bywady;pivati
+Būndi|IN||25.439|75.637|105|Bundi City
+Miryalaguda|IN||16.872|79.562|105|Mir'jalaguda;Mirialguda;Miriyalguda;Miryalguda
+Daxing|CN||39.740|116.327|105|Dasin;Huang-ts'un;Huang-ts'un-chen;Huangcun;Ta-hsing;Ta-hsing-hsien
+Assis|BR||-22.662|-50.412|105|AIF;Assis Sao Paulo;Assis  SP;Assiz
+Santa Cruz do Capibaribe|BR||-7.957|-36.205|105|Capibaribe;Santa Cruz
+Yezhou|CN||30.604|109.723|105|Chien-shih;Chien-shih-hsien;Ezhou;Jianshi;Jianshi Xian;Kien-shih;Kienshih-hsien
+Hidalgo del Parral|MX||26.930|-105.666|105|Paral;Parral;pa la er;paral  chyywaywa
+Saijō|JP||33.917|133.183|105|Saidyo;Saidzo;Saizyo;Saizyo-chhi;Sajdzh'o;Sajdzjo;saijo si;sajyw;sayjw  ahymh;xi tiao;xi tiao shi
+Jena|DE||50.929|11.590|105|Ena;Iena;Jena (Thueringen);ZJS;jyna;ye na;yna;yyna;yynh
+Wichita Falls|US|TX|33.914|-98.493|105|SPS;Uichito Fols;Vichita Fols;uichitaforuzu;vicita pholsa;wei qi tuo fu er si;wichitopolseu;wychyta falz  tgzas;wytshyta fwlz
+Brantford|CA||43.133|-80.266|105|Brantfordas;XFV;beulaenteupeodeu;brantfwrd;brntfwrd  antaryw;bu lan te fu de;burantofodo
+Gera|DE||50.880|12.082|105|Gerapolis;ZGA;ge la;gra;gyra
+Tuyên Quang|VN||21.824|105.214|105|Thanh Pho Tuyen Quang;Tujen Kuang;Tuyen Kang;Tuyen Kwang;touienkuan;tu'ena ku'anga;tuyena koyam;tuyena kvanga;tuyin kwang;twyyn kwang;twyyn kwanj
+Al Fāw|IQ||29.974|48.473|105|Al'-Fau;Fao;Fao Terminal;Fava
+Angoche|MZ||-16.233|39.909|105|ANO;An'nkotse;Antonio Enes;Antonio Engs;Antonio Ennes;Vila de Antonio Enes;an ge xie;anghwtshy;angoshe;angwsh  mwzambyk;anjwtshy
 Depok|ID||-7.763|110.432|105|
-Toride|JP||35.900|140.083|105|
-Mostar|BA||43.343|17.808|105|
-Mazyr|BY||52.042|29.216|105|
-Kamloops|CA||50.666|-120.319|104|
+Toride|JP||35.900|140.083|105|Toride-chhi;Torite;dolide si;qu shou;qu shou shi;thoa ridea;twrydh;twrydh  aybaraky
+Mostar|BA||43.343|17.808|105|Mandetrium;Mostara;Mostaras;Mostari;OMO;mo si ta er;mosatara;moseutaleu;mositari;mosutaru;mwstar;mwstr
+Mazyr|BY||52.042|29.216|105|Masyr;Mazir;Mazira;Mozir;Mozyr;Mozyrius;Mozyrz;majileu;mazuiru;mo ji li;moziri
+Kamloops|CA||50.666|-120.319|104|Kamlups;YKA;kaimalupasa;kamlwbs;kamlwps;kamurupusu;kan lu pu si
 Mazabuka|ZM||-15.856|27.748|104|
-Lakeland|US|FL|28.039|-81.950|104|
-Zhezqazghan|KZ||47.794|67.706|104|
-Pailou|CN||30.796|108.386|104|
-Lo Prado|CL||-33.444|-70.726|104|
-Tizi Ouzou|DZ||36.712|4.046|104|
-Pulandian|CN||39.395|121.967|104|
-Helsingborg|SE||56.047|12.694|104|
-Abreu e Lima|BR||-7.912|-34.903|104|
-Kot Addu|PK||30.469|70.967|104|
-Bouaflé|CI||6.990|-5.744|104|
-Kara|TG||9.551|1.186|104|
-Clovis|US|CA|36.825|-119.703|104|
-Kafue|ZM||-15.769|28.181|104|
-Campo Mourão|BR||-24.043|-52.379|104|
-Salaqi|CN||40.541|110.511|104|
-Kalulushi|ZM||-12.842|28.095|104|
-Lewisville|US|TX|33.046|-96.994|104|
-Oued Zem|MA||32.863|-6.574|104|
-Weldiya|ET||11.828|39.592|104|
-Soyībug|IN||34.077|74.706|104|
-Kiselëvsk|RU||53.990|86.662|104|
-Jishu|CN||44.317|126.800|104|
-El Kelaa des Srarhna|MA||32.051|-7.411|104|
-Séguéla|CI||7.961|-6.673|104|
-Ourinhos|BR||-22.979|-49.871|104|
-Totonicapán|GT||14.912|-91.361|104|
-Ad-Damir|SD||17.599|33.972|104|
-Jagtiāl|IN||18.795|78.917|104|
-Woking|GB||51.319|-0.559|104|
-Roorkee|IN||29.866|77.891|104|
-Edéa|CM||3.800|10.133|104|
-Yuxi|CN||24.355|102.542|104|
-Lincoln|GB||53.227|-0.538|104|
+Lakeland|US|FL|28.039|-81.950|104|LAL;Lehjklehnd;Leiklandas;Leiklande;Leiklant;Lejkland;Lejklend;Leyklend;lai ke lan;leikeullaendeu;lek lyand;lekalainda;lekalamda;lekalenda;lekalyanda;leklent;lykland;lyyqlnd;reikurando
+Zhezqazghan|KZ||47.794|67.706|104|Bol'shoy Dzhezkazgan;DZN;Dzhezkazgan;Jez-Kazgan;Jezgazgan;Jezqazg'on;Jezqazgan;Schesqasghan;Zhezkazgan;jejakajagana;jezukazugan;jhezakazagana;jhezakazaghana;jyz qazghan
+Pailou|CN||30.796|108.386|104|Pailou Jiedao
+Lo Prado|CL||-33.444|-70.726|104|lopeulado;luo pu la duo
+Tizi Ouzou|DZ||36.712|4.046|104|QZI;Tizi Uzou;Tizi Uzu;Tizi Wuzu;ti ji wu zu;tiji o'uju;tiji uju;tizi ozu;tyzy wzw
+Pulandian|CN||39.395|121.967|104|Adams;Hou-lung-fang;Hsin-chin;Huranten;P'u-lan-tien;P'u-lan-tien-chen;Po-lan-te;Pulan'djan';Xinjin
+Helsingborg|SE||56.047|12.694|104|AGH;Chelsin'nkmpornk;Gel'sinborg;Haelsingborg;Helsingborgas;Helsingborja;Helsingjaborg;Helsingoburgum;Hälsingborg;Khel'sinborg;Khel'singbarg;Khel'singborg;Khelsingbori;he er xin bao;hel si ngb xry;helsingboli;helsingborgi;herushinbori;hlsyngbwrg;hlsynghbwrgh;xi xing bao
+Abreu e Lima|BR||-7.912|-34.903|104|Abreu-i-Lima;Maricota;a bu lei wu ai li ma;abrw a lyma  prnambwka
+Kot Addu|PK||30.469|70.967|104|Kot-Adu
+Bouaflé|CI||6.990|-5.744|104|Buafle
+Kara|TG||9.551|1.186|104|Lama;Lama-Kara;Qora
+Clovis|US|CA|36.825|-119.703|104|Klovis;ke luo wei si;keullobiseu;klawys  kalyfrnya;kleavis;klobhisa;klwfys;klwws;klwwys  kalyfwrnya;klwwys  kylyfwrnya;kurovuisu;qlwbys
+Kafue|ZM||-15.769|28.181|104|Kafe
+Campo Mourão|BR||-24.043|-52.379|104|CBW;Kampo Mourao;Mourao
+Salaqi|CN||40.541|110.511|104|Sa-hsien;Sa-la-ch'i;Sa-la-ch'i-hsien;Salaci;Salatsi;Salqin;Saratsi;Saratsi-ting;T'u-mo-t'e-yu-ch'i;Tumd Youqi;Tumoteyou Qi
+Kalulushi|ZM||-12.842|28.095|104|Kalulshi
+Lewisville|US|TX|33.046|-96.994|104|L'juisvill;Luisvil;liu yi si wei er;lu-iseubil;lwysfyl;lwyzwl;ruisubiru
+Oued Zem|MA||32.863|-6.574|104|Uehd-Zem;Wadi Zam;wad zm;wady zm
+Weldiya|ET||11.828|39.592|104|Ualdia;Uol'dyja;Veldija;Waldeya;Waldia;Weldia;Weldya;Woldia;Wubete;wldya;wo er di ya
+Soyībug|IN||34.077|74.706|104|Sojbug
+Kiselëvsk|RU||53.990|86.662|104|Kiseljovsk;Kiselyovsk;Kisjaljousk;Kisseljowsk;Kizelovsk
+Jishu|CN||44.317|126.800|104|Chi-shu;Czishu
+El Kelaa des Srarhna|MA||32.051|-7.411|104|El Kelaa Des Srarkhna;El Kelaa des Sraghna;El Kelaa des Srharna;Kelaa;Kelaa Des Srarhna
+Séguéla|CI||7.961|-6.673|104|SEO;Segela;Segele;Segu;segera;seguyela;sgwyla;sygyla;syjwyla
+Ourinhos|BR||-22.979|-49.871|104|OUS;Orin'jus;Urbs Parvauratana;aurinahosa;ou li ni ao si
+Totonicapán|GT||14.912|-91.361|104|Totonikapan
+Ad-Damir|SD||17.599|33.972|104|Al-Damir;Ed Damer;Ed Damir;Ehd-Damer;ada-damira;addamiru;aldamr
+Jagtiāl|IN||18.795|78.917|104|Dzhagtial;jagityala
+Woking|GB||51.319|-0.559|104|Uoking;Uokinge;Vokingas;XWO;uokingu;wo jin;wwdkyng;wwkng
+Roorkee|IN||29.866|77.891|104|Rorke;Rourki;Rurke;Rurki;lugki;luo ao er kai ai;roraki;rraki;rudaki;rur khi;ruraki;rurkki;ruruki;rwrky;rwrqy
+Edéa|CM||3.800|10.133|104|Edeja;Ehdea;adya;ai dai a
+Yuxi|CN||24.355|102.542|104|Giok-khe-chhi;Hongta;Hongta Qu;Hsin-hsing;Jue-si;Jujsi;Jü-si;Ngoc Khe;Nguk-ka;Sinhing;Sinhingchow;Yu-ch'i;Yu-ch'i-hsien;Yu-hsi;Yuki;Yuki-hsien;Zhoucheng;wisi si;ygzy;yu si;yu xi shi
+Lincoln|GB||53.227|-0.538|104|Lincoln i England;Lindum;Linkal'n;Linkol'n;Linkolnas;Linkuln;lin ken;ling khxln;lingkeon;linkona;lnkn  anglstan;lnkwln;lynkln  anglstan;lynqwln;rinkan
 Poá|BR||-23.528|-46.345|104|
-Bashan|CN||27.768|116.050|104|
-Nkpor|NG||6.150|6.830|104|
-Berbérati|CF||4.261|15.792|104|
-Sangla Hill|PK||31.717|73.383|104|
-Tongren|CN||35.515|102.016|104|
-Tyler|US|TX|32.351|-95.301|104|
+Bashan|CN||27.768|116.050|104|Baqiu;Bashan Zhen;Ch'ung-jen;Ch'ung-jen-hsien;Ch'ung-jen-hsien-ch'eng;Chongren Xian;Hung-ch'i-chen;Ts'un-jen;Tsungjen
+Nkpor|NG||6.150|6.830|104|Mkpor
+Berbérati|CF||4.261|15.792|104|BBT;barabarati;barberati;beriberati;beruberati;brbaraty;brbraty;brbyraty
+Sangla Hill|PK||31.717|73.383|104|Sangla Khill
+Tongren|CN||35.515|102.016|104|Longwu Zhen;Lung-wu;Lung-wu-chen;Lung-wu-ssu;Rongwo;T'ung-jen;T'ung-jen-hsien;Tongren Xian;Tunren;Tunzhen';long wu;tong ren shi
+Tyler|US|TX|32.351|-95.301|104|TYR;Tajler;tai lei;taira;taylr;taylr  tgzas
 Male|MV||4.175|73.509|104|MLE;Maale;ma lei;ma lu;malle;mare
-El Cajon|US|CA|32.795|-116.963|104|
-Piacenza|IT||45.052|9.693|104|
-Gardez|AF||33.597|69.226|104|
-Zhanaozen|KZ||43.341|52.862|104|
-Gangu Chengguanzhen|CN||34.736|105.326|104|
-Teziutlan|MX||19.817|-97.360|104|
-Kolda|SN||12.894|-14.941|104|
+El Cajon|US|CA|32.795|-116.963|104|CJN;Ehl' Kakhon;El Kagion;El Kakhon;Elkachona;Elkahona;Tsetah Teeh;ai er ka hong;al kajwn;al kajwn  kalyfrnya;al kajwn  kalyfwrnya;ala kajhona;ala kajona;alkahwn;el kajon;ela kajana;ela kayom;ela kyayom;elkahon;xel kha hon
+Piacenza|IT||45.052|9.693|104|P'jachehnca;P'jachenca;Piaseinsa;Piasensa;Placencia;Placentia;Plaisance;Plasencia;QPZ;pi ya qin cha;piachentsua;pyachnza
+Gardez|AF||33.597|69.226|104|GRG;Gardeyz;Gardiz;garadeza;gardeja;gardeza;garudezu;grdyz
+Zhanaozen|KZ||43.341|52.862|104|Novyj Uzen';Novyy Uzen’;Schangaoesen;Schangaösen;Zhangaoezen;Zhangaozen
+Gangu Chengguanzhen|CN||34.736|105.326|104|Fu-ch'iang;Fu-k'iang-hien;Futsyan;Gangu;Gangu Xian;Ganu Chehnguan'zhen;Kan-ku;Kan-ku-hsien
+Teziutlan|MX||19.817|-97.360|104|Tes'jutlan
+Kolda|SN||12.894|-14.941|104|KDA;kolada;koruda;kwlda
 Udgīr|IN||18.393|77.118|104|
-San Mateo|US|CA|37.563|-122.326|104|
-Viseu|PT||40.662|-7.909|104|
-Nagda|IN||23.458|75.418|104|
-Moers|DE||51.453|6.633|103|
-Brandon|US|FL|27.938|-82.286|103|
-Buzău|RO||45.150|26.833|103|
-Reus|ES||41.156|1.107|103|
-Prabumulih|ID||-3.434|104.231|103|
+San Mateo|US|CA|37.563|-122.326|104|Matthaeopolis;San Matheo;saenmeoteio;san matyw;san matyw  kalyfrnya;sheng ma diao;syana myatiyo
+Viseu|PT||40.662|-7.909|104|VSE;Vizeu;Vizeu Celorico;bhisi'u;fysyw;visi'u;vuiseu;wysyw;wyzyw
+Nagda|IN||23.458|75.418|104|Nagda-Dhar
+Moers|DE||51.453|6.633|103|M'ors;Mers;Mersas;Meurs;Mjors;ZON;meirs;mo er si;moeleuseu;mwrz;mwyrs;myrs
+Brandon|US|FL|27.938|-82.286|103|Brando;Brandun;Branton;Brehndon;Brendon;Brendona;Brendonas;beulaendeu;braindana;brandan;brandwn;brendana;brndwn;brndwn  flwryda;bryandan;bryandana;bu lan deng;burandon;pirantan
+Buzău|RO||45.150|26.833|103|Bodzavasar;Bouzaou;Buzehu;Buzeu;Buzuu;Buzyu;bu ze wu;buja'u;bujeou;buzawu;bwzaw;bwzayw
+Reus|ES||41.156|1.107|103|REU
+Prabumulih|ID||-3.434|104.231|103|Peraboemoelih;Perabumulih;Praboemoelih;Prabumuli;Prabumulikh
 Itabaiana|BR||-10.685|-37.425|103|
-Francistown|BW||-21.170|27.508|103|
-Isehara|JP||35.399|139.310|103|
-Queluz|PT||38.757|-9.255|103|
-Betūl|IN||21.901|77.902|103|
-Chikushino-shi|JP||33.496|130.516|103|
-Turgutlu|TR||38.495|27.700|103|
-Lida|BY||53.883|25.300|103|
-Taitung|TW||22.760|121.145|103|
+Francistown|BW||-21.170|27.508|103|FRW;Francistaun;Fransistaoun;Fransistaun;Frensistaun;Frensistaunas;fransstawn;fransystawn;fransystwwn  bwtswana;fu lang xi si dui;furanshisutaun;peulaensiseutaun;phransisata'una
+Isehara|JP||35.399|139.310|103|Isekhara;yi shi yuan
+Queluz|PT||38.757|-9.255|103|Kelouz;Kelusas;Kelush;Keluzh;Queluz i Portugal;ke lu shen;kerushu;kwylwz;kywylz  prtghal
+Betūl|IN||21.901|77.902|103|Badnur
+Chikushino-shi|JP||33.496|130.516|103|Tikusino;chikushino;zhu zi ye;zhu zi ye shi
+Turgutlu|TR||38.495|27.700|103|Caesarea Trocetta;Cassaba;Gasapa;Kasaba
+Lida|BY||53.883|25.300|103|Lieda;Lyda;rida
+Taitung|TW||22.760|121.145|103|GJai GJong;Pinamu;T'ai-tung Shih;T'ai-tung-chen;T'ai-tung-hsien;TTT;Taichung;Taidong;Taito;Tchaj-tung;Đài Đông
 San|ML||13.297|-4.896|103|
-Jahānābād|IN||25.214|84.987|103|
-Lethbridge|CA||49.700|-112.819|103|
-Velikiye Luki|RU||56.341|30.544|103|
-Kashipur|IN||29.214|78.957|103|
-Rialto|US|CA|34.106|-117.370|103|
-West Bromwich|GB||52.519|-1.994|103|
-Ghazīpur|IN||25.583|83.585|103|
-Tanjung Pandan|ID||-2.734|107.635|103|
-Ikere-Ekiti|NG||7.497|5.230|103|
-Hildesheim|DE||52.151|9.951|103|
-Kharian|PK||32.816|73.887|103|
-Bendigo|AU||-36.758|144.280|103|
+Jahānābād|IN||25.214|84.987|103|Dzhekhanabad;Jehanabad
+Lethbridge|CA||49.700|-112.819|103|Letbric;Letbridz;Letbridzas;Letbridzh;YQL;lai si bu li qi;leseubeuliji;ltbrydg;lythbrydj;resuburijji
+Velikiye Luki|RU||56.341|30.544|103|VLU;Velikie Luki;Velikije Loeki;Velikije Luki;Vjalikija Luki;Welikije Luki;Wielkie Luki;Wielkie Łuki;bellikiyeluki
+Kashipur|IN||29.214|78.957|103|jia xi bu er;kashipuru;kashypwr;kasi pur;kasipuleu;kasipura
+Rialto|US|CA|34.106|-117.370|103|Rijalto;li ya tuo;liaelto;ri xal to;riaruto;riyalto;ryaltw;ryaltw  kalyfrnya
+West Bromwich|GB||52.519|-1.994|103|Bromwich Thiar;Gouest Bromits;Owest Bromij;Uehst-Bromidzh;Uest Bromich;Uest-Bromic;Vest Bromicas;Vest Bromvich;Vest-Bromvico;Vestbromvica;oyesta bromica;pascima bromavica;vest bramvic;vest bromvic;vest promvic;weseuteubeulomichi;west br xm mich;wst brwmwych;wst brwmytsh;wst brwmyz';wyst brwmytsh;xi bu lang;xi bu luo mi qi
+Ghazīpur|IN||25.583|83.585|103|Gkhazipur
+Tanjung Pandan|ID||-2.734|107.635|103|Pandan;TJQ;Tandjoengpandan;Tandjong-pandan;Tandjungpandan;Tandzhungpandan;Tanjong Pandan
+Ikere-Ekiti|NG||7.497|5.230|103|Ikare;Ikere;Ikerre
+Hildesheim|DE||52.151|9.951|103|Chilnteschaim;Gil'dehsgajm;Gil'desgajm;Hildesheima;Hildesheimas;Hildesia;Hilmessen;Khil'deskhajm;ZNO;hildeseuhaim;hirudesuhaimu;hyldshaym;hyldshyym;xi er de si hai mu
+Kharian|PK||32.816|73.887|103|Kkharijan
+Bendigo|AU||-36.758|144.280|103|BXG;Bentinko;ban de ge;ben di ge;benidigo;bndygw;byndyghw
 Rantauprapat|ID||2.100|99.833|103|
-Nkayi|CG||-4.184|13.286|103|
+Nkayi|CG||-4.184|13.286|103|NKY;Nkaj
 Amaravati|IN||16.514|80.516|103|
-Pārsābād|IR||39.648|47.917|103|
-Lahān|NP||26.720|86.483|103|
-Liberec|CZ||50.767|15.056|103|
-Nagapattinam|IN||10.764|79.843|103|
-Qurayyat|SA||31.332|37.343|103|
-Buxar|IN||25.575|83.980|103|
-Portmore|JM||17.971|-76.887|103|
-Santa Rosa|AR||-36.616|-64.290|103|
+Pārsābād|IR||39.648|47.917|103|Farsabad;PFQ
+Lahān|NP||26.720|86.483|103|Lakhan
+Liberec|CZ||50.767|15.056|103|Liberac;Libereca;Liberecas;Liberets;Limperets;Reichenberg;Reichenberga;lbryk;li bei lei ci;libareka;libelecheu;libereki;liberetsi;lybrts;lybrz;lybyryts;riberetsu
+Nagapattinam|IN||10.764|79.843|103|Nagapatinam;Nagappattinam;Negapainttam City;Negapatam;Negapattinam;nagapattinamu;nagappattinamu;nakappattinam
+Qurayyat|SA||31.332|37.343|103|Al Qurayyat;An Nabk;An Nabk Abu Nakhlah;Gurayat;Kurajjat;Nabek;URY;alqryat
+Buxar|IN||25.575|83.980|103|Buksar
+Portmore|JM||17.971|-76.887|103|Portmor
+Santa Rosa|AR||-36.616|-64.290|103|Ciudad de Santa Rosa;RSA;Sancta Rosa;Santa Rosa de Toaj;Santa Rosa de Toay;sanita roza;santa roja;santa roza;santa rwsa;santa rwsa  la pampa;santa rwza;santa rwza  la bamba;santalosa;sheng luo sha;snth rwsh
 Palma Soriano|CU||20.211|-75.994|103|
-Pushkino|RU||55.995|37.829|103|
-Khushāb|PK||32.297|72.353|103|
+Pushkino|RU||55.995|37.829|103|Poesjkino;Pouchkino;Puschkino;Pusjkino;Puskino;Puszkino;bwshkynw;pu xi jin nuo;pwshkynw;pwshkynw  astan mskw
+Khushāb|PK||32.297|72.353|103|Khushah
 Lafiagi|NG||8.853|5.416|103|
-Caieiras|BR||-23.364|-46.741|103|
-Xincheng|CN||41.715|82.932|103|
-Pasrur|PK||32.263|74.663|103|
-Belawan|ID||3.776|98.683|103|
-Pano Aqil|PK||27.856|69.111|103|
-Piatra Neamţ|RO||46.917|26.333|103|
-Cabudare|VE||10.027|-69.262|103|
-Erlangen|DE||49.591|11.008|103|
-Tepexpan|MX||19.614|-98.937|103|
-Tivaouane|SN||14.952|-16.815|103|
-Entebbe|UG||0.056|32.479|103|
-Davenport|US|IA|41.524|-90.578|103|
-Darnah|LY||32.767|22.637|103|
-Dayrūţ|EG||27.556|30.811|103|
-Edison|US|NJ|40.519|-74.412|103|
-Curicó|CL||-34.983|-71.239|102|
-Kangsŏn|KP||38.936|125.581|102|
-La Vega|DO||19.220|-70.531|102|
-Shāhzādpur|BD||24.177|89.599|102|
-Tulancingo|MX||20.081|-98.368|102|
-Yono|JP||35.883|139.633|102|
-Apatzingán|MX||19.089|-102.357|102|
-Hillsboro|US|OR|45.523|-122.990|102|
-Mormugao|IN||15.389|73.815|102|
+Caieiras|BR||-23.364|-46.741|103|Kaieiras
+Xincheng|CN||41.715|82.932|103|K'u-ch'e;K'u-ch'e-chen;K'u-ch'e-hsien;KCA;Kocha;Koutcha;Kucha;Kuchar;Kuche Xian;Kuchel;Kuchi;Kuchu;Kuga;Kuqa;Yengisheher
+Pasrur|PK||32.263|74.663|103|Pasur;pasarura;pasururu;psrwr
+Belawan|ID||3.776|98.683|103|Belavan
+Pano Aqil|PK||27.856|69.111|103|Pano Akil
+Piatra Neamţ|RO||46.917|26.333|103|Karacsonko;Piatra Neamts;Pjatra-Njamc;byatra nyamts;pi'atra ne'amata;piyatra nemta;piyatra neyyamata;pyatra nyamts
+Cabudare|VE||10.027|-69.262|103|Kabudare
+Erlangen|DE||49.591|11.008|103|Ehrlangen;Erlanga;Erlangenas;Erlangene;Erlanken;ZCZ;ai er lan gen;ai er lang gen;arlangn;arlnjn;arlynjn;earangen;eleullang-gen
+Tepexpan|MX||19.614|-98.937|103|Tepekspan;Tepexnan
+Tivaouane|SN||14.952|-16.815|103|Tivauane;Tiwawan
+Entebbe|UG||0.056|32.479|103|EBB;Ehntebbe;Entebe;antbh;antyby;en de pei
+Davenport|US|IA|41.524|-90.578|103|DVN;Davehnport;Dehvenport;da wen bo te;dabenpoto;daebeunpoteu;dafnbwrt;dbnpwrt;devhenaporta;dwnpwrt  aywwa
+Darnah|LY||32.767|22.637|103|DNF;Daernae;Darna;Darnaa;Darnis;Derna;Derne;darana;daranaha;darinahi;darnaha;daruna;drnh;drnt
+Dayrūţ|EG||27.556|30.811|103|Dairut;Dairut el Mahatta;Dayrut al Mahattah;Deirout;Deirut;Dejrut;dyrwt
+Edison|US|NJ|40.519|-74.412|103|Edisun;Ehdison;Ehdison Taunship;Gmina Edison;Menlo Park;adyswn  nywjrsy;ai di sheng;edisana;ediseun;ejison;etican
+Curicó|CL||-34.983|-71.239|102|Kuriko;ku li ke;kuliko;kwrykw;kwrykw  shyly
+Kangsŏn|KP||38.936|125.581|102|Ch'ollima;Kangson-ni;Kangson-nodongjagu
+La Vega|DO||19.220|-70.531|102|Concepcion de La Vega;Konsep'sion de La Vega;Konseps'jon-de-la-Vega;la bhega;la wei jia;la wygha;labega;lafygha;lawyga;qwnspsywn dh lh wgh
+Shāhzādpur|BD||24.177|89.599|102|Sahzadpur;Shakhdzhadpur
+Tulancingo|MX||20.081|-98.368|102|Tulancingo de Bravo;Tulansingo
+Yono|JP||35.883|139.633|102|Jono;zhong yang qu
+Apatzingán|MX||19.089|-102.357|102|AZG;Apantzincan;a pa qin gan;apatzyngan
+Hillsboro|US|OR|45.523|-122.990|102|Chilsmporo;Gilsboro;HIO;Khillsboro;Khillsborou;Khilsboro;Khilsburo;hiljeubeoleo;hiruzuboro;hylsbrw  awrgn;hylsbwrw;xi er si bo lei
+Mormugao|IN||15.389|73.815|102|Goa;Marmagao;Marmagoa;Marmugao;Mermugao;Porio
 Seoni|IN||22.085|79.550|102|
-Shabqadar|PK||34.216|71.555|102|
-Sabanalarga|CO||10.631|-74.922|102|
-Jishou|CN||28.319|109.733|102|
+Shabqadar|PK||34.216|71.555|102|Shabgadar Fort;Shabkadar;Shapqadar
+Sabanalarga|CO||10.631|-74.922|102|Sabanalargo
+Jishou|CN||28.319|109.733|102|Ch'ien-ch'eng;Chi-shou;Chi-shou-hsien;Czishou;Jishou Shi;Kishow;Qianzhou;So-li;gan zhou
 Ngong|KE||-1.353|36.670|102|
-Francisco Beltrão|BR||-26.081|-53.055|102|
+Francisco Beltrão|BR||-26.081|-53.055|102|Beltran-Francisko;FBE;Fransisku-Beltran;bei er de lang;phransisako belatra'o
 Sebeta|ET||8.917|38.617|102|
-Artëm|RU||43.358|132.191|102|
-Tsuyama|JP||35.052|133.999|102|
-Limerick|IE||52.665|-8.623|102|
+Artëm|RU||43.358|132.191|102|Artiom;Artjom;Artyom
+Tsuyama|JP||35.052|133.999|102|Cujama;Tsujama;Tuyama;Tuyama-chhi;jin shan;jin shan shi;sseuyama si;tswyama;tswyama  awkayama
+Limerick|IE||52.665|-8.623|102|LMK;Limereick;Limerick city;Limerik;Limerika;Limerikas;Luimneach;lymryq;rimurikku
 Aurangābād|IN||24.752|84.374|102|
 Lampa|CL||-33.286|-70.876|102|
-Sungai Penuh|ID||-2.056|101.391|102|
-Ukhta|RU||63.569|53.691|102|
-Japeri|BR||-22.643|-43.653|102|
-Nakhon Si Thammarat|TH||8.433|99.967|102|
-Shuifu|CN||28.632|104.408|102|
-Kani|JP||35.404|137.056|102|
-Ōnojō|JP||33.536|130.479|102|
-Kot Radha Kishan|PK||31.171|74.101|102|
-Al Jumayl|LY||32.853|12.061|102|
-Maldonado|UY||-34.898|-54.950|102|
-Venlo|NL||51.370|6.168|102|
-Mairiporã|BR||-23.319|-46.587|102|
-Novara|IT||45.447|8.621|102|
-Shūshtar|IR||32.050|48.848|102|
-Al-Musayab|IQ||32.779|44.290|102|
-Parintins|BR||-2.628|-56.736|102|
-Hedong|CN||23.920|115.780|102|
-Hinganghāt|IN||20.549|78.840|102|
-Zonguldak|TR||41.451|31.793|102|
-Iğdır|TR||39.924|44.045|102|Igdir
-Kawachi-Nagano|JP||34.441|135.583|102|
-Eastbourne|GB||50.769|0.285|102|
-Dhamtari|IN||20.707|81.549|102|
-Delta|CA||49.089|-123.053|102|
-Orsha|BY||54.514|30.404|102|
-Worcester|GB||52.189|-2.220|102|
-Las Cruces|US|NM|32.312|-106.778|102|
-Székesfehérvár|HU||47.190|18.410|102|
+Sungai Penuh|ID||-2.056|101.391|102|Soengaipenoeh;Sungajpenukh;Sungeipenu
+Ukhta|RU||63.569|53.691|102|Chib'yu;Oechta;Oukhta;UCT;Uchta;Uht;Uhta;Ujta;Ukva;awkhta;uheuta;wu he ta
+Japeri|BR||-22.643|-43.653|102|Zhaperi
+Nakhon Si Thammarat|TH||8.433|99.967|102|Lakawn;Lakon;Ligor;NST;Nagara Sridharmaraj;Nagor Sridhamaraj;Nagorn Sridharmrat;Nagorri Sridharmrat;Nakawn Sitamarat;Nakawn Sritamarat;Nakhaun Si Thammarat;Nakhon Si Tammarat;Nakhon Si Thammarht;Nakhon Sritamarai;Nakhon Srithamarat;Nakhon Srithamrat;Nakhon Szi Thammarat;Nakhonsithamrat;Nakkhon-Si-Tkhammarat;Nakon;Nakon Si Tham Rat;Nakon Sitamarat;Nakon Sri Tammarat;Nakon Sritamaraj;Nakon Sritamarat;Nakorn Si Thamarat;Nakorn Sridamaraja;Naxon Si Tamarat;na kong shi tan ma le;nakhana si tham'marata;nakhona si tham'marata;nakhona si thamarata;nakonshitanmarato;nakonsitammalas;nanyoni si tamarati;nkhrsrithrrmrach;nkhwn sy tmart
+Shuifu|CN||28.632|104.408|102|Shuifu Shi;Shuifu Xian;Sjanczjaba;Xiangjiaba
+Kani|JP||35.404|137.056|102|Kani-chhi;gani si;kany ghyfw;kany  gyfw;ke er;ke er shi;ke r shi
+Ōnojō|JP||33.536|130.479|102|Onodyo;Onodzh'o;Onodzjo;Onodzo;Onojyo;Onozyo-chhi;awnjw;awnwjw  fwkwywka;da ye cheng;da ye cheng shi;onojo si
+Kot Radha Kishan|PK||31.171|74.101|102|Kot Radkha Kishan;kwt radha kshn
+Al Jumayl|LY||32.853|12.061|102|Al Dzhumajl;Al Jamil;El-Gemil;aljmyl
+Maldonado|UY||-34.898|-54.950|102|Maldonadas;ma er duo na duo;maladonado;maldwnadw;maldwnadw  arwgwyh;marudonado
+Venlo|NL||51.370|6.168|102|Fenlo;VSN;Venlas;Venlonum;Venloo;fen luo;fenro;fnlw;wynlw
+Mairiporã|BR||-23.319|-46.587|102|Majriporan;QMC
+Novara|IT||45.447|8.621|102|Novare;Novaria;Nuara;Nuvara;novuara
+Shūshtar|IR||32.050|48.848|102|Shooshtar;Shushtehr;Shustar;shwshtr
+Al-Musayab|IQ||32.779|44.290|102|Al Musaiyib;Al Musayyib;Al'-Ehl'-Musajibe;Mosayab;Musaiyib;Musayyib;Museyib;almsyb
+Parintins|BR||-2.628|-56.736|102|PIN;Parintinsa
+Hedong|CN||23.920|115.780|102|Hedong Zhen;Khedun
+Hinganghāt|IN||20.549|78.840|102|Khingangkhat
+Zonguldak|TR||41.451|31.793|102|ONQ;Sandaraca;Songuldak;Sungul;Zanguldak;Zon'nkoulntak;Zonguldakas;Zonguldaq;Zongyldak;Zonquldak;Zoungouldagh;Zunguldak;janguladaka;jong-guldakeu;zangwldak;zngwldagh;zong gu er da ke;zonguladaka;zonguldaki;zongurudaku;zwnghwldaq;zwngldak;zwngwldagh;zwngwldak
+Iğdır|TR||39.924|44.045|102|Igdir;gdur;Colakert;IGD;Idir;Igdira;Igdyr;Igdyras;Iidir;Iktir;Iıdır;agdyr;aghdyr;ayghdr;ayghdyr;e de er;idileu;igadira;igdiri;udouru;ygdyr
+Kawachi-Nagano|JP||34.441|135.583|102|Kavachi-Nagano;he nei zhang ye
+Eastbourne|GB||50.769|0.285|102|Istborn;Istbornas;ayst bwrn;isutobon;yi si te ben
+Dhamtari|IN||20.707|81.549|102|Dkhamtari
+Delta|CA||49.089|-123.053|102|deruta;dlth;dylta;san jiao zhou
+Orsha|BY||54.514|30.404|102|Orsa;Orscha;Orsza;TXC;Vorsja;ao er sha;boleusya;vuorusha
+Worcester|GB||52.189|-2.220|102|Caerwrangon;City of Worcester;UWC;Ustur;Vigornia;Vustehr;Vuster;Vusteris;Wiogoraceastre;useuteo;usuta;wo shi da;wrkstr;wstr;wu si te;wurs texr;wwstr
+Las Cruces|US|NM|32.312|-106.778|102|LRU;Las Krjusehs;Las Kruses;Las Krusis;la si ke lu sai si;las kruces;las krwss  nywmkzykw;las krwsys;las krwsys  nyw myksykw;laseukeulusiseu;rasukurusesu
+Székesfehérvár|HU||47.190|18.410|102|Alba Regalis;Alba Regia;Albareale;Fehervar;Sekesfehervar;Sekesfehervara;Sekesfehervaras;Sekeshfegervar;Sekeshfekhervar;Stolicny Belehrad;Stolni Beograd;Stolni Biograd;Stuhlweissenburg;Stuhlweißenburg;sai ke shen bai bao;sekeshufeheruvuaru;sekesyupeheleubaleu;sekhesfe her war;sykshfhrwar;sykshfhyrfar
 Lagarto|BR||-10.917|-37.650|102|
-Bath|GB||51.375|-2.362|102|
-Sidi Slimane|MA||34.265|-5.926|102|
-Leme|BR||-22.186|-47.390|102|
-Iida|JP||35.520|137.821|102|
-Los Puertos de Altagracia|VE||10.715|-71.522|102|
-South Bend|US|IN|41.683|-86.250|102|
-Kansk|RU||56.202|95.718|102|
-Chilliwack|CA||49.166|-121.953|101|
-Queenstown Estate|SG||1.294|103.802|101|
-Argenteuil|FR||48.948|2.247|101|
-Khanty-Mansiysk|RU||61.002|69.027|101|
-Isulan|PH||6.629|124.605|101|
-Mbaké|SN||14.790|-15.908|101|
-Pavlohrad|UA||48.532|35.869|101|
-Burayu|ET||9.035|38.661|101|
-Chilakalūrupet|IN||16.090|80.167|101|
-Malappuram|IN||11.042|76.082|101|
-Ébolowa|CM||2.900|11.150|101|
-Dartmouth|CA||44.671|-63.577|101|
-Orihuela|ES||38.085|-0.944|101|
-Sangju|KR||36.415|128.161|101|
+Bath|GB||51.375|-2.362|102|Aquae Sulis;Badanceaster;Bat;Bata;Batas;Baðanceaster;Caerfaddon;QQX;ba si;baseu;basu;bati
+Sidi Slimane|MA||34.265|-5.926|102|Sidi Slamain;Sidi Sliman
+Leme|BR||-22.186|-47.390|102|Lem;Lemi;lai mi
+Iida|JP||35.520|137.821|102|Ida;Iida-chhi;ayda  naganw;ayyda;fan tian;fan tian shi;ida si;xi da
+Los Puertos de Altagracia|VE||10.715|-71.522|102|Altagracia
+South Bend|US|IN|41.683|-86.250|102|Flexuvium Australe;SBN;Saint Joseph's;Saut Bend;Saut Bendas;Southold;The Bend;nan ben de;sauseubendeu;sausubendo;sawth bnd;sawth bnd  ayndyana
+Kansk|RU||56.202|95.718|102|Kanskas;kan si ke;kanseukeu
+Chilliwack|CA||49.166|-121.953|101|Chillivak;YCW
+Queenstown Estate|SG||1.294|103.802|101|Kueenstovn Estate;Queenstown;Queenstown New Town;nu huang zhen
+Argenteuil|FR||48.948|2.247|101|Arzhantej;Arzhentoj;arujantouiyu
+Khanty-Mansiysk|RU||61.002|69.027|101|Chanti-Mansiisk;Chanty Mansijskas;Chanty-Mansiejsk;Chanty-Mansijsk;Chanty-Mansyjsk;HMA;Hanti-Mansiisk;Hanti-Mansijsk;Hanti-Mansiysk;Hanti-Manszijszk;Hantimansijska;Hanto-Mansiisk;Hanty-Mansijsk;Hantı-Mansiysk;Janty-Mansisk;Jograkar;Jomvosh;Khanti-Mansijs'k;Khanti-Mansisk;Khanty Mansisk;Khanty-Mansiisk;Khanty-Mansijsk;Ostyako-Vogul'sk;Xanti-Mansi;Xanti-Mansiysk;han te-man xi si ke;hantimansiseukeu;hnty-mnsysq;kaniti-manisisiki;khanti-manasiyaska;khanti-mansisaka;khanti-mansiyaska;khanty mansyysk;khanty mnsysk;khanty-mansysk
+Isulan|PH||6.629|124.605|101|Kalawag;aswlan  sltan qdrt
+Mbaké|SN||14.790|-15.908|101|Mbacke;ambakh;mu ba kai;nbake
+Pavlohrad|UA||48.532|35.869|101|Paulagrad;Pavlograd;Pavlohrada;Pavlohradas;Pawlohrad;Pawłohrad;ba fu luo ge lei;pabeulloheuladeu;paurofurado;pawlwhrad
+Burayu|ET||9.035|38.661|101|Buraju
+Chilakalūrupet|IN||16.090|80.167|101|Kkhilakalurupet
+Malappuram|IN||11.042|76.082|101|Malapouram;Malapurama;Malapuramas;ma la pu lan;ma la pu nan;ma la pu pu la mu;ma lep pu ram;malabwram;malappurama;mallapulam;marrapuramu;mlapwrm
+Ébolowa|CM||2.900|11.150|101|EBW;Ebolova;Ehbolova;abwlwa;abwlwwa;ebolo'a;eboloya;eborowa
+Dartmouth|CA||44.671|-63.577|101|Darmouth;Dartmut;Dartmuta;Dartmutas;Ntartmouth;da te mao si;dar tmath;dart maut;dartama'utha;dartmwth;dartmwth  nwa askwshya;dateumeoseu;datomasu;tartmovut
+Orihuela|ES||38.085|-0.944|101|Auraiola;Aurariola;Oriola;Oriouela;Oriuehla;Oriuela;Orivela;ao li wei la;aryhwyla;awrywyla;oriuera
+Sangju|KR||36.415|128.161|101|Ch'angju;Sandzhu;Sang-dschu;Shoshu;Syosyu
 Perling|MY||1.481|103.684|101|
-Albany|US|NY|42.653|-73.756|101|
-São Cristóvão|BR||-11.015|-37.206|101|
-Medina Estates|GH||5.666|-0.163|101|
-Chakwal|PK||32.933|72.854|101|
-Ngã Bảy|VN||9.814|105.821|101|
-Gillingham|GB||51.389|0.549|101|
-Suruç|TR||36.976|38.425|101|
-Huacheng|CN||24.067|115.613|101|
-Ocaña|CO||8.238|-73.356|101|
-Hồng Ngự|VN||10.800|105.350|101|
-Daoukro|CI||7.059|-3.963|101|
-Tokuyama|JP||34.050|131.817|101|
-Ţimā|EG||26.908|31.435|101|
-Donghae City|KR||37.544|129.107|101|
-Standerton|ZA||-26.934|29.242|101|
-Kanoya|JP||31.383|130.850|101|
-Mokopane|ZA||-24.194|29.010|101|
-Dikirnis|EG||31.089|31.595|101|
-New Bedford|US|MA|41.635|-70.927|101|
-Lāhījān|IR||37.204|50.009|101|
-Leuven|BE||50.880|4.701|101|
-Mezhdurechensk|RU||53.690|88.062|101|
-Bānswāra|IN||23.541|74.442|101|
-Jolo|PH||6.052|121.002|101|
-Elbasan|AL||41.111|20.082|101|
-Ijok|MY||3.317|101.400|101|
-Vista|US|CA|33.200|-117.243|101|
-Davie|US|FL|26.063|-80.233|101|
-Errachidia|MA||31.931|-4.427|101|
-Twifu Praso|GH||5.614|-1.550|101|
-Red Deer|CA||52.267|-113.802|101|
-Solikamsk|RU||59.667|56.743|101|
-El Progreso|HN||15.400|-87.800|101|
-Chirmiri|IN||23.191|82.353|101|
-Barra do Piraí|BR||-22.470|-43.826|101|
-Chikusei|JP||36.316|139.982|101|
-Sungailiat|ID||-1.854|106.122|101|
-Arezzo|IT||43.463|11.881|101|
-Calasiao|PH||16.011|120.360|101|
-Glazov|RU||58.140|52.656|101|
-Rosarito|MX||32.360|-117.046|101|
-Kallithéa|GR||37.950|23.700|101|
-Ahar|IR||38.477|47.070|101|
-Juan Díaz|PA||9.041|-79.441|101|
-Yên Bái|VN||21.723|104.911|101|
+Albany|US|NY|42.653|-73.756|101|ALB;Albania;Albanija;Albany i New York;Aurania;Beverswyck;Beverwick;Beverwyck;Ches-co-don-ta;Fort Orange;Fuyck;Ga-isch-ti-nic;Gaasch-tinick;Gaishtinic;Kaishtinic;New Orange;Olbani;Olbanis;Olmpani;Pem-pot-a-wut-hut;Pempotuwuthut;Rensselaerwyck;Scheneghtada;Shaw-na-taw-ty;Ska-neh-ta-de;Skaghnetade;Skaneghtada;Skenectadea;William Stadt;alabani;albani;albany  nyw yark;albany  nywywrk;albny;alpeni;ao er ba ni;elbani;ke ba li;olbeoni;orubani;xxlbani
+São Cristóvão|BR||-11.015|-37.206|101|San Kristovanas;San-Kristovan;Sao Christovao;sa'o karisatobhya'o;sangkeuliseutobang;sheng ke li si tuo wang
+Medina Estates|GH||5.666|-0.163|101|Madina
+Chakwal|PK||32.933|72.854|101|Chakval
+Ngã Bảy|VN||9.814|105.821|101|Nga Baj
+Gillingham|GB||51.389|0.549|101|Dzhillingem;Dzilingam;Dzilingamas;jiringamu;jylyngham  knt
+Suruç|TR||36.976|38.425|101|Suruch;Syuryuch
+Huacheng|CN||24.067|115.613|101|Ch'ang-lo;Changlok;Chonglok;Huacheng Zhen;Khuachehn;Ngfah;Nghwa;Ngwa;Wu-hua
+Ocaña|CO||8.238|-73.356|101|OCV;Okan'ja;ao ka ni ya;awkanya
+Hồng Ngự|VN||10.800|105.350|101|Khong Ngu
+Daoukro|CI||7.059|-3.963|101|Daoukrou;Daukro
+Tokuyama|JP||34.050|131.817|101|Kakuyama;Tokujama
+Ţimā|EG||26.908|31.435|101|tma
+Donghae City|KR||37.544|129.107|101|Donghae;Dongkhae;Tonghae
+Standerton|ZA||-26.934|29.242|101|Standerston
+Kanoya|JP||31.383|130.850|101|Kanoja;Kanoya-chhi;ganoya si;kanwya;kanwya  kagwshyma;lu wu;lu wu shi
+Mokopane|ZA||-24.194|29.010|101|Potgietersrus;Potgietersrust;Potgitersrus;mo ke pa nei
+Dikirnis|EG||31.089|31.595|101|Dekernes;Dikinis;Dikirni;Markaz Dikirnis;dkrns
+New Bedford|US|MA|41.635|-70.927|101|Achushena;Acushnet Village;EWB;N'ju Behdford;N'ju-Bedford;bdfwrd jdyd  masachwst;niwbedf xrd;nyubeddofodo;nyubedeupeodeu;nyw bdfwrd;xin bei de fu de
+Lāhījān|IR||37.204|50.009|101|Lakhidzhan;lahyjan
+Leuven|BE||50.880|4.701|101|L'oven;Leouben;Leuve;Ljoven;Loewen;Louvain;Lovaina;Lovan;Lovanio;Lovanium;Loveno;Luven;Löwen;ZGK;lu wen;revuen;ruvuen
+Mezhdurechensk|RU||53.690|88.062|101|Mejdouretchensk;Mejdurecensk;Mejdurechensk;Mejduretxensk;Meschduretschensk;Mezdurecensk;Mezdurecenska;Mezdurecenskas;Mezduretsensk;Mezhdurehchansk;Mezjdoeretsjensk;Mezjduretjensk;Mezjduretsjensk;Miezdurieczensk;Ol'zheras;mei ri du lie qin si ke;mejeudulechenseukeu;mejudourechensuku;myjdwrychynsk;myjdwrytshynsk
+Bānswāra|IN||23.541|74.442|101|Bansvara
+Jolo|PH||6.052|121.002|101|Dzholi;JOL;Kholo;Sug;Sulu;Suluk;hollo;horo;jwlw  swlw
+Elbasan|AL||41.111|20.082|101|Ehl'basan;Elbasani;Elbassan;Konukh;ailabasana;albasan;albsan;elabasana;erubasan
+Ijok|MY||3.317|101.400|101|Kampong Ijok;Kampung Ijok
+Vista|US|CA|33.200|-117.243|101|bhista;biseuta;bisuta;fysta;vhista;wei si ta;wi s ta;wysta  kalyfrnya;wysta  kalyfwrnya;wysth
+Davie|US|FL|26.063|-80.233|101|Dehvi;Dejvi;Devi;dai wei;debhi;dyfy;dywy  flwryda
+Errachidia|MA||31.931|-4.427|101|Al-Rashidiyya;Ar-Raszidijja;ERH;Ehr-Rashidija;Ksar es-Souk;Rachidia;Rasidija;alrshydyt;ar-Rachidiya;la xi di ye
+Twifu Praso|GH||5.614|-1.550|101|Tuifu Praso
+Red Deer|CA||52.267|-113.802|101|Red Dir;Red Diur;Red Dyras;Reddira;Rent Ntir;YQF;hong lu shi;ledeudieo;rd dyr;red deiyr;reda di'ara;reda diyara;reddodia;ret tir
+Solikamsk|RU||59.667|56.743|101|Salikamsk;Sol' Kamskaja;Sol' Kamskaya;Solikamskas;Sovkar;Szolikamszk;Usol'e Kamskoe;Usol'ye Kamskoye;suo li ka mu si ke;swlkamsk;swlykamsk
+El Progreso|HN||15.400|-87.800|101|Ehl'-Progreso;El Progress;Progreso
+Chirmiri|IN||23.191|82.353|101|Kkhirmiri
+Barra do Piraí|BR||-22.470|-43.826|101|Bara do Pirajus;Barra do Parai;Barra do Pirahy;Barra-du-Pirai;QBD;ba la du pi lai
+Chikusei|JP||36.316|139.982|101|Chikusej;Tikusei-chhi;Tikusej;chykwsy  aybaraky;jikusei si;tshykwsh;zhu xi;zhu xi shi
+Sungailiat|ID||-1.854|106.122|101|Soengailiat;Soengei Liat;Sungajliat
+Arezzo|IT||43.463|11.881|101|Arecco
+Calasiao|PH||16.011|120.360|101|Colasiao;Kalasiao
+Glazov|RU||58.140|52.656|101|Glasow;Glaz;Glazau;Glazovas;Glazow;Głazow;ge la zuo fu;geullajopeu;glazwf;gurazofu;jlazwf
+Rosarito|MX||32.360|-117.046|101|Playas de Rosarito;Rosario;Rosarito Beach Baja
+Kallithéa|GR||37.950|23.700|101|Kalitea;Kaliteja;Kalithea;Kallifeja;Kalliteja;kalythya
+Ahar|IR||38.477|47.070|101|Aher;Akhar;Eher;a ha er;ahaleu;ahara;ahr
+Juan Díaz|PA||9.041|-79.441|101|Khuan Diaz
+Yên Bái|VN||21.723|104.911|101|Jenbaj;Yen Bay
 Grogol|ID||-7.601|110.819|101|
-Nāḩiyat al Iskandarīyah|IQ||32.887|44.346|101|
-Puerto Barrios|GT||15.727|-88.598|101|
-Bakwa|CD||4.126|27.395|101|
+Nāḩiyat al Iskandarīyah|IQ||32.887|44.346|101|Al Iskandariyah;Ehl'-Iskandarija;Iskandariya;Iskanderiyeh;Iskenderie;Khan Iskandariya;Sikandariyeh;alaskndryt;nahyt alaskndryt
+Puerto Barrios|GT||15.727|-88.598|101|PBR;Puehrto-Barrios;Puerto Barijosas;Puerto Barios;ba li ao si gang
+Bakwa|CD||4.126|27.395|101|Babwa;Bakva
 Itārsi|IN||22.615|77.762|101|
-Votuporanga|BR||-20.423|-49.973|101|
-Si Maha Phot|TH||13.966|101.514|101|
-Hà Tiên|VN||10.383|104.488|101|
-Masjed Soleymān|IR||31.936|49.304|100|
-Los Rastrojos|VE||10.026|-69.242|100|
-Vasco da Gama|IN||15.396|73.816|100|
-Torbat-e Jām|IR||35.244|60.623|100|
-Thākurgaon|BD||26.031|88.470|100|
-Barakaldo|ES||43.296|-2.988|100|
-Ermelo|ZA||-26.533|29.983|100|
-Klagenfurt am Wörthersee|AT||46.625|14.305|100|
-Linxi|CN||39.712|118.450|100|
+Votuporanga|BR||-20.423|-49.973|101|VOT
+Si Maha Phot|TH||13.966|101.514|101|Amphoe Si Maha Phot;Ban Tha Prachum Chon;Si Makha Fot;Srimahabhot;Srimahapho;Tha Prachumchon;srimhaphothi
+Hà Tiên|VN||10.383|104.488|101|Khat'en
+Masjed Soleymān|IR||31.936|49.304|100|Masjed Soleiman;Masjed-e Soleyman;Masjid-i-Sulaiman;Mesdzhede-Solejman;msjd slyman
+Los Rastrojos|VE||10.026|-69.242|100|Los Rastrokhos;Rastrojo;Rastrojos
+Vasco da Gama|IN||15.396|73.816|100|GOI;Vasco;Vasko-da-Gama
+Torbat-e Jām|IR||35.244|60.623|100|Torbat-e Sheykh Jam;Turbat-i-Shaikh Jam;trbt jam
+Thākurgaon|BD||26.031|88.470|100|TKR;Thakurgaom;Thakus Gaon;Tkhakurgaon
+Barakaldo|ES||43.296|-2.988|100|Baracaldo;Done Bikendi;San Bizente;San Bizenti-Barakaldo;Sanbi
+Ermelo|ZA||-26.533|29.983|100|Ehrmelo;ai er mo luo
+Klagenfurt am Wörthersee|AT||46.625|14.305|100|Celovac;Celovec;Clagenfurtum;KLU;Klagenfurt;Klagenfurte;ke la gen fu;klaghnfwrt am fyrtirsy;klaghnfwrt am wrtrh sy;klagnfwrt am wrtirsh;kuragenfuruto;qlgnpwrt
+Linxi|CN||39.712|118.450|100|Lin-hsi;Lin-hsi-chuang;Linsi
 Tiébo|SN||14.633|-16.233|100|
-Gangtok|IN||27.326|88.612|100|
-Datia|IN||25.673|78.459|100|
-Sakado|JP||35.957|139.389|100|
-Sakata|JP||38.917|139.855|100|
-Ust’-Ilimsk|RU||58.001|102.662|100|
-Girona|ES||41.983|2.825|100|
-Renton|US|WA|47.483|-122.217|100|
-Chust|UZ||41.003|71.238|100|
-Kalmunai|LK||7.409|81.835|100|
-Udine|IT||46.069|13.237|100|
-Xinzhai|CN||36.400|118.617|100|
-Phagwāra|IN||31.225|75.774|100|
-Izumisano|JP||34.417|135.317|100|
-Trier|DE||49.756|6.639|100|
-Ginowan|JP||26.263|127.761|100|
-Inda Silasē|ET||14.103|38.283|100|
+Gangtok|IN||27.326|88.612|100|Gangtoka;Gangtokas;PYG;gagatoka;gan tuo ke;ganatoka;gangataka;gangatok;gangatoka;gangtokeu;gannteakk;gantoka;gantoku;gngtwk;gyantaka;kentak
+Datia|IN||25.673|78.459|100|DPP;Datija
+Sakado|JP||35.957|139.389|100|Sakado-chhi;ban hu;ban hu shi;sakado si;sakadw  saytama;sakwdw
+Sakata|JP||38.917|139.855|100|SYO;Sakata-chhi;jiu tian;jiu tian shi;sakata si;sakata  yamagata
+Ust’-Ilimsk|RU||58.001|102.662|100|UIK;Ust-Iljimsk
+Girona|ES||41.983|2.825|100|GRO;Gerona;Gerone;Girono;Kherona;Zherona;Zhirona;jirona
+Renton|US|WA|47.483|-122.217|100|Black River Bridge;RNT;Rentun;lenteon;lun dun;rntwn  washyngtn;ryntwn
+Chust|UZ||41.003|71.238|100|Chust Shahri;Tschust
+Kalmunai|LK||7.409|81.835|100|Kalmunaj;Kalmune
+Udine|IT||46.069|13.237|100|Hutin;Ountine;Owdine;UDN;Uden;Udene;Udin;Udina;Udino;Udzine;Udzineh;Uidine;Utina;Utine;Utinum;Vidan;Videm;Viden;Vidim;Weiden;Weiden in Friaul;Weyden;auudenayy;awdynh;awdyny;wu di nei;wu dian ni;xu dine
+Xinzhai|CN||36.400|118.617|100|Hsin-chai;Hsingchai;Sinchai;Sinzhai
+Phagwāra|IN||31.225|75.774|100|Pkhagvara
+Izumisano|JP||34.417|135.317|100|Idzumisano;Izumisano-shi;Sano
+Trier|DE||49.756|6.639|100|Augusta Treverorum;Treier;Trev;Trevere;Treveri;Treveris;Treves;Trevir;Treviri;Treviro;Trewir;Trir;Trire;Triri;Tryr;Tryras;ZQF;te li er;teulieo;the riyr;toria
+Ginowan|JP||26.263|127.761|100|Chinon;Ginovan;Jinon;ginowan si;yi ye wan;yi ye wan shi
+Inda Silasē|ET||14.103|38.283|100|Enda Salassie;Enda Selase;Enda Selassie;Enda Selassye;Enda Sellassie;Inda Selassie;SHC;Shire Inda Silase;Ynda Syllase
 Negara|ID||-8.357|114.617|100|
-Caçapava|BR||-23.101|-45.707|100|
-Qaşr Bin Ghashīr|LY||32.683|13.183|100|
-Renala Khurd|PK||30.879|73.599|100|
-Punta Cana|DO||18.582|-68.404|100|
-Roanoke|US|VA|37.271|-79.941|100|
+Caçapava|BR||-23.101|-45.707|100|Kakapava
+Qaşr Bin Ghashīr|LY||32.683|13.183|100|Kasr-Ben-Gashir
+Renala Khurd|PK||30.879|73.599|100|Renala;Renala Hurda;Renala Kchurdas;Renala Kournt;Renala-Kkherd;lei na la hu de;leunalla kudeu;re na la kheithd;renala khud;renala khurda;renala kurt;rynala khrd;rynala khwrd;rynalh khwrd
+Punta Cana|DO||18.582|-68.404|100|PUJ;Punta Kana
+Roanoke|US|VA|37.271|-79.941|100|Big Lick;Old Lick;ROA;Rawrenock;Rhoanoke;Roanok;Roanoke City;Rowrenoc;Star City;The own;lo-eonokeu;luo a nuo ke;ro'anoka;roanoku;rwanwk;rwanwk  wrjynya;rwnwk  wyrjynya
 Yanjia|CN||29.828|106.997|100|
 Kangding|CN||30.002|101.957|100|
 Suifenhe|CN||44.400|131.148|100|

@@ -37,6 +37,12 @@ select { min-height: 44px; border: 1px solid var(--line); border-radius: 8px; ba
 .ends input.bad { color: var(--route-text); text-decoration: underline wavy 1px; text-underline-offset: 5px; }
 .ends small { color: var(--soft); font-size: 14px; }
 .ends small.bad { color: var(--route-text); }
+#legs .meta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 10px; }
+#legs input[type=date] { width: 138px; min-height: 32px; border: 0; background: none; padding: 0; font-size: 14px; color: var(--soft); }
+#legs .date { position: relative; }
+#legs .date:has(.none:not(:focus))::before { content: "Add date"; position: absolute; left: 0; top: 6px; font-size: 14px; color: var(--soft); pointer-events: none; }
+#legs .none:not(:focus)::-webkit-datetime-edit { opacity: 0; }
+#legs .none:not(:focus) { color: transparent; }
 .drop { background: none; padding: 0; min-height: 40px; font-size: 22px; font-weight: 400; color: var(--soft); }
 #add { width: 100%; background: var(--route-text); color: #fff; margin-top: 8px; }
 #add:hover { background: #a92010; }
@@ -63,6 +69,10 @@ select { min-height: 44px; border: 1px solid var(--line); border-radius: 8px; ba
 #now p { margin-top: 6px; font-size: 17px; font-weight: 600; font-variant-numeric: tabular-nums; }
 .corner { position: absolute; right: 16px; top: 16px; display: grid; gap: 10px; justify-items: end; }
 .corner .tabs { background: #fff; }
+.corner .tabs button { flex: 1 0 auto; padding: 4px 12px; white-space: nowrap; }
+#notice { position: absolute; z-index: 3; left: 50%; bottom: 104px; transform: translateX(-50%); width: max-content; max-width: calc(100% - 32px); padding: 12px 16px; border-radius: 8px; background: var(--sun); font-weight: 600; }
+#credit { position: absolute; z-index: 2; right: 16px; bottom: 92px; padding: 2px 8px; border-radius: 4px; background: #ffffffd9; font-size: 13px; }
+#credit a { color: var(--ink); }
 .stack { display: grid; border-radius: 8px; overflow: hidden; }
 .stack button { width: 44px; padding: 0; font-size: 22px; border-radius: 0; }
 #edit { display: none; }
@@ -71,12 +81,17 @@ select { min-height: 44px; border: 1px solid var(--line); border-radius: 8px; ba
 #play { flex: 0 0 52px; height: 52px; border-radius: 50%; background: var(--route-text); padding: 0; display: grid; place-items: center; }
 #play:hover { background: #a92010; }
 #play svg { width: 26px; fill: #fff; }
+#year { flex: none; background: #dfeaee; }
+#year[aria-pressed=true] { background: var(--ink); color: #fff; }
 #speed { flex: 0 0 56px; padding: 0; background: #dfeaee; font-variant-numeric: tabular-nums; }
 #strip { position: relative; flex: 1; height: 48px; cursor: pointer; touch-action: none; border-radius: 6px; }
 #segs { position: absolute; inset: 0; display: flex; gap: 3px; }
 #segs div { position: relative; background: #dfeaee; border-radius: 5px; overflow: hidden; display: grid; place-items: center; }
 #segs div i { position: absolute; inset: 0; background: var(--sun); transform-origin: left; transform: scaleX(0); }
 #segs svg { position: relative; width: 22px; fill: var(--ink); }
+#segs .month { place-items: center start; padding-left: 6px; font-size: 14px; font-weight: 600; }
+#segs .month span { position: relative; }
+#ticks i { position: absolute; bottom: 5px; width: 8px; height: 8px; margin-left: -4px; border-radius: 50%; background: var(--route); border: 1px solid #fff; pointer-events: none; }
 #headMark { position: absolute; top: -4px; bottom: -4px; width: 4px; margin-left: -2px; border-radius: 2px; background: var(--route); pointer-events: none; }
 
 @media (max-width: 860px) {
@@ -85,8 +100,15 @@ select { min-height: 44px; border: 1px solid var(--line); border-radius: 8px; ba
   body.editing #panel { display: flex; }
   #closePanel, #edit { display: block; }
 }
+@media (max-width: 1100px) { #segs .month span span { display: none; } }
 @media (max-width: 520px) {
-  #now { left: 16px; top: 16px; right: 150px; }
+  .corner .stack { display: none; }
+  .corner { gap: 6px; right: 8px; top: 8px; }
+  .corner .tabs button { padding: 4px 9px; font-size: 14px; }
+  #year { padding: 4px 8px; }
+  #segs .month { padding-left: 2px; font-size: 13px; }
+  #credit { right: 8px; bottom: 84px; }
+  #now { left: 16px; top: 16px; right: 200px; }
   #now p { font-size: 15px; }
   #player { left: 8px; right: 8px; bottom: 8px; gap: 8px; padding: 8px; }
   #speed { flex-basis: 48px; }

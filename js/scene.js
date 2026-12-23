@@ -56,6 +56,7 @@ function createScene(canvas) {
   const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(FOV, 1, 0.01, 20);
   const shared = { uFocus: { value: new THREE.Vector2() }, uMorph: { value: 0 }, uRes: { value: new THREE.Vector2(1, 1) }, uPx: { value: 1 } };
   const world = decodeWorld(window.WORLD);
+  const clear = new THREE.Color(COLORS.bg), bg = new THREE.Color(COLORS.bg), seas = [new THREE.Color(COLORS.deep), new THREE.Color('#aad3df')];
 
   // ---- Land: triangulated in lon/lat, drawn into two textures (whole world + sharp window at the focus)
   const visited = new Uint8Array(256 * 4), visitedTex = new THREE.DataTexture(visited, 256, 1);
@@ -91,17 +92,17 @@ function createScene(canvas) {
   const drawLand = (rt, lon, lat, hx, hy) => {
     landU.uCenter.value.set(lon, lat); landU.uHalf.value.set(hx, hy);
     renderer.setRenderTarget(rt); renderer.setClearColor(0, 0); renderer.clear(); renderer.render(landScene, landCam);
-    renderer.setRenderTarget(null); renderer.setClearColor(COLORS.bg, 1);
+    renderer.setRenderTarget(null); renderer.setClearColor(clear, 1);
   };
 
   // ---- Earth surface
-  const surfU = { ...shared, uBase: { value: baseRT.texture }, uNear: { value: nearRT.texture }, uHalfW: { value: new THREE.Vector2(1, 1) }, uD: { value: 1 }, uDeep: { value: rgb(COLORS.deep) }, uShallow: { value: rgb(COLORS.shallow) } };
+  const surfU = { ...shared, uBase: { value: baseRT.texture }, uNear: { value: nearRT.texture }, uHalfW: { value: new THREE.Vector2(1, 1) }, uD: { value: 1 }, uDeep: { value: rgb(COLORS.deep) }, uShallow: { value: rgb(COLORS.shallow) }, uPlain: { value: 0 } };
   {
     const geo = new THREE.PlaneGeometry(TAU, PI, 360, 180);
     const mesh = new THREE.Mesh(geo, new THREE.ShaderMaterial({
       uniforms: surfU, side: THREE.DoubleSide,
       vertexShader: `${PROJ} varying vec2 vL; varying vec3 vP; void main(){ vL=position.xy; vP=proj(position.x,position.y,0.0); gl_Position=projectionMatrix*viewMatrix*vec4(vP,1.0); }`,
-      fragmentShader: `uniform vec2 uFocus,uHalfW; uniform float uMorph,uD; uniform sampler2D uBase,uNear; uniform vec3 uDeep,uShallow; varying vec2 vL; varying vec3 vP;
+      fragmentShader: `uniform vec2 uFocus,uHalfW; uniform float uMorph,uD,uPlain; uniform sampler2D uBase,uNear; uniform vec3 uDeep,uShallow; varying vec2 vL; varying vec3 vP;
         const float PI=3.14159265359;
         vec4 land(vec2 l, vec4 far){ vec2 q=vec2(l.x,l.y-uFocus.y)/uHalfW; float e=max(abs(q.x),abs(q.y)); return mix(texture2D(uNear,q*0.5+0.5),far,smoothstep(0.85,0.98,e)); }
         float grid(vec2 l,float s){ vec2 g=l/s, w=fwidth(g)*0.7; vec2 a=abs(fract(g-0.5)-0.5); vec2 k=1.0-smoothstep(w*0.6,w*1.6,a); return max(k.x*step(abs(l.y),1.45),k.y); }
@@ -114,7 +115,7 @@ function createScene(canvas) {
           vec3 sea=mix(uDeep,uShallow,shelf*0.75);
           sea=mix(sea,vec3(1.0),0.10*grid(vec2(uFocus.x+vL.x,vL.y),PI/12.0));
           sea*=1.0-0.30*sh;
-          vec3 c=t.rgb+sea*(1.0-t.a);
+          vec3 c=mix(t.rgb+sea*(1.0-t.a), vL.y<-1.45?vec3(0.95,0.94,0.91):vec3(0.667,0.827,0.875), uPlain);
           vec3 n=normalize(vP+vec3(0.0,0.0,1.0));
           float lit=0.80+0.26*max(0.0,dot(n,normalize(vec3(-0.45,0.55,0.75))));
           c*=mix(lit,1.0,uMorph);
@@ -170,6 +171,7 @@ function createScene(canvas) {
     mesh.setSegments = s => { mesh.geometry.dispose(); mesh.geometry = lineGeometry(s); };
     return mesh;
   }
+  const drawn = [];  // outlines that belong to the drawn map style
   {
     const coast = [], border = [];
     world.arcs.forEach((arc, i) => {
@@ -182,8 +184,8 @@ function createScene(canvas) {
         for (let j = 0; j < n; j++) out.push((x0 + (x1 - x0) * j / n) * DEG, (y0 + (y1 - y0) * j / n) * DEG, 0, 0, (x0 + (x1 - x0) * (j + 1) / n) * DEG, (y0 + (y1 - y0) * (j + 1) / n) * DEG, 0, 0, 1);
       }
     });
-    lineMesh(2, { color: COLORS.border, width: 0.8, alpha: 0.75 }).setSegments(border);
-    lineMesh(2, { color: COLORS.coast, width: 1.1, alpha: 0.9 }).setSegments(coast);
+    drawn.push(lineMesh(2, { color: COLORS.border, width: 0.8, alpha: 0.75 }), lineMesh(2, { color: COLORS.coast, width: 1.1, alpha: 0.9 }));
+    drawn[0].setSegments(border); drawn[1].setSegments(coast);
   }
   const shadow = lineMesh(3, { color: COLORS.ink, width: 3, alpha: 0.28, part: 1, ground: true });
   const ahead = lineMesh(4, { color: COLORS.ink, width: 2, alpha: 0.6, part: -1, dash: true });
@@ -194,7 +196,7 @@ function createScene(canvas) {
   // ---- Vehicles: x forward, y left, z up, about 2 units long
   scene.add(new THREE.AmbientLight(0xffffff, 1.9));
   const sun = new THREE.DirectionalLight(0xffffff, 2.2); sun.position.set(-0.5, 0.4, 1); scene.add(sun);
-  const vehicles = buildVehicles(); for (const v of Object.values(vehicles)) { v.visible = false; scene.add(v); }
+  const vehicles = buildVehicles(); for (const v of Object.values(vehicles)) { v.visible = false; v.renderOrder = 1; scene.add(v); }  // after the map tiles
 
   // ---- Shared projection on the CPU
   function project(lon, lat, alt, out) {
@@ -204,13 +206,17 @@ function createScene(canvas) {
     return out.set(gx + (dl * c0 - gx) * m, gy + (my - gy) * m, gz + (alt - gz) * m);
   }
 
+  const tiles = createTiles({ scene, shared, proj: PROJ, project, anisotropy: Math.min(4, renderer.capabilities.getMaxAnisotropy()) });
+  let plain = false;
+  const setTiles = (on, config, fail) => { plain = on; surfU.uPlain.value = on ? 1 : 0; for (const m of drawn) m.visible = !on; tiles.setOn(on, config, fail); };
+
   const view = { w: 1, h: 1 }; let quality = 1;
   function resize() {
     const w = canvas.clientWidth || 1, h = canvas.clientHeight || 1, px = Math.min(window.devicePixelRatio || 1, 2) * quality;
     if (view.w === w && view.h === h && view.px === px) return false;
     Object.assign(view, { w, h, px });
     renderer.setPixelRatio(px); renderer.setSize(w, h, false);
-    camera.aspect = w / h; camera.setViewOffset(w, h, 0, 34, w, h); shared.uRes.value.set(w * px, h * px); shared.uPx.value = px;
+    camera.aspect = w / h; shared.uRes.value.set(w * px, h * px); shared.uPx.value = px;
     return true;
   }
 
@@ -267,7 +273,7 @@ function createScene(canvas) {
     const st = Math.sin(cam.tilt), sb = Math.sin(cam.bearing), cb = Math.cos(cam.bearing);
     camera.position.set(-sb * st * cam.d, -cb * st * cam.d, Math.cos(cam.tilt) * cam.d + cam.lift);
     camera.up.set(sb, cb, 0); camera.near = cam.d * 0.03; camera.far = cam.d + 9;
-    camera.lookAt(0, 0, cam.lift); camera.updateProjectionMatrix(); camera.updateMatrixWorld();
+    camera.lookAt(0, 0, cam.lift); camera.setViewOffset(view.w, view.h, cam.ox, cam.oy, view.w, view.h); camera.updateProjectionMatrix(); camera.updateMatrixWorld();
 
     for (const v of Object.values(vehicles)) v.visible = false;
     if (vehicle && vehicle.size > 0.01) {
@@ -275,13 +281,16 @@ function createScene(canvas) {
       project(...a, P); project(...b, Q).sub(P).normalize();
       project(a[0], a[1], a[2] + 0.01, U).sub(P).normalize();
       const s = camera.position.distanceTo(P) * 0.034 * vehicle.size * Math.min(1.25, Math.max(0.8, 700 / view.h));
-      P.addScaledVector(U, s * 0.12); L.crossVectors(U, Q).normalize(); U.crossVectors(Q, L);
+      P.addScaledVector(U, s * 0.12).lerp(camera.position, 0.012); L.crossVectors(U, Q).normalize(); U.crossVectors(Q, L);
       v.matrixAutoUpdate = false; v.matrix.copy(M.makeBasis(Q, L, U)).scale(new THREE.Vector3(s, s, s)).setPosition(P); v.visible = true;
     }
+    renderer.setClearColor(clear.copy(bg).lerp(seas[plain ? 1 : 0], cam.morph), 1);
+    const waiting = tiles.update(cam, camera, view, FOV * DEG);
     if (landDirty) { drawLand(baseRT, 0, 0, 180, 90); landDirty = false; }
     const r = Math.min(1.25, cam.d * 2.2), hx = Math.min(PI, r / Math.max(0.25, Math.cos(cam.lat)));
-    drawLand(nearRT, cam.lon / DEG, cam.lat / DEG, hx / DEG, r / DEG); surfU.uHalfW.value.set(hx, r);
+    if (!plain) drawLand(nearRT, cam.lon / DEG, cam.lat / DEG, hx / DEG, r / DEG); surfU.uHalfW.value.set(hx, r);
     renderer.render(scene, camera);
+    return waiting;
   }
 
   // Screen position of a ground point, or null when it is behind the globe or off screen
@@ -297,7 +306,7 @@ function createScene(canvas) {
     project(lon, lat, 0.01, Q).sub(p);
     return Q.dot(U.subVectors(camera.position, p)) < 0;
   }
-  return { render, resize, lowerQuality, setRoute, setVisited, fadeCountries, countryAt, countryName: i => world.countries[i].name, toScreen, view, fov: FOV * DEG };
+  return { render, resize, lowerQuality, setTiles, tiles, setRoute, setVisited, fadeCountries, countryAt, countryName: i => world.countries[i].name, toScreen, view, fov: FOV * DEG };
 }
 
 function buildVehicles() {

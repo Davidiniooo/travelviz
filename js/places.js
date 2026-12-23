@@ -42,7 +42,7 @@ function lookup(q) {
   for (const c of cities) {
     const exact = c.key === head;
     if (!exact && !c.alts.includes(head)) continue;
-    if (!quals.every(k => k === c.cc.toLowerCase() || k === c.adm.toLowerCase() || k === norm(regionName(c.cc)))) continue;
+    if (!quals.every(k => k === c.cc.toLowerCase() || k === norm(c.adm) || k === norm(regionName(c.cc)))) continue;
     const s = (c.pop + 1) * (exact ? 100 : 1);
     if (s > score) { best = c; score = s; }
   }

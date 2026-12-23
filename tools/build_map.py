@@ -1,4 +1,4 @@
-"""Rebuild data/lines.js (roads, rivers, borders, lakes, towns) from Natural Earth shapefile zips.
+"""Rebuild data/lines.js (roads, rivers, borders) from Natural Earth shapefile zips.
 Usage: python3 -I tools/build_map.py RAW_DIR"""
 import base64, json, pathlib, struct, sys, zipfile
 raw = pathlib.Path(sys.argv[1]); out = pathlib.Path(__file__).resolve().parent.parent / 'data'
@@ -45,7 +45,6 @@ def pack(lines):
     return base64.b64encode(buf).decode()
 
 
-area = lambda r: sum(a[0] * b[1] - b[0] * a[1] for a, b in zip(r, r[1:])) / 2
 num = lambda a, k, d=9: float(a.get(k) or d)
 result = {'unit': UNIT}
 def lines(name, key, rank, levels, tol):
@@ -54,12 +53,7 @@ def lines(name, key, rank, levels, tol):
         r = rank(a); g = next((i for i, top in enumerate(levels) if r <= top), None)
         if g is not None: groups[g] += [simplify(p, tol) for p in parts if len(p) > 1]
     result[key] = [pack(g) for g in groups]; print(key, [(len(g), sum(map(len, g))) for g in groups])
-def shapes(name, key, tol, smallest):  # outer rings only
-    rings = [simplify(p, tol) for _, parts in records(name) for p in parts if -area(p) > smallest]
-    rings = [r for r in rings if len(r) > 3]; result[key] = pack(rings); print(key, len(rings), sum(map(len, rings)))
 lines('ne_10m_roads', 'roads', lambda a: 99 if 'erry' in a.get('type', '') or 'erry' in a.get('featurecla', '') else num(a, 'scalerank'), (4, 6, 8), 0.004)
 lines('ne_10m_rivers_lake_centerlines', 'rivers', lambda a: num(a, 'scalerank'), (4, 7), 0.004)
 lines('ne_10m_admin_0_boundary_lines_land', 'borders', lambda a: 0, (0,), 0.003)
-shapes('ne_10m_lakes', 'lakes', 0.004, 0.004)
-shapes('ne_10m_urban_areas', 'towns', 0.006, 0.0025)
 (out / 'lines.js').write_text('window.LINES=' + json.dumps(result, separators=(',', ':')) + ';\n'); print((out / 'lines.js').stat().st_size)

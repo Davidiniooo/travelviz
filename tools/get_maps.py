@@ -1,13 +1,13 @@
-"""Downloads the map data from Natural Earth and NASA (both public domain) and builds the files the app uses.
-Called by get-maps.sh. Usage: python3 tools/get_maps.py [--force] [atlas] [relief] [satellite]"""
+"""Downloads the map data from Natural Earth (public domain) and builds the files the app uses.
+Called by get-maps.sh. Usage: python3 tools/get_maps.py [--force]"""
 import pathlib, shutil, subprocess, sys, time, urllib.request, zipfile
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA, TOOLS, RAW = ROOT / 'data', ROOT / 'tools', ROOT / '.maps-download'
+VERSION = '2'  # raise when the built files change, so an older set gets replaced
 NE = 'https://naciscdn.org/naturalearth/10m/'
-LINES = [NE + p + '.zip' for p in ('cultural/ne_10m_roads', 'physical/ne_10m_rivers_lake_centerlines', 'physical/ne_10m_lakes', 'cultural/ne_10m_urban_areas', 'cultural/ne_10m_admin_0_boundary_lines_land')]
+LINES = [NE + p + '.zip' for p in ('cultural/ne_10m_roads', 'physical/ne_10m_rivers_lake_centerlines', 'cultural/ne_10m_admin_0_boundary_lines_land')]
 PICTURES = {
-    'relief': NE + 'raster/NE2_HR_LC_SR_W_DR.zip',
-    'satellite': 'https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-topography-bathymetry/july/world.topo.bathy.200407.3x21600x10800.jpg',
+    'relief': NE + 'raster/NE2_HR_LC_SR_W.zip',
 }
 
 
@@ -48,11 +48,9 @@ def progress(name, have, total):
 
 
 def main():
-    args = sys.argv[1:]; force = '--force' in args; want = [a for a in args if a != '--force'] or ['atlas', *PICTURES]
-    unknown = [a for a in want if a != 'atlas' and a not in PICTURES]
-    if unknown:
-        sys.exit(f'Unknown map: {", ".join(unknown)}. Choose from atlas, relief, satellite.')
-    todo = [p for p in PICTURES if p in want and (force or len(list((DATA / p).glob('*.jpg'))) < 33)]
+    force = '--force' in sys.argv[1:]
+    current = lambda p: len(list((DATA / p).glob('*.jpg'))) == 33 and (DATA / p / 'version').is_file() and (DATA / p / 'version').read_text() == VERSION
+    todo = [p for p in PICTURES if force or not current(p)]
     lines = force or not (DATA / 'lines.js').exists()
     if not todo and not lines:
         return print('All map files are already here. Use --force to rebuild them.')
@@ -60,14 +58,15 @@ def main():
     if shutil.disk_usage(ROOT).free < need * 2**30:
         sys.exit(f'This needs about {need} GB of free disk space while it runs.')
     RAW.mkdir(exist_ok=True)
-    if lines:  # used by all three styles
-        print('Roads, rivers, borders and towns'); [fetch(u) for u in LINES]
+    if lines:
+        print('Roads, rivers and borders'); [fetch(u) for u in LINES]
         print('  building ...', flush=True); subprocess.run([sys.executable, '-I', TOOLS / 'build_map.py', RAW], check=True, stdout=subprocess.DEVNULL)
     for name in todo:
         print(f'{name.capitalize()} picture'); picture = fetch(PICTURES[name])
         print('  building ...', flush=True); subprocess.run([sys.executable, TOOLS / 'build_raster.py', picture, name], check=True, stdout=subprocess.DEVNULL)
+        (DATA / name / 'version').write_text(VERSION)
     shutil.rmtree(RAW)
-    print('Done. Reload the app and pick a map style at the top right.')
+    print('Done. Reload the app to see the Relief map.')
 
 
 main()

@@ -56,7 +56,7 @@ function createScene(canvas) {
   const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(FOV, 1, 0.01, 20);
   const shared = { uFocus: { value: new THREE.Vector2() }, uMorph: { value: 0 }, uRes: { value: new THREE.Vector2(1, 1) }, uPx: { value: 1 } };
   const world = decodeWorld(window.WORLD);
-  const clear = new THREE.Color(COLORS.bg), bg = new THREE.Color(COLORS.bg), seas = [new THREE.Color(COLORS.deep), new THREE.Color('#aad3df')];
+  const clear = new THREE.Color(COLORS.bg), bg = new THREE.Color(COLORS.bg), sea = new THREE.Color(COLORS.deep);
 
   // ---- Land: triangulated in lon/lat, drawn into two textures (whole world + sharp window at the focus)
   const visited = new Uint8Array(256 * 4), visitedTex = new THREE.DataTexture(visited, 256, 1);
@@ -76,7 +76,7 @@ function createScene(canvas) {
     });
     const geo = new THREE.InstancedBufferGeometry();
     geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
-    geo.setAttribute('iOff', new THREE.InstancedBufferAttribute(new Float32Array([-360, 0, 360]), 1));
+    geo.setAttribute('iOff', new THREE.InstancedBufferAttribute(new Float32Array([0, -360, 360]), 1));
     geo.setIndex(idx); geo.instanceCount = 3;
     const mesh = new THREE.Mesh(geo, new THREE.ShaderMaterial({
       uniforms: { ...landU, uLand: { value: COLORS.land.map(rgb) } }, side: THREE.DoubleSide, depthTest: false, transparent: true,
@@ -88,22 +88,30 @@ function createScene(canvas) {
     }));
     mesh.frustumCulled = false; mesh.renderOrder = 2; landScene.add(mesh); landMesh = mesh;
   }
-  const target = (w, h, mips) => new THREE.WebGLRenderTarget(w, h, { samples: 4, depthBuffer: false, generateMipmaps: mips, minFilter: mips ? THREE.LinearMipmapLinearFilter : THREE.LinearFilter, wrapS: mips ? THREE.RepeatWrapping : THREE.ClampToEdgeWrapping, anisotropy: mips ? 4 : 1 });
-  const baseRT = target(2048, 1024, true), nearRT = target(2048, 2048, false);
+  const target = (w, h, mips, samples = 4) => new THREE.WebGLRenderTarget(w, h, { samples, depthBuffer: false, generateMipmaps: mips, minFilter: mips ? THREE.LinearMipmapLinearFilter : THREE.LinearFilter, wrapS: mips ? THREE.RepeatWrapping : THREE.ClampToEdgeWrapping, anisotropy: mips ? 4 : 1 });
+  const baseRT = target(2048, 1024, true), nearRT = target(1024, 1024, false), nearSoft = target(1024, 1024, false, 0);  // the second is for the relief picture, which needs no edge smoothing
   const drawLand = (rt, lon, lat, hx, hy) => {
     landU.uCenter.value.set(lon, lat); landU.uHalf.value.set(hx, hy);
+    // copies one turn to the left and right only matter near the date line
+    for (const m of landScene.children) m.geometry.instanceCount = Math.abs(lon) + hx > 180 ? 3 : 1;
     renderer.setRenderTarget(rt); renderer.setClearColor(0, 0); renderer.clear(); renderer.render(landScene, landCam);
     renderer.setRenderTarget(null); renderer.setClearColor(clear, 1);
   };
 
   // ---- Earth surface
-  const surfU = { ...shared, uBase: { value: baseRT.texture }, uNear: { value: nearRT.texture }, uHalfW: { value: new THREE.Vector2(1, 1) }, uD: { value: 1 }, uDeep: { value: rgb(COLORS.deep) }, uShallow: { value: rgb(COLORS.shallow) }, uPlain: { value: 0 } };
+  let surface;
+  const surfU = { ...shared, uBase: { value: baseRT.texture }, uNear: { value: nearRT.texture }, uHalfW: { value: new THREE.Vector2(1, 1) }, uD: { value: 1 }, uDeep: { value: rgb(COLORS.deep) }, uShallow: { value: rgb(COLORS.shallow) } };
   {
     const geo = new THREE.PlaneGeometry(TAU, PI, 360, 180);
+    {  // order the strips outwards from the focus, so the unseen far side can be left out
+      const old = geo.index.array, idx = new old.constructor(old.length); let n = 0;
+      for (let k = 0; k < 180; k++) for (const col of [180 + k, 179 - k]) for (let row = 0; row < 180; row++) { const at = (row * 360 + col) * 6; for (let q = 0; q < 6; q++) idx[n++] = old[at + q]; }
+      geo.setIndex(new THREE.BufferAttribute(idx, 1));
+    }
     const mesh = new THREE.Mesh(geo, new THREE.ShaderMaterial({
       uniforms: surfU, side: THREE.DoubleSide,
       vertexShader: `${PROJ} varying vec2 vL; varying vec3 vP; void main(){ vL=position.xy; vP=proj(position.x,position.y,0.0); gl_Position=projectionMatrix*viewMatrix*vec4(vP,1.0); }`,
-      fragmentShader: `uniform vec2 uFocus,uHalfW; uniform float uMorph,uD,uPlain; uniform sampler2D uBase,uNear; uniform vec3 uDeep,uShallow; varying vec2 vL; varying vec3 vP;
+      fragmentShader: `uniform vec2 uFocus,uHalfW; uniform float uMorph,uD; uniform sampler2D uBase,uNear; uniform vec3 uDeep,uShallow; varying vec2 vL; varying vec3 vP;
         const float PI=3.14159265359;
         vec4 land(vec2 l, vec4 far){ vec2 q=vec2(l.x,l.y-uFocus.y)/uHalfW; float e=max(abs(q.x),abs(q.y)); return mix(texture2D(uNear,q*0.5+0.5),far,smoothstep(0.85,0.98,e)); }
         float grid(vec2 l,float s){ vec2 g=l/s, w=fwidth(g)*0.7; vec2 a=abs(fract(g-0.5)-0.5); vec2 k=1.0-smoothstep(w*0.6,w*1.6,a); return max(k.x*step(abs(l.y),1.45),k.y); }
@@ -116,13 +124,13 @@ function createScene(canvas) {
           vec3 sea=mix(uDeep,uShallow,shelf*0.75);
           sea=mix(sea,vec3(1.0),0.10*grid(vec2(uFocus.x+vL.x,vL.y),PI/12.0));
           sea*=1.0-0.30*sh;
-          vec3 c=mix(t.rgb+sea*(1.0-t.a), vL.y<-1.45?vec3(0.95,0.94,0.91):vec3(0.667,0.827,0.875), uPlain);
+          vec3 c=t.rgb+sea*(1.0-t.a);
           vec3 n=normalize(vP+vec3(0.0,0.0,1.0));
           float lit=0.80+0.26*max(0.0,dot(n,normalize(vec3(-0.45,0.55,0.75))));
           c*=mix(lit,1.0,uMorph);
           gl_FragColor=vec4(c,1.0); }`,
     }));
-    mesh.frustumCulled = false; mesh.renderOrder = 0; scene.add(mesh);
+    mesh.frustumCulled = false; mesh.renderOrder = 0; scene.add(mesh); surface = mesh;
   }
 
   // ---- Atmosphere: glow by how closely the view ray passes the globe
@@ -192,43 +200,49 @@ function createScene(canvas) {
   const ahead = lineMesh(4, { color: COLORS.ink, width: 2, alpha: 0.6, part: -1, dash: true });
   const doneEdge = lineMesh(5, { color: '#ffffff', width: 6, part: 1 }), done = lineMesh(6, { color: COLORS.route, width: 3.6, part: 1 });
   const dotRing = lineMesh(7, { color: COLORS.ink, width: 13 }), dotFill = lineMesh(8, { color: '#ffffff', width: 9 }), dotDone = lineMesh(9, { color: COLORS.route, width: 9, part: 1 });
+  const moving = [shadow, ahead, doneEdge, done, dotRing, dotFill, dotDone];
+  for (const m of moving) m.layers.set(1);
   const headed = [shadow, ahead, doneEdge, done, dotDone];
 
   // ---- Extras for the richer styles: pictures and shapes in the land textures, line work on top
+  const uFine = { value: 1 };
   const flat = (geo, order, o) => {  // geo positions in degrees
     const g = new THREE.InstancedBufferGeometry(); g.setAttribute('position', geo.position); if (geo.index) g.setIndex(geo.index);
-    g.setAttribute('iOff', new THREE.InstancedBufferAttribute(new Float32Array([-360, 0, 360]), 1)); g.instanceCount = 3;
+    g.setAttribute('iOff', new THREE.InstancedBufferAttribute(new Float32Array([0, -360, 360]), 1)); g.instanceCount = 3;
     const m = new THREE.Mesh(g, new THREE.ShaderMaterial({
-      uniforms: { uCenter: landU.uCenter, uHalf: landU.uHalf, uColor: { value: o.color || new THREE.Vector3() }, uTex: { value: o.tex || null }, uGamma: { value: o.gamma || 1 }, uBox: { value: o.box || new THREE.Vector4(0, 0, 1, 1) } }, side: THREE.DoubleSide, depthTest: false, transparent: true,
+      uniforms: { uCenter: landU.uCenter, uHalf: landU.uHalf, uTex: { value: o.tex }, uFine, uSize: { value: new THREE.Vector2(o.tex.image.width, o.tex.image.height) }, uBox: { value: o.box || new THREE.Vector4(0, 0, 1, 1) } }, side: THREE.DoubleSide, depthTest: false, transparent: true,
       vertexShader: `attribute float iOff; uniform vec2 uCenter,uHalf; uniform vec4 uBox; varying vec2 vUv; void main(){ vUv=(position.xy-uBox.xy)/uBox.zw; gl_Position=vec4((position.x+iOff-uCenter.x)/uHalf.x,(position.y-uCenter.y)/uHalf.y,0.0,1.0); }`,
-      fragmentShader: o.tex ? `uniform sampler2D uTex; uniform float uGamma; varying vec2 vUv; void main(){ gl_FragColor=vec4(pow(texture2D(uTex,vUv).rgb,vec3(uGamma)),1.0); }` : `uniform vec3 uColor; void main(){ gl_FragColor=vec4(uColor,1.0); }`,
+// Catmull-Rom filtering plus light sharpening where the picture is magnified: clearly crisper than the GPU's own smoothing
+      fragmentShader: `uniform sampler2D uTex; uniform vec2 uSize; uniform float uFine; varying vec2 vUv;
+        vec3 cubic(vec2 uv){ vec2 p=uv*uSize, c=floor(p-0.5)+0.5, f=p-c;
+          vec2 w0=f*(-0.5+f*(1.0-0.5*f)), w1=1.0+f*f*(-2.5+1.5*f), w2=f*(0.5+f*(2.0-1.5*f)), w3=f*f*(-0.5+0.5*f), w=w1+w2;
+          vec2 a=(c-1.0)/uSize, b=(c+w2/w)/uSize, d=(c+2.0)/uSize;
+          #define T(x,y) textureLod(uTex,vec2(x,y),0.0).rgb
+          return (T(a.x,a.y)*w0.x+T(b.x,a.y)*w.x+T(d.x,a.y)*w3.x)*w0.y+(T(a.x,b.y)*w0.x+T(b.x,b.y)*w.x+T(d.x,b.y)*w3.x)*w.y+(T(a.x,d.y)*w0.x+T(b.x,d.y)*w.x+T(d.x,d.y)*w3.x)*w3.y; }
+        void main(){ vec2 g=fwidth(vUv*uSize); vec3 c=uFine>0.5&&max(g.x,g.y)<0.9?cubic(vUv):texture2D(uTex,vUv).rgb;
+          c+=0.55*(c-textureLod(uTex,vUv,2.0).rgb)*(1.0-smoothstep(0.5,1.2,max(g.x,g.y))); gl_FragColor=vec4(clamp(c,0.0,1.0),1.0); }`,
     }));
     m.frustumCulled = false; m.renderOrder = order; landScene.add(m); return m;
   };
-  const pictureQuad = (img, x, y, w, h, order, gamma) => {
+  const pictureQuad = (img, x, y, w, h, order) => {
     const tex = new THREE.Texture(img); tex.generateMipmaps = true; tex.anisotropy = 4; tex.needsUpdate = true;
-    return flat({ position: new THREE.Float32BufferAttribute([x, y, 0, x + w, y, 0, x + w, y + h, 0, x, y + h, 0], 3), index: [0, 1, 2, 0, 2, 3] }, order, { tex, gamma, box: new THREE.Vector4(x, y, w, h) });
+    return flat({ position: new THREE.Float32BufferAttribute([x, y, 0, x + w, y, 0, x + w, y + h, 0, x, y + h, 0], 3), index: [0, 1, 2, 0, 2, 3] }, order, { tex, box: new THREE.Vector4(x, y, w, h) });
   };
-  const shapes = (rings, order, color) => {
-    const pos = [], idx = [];
-    for (const r of rings) { const ring = r.slice(0, -1).map(p => new THREE.Vector2(p[0], p[1])), base = pos.length / 3; for (const p of ring) pos.push(p.x, p.y, 0); for (const f of THREE.ShapeUtils.triangulateShape(ring, [])) idx.push(base + f[0], base + f[1], base + f[2]); }
-    return flat({ position: new THREE.Float32BufferAttribute(pos, 3), index: idx }, order, { color });
-  };
-  // Line work in 30° cells, so only the part of the world in view is drawn
+  // Line work in 15° cells, so only the part of the world in view is drawn
   function lineLayer(order, lines) {
     const cells = new Map(), base = lineMesh(order, { color: '#000000', width: 1 }); scene.remove(base);
     for (const l of lines) for (let k = 1; k < l.length; k++) {
-      const [x0, y0] = l[k - 1], [x1, y1] = l[k], n = Math.ceil(Math.max(Math.abs(x1 - x0), Math.abs(y1 - y0), 0.01)), key = Math.floor((x0 + 180) / 30) + ',' + Math.floor((y0 + 90) / 30);
+      const [x0, y0] = l[k - 1], [x1, y1] = l[k], n = Math.ceil(Math.max(Math.abs(x1 - x0), Math.abs(y1 - y0), 0.01)), key = Math.floor((x0 + 180) / 15) + ',' + Math.floor((y0 + 90) / 15);
       if (!cells.has(key)) cells.set(key, []);
       const out = cells.get(key); for (let j = 0; j < n; j++) out.push((x0 + (x1 - x0) * j / n) * DEG, (y0 + (y1 - y0) * j / n) * DEG, 0, 0, (x0 + (x1 - x0) * (j + 1) / n) * DEG, (y0 + (y1 - y0) * (j + 1) / n) * DEG, 0, 0, 1);
     }
-    const list = [...cells].map(([key, segs]) => { const [i, j] = key.split(',').map(Number), m = new THREE.Mesh(lineGeometry(segs), base.material); m.frustumCulled = false; m.renderOrder = order; m.visible = false; scene.add(m); return { m, lon: i * 30 - 165, lat: j * 30 - 75 }; });
+    const list = [...cells].map(([key, segs]) => { const [i, j] = key.split(',').map(Number), m = new THREE.Mesh(lineGeometry(segs), base.material); m.frustumCulled = false; m.renderOrder = order; m.visible = false; scene.add(m); return { m, lon: i * 15 - 172.5, lat: j * 15 - 82.5 }; });
     const u = base.material.uniforms;
     return {
       look([color, width, alpha]) { u.uColor.value = rgb(color); u.uWidth.value = width; this.alpha = alpha; },
       show(cam, far) {  // fades in below the given camera distance
         const a = far ? clamp((far - cam.d) / (far * 0.25), 0, 1) : 0; u.uAlpha.value = a * this.alpha * (cam.d > 1 ? Math.max(0.45, 1 / cam.d) : 1);
-        const reach = Math.min(PI, cam.d * 2.2) / DEG + 24, here = { lon: cam.lon / DEG, lat: cam.lat / DEG };
+        const reach = Math.min(PI, cam.d * 2.2) / DEG + 12, here = { lon: cam.lon / DEG, lat: cam.lat / DEG };
         for (const c of list) c.m.visible = a > 0 && distance(here, c) / DEG < reach;
       },
     };
@@ -237,21 +251,16 @@ function createScene(canvas) {
   async function setStyle(s) {  // resolves once the style is on screen; throws when its data can't be loaded
     if (s?.lines && !extras) {
       const raw = await loadLines();
-      extras = { lakes: shapes(raw.lakes, 4, rgb('#a5d3e2')), towns: shapes(raw.towns, 3, rgb('#d9c7a6')), roads: raw.roads.map((l, i) => lineLayer(2.6 - i * 0.1, l)), rivers: raw.rivers.map(l => lineLayer(2.2, l)), border: lineLayer(2.3, raw.borders[0]) };
-      extras.lakes.visible = extras.towns.visible = false;
+      extras = { roads: raw.roads.map((l, i) => lineLayer(2.6 - i * 0.1, l)), rivers: raw.rivers.map(l => lineLayer(2.2, l)), border: lineLayer(2.3, raw.borders[0]) };
     }
-    if (s?.picture && !pictures[s.picture]) pictures[s.picture] = { world: pictureQuad(await loadPicture(`data/${s.picture}/world.jpg`), -180, -90, 360, 180, 0, s.gamma), parts: new Map(), gamma: s.gamma };
+    if (s?.picture && !pictures[s.picture]) pictures[s.picture] = { world: pictureQuad(await loadPicture(`data/${s.picture}/world.jpg`), -180, -90, 360, 180, 0), parts: new Map() };
     style = s;
     for (const [k, p] of Object.entries(pictures)) { p.world.visible = k === s?.picture; for (const q of p.parts.values()) if (q.quad) q.quad.visible = false; }
-    if (extras) {
-      extras.lakes.visible = !!s?.lakes; extras.towns.visible = !!s?.towns;
-      if (s?.lines) { extras.roads.forEach((r, i) => r.look(s.roads[i])); extras.rivers.forEach(r => r.look(s.rivers)); extras.border.look(s.border); }
-      if (s?.lakes) { extras.lakes.material.uniforms.uColor.value = rgb(s.lakes); extras.towns.material.uniforms.uColor.value = rgb(s.towns); }
-    }
-    landMesh.material.uniforms.uLand.value = (s?.land || COLORS.land).map(rgb); landU.uSun.value = rgb(s?.visited || COLORS.visited); landU.uTint.value = s?.picture ? s.tint || 0.42 : 0; ahead.material.uniforms.uColor.value = rgb(s?.ahead || COLORS.ink); ahead.material.uniforms.uAlpha.value = s?.ahead ? 0.85 : 0.6;
+    if (extras && s?.lines) { extras.roads.forEach((r, i) => r.look(s.roads[i])); extras.rivers.forEach(r => r.look(s.rivers)); extras.border.look(s.border); }
+    landMesh.material.uniforms.uLand.value = (s?.land || COLORS.land).map(rgb); landU.uSun.value = rgb(s?.visited || COLORS.visited); landU.uTint.value = s?.picture ? 0.42 : 0;
     surfU.uDeep.value = rgb(s?.deep || COLORS.deep); surfU.uShallow.value = rgb(s?.shallow || COLORS.shallow);
-    seas[0].set(s?.sea || COLORS.deep); landDirty = true;
-    for (const m of drawn) m.visible = !s?.picture && !plain;
+    sea.set(s?.sea || COLORS.deep); landDirty = true;
+    for (const m of drawn) m.visible = !s?.picture;
   }
   // Sharper pieces of the picture around the focus, loaded when the camera is close enough to need them
   function pictureParts(cam, hx, hy) {
@@ -262,7 +271,7 @@ function createScene(canvas) {
       let q = p.parts.get(key);
       if (near && !q) {
         p.parts.set(key, q = {});
-        loadPicture(`data/${style.picture}/${key}.jpg`).then(img => { q.quad = pictureQuad(img, lon - 22.5, lat - 22.5, 45, 45, 1, p.gamma); }, () => { q.failed = true; });
+        loadPicture(`data/${style.picture}/${key}.jpg`).then(img => { q.quad = pictureQuad(img, lon - 22.5, lat - 22.5, 45, 45, 1); version++; }, () => { q.failed = true; });
       }
       if (near && !q.quad && !q.failed) waiting = true;
       if (q?.quad) { q.quad.visible = near; if (near) q.used = now; }
@@ -275,7 +284,8 @@ function createScene(canvas) {
   // ---- Vehicles: x forward, y left, z up, about 2 units long
   scene.add(new THREE.AmbientLight(0xffffff, 1.9));
   const sun = new THREE.DirectionalLight(0xffffff, 2.2); sun.position.set(-0.5, 0.4, 1); scene.add(sun);
-  const vehicles = buildVehicles(); for (const v of Object.values(vehicles)) { v.visible = false; v.renderOrder = 1; scene.add(v); }  // after the map tiles
+  for (const l of scene.children) if (l.isLight) l.layers.enable(1);
+  const vehicles = buildVehicles(); for (const v of Object.values(vehicles)) { v.visible = false; v.traverse(o => o.layers.set(1)); scene.add(v); }
 
   // ---- Shared projection on the CPU
   function project(lon, lat, alt, out) {
@@ -285,11 +295,7 @@ function createScene(canvas) {
     return out.set(gx + (dl * c0 - gx) * m, gy + (my - gy) * m, gz + (alt - gz) * m);
   }
 
-  const tiles = createTiles({ scene, shared, proj: PROJ, project, anisotropy: Math.min(4, renderer.capabilities.getMaxAnisotropy()) });
-  let plain = false;
-  const setTiles = (on, config, fail) => { plain = on; surfU.uPlain.value = on ? 1 : 0; for (const m of drawn) m.visible = !on && !style?.picture; tiles.setOn(on, config, fail); };
-
-  const view = { w: 1, h: 1 }; let quality = 1;
+  const view = { w: 1, h: 1 }; let quality = 1, version = 0;
   function resize() {
     const w = canvas.clientWidth || 1, h = canvas.clientHeight || 1, px = Math.min(window.devicePixelRatio || 1, 2) * quality;
     if (view.w === w && view.h === h && view.px === px) return false;
@@ -299,13 +305,7 @@ function createScene(canvas) {
     return true;
   }
 
-  // Lower the resolution a step when the machine can't keep up; false once at the floor
-  function lowerQuality() {
-    if (quality < 0.55) return false;
-    quality *= 0.8; const n = Math.round(2048 * quality); nearRT.setSize(n, n);
-    return true;
-  }
-
+  const setQuality = q => { quality = q; };  // share of the full resolution, for moving pictures on slow machines
   function setRoute(samples, stops) {  // samples: per leg [[lon,lat,alt], …] in radians; stops: {lon,lat,t}
     const air = [], all = [];
     samples.forEach((pts, li) => {
@@ -359,24 +359,60 @@ function createScene(canvas) {
       const v = vehicles[vehicle.mode], a = vehicle.at, b = vehicle.next;
       project(...a, P); project(...b, Q).sub(P).normalize();
       project(a[0], a[1], a[2] + 0.01, U).sub(P).normalize();
-      const s = camera.position.distanceTo(P) * 0.034 * vehicle.size * Math.min(1.25, Math.max(0.8, 700 / view.h));
+      const s = camera.position.distanceTo(P) * (vehicle.mode === 'train' ? 0.044 : 0.034) * vehicle.size * Math.min(1.25, Math.max(0.8, 700 / view.h));
       P.addScaledVector(U, s * 0.12).lerp(camera.position, 0.012); L.crossVectors(U, Q).normalize(); U.crossVectors(Q, L);
+      if (vehicle.mode !== 'plane' && cam.morph > 0) {  // seen from straight above, lean back a little so the side shows
+        const lean = 0.75 * cam.morph, side = L.y < 0 || (L.y === 0 && L.x > 0) ? 1 : -1;
+        P.addScaledVector(U, s * 0.2); U.multiplyScalar(Math.cos(lean)).addScaledVector(L, -side * Math.sin(lean)); L.crossVectors(U, Q).normalize();
+      }
       v.matrixAutoUpdate = false; v.matrix.copy(M.makeBasis(Q, L, U)).scale(new THREE.Vector3(s, s, s)).setPosition(P); v.visible = true;
     }
-    renderer.setClearColor(clear.copy(bg).lerp(seas[plain ? 1 : 0], cam.morph), 1);
-    let waiting = tiles.update(cam, camera, view, FOV * DEG);
+    // While the camera rests, the map itself is drawn once and kept; only route and vehicle are redrawn on top.
+    if (landDirty) version++;
+    const now = [cam.lon, cam.lat, cam.d, cam.tilt, cam.bearing, cam.morph, cam.lift, cam.ox, cam.oy, view.w, view.h, view.px, version].join();
+    const resting = now === lastView; lastView = now;
+    if (resting && now === keptView) { overlay(); return false; }
+    renderer.setClearColor(clear.copy(bg).lerp(sea, cam.morph), 1);
+    let waiting = false;
     const picture = style?.picture && pictures[style.picture]; if (picture) for (const q of picture.parts.values()) if (q.quad) q.quad.visible = false;
     if (landDirty) { drawLand(baseRT, 0, 0, 180, 90); landDirty = false; }
     // The sharp window only spans what the camera sees, which reaches further the more it tilts
     const r = Math.min(1.25, cam.d * (0.6 + 1.7 * st * st) * Math.max(1, view.w / view.h / 1.4)), hx = Math.min(PI, r / Math.max(0.25, Math.cos(cam.lat)));
     if (pictureParts(cam, hx, r)) waiting = true;
     if (extras) {
-      const on = style?.lines && !plain;
-      extras.roads.forEach((l, i) => l.show(cam, on ? [1.3, 0.5, 0.2][i] : 0)); extras.rivers.forEach((l, i) => l.show(cam, on ? [2.4, 0.6][i] : 0)); extras.border.show(cam, on && style.picture ? 9 : 0);
+      const on = style?.lines;
+      extras.roads.forEach((l, i) => l.show(cam, on ? [1.3, 0.5, 0.2][i] : 0)); extras.rivers.forEach((l, i) => l.show(cam, on ? [2.4, 0.6][i] : 0)); extras.border.show(cam, on ? 9 : 0);
     }
-    if (!plain) drawLand(nearRT, cam.lon / DEG, cam.lat / DEG, hx / DEG, r / DEG); surfU.uHalfW.value.set(hx, r);
-    renderer.render(scene, camera);
-    return waiting;
+    // How far east and west of the focus the camera can see
+    let span = PI; const c0 = Math.cos(cam.lat);
+    if (cam.morph === 1 && cam.tilt < 0.02) span = cam.d * Math.tan(FOV * DEG / 2) * Math.hypot(view.w, view.h) / view.h / c0 * 1.3;
+    else if (cam.morph === 0) { const cap = Math.acos(1 / (1 + cam.d)) + cam.d * st; if (Math.abs(cam.lat) + cap < 1.45) span = Math.asin(Math.min(1, Math.sin(cap) / c0)) * 1.05; }
+    surface.geometry.setDrawRange(0, Math.min(180, Math.ceil(span / DEG) + 2) * 2 * 180 * 6);
+    // As many texels as the screen can show: fewer while moving, all of them at rest
+    const settling = resting || waiting, near = style?.picture ? nearSoft : nearRT, wantPx = view.h * view.px * r / (cam.d * Math.tan(FOV * DEG / 2)) * 1.1;
+    const size = clamp(Math.ceil(wantPx / 256) * 256, 1024, Math.min(renderer.capabilities.maxTextureSize, settling ? 4096 : 1536));
+    if (near.width !== size) near.setSize(size, size);
+    uFine.value = settling ? 1 : 0; surfU.uNear.value = near.texture;
+    drawLand(near, cam.lon / DEG, cam.lat / DEG, hx / DEG, r / DEG); surfU.uHalfW.value.set(hx, r);
+    if (resting && !waiting) {
+      const w = canvas.width, h = canvas.height;
+      if (!kept || kept.width !== w || kept.height !== h) { kept?.depthTexture.dispose(); kept?.dispose(); kept = new THREE.WebGLRenderTarget(w, h, { samples: 4, depthTexture: new THREE.DepthTexture(w, h, THREE.UnsignedIntType) }); }
+      camera.layers.set(0); renderer.setRenderTarget(kept); renderer.render(scene, camera); renderer.setRenderTarget(null);
+      keptView = now; overlay();
+    } else { camera.layers.enableAll(); renderer.render(scene, camera); }
+    return waiting || !resting;  // one more frame lets the resting picture be kept
+  }
+  let lastView = '', keptView = '', kept = null;
+  const copyScene = new THREE.Scene(), copy = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), new THREE.ShaderMaterial({
+    uniforms: { uColor: { value: null }, uDepth: { value: null } }, depthFunc: THREE.AlwaysDepth,
+    vertexShader: `varying vec2 vUv; void main(){ vUv=uv; gl_Position=vec4(position.xy,0.0,1.0); }`,
+    fragmentShader: `uniform sampler2D uColor; uniform highp sampler2D uDepth; varying vec2 vUv; void main(){ gl_FragColor=vec4(texture2D(uColor,vUv).rgb,1.0); gl_FragDepth=texture2D(uDepth,vUv).r; }`,
+  }));
+  copy.frustumCulled = false; copyScene.add(copy);
+  function overlay() {
+    copy.material.uniforms.uColor.value = kept.texture; copy.material.uniforms.uDepth.value = kept.depthTexture;
+    renderer.render(copyScene, landCam);
+    renderer.autoClear = false; camera.layers.set(1); renderer.render(scene, camera); renderer.autoClear = true;
   }
 
   // Screen position of a ground point, or null when it is behind the globe or off screen
@@ -392,7 +428,7 @@ function createScene(canvas) {
     project(lon, lat, 0.01, Q).sub(p);
     return Q.dot(U.subVectors(camera.position, p)) < 0;
   }
-  return { render, resize, lowerQuality, setTiles, setStyle, tiles, countries: world.countries, setRoute, setVisited, fadeCountries, countryAt, countryName: i => world.countries[i].name, toScreen, view, fov: FOV * DEG };
+  return { render, resize, setQuality, setStyle, countries: world.countries, setRoute, setVisited, fadeCountries, countryAt, countryName: i => world.countries[i].name, toScreen, view, fov: FOV * DEG };
 }
 
 function buildVehicles() {
@@ -413,12 +449,34 @@ function buildVehicles() {
   for (const y of [0.45, -0.45]) add(plane, new THREE.CylinderGeometry(0.075, 0.06, 0.3, 14), ink, 0.12, y, -0.13).rotation.z = PI / 2;
   add(plane, box(0.1, 0.2, 0.07), ink, 0.84, 0, 0.07);
 
-  const train = new THREE.Group();
-  for (const [x, l] of [[0.72, 0.62], [0, 0.66], [-0.72, 0.62]]) {
-    add(train, box(l, 0.34, 0.3), x > 0 ? red : white, x, 0, 0.25); add(train, box(l - 0.08, 0.35, 0.1), ink, x, 0, 0.31);
-    add(train, box(l - 0.06, 0.28, 0.04), x > 0 ? white : red, x, 0, 0.42); add(train, box(l - 0.12, 0.26, 0.1), ink, x, 0, 0.05);
+  // High-speed train in ICE livery: white, dark window band, red stripe, long sloping nose at both ends
+  const train = new THREE.Group(), paint = Object.fromEntries(Object.entries({ white: '#f7f8f8', roof: '#d3d8db', glass: '#17232b', red: '#e2001a', under: '#5b666d' }).map(([k, c]) => [k, new THREE.Color(c)]));
+  const RING = [[0, 0.05], [0.13, 0.05], [0.165, 0.09], [0.172, 0.13], [0.174, 0.145], [0.174, 0.205], [0.171, 0.235], [0.16, 0.325], [0.135, 0.385], [0.09, 0.425], [0, 0.435]];  // half a cross-section: y, z
+  const SKIN = ['under', 'under', 'white', 'white', 'red', 'white', 'glass', 'white', 'roof', 'roof'];
+  function coach(length, nosed) {
+    const ring = [...RING, ...RING.slice(1, -1).reverse().map(([y, z]) => [-y, z])], half = RING.length - 1, xs = nosed ? [0, 0.35, 0.5, 0.6, 0.68, 0.76, 0.83, 0.89, 0.94, 0.98, 1] : [0, 0.03, 0.97, 1];
+    const at = (u, [y, z]) => {  // the nose drops and narrows along a smooth curve
+      const n = nosed ? Math.max(0, (u - 0.5) / 0.5) : 0, low = 1 - 0.8 * n ** 2.2, thin = 1 - 0.62 * n ** 3;
+      return [u * length, y * thin, 0.05 + (z - 0.05) * low];
+    };
+    const pos = [], col = [], quads = [], rows = xs.map(u => ring.map(p => at(u, p)));
+    for (let i = 0; i + 1 < xs.length; i++) for (let k = 0; k < ring.length; k++) {
+      const m = k < half ? k : ring.length - 1 - k, u = (xs[i] + xs[i + 1]) / 2; let c = SKIN[m];
+      if (nosed && u > 0.6 && c === 'glass') c = 'white';
+      if (nosed && u > 0.68 && u < 0.83 && m >= 7) c = 'glass';  // windscreen
+      else if (nosed && u > 0.6 && c === 'roof') c = 'white';
+      if (!nosed && (i === 0 || i === xs.length - 2)) c = 'under';  // gangway between coaches
+      quads.push([rows[i][k], rows[i + 1][k], rows[i + 1][(k + 1) % ring.length], rows[i][(k + 1) % ring.length], paint[c]]);
+    }
+    for (const [a, b, c, d, color] of quads) { pos.push(...a, ...b, ...c, ...a, ...c, ...d); for (let n = 0; n < 6; n++) col.push(color.r, color.g, color.b); }
+    for (const [row, color] of [[rows[0], paint.under], [rows.at(-1), nosed ? paint.white : paint.under]]) for (let k = 1; k + 1 < row.length; k++) { pos.push(...row[0], ...row[k], ...row[k + 1]); col.push(color.r, color.g, color.b, color.r, color.g, color.b, color.r, color.g, color.b); }
+    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3)); g.computeVertexNormals();
+    return g;
   }
-  add(train, slab([[0, 0.1], [0.26, 0.1], [0.05, 0.4], [0, 0.4]], 0.34), red, 1.03, 0.17, 0).rotation.x = PI / 2;
+  const shell = new THREE.MeshLambertMaterial({ vertexColors: true, side: THREE.DoubleSide }), head = coach(0.95, true), middle = coach(0.7, false);
+  add(train, head, shell, 0.72); add(train, head, shell, -0.72).rotation.z = PI;
+  add(train, middle, shell, 0.01); add(train, middle, shell, -0.71);
+  add(train, box(0.16, 0.12, 0.02), ink, 0.36, 0, 0.45); add(train, box(0.03, 0.26, 0.015), ink, 0.36, 0, 0.5);  // pantograph
 
   const car = new THREE.Group();
   add(car, box(1.6, 0.74, 0.26), red, 0, 0, 0.3);

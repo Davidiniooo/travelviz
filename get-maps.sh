@@ -1,7 +1,6 @@
 #!/usr/bin/env bash
-# Downloads the map data for the Atlas, Relief and Satellite styles. Run it once after cloning.
-#   ./get-maps.sh                 all three (about 380 MB to download, 40 MB kept)
-#   ./get-maps.sh atlas           only the small one (about 34 MB to download, 2 MB kept)
+# Downloads the map data for the Relief style. Run it once after cloning.
+#   ./get-maps.sh                 about 325 MB to download, 30 MB kept
 #   ./get-maps.sh --force         rebuild everything
 set -euo pipefail
 cd "$(dirname "$(readlink -f "$0")")"

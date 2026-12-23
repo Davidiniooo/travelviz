@@ -9,8 +9,8 @@ tmp = tempfile.TemporaryDirectory(dir=src.parent)
 if src.suffix == '.zip':  # unpack first: reading a TIFF inside the zip means endless re-decompression
     z = zipfile.ZipFile(src); src = z.extract(next(n for n in z.namelist() if n.endswith('.tif')), tmp.name)
 im = Image.open(src).convert('RGB'); w, h = im.size
-im.resize((4096, 2048), Image.LANCZOS, reducing_gap=2).save(out / 'world.jpg', quality=84)
+im.resize((4096, 2048), Image.LANCZOS, reducing_gap=2).save(out / 'world.jpg', quality=90)
 for i in range(8):
     for j in range(4):
-        im.crop((w * i // 8, h * j // 4, w * (i + 1) // 8, h * (j + 1) // 4)).save(out / f'{i}-{j}.jpg', quality=76)
+        im.crop((w * i // 8, h * j // 4, w * (i + 1) // 8, h * (j + 1) // 4)).save(out / f'{i}-{j}.jpg', quality=87)
 print(name, sum(p.stat().st_size for p in out.iterdir()) // 1024, 'KB')

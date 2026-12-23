@@ -118,7 +118,7 @@ function parseDiary(text) {
   days.sort((a, b) => a.date < b.date ? -1 : a.date > b.date ? 1 : 0);
   for (let i = 1; i < days.length; i++) {
     const from = days[i - 1].place, to = days[i].place;
-    if (norm(from) !== norm(to)) legs.push({ from, to, mode: guessMode(from, to), date: days[i].date });
+    if (norm(from) !== norm(to)) legs.push({ from, to, mode: 'train', date: days[i].date });
   }
   for (const p of new Set(days.map(d => d.place))) if (!resolve(p)) errors.push(`Can’t find “${p}”`);
   return { legs, errors, days: days.length };

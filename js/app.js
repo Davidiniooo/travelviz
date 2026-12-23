@@ -42,8 +42,9 @@ Berlin > Vienna > Berlin by train on 2026-12-05`,
 let legs = [], history = [], trip = null;   // legs: {from, to, mode, date} exactly as typed; date is '' or yyyy-mm-dd
 let time = 0, playing = !still, speed = 1, follow = true, morph = 0, morphGoal = 0;
 const look = { map: false, whole: { globe: false, map: true }, style: 'drawn', year: false };  // remembered between visits
-try { const s = JSON.parse(localStorage.getItem('travelviz.view')); if (s) for (const k of ['map', 'year']) look[k] = !!s[k]; if (STYLES[s?.style]) look.style = s.style; if (s?.whole) look.whole = { globe: !!s.whole.globe, map: !!s.whole.map }; } catch { /* storage unavailable */ }
-const keepLook = () => { try { localStorage.setItem('travelviz.view', JSON.stringify(look)); } catch { /* storage unavailable */ } };
+let picked = 'relief';  // the style asked for; look.style is the one on screen
+try { const s = JSON.parse(localStorage.getItem('travelviz.view')); if (s) for (const k of ['map', 'year']) look[k] = !!s[k]; if (STYLES[s?.style]) picked = s.style; if (s?.whole) look.whole = { globe: !!s.whole.globe, map: !!s.whole.map }; } catch { /* storage unavailable */ }
+const keepLook = () => { try { localStorage.setItem('travelviz.view', JSON.stringify({ ...look, style: picked })); } catch { /* storage unavailable */ } };
 const wholeTrip = () => look.whole[look.map ? 'map' : 'globe'];
 try { const s = JSON.parse(localStorage.getItem('travelviz.trip')); if (Array.isArray(s) && s.length) legs = s.filter(l => l && MODES.includes(l.mode)).map(l => ({ from: String(l.from), to: String(l.to), mode: l.mode, date: /^\d{4}-\d\d-\d\d$/.test(l.date) ? l.date : '' })); } catch { /* storage unavailable */ }
 if (!legs.length) legs = parseTrip(EXAMPLES['Around the world']).legs;
@@ -202,27 +203,35 @@ function steer(shot, dt) {
   const f = freeArea(), spare = Math.max(0, (Math.PI * Math.cos(cam.lat) / (cam.d * TAN) * stage.view.h - stage.view.w) / 2);
   const off = follow && wholeTrip(), x = off ? mix(f.x, Math.min(f.x, spare), morph) : 0;
   cam.ox += (x - cam.ox) * k; cam.oy += ((off ? f.y : 34) - cam.oy) * k;
-  return Object.keys(cam).some(i => Math.abs(cam[i] - was[i]) > 1e-6);
+  const moved = Object.keys(cam).some(i => Math.abs(cam[i] - was[i]) > 1e-6);
+  if (!moved) Object.assign(cam, was);  // come to a full stop, so the still map can be reused
+  return moved;
 }
 
 // ---- Frame loop; idle frames are skipped
-let last = performance.now(), dirty = true, spin = 0, pace = 0.016, eased = last;
+let last = performance.now(), dirty = true, spin = 0, pace = 0.016, coarse = 1, lastMove = 0, settled = 0;
 function frame(now) {
   requestAnimationFrame(frame);
   const dt = Math.min(0.25, (now - last) / 1000); last = now;
-  if (playing) { pace += (dt - pace) * 0.1; if (pace > 0.042 && now - eased > 1500) { eased = now; if (stage.lowerQuality()) pace = 0.03; } }
+  // Machines that can't keep up get a slightly coarser picture, but only while the camera is moving
+  const gliding = now - lastMove < 300; settled += dt;
+  if (playing && gliding && settled > 3) { pace += (dt - pace) * 0.08; if (pace > 0.05 && coarse > 0.75) { coarse = Math.max(0.75, coarse - 0.125); pace = 0.03; settled = 1.5; } }
+  stage.setQuality(playing && gliding ? coarse : 1);
   if (playing && trip.total) { time += dt * speed; if (time >= trip.total) { time = trip.total; setPlaying(false); } dirty = true; }
   if (morph !== morphGoal) { morph = morphGoal > morph ? Math.min(1, morph + dt * 0.9) : Math.max(0, morph - dt * 0.9); dirty = true; }
   const m = moment(time);
   const spinning = !playing && !still && follow && trip.over.wide && morph === 0 && !wholeTrip() && trip.total && time >= trip.total;
   spin = spinning ? spin + dt * 0.16 : 0; if (spinning) m.shot.lon += spin;
   stage.setVisited(new Set(trip.stops.filter(s => Math.min(...s.times) <= m.head).map(s => s.country)));
-  const moved = [stage.resize(), stage.fadeCountries(dt), steer(m.shot, dt)].some(Boolean);
+  const steered = steer(m.shot, dt); if (steered) lastMove = now;
+  const moved = [stage.resize(), stage.fadeCountries(dt), steered].some(Boolean);
   if (!moved && !dirty) return;
   dirty = false;
   cam.morph = smooth(morph);
   if (stage.render(cam, m.head, m.vehicle)) dirty = true;  // map pieces still arriving cam.morph = morph;
-  const taken = placeLabels(m); if (drawNames(STYLES[look.style], { ...cam, morph: smooth(morph) }, stage, taken, dt)) dirty = true;
+  const taken = placeLabels(m), v = m.vehicle && stage.toScreen(m.vehicle.at[0], m.vehicle.at[1]);
+  if (v) { const x = Math.round(v[0] / 16) * 16, y = Math.round(v[1] / 16) * 16; taken.push([x - 48, y - 40, x + 48, y + 24]); }  // no names on top of the vehicle
+  if (drawNames(STYLES[look.style], { ...cam, morph: smooth(morph) }, stage, taken, dt)) dirty = true;
   showStatus(m);
 }
 
@@ -334,28 +343,15 @@ $('year').onclick = () => setYear(!trip.cal);
 let hush;
 function say2(text) { $('notice').textContent = text; $('notice').hidden = false; clearTimeout(hush); hush = setTimeout(() => { $('notice').hidden = true; }, 7000); }
 
-// Tiles come through server.py, which knows where to get them and whether it may cache them
-let tileConfig = null;
-async function startTiles() {
-  if (!tileConfig) { const r = await fetch('tiles/config.json'); if (!r.ok) throw new Error('config'); const c = await r.json(); if (!c.url) throw new Error('config'); tileConfig = c; }
-  stage.setTiles(true, tileConfig, () => {
-    const none = !stage.tiles.counts().ready; if (none) setStyle('drawn');
-    say2(`The map tiles aren’t loading${none ? ', so this is the simple map' : ''}. Check the connection, or try again in a few minutes.`);
-  });
-  const link = (t, href) => Object.assign(document.createElement('a'), { textContent: t, href, target: '_blank', rel: 'noopener' });
-  $('credit').replaceChildren(...(tileConfig.credit ? [tileConfig.credit] : ['© ', link('OpenStreetMap contributors', 'https://www.openstreetmap.org/copyright'), ' · ', link('Report a map issue', 'https://www.openstreetmap.org/fixthemap')]));
-}
 let styleRun = 0;
-async function setStyle(name) {
+async function setStyle(name, quiet) {
   const s = STYLES[name], run = ++styleRun;
-  $('style').value = name; if (s.lines) say2(`Loading the ${s.label.toLowerCase()} map…`);
-  try {
-    if (s.tiles) await startTiles(); else await stage.setStyle(s);
+  picked = name; keepLook(); $('style').value = name; if (s.lines && !quiet) say2(`Loading the ${s.label.toLowerCase()} map…`);
+  try { await stage.setStyle(s); if (run !== styleRun) return; look.style = name; $('notice').hidden = true; } catch {
     if (run !== styleRun) return;
-    if (s.tiles) await stage.setStyle(STYLES.drawn); else stage.setTiles(false);
-    look.style = name; $('notice').hidden = true;
-  } catch { if (run !== styleRun) return; say2(s.tiles || (s.picture && location.protocol === 'file:') ? `The ${s.label} map needs the local server. Run ./start.sh and open the address it prints.` : `The files for the ${s.label} map aren’t here yet. Run ./get-maps.sh once, then reload.`); if (look.style === name) { look.style = 'drawn'; stage.setTiles(false); stage.setStyle(STYLES.drawn); } }
-  $('credit').hidden = look.style !== 'osm'; keepLook(); showLook();
+    say2(location.protocol === 'file:' ? `The ${s.label} map needs the local server. Run ./start.sh and open the address it prints.` : `The files for the ${s.label} map aren’t here yet. Run ./get-maps.sh once, then reload.`);
+  }
+  settled = 0; showLook();
 }
 $('style').innerHTML = Object.entries(STYLES).map(([k, v]) => `<option value="${k}">${v.label}</option>`).join('');
 $('style').onchange = () => setStyle($('style').value);
@@ -478,7 +474,7 @@ function attachHints(input, commit) {
 }
 
 morph = morphGoal = look.map ? 1 : 0;
-build(); drawLegs(); setPlaying(playing); showLook(); if (look.style !== 'drawn') setStyle(look.style);
+build(); drawLegs(); setPlaying(playing); showLook(); if (picked !== 'drawn') setStyle(picked, true);
 requestAnimationFrame(frame);
 window.travelviz = { seek, setView, setWhole, setStyle, setYear, look, stage, setPlaying, get trip() { return trip; }, get time() { return time; }, cam };
 }

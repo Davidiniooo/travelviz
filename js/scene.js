@@ -62,34 +62,39 @@ function createScene(canvas) {
   const visited = new Uint8Array(256 * 4), visitedTex = new THREE.DataTexture(visited, 256, 1);
   visitedTex.needsUpdate = true;
   const landScene = new THREE.Scene(), landCam = new THREE.Camera();
-  const landU = { uCenter: { value: new THREE.Vector2() }, uHalf: { value: new THREE.Vector2(180, 90) }, uVisited: { value: visitedTex }, uSun: { value: rgb(COLORS.visited) }, uTint: { value: 0 } };
-  let landMesh;
-  {
+  const landU = { uCenter: { value: new THREE.Vector2() }, uHalf: { value: new THREE.Vector2(180, 90) }, uVisited: { value: visitedTex }, uSun: { value: rgb(COLORS.visited) }, uOnly: { value: 0 } };
+  const lands = new Map();  // country -> { pos, idx }; exact outlines replace the simplified ones once loaded
+  function triangulate(ci, polys) {
     const pos = [], idx = [];
-    world.countries.forEach((c, ci) => {
-      for (const poly of c.polys) {
-        const rings = poly.map(r => r.slice(0, -1).map(p => new THREE.Vector2(p[0], p[1])));
-        const base = pos.length / 3;
-        for (const r of rings) for (const p of r) pos.push(p.x, p.y, ci);
-        for (const f of THREE.ShapeUtils.triangulateShape(rings[0], rings.slice(1))) idx.push(base + f[0], base + f[1], base + f[2]);
-      }
-    });
+    for (const poly of polys) {
+      const rings = poly.map(r => r.slice(0, -1).map(p => new THREE.Vector2(p[0], p[1]))), base = pos.length / 3;
+      for (const r of rings) for (const p of r) pos.push(p.x, p.y, ci);
+      for (const f of THREE.ShapeUtils.triangulateShape(rings[0], rings.slice(1))) idx.push(base + f[0], base + f[1], base + f[2]);
+    }
+    return { pos, idx };
+  }
+  function landGeometry(parts) {
+    const pos = [], idx = [];
+    for (const p of parts) { const base = pos.length / 3; for (const v of p.pos) pos.push(v); for (const v of p.idx) idx.push(base + v); }
     const geo = new THREE.InstancedBufferGeometry();
     geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
     geo.setAttribute('iOff', new THREE.InstancedBufferAttribute(new Float32Array([0, -360, 360]), 1));
     geo.setIndex(idx); geo.instanceCount = 3;
-    const mesh = new THREE.Mesh(geo, new THREE.ShaderMaterial({
-      uniforms: { ...landU, uLand: { value: COLORS.land.map(rgb) } }, side: THREE.DoubleSide, depthTest: false, transparent: true,
-      vertexShader: `attribute float iOff; uniform vec2 uCenter,uHalf; uniform sampler2D uVisited; uniform vec3 uLand[4]; uniform vec3 uSun; uniform float uTint; varying vec4 vC;
+    return geo;
+  }
+  const landMesh = new THREE.Mesh(landGeometry(world.countries.map((c, i) => triangulate(i, c.polys))), new THREE.ShaderMaterial({
+    uniforms: { ...landU, uLand: { value: COLORS.land.map(rgb) } }, side: THREE.DoubleSide, depthTest: false, transparent: true,
+    vertexShader: `attribute float iOff; uniform vec2 uCenter,uHalf; uniform sampler2D uVisited; uniform vec3 uLand[4]; uniform vec3 uSun; uniform float uOnly; varying vec4 vC;
         void main(){ int k=int(mod(position.z*7.0,4.0)+0.5); float v=texture2D(uVisited,vec2((position.z+0.5)/256.0,0.5)).r;
-          vC=mix(vec4(k==0?uLand[0]:k==1?uLand[1]:k==2?uLand[2]:uLand[3],1.0),vec4(uSun,v*uTint),step(0.01,uTint)); if(uTint<0.01) vC.rgb=mix(vC.rgb,uSun,v);
+          vC=uOnly>0.5?vec4(uSun,v):vec4(mix(k==0?uLand[0]:k==1?uLand[1]:k==2?uLand[2]:uLand[3],uSun,v),1.0);
           gl_Position=vec4((position.x+iOff-uCenter.x)/uHalf.x,(position.y-uCenter.y)/uHalf.y,0.0,1.0); }`,
       fragmentShader: `varying vec4 vC; void main(){ gl_FragColor=vC; }`,
-    }));
-    mesh.frustumCulled = false; mesh.renderOrder = 2; landScene.add(mesh); landMesh = mesh;
-  }
+  }));
+  const tripMesh = new THREE.Mesh(landGeometry([]), landMesh.material);  // just the countries of this trip, in exact outlines
+  for (const m of [landMesh, tripMesh]) { m.frustumCulled = false; landScene.add(m); }
+  tripMesh.visible = false;
   const target = (w, h, mips, samples = 4) => new THREE.WebGLRenderTarget(w, h, { samples, depthBuffer: false, generateMipmaps: mips, minFilter: mips ? THREE.LinearMipmapLinearFilter : THREE.LinearFilter, wrapS: mips ? THREE.RepeatWrapping : THREE.ClampToEdgeWrapping, anisotropy: mips ? 4 : 1 });
-  const baseRT = target(2048, 1024, true), nearRT = target(1024, 1024, false), nearSoft = target(1024, 1024, false, 0);  // the second is for the relief picture, which needs no edge smoothing
+  const baseRT = target(2048, 1024, true), nearRT = target(1024, 1024, false);
   const drawLand = (rt, lon, lat, hx, hy) => {
     landU.uCenter.value.set(lon, lat); landU.uHalf.value.set(hx, hy);
     // copies one turn to the left and right only matter near the date line
@@ -100,7 +105,13 @@ function createScene(canvas) {
 
   // ---- Earth surface
   let surface;
-  const surfU = { ...shared, uBase: { value: baseRT.texture }, uNear: { value: nearRT.texture }, uHalfW: { value: new THREE.Vector2(1, 1) }, uD: { value: 1 }, uDeep: { value: rgb(COLORS.deep) }, uShallow: { value: rgb(COLORS.shallow) } };
+  const surfU = { ...shared, uBase: { value: baseRT.texture }, uNear: { value: nearRT.texture }, uHalfW: { value: new THREE.Vector2(1, 1) }, uD: { value: 1 }, uDeep: { value: rgb(COLORS.deep) }, uShallow: { value: rgb(COLORS.shallow) }, uSun: landU.uSun, uPic: { value: null }, uHasPic: { value: 0 } };
+  const LAND = `uniform vec2 uFocus,uHalfW; uniform float uMorph; uniform sampler2D uBase,uNear; uniform vec3 uSun; varying vec2 vL; varying vec3 vP;
+        const float PI=3.14159265359;
+        vec4 land(vec2 l, vec4 far){ vec2 q=vec2(l.x,l.y-uFocus.y)/uHalfW; float e=max(abs(q.x),abs(q.y)); return mix(texture2D(uNear,q*0.5+0.5),far,smoothstep(0.85,0.98,e)); }
+        vec3 tinted(vec3 c, float v){ return mix(c,uSun,0.42*v*(1.0-smoothstep(0.1,0.2,c.b-c.r))); }  // water keeps its colour
+        float light(){ vec3 n=normalize(vP+vec3(0.0,0.0,1.0)); return mix(0.80+0.26*max(0.0,dot(n,normalize(vec3(-0.45,0.55,0.75)))),1.0,uMorph); }
+        vec2 worldUv(){ return vec2((uFocus.x+vL.x)/(2.0*PI)+0.5, vL.y/PI+0.5); }`;
   {
     const geo = new THREE.PlaneGeometry(TAU, PI, 360, 180);
     {  // order the strips outwards from the focus, so the unseen far side can be left out
@@ -111,13 +122,12 @@ function createScene(canvas) {
     const mesh = new THREE.Mesh(geo, new THREE.ShaderMaterial({
       uniforms: surfU, side: THREE.DoubleSide,
       vertexShader: `${PROJ} varying vec2 vL; varying vec3 vP; void main(){ vL=position.xy; vP=proj(position.x,position.y,0.0); gl_Position=projectionMatrix*viewMatrix*vec4(vP,1.0); }`,
-      fragmentShader: `uniform vec2 uFocus,uHalfW; uniform float uMorph,uD; uniform sampler2D uBase,uNear; uniform vec3 uDeep,uShallow; varying vec2 vL; varying vec3 vP;
-        const float PI=3.14159265359;
-        vec4 land(vec2 l, vec4 far){ vec2 q=vec2(l.x,l.y-uFocus.y)/uHalfW; float e=max(abs(q.x),abs(q.y)); return mix(texture2D(uNear,q*0.5+0.5),far,smoothstep(0.85,0.98,e)); }
+      fragmentShader: `${LAND} uniform float uD,uHasPic; uniform sampler2D uPic; uniform vec3 uDeep,uShallow;
         float grid(vec2 l,float s){ vec2 g=l/s, w=fwidth(g)*0.7; vec2 a=abs(fract(g-0.5)-0.5); vec2 k=1.0-smoothstep(w*0.6,w*1.6,a); return max(k.x*step(abs(l.y),1.45),k.y); }
         void main(){
-          vec2 uv=vec2((uFocus.x+vL.x)/(2.0*PI)+0.5, vL.y/PI+0.5);
+          vec2 uv=worldUv();
           vec4 t=land(vL,texture2D(uBase,uv));
+          if(uHasPic>0.5){ gl_FragColor=vec4(tinted(texture2D(uPic,uv).rgb,t.a)*light(),1.0); return; }
           vec2 o=vec2(-0.0032/max(0.2,cos(vL.y)),0.0032)*uD; vec2 uo=vec2(o.x/(2.0*PI),o.y/PI);
           float sh=land(vL+o,texture2D(uBase,uv+uo)).a;
           float shelf=smoothstep(0.0,0.9,textureLod(uBase,uv,5.0).a);
@@ -125,9 +135,7 @@ function createScene(canvas) {
           sea=mix(sea,vec3(1.0),0.10*grid(vec2(uFocus.x+vL.x,vL.y),PI/12.0));
           sea*=1.0-0.30*sh;
           vec3 c=t.rgb+sea*(1.0-t.a);
-          vec3 n=normalize(vP+vec3(0.0,0.0,1.0));
-          float lit=0.80+0.26*max(0.0,dot(n,normalize(vec3(-0.45,0.55,0.75))));
-          c*=mix(lit,1.0,uMorph);
+          c*=light();
           gl_FragColor=vec4(c,1.0); }`,
     }));
     mesh.frustumCulled = false; mesh.renderOrder = 0; scene.add(mesh); surface = mesh;
@@ -205,29 +213,6 @@ function createScene(canvas) {
   const headed = [shadow, ahead, doneEdge, done, dotDone];
 
   // ---- Extras for the richer styles: pictures and shapes in the land textures, line work on top
-  const uFine = { value: 1 };
-  const flat = (geo, order, o) => {  // geo positions in degrees
-    const g = new THREE.InstancedBufferGeometry(); g.setAttribute('position', geo.position); if (geo.index) g.setIndex(geo.index);
-    g.setAttribute('iOff', new THREE.InstancedBufferAttribute(new Float32Array([0, -360, 360]), 1)); g.instanceCount = 3;
-    const m = new THREE.Mesh(g, new THREE.ShaderMaterial({
-      uniforms: { uCenter: landU.uCenter, uHalf: landU.uHalf, uTex: { value: o.tex }, uFine, uSize: { value: new THREE.Vector2(o.tex.image.width, o.tex.image.height) }, uBox: { value: o.box || new THREE.Vector4(0, 0, 1, 1) } }, side: THREE.DoubleSide, depthTest: false, transparent: true,
-      vertexShader: `attribute float iOff; uniform vec2 uCenter,uHalf; uniform vec4 uBox; varying vec2 vUv; void main(){ vUv=(position.xy-uBox.xy)/uBox.zw; gl_Position=vec4((position.x+iOff-uCenter.x)/uHalf.x,(position.y-uCenter.y)/uHalf.y,0.0,1.0); }`,
-// Catmull-Rom filtering plus light sharpening where the picture is magnified: clearly crisper than the GPU's own smoothing
-      fragmentShader: `uniform sampler2D uTex; uniform vec2 uSize; uniform float uFine; varying vec2 vUv;
-        vec3 cubic(vec2 uv){ vec2 p=uv*uSize, c=floor(p-0.5)+0.5, f=p-c;
-          vec2 w0=f*(-0.5+f*(1.0-0.5*f)), w1=1.0+f*f*(-2.5+1.5*f), w2=f*(0.5+f*(2.0-1.5*f)), w3=f*f*(-0.5+0.5*f), w=w1+w2;
-          vec2 a=(c-1.0)/uSize, b=(c+w2/w)/uSize, d=(c+2.0)/uSize;
-          #define T(x,y) textureLod(uTex,vec2(x,y),0.0).rgb
-          return (T(a.x,a.y)*w0.x+T(b.x,a.y)*w.x+T(d.x,a.y)*w3.x)*w0.y+(T(a.x,b.y)*w0.x+T(b.x,b.y)*w.x+T(d.x,b.y)*w3.x)*w.y+(T(a.x,d.y)*w0.x+T(b.x,d.y)*w.x+T(d.x,d.y)*w3.x)*w3.y; }
-        void main(){ vec2 g=fwidth(vUv*uSize); vec3 c=uFine>0.5&&max(g.x,g.y)<0.9?cubic(vUv):texture2D(uTex,vUv).rgb;
-          c+=0.55*(c-textureLod(uTex,vUv,2.0).rgb)*(1.0-smoothstep(0.5,1.2,max(g.x,g.y))); gl_FragColor=vec4(clamp(c,0.0,1.0),1.0); }`,
-    }));
-    m.frustumCulled = false; m.renderOrder = order; landScene.add(m); return m;
-  };
-  const pictureQuad = (img, x, y, w, h, order) => {
-    const tex = new THREE.Texture(img); tex.generateMipmaps = true; tex.anisotropy = 4; tex.needsUpdate = true;
-    return flat({ position: new THREE.Float32BufferAttribute([x, y, 0, x + w, y, 0, x + w, y + h, 0, x, y + h, 0], 3), index: [0, 1, 2, 0, 2, 3] }, order, { tex, box: new THREE.Vector4(x, y, w, h) });
-  };
   // Line work in 15° cells, so only the part of the world in view is drawn
   function lineLayer(order, lines) {
     const cells = new Map(), base = lineMesh(order, { color: '#000000', width: 1 }); scene.remove(base);
@@ -247,39 +232,104 @@ function createScene(canvas) {
       },
     };
   }
-  let style = null, extras = null; const pictures = {};
+  let style = null, extras = null, pieces = null, worldPic = null, exact = {};
   async function setStyle(s) {  // resolves once the style is on screen; throws when its data can't be loaded
     if (s?.lines && !extras) {
-      const raw = await loadLines();
+      const raw = await loadLines(); exact = raw.lands || {};
       extras = { roads: raw.roads.map((l, i) => lineLayer(2.6 - i * 0.1, l)), rivers: raw.rivers.map(l => lineLayer(2.2, l)), border: lineLayer(2.3, raw.borders[0]) };
     }
-    if (s?.picture && !pictures[s.picture]) pictures[s.picture] = { world: pictureQuad(await loadPicture(`data/${s.picture}/world.jpg`), -180, -90, 360, 180, 0), parts: new Map() };
+    if (s?.picture && !pieces) { const all = await loadPieces(); worldPic ||= texture(await loadPicture('data/relief/world.jpg'), THREE.RepeatWrapping); pieces = createPieces(all); }
     style = s;
-    for (const [k, p] of Object.entries(pictures)) { p.world.visible = k === s?.picture; for (const q of p.parts.values()) if (q.quad) q.quad.visible = false; }
+    surfU.uHasPic.value = s?.picture ? 1 : 0; surfU.uPic.value = worldPic;
     if (extras && s?.lines) { extras.roads.forEach((r, i) => r.look(s.roads[i])); extras.rivers.forEach(r => r.look(s.rivers)); extras.border.look(s.border); }
-    landMesh.material.uniforms.uLand.value = (s?.land || COLORS.land).map(rgb); landU.uSun.value = rgb(s?.visited || COLORS.visited); landU.uTint.value = s?.picture ? 0.42 : 0;
+    landMesh.material.uniforms.uLand.value = (s?.land || COLORS.land).map(rgb); landU.uSun.value = rgb(s?.visited || COLORS.visited); landU.uOnly.value = s?.picture ? 1 : 0;
+    landMesh.visible = !s?.picture; tripMesh.visible = !!s?.picture; outlineTrip();
     surfU.uDeep.value = rgb(s?.deep || COLORS.deep); surfU.uShallow.value = rgb(s?.shallow || COLORS.shallow);
     sea.set(s?.sea || COLORS.deep); landDirty = true;
     for (const m of drawn) m.visible = !s?.picture;
   }
-  // Sharper pieces of the picture around the focus, loaded when the camera is close enough to need them
-  function pictureParts(cam, hx, hy) {
-    const p = style?.picture && pictures[style.picture]; if (!p) return false;
-    const now = performance.now(); let waiting = false;
-    for (let i = 0; i < 8; i++) for (let j = 0; j < 4; j++) {
-      const lon = i * 45 - 157.5, lat = 67.5 - j * 45, key = `${i}-${j}`, near = cam.d < 0.9 && Math.abs(wrap(lon * DEG - cam.lon)) < hx + 22.5 * DEG && Math.abs(lat * DEG - cam.lat) < hy + 22.5 * DEG;
-      let q = p.parts.get(key);
-      if (near && !q) {
-        p.parts.set(key, q = {});
-        loadPicture(`data/${style.picture}/${key}.jpg`).then(img => { q.quad = pictureQuad(img, lon - 22.5, lat - 22.5, 45, 45, 1); version++; }, () => { q.failed = true; });
-      }
-      if (near && !q.quad && !q.failed) waiting = true;
-      if (q?.quad) { q.quad.visible = near; if (near) q.used = now; }
-    }
-    const idle = [...p.parts].filter(([, q]) => q.quad && !q.quad.visible).sort((a, b) => a[1].used - b[1].used);
-    for (const [k, q] of idle.slice(0, Math.max(0, p.parts.size - 9))) { landScene.remove(q.quad); q.quad.material.uniforms.uTex.value.dispose(); q.quad.geometry.dispose(); p.parts.delete(k); }
-    return waiting;
+  let tripCountries = [], outlined = '';
+  function outlineTrip() {
+    const key = tripCountries.join(); if (!style?.picture || key === outlined) return;
+    outlined = key;
+    for (const i of tripCountries) if (!lands.has(i)) { const c = world.countries[i], rings = exact[c.name]; lands.set(i, triangulate(i, rings ? rings.map(r => [r]) : c.polys)); }
+    tripMesh.geometry.dispose(); tripMesh.geometry = landGeometry(tripCountries.map(i => lands.get(i))); landDirty = true;
   }
+
+  // ---- The landscape: square pieces of the Mercator map, finer ones where the camera is close (see tools/build_relief.py)
+  function texture(img, wrapS = THREE.ClampToEdgeWrapping) {
+    const t = new THREE.Texture(img); t.wrapS = wrapS; t.generateMipmaps = true; t.anisotropy = Math.min(8, renderer.capabilities.getMaxAnisotropy()); t.needsUpdate = true;
+    return t;
+  }
+  function createPieces(all) {  // all: { zoom level: Set of 'x-y' }
+    const SIDE = 1024, KEEP = 72, first = Math.min(...Object.keys(all)), grid = new THREE.PlaneGeometry(1, 1, 24, 24).translate(0.5, 0.5, 0), have = new Map(), frustum = new THREE.Frustum(), ball = new THREE.Sphere(), at = new THREE.Vector3(); let loading = 0;
+    const latAt = y => 2 * Math.atan(Math.exp(y)) - PI / 2;
+    const node = (z, x, y) => {
+      const n = 2 ** z / 4, s = TAU / n, lon = -PI + x * s, south = PI - (y + 1) * s;
+      return { z, x, y, key: `${z}-${x}-${y}`, lon, south, s, mid: [lon + s / 2, latAt(south + s / 2)], lats: [latAt(south), latAt(south + s)] };
+    };
+    const exists = (z, x, y) => !!all[z]?.has(x + '-' + y);
+    const roots = [...all[first]].map(k => node(+first, ...k.split('-').map(Number))), kids = new Map();
+    const children = q => { if (!kids.has(q.key)) kids.set(q.key, [0, 1, 2, 3].map(i => [q.z + 1, q.x * 2 + (i & 1), q.y * 2 + (i >> 1)]).filter(c => exists(...c)).map(c => node(...c))); return kids.get(q.key); };
+    function show(q) {
+      const mesh = new THREE.Mesh(grid, new THREE.ShaderMaterial({
+        uniforms: { ...surfU, uTex: { value: q.tex }, uBox: { value: new THREE.Vector4(q.node.lon, q.node.south, q.node.s, 0) } }, side: THREE.DoubleSide, depthTest: false, depthWrite: false,
+        vertexShader: `${PROJ} uniform vec4 uBox; varying vec2 vL,vUv; varying vec3 vP;
+          void main(){ vUv=position.xy; float dl=wrapPi(uBox.x+uBox.z*0.5-uFocus.x)+(position.x-0.5)*uBox.z, lat=2.0*atan(exp(uBox.y+position.y*uBox.z))-PI/2.0;
+            vL=vec2(dl,lat); vP=proj(dl,lat,0.0); gl_Position=projectionMatrix*viewMatrix*vec4(vP,1.0); }`,
+        // Where the picture is magnified, Catmull-Rom filtering keeps it crisper than the GPU's own smoothing
+        fragmentShader: `${LAND} uniform sampler2D uTex; varying vec2 vUv;
+          vec3 cubic(vec2 uv){ const float S=${SIDE}.0; vec2 p=uv*S, c=floor(p-0.5)+0.5, f=p-c;
+            vec2 w0=f*(-0.5+f*(1.0-0.5*f)), w1=1.0+f*f*(-2.5+1.5*f), w2=f*(0.5+f*(2.0-1.5*f)), w3=f*f*(-0.5+0.5*f), w=w1+w2, a=(c-1.0)/S, b=(c+w2/w)/S, d=(c+2.0)/S;
+            #define T(x,y) textureLod(uTex,vec2(x,y),0.0).rgb
+            return (T(a.x,a.y)*w0.x+T(b.x,a.y)*w.x+T(d.x,a.y)*w3.x)*w0.y+(T(a.x,b.y)*w0.x+T(b.x,b.y)*w.x+T(d.x,b.y)*w3.x)*w.y+(T(a.x,d.y)*w0.x+T(b.x,d.y)*w.x+T(d.x,d.y)*w3.x)*w3.y; }
+          void main(){
+            if(uMorph<0.5&&dot(vP+vec3(0.0,0.0,1.0),cameraPosition-vP)<0.0) discard;
+            vec2 g=fwidth(vUv)*${SIDE}.0; vec3 fine=texture2D(uTex,vUv,-0.5).rgb; if(max(g.x,g.y)<0.8) fine=clamp(cubic(vUv),0.0,1.0);
+            gl_FragColor=vec4(tinted(fine,land(vL,texture2D(uBase,worldUv())).a)*light(),1.0); }`,
+      }));
+      mesh.frustumCulled = false; mesh.renderOrder = 0.1 + q.node.z * 0.01; scene.add(mesh); return mesh;
+    }
+    // Picks the pieces in view, each just fine enough for the screen; true while some are still loading
+    function update(cam, rough) {
+      for (const q of have.values()) if (q.mesh) q.mesh.visible = false;
+      if (!style?.picture) return false;
+      frustum.setFromProjectionMatrix(at4.multiplyMatrices(camera.projectionMatrix, camera.matrixWorldInverse));
+      const focal = view.h * view.px / 2 / Math.tan(FOV * DEG / 2), want = [], horizon = cam.morph < 0.5 ? Math.acos(1 / (1 + camera.position.z)) + 0.02 + Math.hypot(camera.position.x, camera.position.y) : 9, c0 = Math.cos(cam.lat);
+      (function visit(list, parent) {
+        for (const q of list) {
+          const lon = cam.lon + clamp(wrap(q.mid[0] - cam.lon), -9, 9), near = [clamp(cam.lon, lon - q.s / 2, lon + q.s / 2), clamp(cam.lat, ...q.lats)];
+          if (distance({ lon: cam.lon / DEG, lat: cam.lat / DEG }, { lon: near[0] / DEG, lat: near[1] / DEG }) > horizon) continue;
+          project(...q.mid, 0, ball.center); ball.radius = 0;
+          for (const [x, y] of [[-1, 0], [1, 0], [-1, 1], [1, 1]]) ball.radius = Math.max(ball.radius, project(q.mid[0] + x * q.s / 2, q.lats[y], 0, at).distanceTo(ball.center));
+          if (!frustum.intersectsSphere(ball)) continue;
+          const far = project(...near, 0, at).distanceTo(camera.position), texel = q.s / SIDE * (cam.morph > 0.5 ? c0 : Math.cos(near[1])) / far * focal;
+          q.parent = parent; q.far = far;
+          if (texel < 0.5 / 1.2 && q.z === first) continue;  // the world picture is enough
+          const next = texel > (rough ? 1.9 : 1.2) ? children(q) : [];
+          if (next.length < 4) want.push(q);
+          visit(next, q);
+        }
+      })(roots, null);
+      const now = performance.now(), missing = [];
+      for (const q of want) {
+        const h = have.get(q.key); if (h?.mesh) { h.mesh.visible = true; h.used = now; continue; }
+        if (!h?.failed) missing.push(q);
+        for (let p = q.parent; p; p = p.parent) { const o = have.get(p.key); if (o?.mesh) { o.mesh.visible = true; o.used = now; break; } }
+      }
+      missing.sort((a, b) => a.z - b.z || a.far - b.far);
+      for (const q of missing) {
+        if (loading >= 8) break; if (have.has(q.key)) continue;
+        const h = { node: q, used: now }; have.set(q.key, h); loading++;
+        loadPicture(`data/relief/${q.key}.jpg`).then(img => { h.tex = texture(img); h.mesh = show(h); h.mesh.visible = false; version++; }, () => { h.failed = true; }).finally(() => { loading--; });
+      }
+      const idle = [...have].filter(([, h]) => h.mesh && !h.mesh.visible).sort((a, b) => a[1].used - b[1].used);
+      for (const [k, h] of idle.slice(0, Math.max(0, have.size - KEEP))) { scene.remove(h.mesh); h.tex.dispose(); h.mesh.material.dispose(); have.delete(k); }
+      return missing.length > 0;
+    }
+    return { update, shown: () => [...have.values()].filter(h => h.mesh?.visible).map(h => h.node.key) };
+  }
+  const at4 = new THREE.Matrix4();
 
   // ---- Vehicles: x forward, y left, z up, about 2 units long
   scene.add(new THREE.AmbientLight(0xffffff, 1.9));
@@ -315,6 +365,7 @@ function createScene(canvas) {
         all.push(...s); if (pts[n >> 1][2] > 0) air.push(...s);
       }
     });
+    tripCountries = [...new Set(stops.map(s => s.country))].filter(i => i >= 0).sort((a, b) => a - b); outlineTrip();
     shadow.setSegments(air); for (const m of [ahead, doneEdge, done]) m.setSegments(all);
     const dots = stops.flatMap(s => [s.lon, s.lat, 0, s.t, s.lon, s.lat, 0, s.t, 1]);
     for (const m of [dotRing, dotFill, dotDone]) m.setSegments(dots);
@@ -374,26 +425,23 @@ function createScene(canvas) {
     if (resting && now === keptView) { overlay(); return false; }
     renderer.setClearColor(clear.copy(bg).lerp(sea, cam.morph), 1);
     let waiting = false;
-    const picture = style?.picture && pictures[style.picture]; if (picture) for (const q of picture.parts.values()) if (q.quad) q.quad.visible = false;
     if (landDirty) { drawLand(baseRT, 0, 0, 180, 90); landDirty = false; }
     // The sharp window only spans what the camera sees, which reaches further the more it tilts
     const r = Math.min(1.25, cam.d * (0.6 + 1.7 * st * st) * Math.max(1, view.w / view.h / 1.4)), hx = Math.min(PI, r / Math.max(0.25, Math.cos(cam.lat)));
-    if (pictureParts(cam, hx, r)) waiting = true;
+    if (pieces?.update(cam, quality < 1)) waiting = true;
     if (extras) {
       const on = style?.lines;
-      extras.roads.forEach((l, i) => l.show(cam, on ? [1.3, 0.5, 0.2][i] : 0)); extras.rivers.forEach((l, i) => l.show(cam, on ? [2.4, 0.6][i] : 0)); extras.border.show(cam, on ? 9 : 0);
+      extras.roads.forEach((l, i) => l.show(cam, on ? [1.3, 0.5, 0.2][i] : 0)); extras.rivers.forEach((l, i) => l.show(cam, on ? [2.4, 0.6, 0.22][i] : 0)); extras.border.show(cam, on ? 9 : 0);
     }
     // How far east and west of the focus the camera can see
     let span = PI; const c0 = Math.cos(cam.lat);
     if (cam.morph === 1 && cam.tilt < 0.02) span = cam.d * Math.tan(FOV * DEG / 2) * Math.hypot(view.w, view.h) / view.h / c0 * 1.3;
     else if (cam.morph === 0) { const cap = Math.acos(1 / (1 + cam.d)) + cam.d * st; if (Math.abs(cam.lat) + cap < 1.45) span = Math.asin(Math.min(1, Math.sin(cap) / c0)) * 1.05; }
     surface.geometry.setDrawRange(0, Math.min(180, Math.ceil(span / DEG) + 2) * 2 * 180 * 6);
-    // As many texels as the screen can show: fewer while moving, all of them at rest
-    const settling = resting || waiting, near = style?.picture ? nearSoft : nearRT, wantPx = view.h * view.px * r / (cam.d * Math.tan(FOV * DEG / 2)) * 1.1;
-    const size = clamp(Math.ceil(wantPx / 256) * 256, 1024, Math.min(renderer.capabilities.maxTextureSize, settling ? 4096 : 1536));
-    if (near.width !== size) near.setSize(size, size);
-    uFine.value = settling ? 1 : 0; surfU.uNear.value = near.texture;
-    drawLand(near, cam.lon / DEG, cam.lat / DEG, hx / DEG, r / DEG); surfU.uHalfW.value.set(hx, r);
+    // As many texels as the screen can show; fewer only while a slow machine is moving
+    const wantPx = view.h * view.px * r / (cam.d * Math.tan(FOV * DEG / 2)) * 1.1, size = clamp(Math.ceil(wantPx / 256) * 256, 1024, Math.min(renderer.capabilities.maxTextureSize, quality < 1 ? 1024 : resting ? 3072 : 2560));
+    if (nearRT.width !== size) nearRT.setSize(size, size);
+    drawLand(nearRT, cam.lon / DEG, cam.lat / DEG, hx / DEG, r / DEG); surfU.uHalfW.value.set(hx, r);
     if (resting && !waiting) {
       const w = canvas.width, h = canvas.height;
       if (!kept || kept.width !== w || kept.height !== h) { kept?.depthTexture.dispose(); kept?.dispose(); kept = new THREE.WebGLRenderTarget(w, h, { samples: 4, depthTexture: new THREE.DepthTexture(w, h, THREE.UnsignedIntType) }); }
@@ -428,7 +476,7 @@ function createScene(canvas) {
     project(lon, lat, 0.01, Q).sub(p);
     return Q.dot(U.subVectors(camera.position, p)) < 0;
   }
-  return { render, resize, setQuality, setStyle, countries: world.countries, setRoute, setVisited, fadeCountries, countryAt, countryName: i => world.countries[i].name, toScreen, view, fov: FOV * DEG };
+  return { render, resize, pieces: () => pieces?.shown() || [], setQuality, setStyle, countries: world.countries, setRoute, setVisited, fadeCountries, countryAt, countryName: i => world.countries[i].name, toScreen, view, fov: FOV * DEG };
 }
 
 function buildVehicles() {

@@ -34,7 +34,7 @@
     <p id="errors" role="status"></p>
     <p class="help">One travel per line, for example <b>Berlin &gt; Paris &gt; New York by train on 12 March</b>. Places can be cities (<b>Portland, ME</b>), airport codes (<b>MUC</b>) or coordinates (<b>Cabin @ 48.1, 11.5</b>). Travel by plane, train, car or ship. The date is optional; press <b>Year</b> to play dated travels through the calendar.</p>
   </div>
-  <footer>Map data by Natural Earth, cities by GeoNames (CC BY 4.0), airports by OurAirports.</footer>
+  <footer>Map data by Natural Earth, cities by GeoNames (CC BY 4.0), airports by OurAirports. Elevation: Terrain Tiles by Mapzen, with data from EU-DEM (produced using Copernicus data and information funded by the European Union), SRTM, GMTED2010 and 3DEP (U.S. Geological Survey), ETOPO1 (NOAA) and <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" target="_blank" rel="noopener">others</a>.</footer>
 </aside>
 <main id="stage">
   <canvas id="gl" aria-label="Animated map of the trip"></canvas>
@@ -64,7 +64,7 @@
   <p id="notice" role="status" hidden></p>
   <div id="player">
     <button id="play" type="button" aria-label="Play"></button>
-    <div id="strip" role="slider" tabindex="0" aria-label="Position in the trip" aria-valuemin="0" aria-valuemax="100"><div id="segs"></div><div id="ticks"></div><i id="headMark"></i></div>
+    <div id="strip" role="slider" tabindex="0" aria-label="Position in the trip" aria-valuemin="0" aria-valuemax="100"><div id="segs"></div><div id="ticks"></div><i id="headMark"></i><span id="stay" hidden></span></div>
     <button id="year" type="button" aria-pressed="false" aria-label="Play as a calendar year">Year</button>
     <button id="speed" type="button" aria-label="Playback speed">1×</button>
   </div>

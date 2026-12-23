@@ -7,4 +7,5 @@ __pycache__/
 .maps-download/
 data/lines.js
 data/relief/
+data/relief.js
 data/satellite/

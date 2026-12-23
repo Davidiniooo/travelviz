@@ -31,7 +31,7 @@ echo "Travel animator on this computer: http://localhost:$port"
 for ip in $(hostname -I 2>/dev/null || true); do
   case "$ip" in *:*|172.1[7-9].*) ;; *) echo "From other devices:               http://$ip:$port" ;; esac
 done
-if [ ! -f data/lines.js ] || [ ! -f data/relief/world.jpg ]; then
+if [ ! -f data/lines.js ] || [ ! -f data/relief.js ]; then
   echo "The Relief map is missing, so you'll see the simple one. To add it: ./get-maps.sh"
 fi
 echo "Press Ctrl+C to stop."

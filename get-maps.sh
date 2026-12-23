@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
-# Downloads the map data for the Relief style. Run it once after cloning.
-#   ./get-maps.sh                 about 325 MB to download, 30 MB kept
-#   ./get-maps.sh --force         rebuild everything
+# Downloads the map data for the Relief style and renders it on this machine. Run it once after cloning.
+#   ./get-maps.sh                       the world, with extra detail for Europe
+#   ./get-maps.sh Japan "New Zealand"   adds the same detail for more countries
+#   ./get-maps.sh --force               rebuild everything
 set -euo pipefail
 cd "$(dirname "$(readlink -f "$0")")"
 

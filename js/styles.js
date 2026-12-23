@@ -9,22 +9,25 @@ const STYLES = {
 };
 
 let lines = null;
-function loadLines() {  // a script tag rather than fetch, so it also works from disk
-  return lines ||= new Promise((done, fail) => {
-    const s = document.createElement('script'); s.src = 'data/lines.js';
-    s.onload = () => {
-      const { unit, ...raw } = window.LINES, open = b64 => {
-        const bytes = Uint8Array.from(atob(b64), c => c.charCodeAt(0)), out = []; let i = 0, x = 0, y = 0;
-        const next = () => { let v = 0, s = 0, b; do { b = bytes[i++]; v |= (b & 127) << s; s += 7; } while (b > 127); return v & 1 ? -(v + 1) / 2 : v / 2; };
-        while (i < bytes.length) { const n = next(), line = []; for (let k = 0; k < n; k++) { x += next(); y += next(); line.push([x * unit, y * unit]); } out.push(line); }
-        return out;
-      };
-      done(Object.fromEntries(Object.entries(raw).map(([k, v]) => [k, Array.isArray(v) ? v.map(open) : open(v)])));
-      delete window.LINES;
+function loadScript(src) {  // a script tag rather than fetch, so it also works from disk
+  return new Promise((done, fail) => { const s = document.createElement('script'); s.src = src; s.onload = done; s.onerror = () => { s.remove(); fail(new Error(src)); }; document.head.append(s); });
+}
+async function loadPieces() {  // which pieces of the landscape exist
+  await loadScript('data/relief.js');
+  return Object.fromEntries(Object.entries(window.RELIEF).filter(([, l]) => l.length).map(([z, l]) => [z, new Set(l.map(v => Math.floor(v / 1000) + '-' + v % 1000))]));
+}
+function loadLines() {
+  return lines ||= loadScript('data/lines.js').then(() => {
+    const { unit, ...raw } = window.LINES, open = b64 => {
+      const bytes = Uint8Array.from(atob(b64), c => c.charCodeAt(0)), out = []; let i = 0, x = 0, y = 0;
+      const next = () => { let v = 0, s = 0, b; do { b = bytes[i++]; v |= (b & 127) << s; s += 7; } while (b > 127); return v & 1 ? -(v + 1) / 2 : v / 2; };
+      while (i < bytes.length) { const n = next(), line = []; for (let k = 0; k < n; k++) { x += next(); y += next(); line.push([x * unit, y * unit]); } out.push(line); }
+      return out;
     };
-    s.onerror = () => { lines = null; fail(new Error('lines')); };
-    document.head.append(s);
-  });
+    const all = (Object.fromEntries(Object.entries(raw).map(([k, v]) => [k, Array.isArray(v) ? v.map(open) : Object.fromEntries(Object.entries(v).map(([n, b]) => [n, open(b)]))])));
+    delete window.LINES;
+    return all;
+  }).catch(e => { lines = null; throw e; });
 }
 async function loadPicture(url) {
   const r = await fetch(url); if (!r.ok) throw new Error(url);
@@ -90,5 +93,5 @@ function createNames(canvas, countries) {
     return fading = busy;
   };
 }
-Object.assign(window, { STYLES, loadLines, loadPicture, createNames });
+Object.assign(window, { STYLES, loadLines, loadPieces, loadPicture, createNames });
 }

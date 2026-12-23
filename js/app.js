@@ -228,7 +228,7 @@ function frame(now) {
   if (!moved && !dirty) return;
   dirty = false;
   cam.morph = smooth(morph);
-  if (stage.render(cam, m.head, m.vehicle)) dirty = true;  // map pieces still arriving cam.morph = morph;
+  if (stage.render(cam, m.head, m.vehicle)) dirty = true;  // map pieces still arriving
   const taken = placeLabels(m), v = m.vehicle && stage.toScreen(m.vehicle.at[0], m.vehicle.at[1]);
   if (v) { const x = Math.round(v[0] / 16) * 16, y = Math.round(v[1] / 16) * 16; taken.push([x - 48, y - 40, x + 48, y + 24]); }  // no names on top of the vehicle
   if (drawNames(STYLES[look.style], { ...cam, morph: smooth(morph) }, stage, taken, dt)) dirty = true;
@@ -273,10 +273,9 @@ function showStatus(m) {
     else if (seg.type === 'intro') { say('nowTitle', leg.a.name); say('nowSub', leg.a.country || leg.a.detail); }
     else { say('nowTitle', `${km(trip.km)} km travelled`); say('nowSub', totals(false)); }
   }
-  const day = trip.cal && dayAt(time);
-  [...$('segs').children].forEach((el, i) => { const c = trip.cal?.cells[i]; el.firstChild.style.transform = `scaleX(${clamp(c ? (day - c[0]) / (c[1] - c[0]) : m.head - i, 0, 1)})`; });
+  if (!trip.cal) [...$('segs').children].forEach((el, i) => { el.firstChild.style.transform = `scaleX(${clamp(m.head - i, 0, 1)})`; });
   const share = headShare(); $('headMark').style.left = share * 100 + '%';
-  $('strip').setAttribute('aria-valuenow', Math.round(share * 100)); $('strip').setAttribute('aria-valuetext', $('nowTitle').textContent);
+  $('strip').setAttribute('aria-valuenow', Math.round(share * 100)); $('strip').setAttribute('aria-valuetext', `${$('nowTitle').textContent}, ${$('nowSub').textContent}`);
   const now = seg && seg.type !== 'outro' && seg.type !== 'wait' ? trip.legs[seg.leg].i : -1;
   if (now !== lit) { lit = now; [...$('legs').children].forEach((li, i) => li.classList.toggle('on', i === now)); keepInView($('legs').children[now]); }
 }
@@ -291,16 +290,47 @@ function blocks() {
 }
 const headShare = () => !trip.total ? 0 : trip.cal ? (dayAt(time) - trip.cal.start) / (trip.cal.end - trip.cal.start) : time / trip.total;
 function drawStrip() {
-  lit = -1; $('ticks').replaceChildren();
-  if (trip.cal) {  // months (or years, when the travels span several) with a dot per travel
-    const { start, end, y0, y1 } = trip.cal, many = y1 - y0 > 1, cells = trip.cal.cells = [];
-    for (let y = y0; y <= y1; y++) for (let m = 0; m < (many ? 1 : 12); m++) cells.push([Date.UTC(y, m, 1) / DAY, Date.UTC(many ? y + 1 : y, many ? 0 : m + 1, 1) / DAY, many ? String(y) : 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')[m]]);
-    $('segs').innerHTML = cells.map(([a, b, n]) => `<div class="month" style="flex:${b - a} 1 0"><i></i><span>${many ? n : `${n[0]}<span>${n.slice(1)}</span>`}</span></div>`).join('');
-    $('ticks').innerHTML = [...new Set(trip.legs.map(l => l.day))].map(d => `<i style="left:${(d - start) / (end - start) * 100}%"></i>`).join('');
-    return;
-  }
+  lit = -1; $('ticks').replaceChildren(); $('stay').hidden = true; $('strip').classList.toggle('stays', !!trip.cal);
+  if (trip.cal) return drawStays();
   $('segs').innerHTML = blocks().map((b, k) => `<div style="flex:${(b.t1 - b.t0).toFixed(2)} 1 0"><i></i>${icon(trip.legs[k].mode)}</div>`).join('');
 }
+// Year view: a block for each stay, coloured by place, over a scale of months (or years, when the travels span many)
+const STAY_COLOURS = ['#1d6a86', '#f4bd3a', '#7fb069', '#b9a2dc', '#eb9a6b', '#6cc0c4', '#dc8fb0', '#b5a642'], OTHER = '#c3ced3';
+function findStays() {
+  const { start, end } = trip.cal, list = [];
+  const add = (p, from, to) => {
+    const last = list.at(-1);
+    if (last && distance(last.p, p) < 0.0005) last.to = to; else if (to > from) list.push({ p, from, to });
+  };
+  add(trip.legs[0].a, start, trip.legs[0].day);
+  trip.legs.forEach((l, k) => {
+    const next = trip.legs[k + 1], to = next ? next.day : end, moved = next && distance(l.b, next.a) > 0.003, half = moved ? (l.day + to) / 2 : to;
+    add(l.b, l.day, half); if (moved) add(next.a, half, to);
+  });
+  const places = [];  // the places with the most days get their own colours, the rest share grey
+  for (const s of list) { let q = places.find(q => distance(q.p, s.p) < 0.0005); if (!q) places.push(q = { p: s.p, days: 0 }); q.days += s.to - s.from; s.place = q; }
+  places.sort((a, b) => b.days - a.days).forEach((q, i) => { q.colour = STAY_COLOURS[i] || OTHER; q.light = i === 0; });
+  return list;
+}
+function drawStays() {
+  const { start, end, y0, y1 } = trip.cal, share = day => (day - start) / (end - start) * 100, wide = $('strip').clientWidth, months = (y1 - y0 + 1) * 12, yearly = wide / months < 9, room = wide / months;
+  const list = trip.cal.stays = findStays();
+  $('segs').innerHTML = list.map(s => `<div style="left:${share(s.from)}%;width:${share(s.to) - share(s.from)}%"><b style="background:${s.place.colour}${s.place.light ? ';color:#fff' : ''}"><span></span></b></div>`).join('');
+  [...$('segs').children].forEach((el, i) => { const t = el.querySelector('span'); t.textContent = list[i].p.name; if (t.offsetWidth + 12 > el.clientWidth) t.textContent = ''; });
+  const marks = [];
+  for (let y = y0; y <= y1; y++) for (let m = 0; m < (yearly ? 1 : 12); m++) marks.push([Date.UTC(y, m, 1) / DAY, yearly ? y : 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')[m].slice(0, room < 30 ? 1 : 3)]);
+  $('ticks').innerHTML = marks.map(([d, n]) => `<i style="left:${share(d)}%">${n}</i>`).join('');
+}
+function showStay(e) {
+  if (!trip.cal || !e) { $('stay').hidden = true; return; }
+  const r = $('strip').getBoundingClientRect(), x = clamp(e.clientX - r.left, 0, r.width), { start, end, y0, y1 } = trip.cal, day = start + x / r.width * (end - start);
+  const s = trip.cal.stays.find(s => day < s.to) || trip.cal.stays.at(-1), last = s.to === end ? end - 1 : s.to, many = y0 !== y1;
+  say('stay', `${s.p.name}, ${showDay(s.from, many)} to ${showDay(last, many)}`); $('stay').hidden = false;
+  const half = $('stay').offsetWidth / 2, box = $('stage').getBoundingClientRect(), mid = r.left + (s.from + s.to - 2 * start) / 2 / (end - start) * r.width;
+  $('stay').style.left = clamp(mid, box.left + half + 8, box.right - half - 8) - r.left + 'px';
+}
+new ResizeObserver(() => { if (trip?.cal) drawStrip(); }).observe($('strip'));
+
 function seek(t) { spin = 0; time = clamp(t, 0, trip.total); follow = true; $('follow').hidden = true; dirty = true; setPlaying(playing && time < trip.total); }
 function setPlaying(v) {
   playing = v; const ended = !v && trip.total && time >= trip.total;
@@ -313,12 +343,15 @@ $('speed').onclick = () => { const all = [1, 2, 4, 0.5]; speed = all[(all.indexO
 const scrub = e => {
   const r = $('strip').getBoundingClientRect(), x = clamp((e.clientX - r.left) / r.width, 0, 1);
   if (!trip.cal) return seek(x * trip.total);
-  const span = trip.cal.end - trip.cal.start, day = trip.cal.start + x * span;  // clicking near a dot starts that travel
+  const span = trip.cal.end - trip.cal.start, day = trip.cal.start + x * span;  // clicking near the start of a stay plays the travel there
   const k = trip.legs.findIndex(l => Math.abs(l.day - day) / span * r.width < 6);
   seek(k >= 0 ? trip.segs.find(s => s.type === 'leg' && s.leg === k).t0 : timeOfDay(day));
 };
-$('strip').onpointerdown = e => { $('strip').setPointerCapture(e.pointerId); scrub(e); };
-$('strip').onpointermove = e => { if (e.buttons) scrub(e); };
+let bye;
+$('strip').onpointerdown = e => { $('strip').setPointerCapture(e.pointerId); scrub(e); showStay(e); clearTimeout(bye); };
+$('strip').onpointermove = e => { if (e.buttons) scrub(e); showStay(e); };
+$('strip').onpointerup = e => { if (e.pointerType !== 'mouse') bye = setTimeout(showStay, 2500); };
+$('strip').onpointerleave = e => { if (e.pointerType === 'mouse') showStay(); };
 addEventListener('keydown', e => {
   if (e.target.closest('input,textarea,select') || e.ctrlKey || e.metaKey || e.altKey) return;
   if (e.key === ' ' && !e.target.closest('button')) { e.preventDefault(); toggle(); }

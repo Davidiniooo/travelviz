@@ -9,3 +9,8 @@ data/lines.js
 data/relief/
 data/relief.js
 data/satellite/
+
+# personal diaries
+*.txt
+*.csv
+*.handles.json

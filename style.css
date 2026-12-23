@@ -46,6 +46,8 @@ select { min-height: 44px; border: 1px solid var(--line); border-radius: 8px; ba
 .drop { background: none; padding: 0; min-height: 40px; font-size: 22px; font-weight: 400; color: var(--soft); }
 #add { width: 100%; background: var(--route-text); color: #fff; margin-top: 8px; }
 #add:hover { background: #a92010; }
+#import { width: 100%; margin-top: 8px; background: #dfeaee; }
+body.drop #stage::after { content: "Drop the CSV to import it"; position: absolute; z-index: 9; inset: 16px; display: grid; place-items: center; border: 3px dashed #fff; border-radius: 12px; background: #07384ad0; color: #fff; font-size: 24px; font-weight: 700; pointer-events: none; }
 #text { width: 100%; height: min(46vh, 380px); border: 1px solid var(--line); border-radius: 8px; padding: 12px; line-height: 1.7; resize: vertical; white-space: pre; overflow-x: auto; }
 #errors { color: var(--route-text); white-space: pre-line; font-weight: 600; font-size: 15px; }
 .help { color: var(--soft); font-size: 15px; margin-top: 8px; }

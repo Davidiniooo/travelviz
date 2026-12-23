@@ -1,6 +1,6 @@
 // Timeline, camera, trip editor and player controls.
 {
-const { resolve, suggest, distance, parseTrip, formatTrip, guessMode, EARTH_KM, DEG } = window.Places;
+const { resolve, suggest, distance, parseTrip, parseDiary, formatTrip, guessMode, EARTH_KM, DEG } = window.Places;
 const $ = id => document.getElementById(id);
 const clamp = (x, a, b) => Math.min(b, Math.max(a, x)), mix = (a, b, k) => a + (b - a) * k;
 const smooth = x => { x = clamp(x, 0, 1); return x * x * (3 - 2 * x); };
@@ -80,6 +80,7 @@ function build(keepTime) {
     l.dur = yearly ? 1.6 + 2 * Math.sqrt(l.dist) : 2.6 + 3.6 * Math.sqrt(l.dist);
     l.wide = clamp(l.dist * 1.15, 0.07, 2.3); l.near = clamp(l.dist * 0.55, 0.055, 0.55);
   }
+  if (yearly) { const all = good.reduce((s, l) => s + l.dur, 0), quick = Math.min(1, 80 / all); for (const l of good) l.dur = Math.max(0.5, l.dur * quick); }
   trip.km = done;
   const push = s => { s.t0 = trip.total; trip.total += s.dur; trip.segs.push(s); };
   if (yearly) yearSegs(good, push);
@@ -112,7 +113,7 @@ function yearSegs(list, push) {
   const y0 = new Date(list[0].day * DAY).getUTCFullYear(), y1 = new Date(list.at(-1).day * DAY).getUTCFullYear();
   const start = Date.UTC(y0, 0, 1) / DAY, end = Date.UTC(y1 + 1, 0, 1) / DAY;
   trip.cal = { start, end, y0, y1 };
-  const wait = (day0, day1, at, to, d, d2, leg, head) => push({ type: 'wait', dur: Math.max(0.45, (day1 - day0) * YEAR_SECONDS / 365), day0, day1, at, to, d, d2, hop: distance(at, to) > 0.003, leg, head });
+  const wait = (day0, day1, at, to, d, d2, leg, head) => push({ type: 'wait', dur: Math.max(list.length > 40 ? 0.12 : 0.45, (day1 - day0) * YEAR_SECONDS / 365), day0, day1, at, to, d, d2, hop: distance(at, to) > 0.003, leg, head });
   wait(start, list[0].day, list[0].a, list[0].a, list[0].near, list[0].near, 0, -0.0005);
   list.forEach((l, k) => {
     const next = list[k + 1];
@@ -416,6 +417,22 @@ function drawNotes() {
   $('text').value = $('text') === document.activeElement ? $('text').value : formatTrip(legs);
 }
 $('add').onclick = () => { change([...legs, { from: legs.at(-1)?.to || '', to: '', mode: 'plane', date: '' }]); const n = legs.length - 1; $(legs[n].from ? `to${n}` : `from${n}`).focus(); $('add').scrollIntoView({ block: 'nearest' }); };
+// Import a date,place diary
+async function importFile(file) {
+  if (!file) return;
+  const bytes = await file.arrayBuffer(); let text = new TextDecoder().decode(bytes);
+  if (text.includes('\uFFFD')) text = new TextDecoder('windows-1252').decode(bytes);  // Excel on Windows
+  const r = parseDiary(text), trouble = r.errors.length ? ` ${r.errors.slice(0, 3).join('. ')}${r.errors.length > 3 ? `, and ${r.errors.length - 3} more problems` : ''}.` : '';
+  if (!r.legs.length) return say2(`No travels in ${file.name}${r.days ? ': the place never changes' : ''}.${trouble}`);
+  look.year = true; keepLook(); change(r.legs); showLook(); seek(0); setPlaying(!still);
+  document.body.classList.remove('editing');
+  say2(`${r.legs.length} ${r.legs.length === 1 ? 'travel' : 'travels'} from ${r.days} days.${trouble}`);
+}
+$('import').onclick = () => $('file').click();
+$('file').onchange = () => { importFile($('file').files[0]); $('file').value = ''; };
+addEventListener('dragover', e => { if (e.dataTransfer?.types.includes('Files')) { e.preventDefault(); document.body.classList.add('drop'); } });
+addEventListener('dragleave', e => { if (!e.relatedTarget) document.body.classList.remove('drop'); });
+addEventListener('drop', e => { document.body.classList.remove('drop'); if (e.dataTransfer?.files.length) { e.preventDefault(); importFile(e.dataTransfer.files[0]); } });
 $('undo').onclick = () => { if (!history.length) return; legs = JSON.parse(history.pop()); $('undo').disabled = !history.length; save(); build(true); press('year', trip.cal); drawLegs(); $('errors').textContent = ''; };
 $('examples').innerHTML = '<option value="">Examples</option>' + Object.keys(EXAMPLES).map(n => `<option>${n}</option>`).join('');
 $('examples').onchange = e => { if (!e.target.value) return; const next = parseTrip(EXAMPLES[e.target.value]).legs; look.year = next.some(l => l.date); keepLook(); $('notice').hidden = true; change(next); showLook(); e.target.value = ''; $('errors').textContent = ''; seek(0); setPlaying(true); };

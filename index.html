@@ -25,6 +25,9 @@
   <div id="listView">
     <ol id="legs"></ol>
     <button id="add" type="button">Add travel</button>
+    <button id="import" type="button">Import CSV</button>
+    <input id="file" type="file" accept=".csv,.tsv,.txt,text/csv" hidden>
+    <p class="help">A CSV with a <b>date</b> and a <b>place</b> column works too: each change of place becomes a travel. You can also drop the file anywhere on the page.</p>
   </div>
   <div id="textView" hidden>
     <textarea id="text" spellcheck="false" aria-label="Trip as text"></textarea>

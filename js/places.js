@@ -88,8 +88,45 @@ function parseDate(text) {
   return t.getUTCMonth() === m - 1 && t.getUTCDate() === d ? t.toISOString().slice(0, 10) : '';
 }
 
+// A location diary: one row per day with a date and a place, columns in any order, separated by , ; or tab.
+// Every change of place becomes a travel on the day the new place first appears.
+const CSV_DATE = /^(date|day|datum|tag)$/i, CSV_PLACE = /^(place|city|location|town|ort|stadt|wo)$/i;
+function csvRows(text) {
+  const lines = text.replace(/^\uFEFF/, '').split(/\r?\n/), head = lines.find(l => l.trim()) || '';
+  const sep = [';', '\t', ','].find(s => head.includes(s)) || ',';
+  return lines.map(l => {
+    const cells = ['']; let quoted = false;
+    for (let i = 0; i < l.length; i++) {
+      if (l[i] === '"') { if (quoted && l[i + 1] === '"') cells[cells.length - 1] += l[i++]; else quoted = !quoted; }
+      else if (l[i] === sep && !quoted) cells.push('');
+      else cells[cells.length - 1] += l[i];
+    }
+    return cells.map(c => c.trim());
+  });
+}
+const csvColumns = rows => { const h = rows.find(r => r.some(Boolean)) || [], d = h.findIndex(c => CSV_DATE.test(c)), p = h.findIndex(c => CSV_PLACE.test(c)); return d >= 0 && p >= 0 ? { d, p, head: rows.indexOf(h) } : null; };
+const isDiary = text => !!csvColumns(csvRows(text));
+function parseDiary(text) {
+  const rows = csvRows(text), col = csvColumns(rows), errors = [], days = [], legs = [];
+  if (!col) return { legs, errors: ['The file needs a header row with a date and a place column'], days: 0 };
+  rows.forEach((r, i) => {
+    if (i <= col.head || !r.some(Boolean)) return;
+    const raw = (r[col.d] || '').replace(/[T ]\d{1,2}:.*$/, ''), date = /^(\d{4}-\d{1,2}-\d{1,2}|\d{1,2}\.\d{1,2}\.\d{4})$/.test(raw) ? parseDate(raw) : '', place = r[col.p] || '';
+    if (!date) errors.push(`Row ${i + 1}: “${r[col.d] || ''}” isn’t a date I can read`);
+    else if (place) days.push({ date, place });
+  });
+  days.sort((a, b) => a.date < b.date ? -1 : a.date > b.date ? 1 : 0);
+  for (let i = 1; i < days.length; i++) {
+    const from = days[i - 1].place, to = days[i].place;
+    if (norm(from) !== norm(to)) legs.push({ from, to, mode: guessMode(from, to), date: days[i].date });
+  }
+  for (const p of new Set(days.map(d => d.place))) if (!resolve(p)) errors.push(`Can’t find “${p}”`);
+  return { legs, errors, days: days.length };
+}
+
 // One travel per line: "Berlin > Paris > New York by train on 2026-03-12". Returns { legs, errors }.
 function parseTrip(text) {
+  if (isDiary(text)) return parseDiary(text);
   const legs = [], errors = [];
   text.split('\n').forEach((raw, i) => {
     let line = raw.trim();
@@ -115,5 +152,5 @@ function guessMode(from, to) {
 }
 const formatTrip = legs => legs.map(l => `${l.from} > ${l.to} by ${l.mode}${l.date ? ` on ${l.date}` : ''}`).join('\n');
 
-window.Places = { resolve, suggest, distance, parseTrip, formatTrip, guessMode, EARTH_KM, DEG };
+window.Places = { parseDiary, resolve, suggest, distance, parseTrip, formatTrip, guessMode, EARTH_KM, DEG };
 }

@@ -46,10 +46,10 @@ function createNames(canvas, countries) {
     return { name: c.name, at, size: Math.sqrt(best) * D };
   }).filter(l => l.at && l.name !== 'Antarctica').sort((a, b) => b.size - a.size);
 
-  return function draw(style, cam, stage, taken, dt, clean) {
+  return function draw(style, cam, stage, taken, dt, share) {  // share: of the usual number of names
     const { w, h } = stage.view, px = Math.min(window.devicePixelRatio || 1, 2);
     if (canvas.width !== Math.round(w * px) || canvas.height !== Math.round(h * px)) { canvas.width = Math.round(w * px); canvas.height = Math.round(h * px); }
-    const now = [style?.label, clean, w, h, px, cam.ox, cam.oy, ...[cam.lon, cam.lat, cam.d, cam.tilt, cam.bearing, cam.morph, cam.lift].map(v => v.toFixed(5)), ...taken.flat().map(Math.round)].join();
+    const now = [style?.label, share, w, h, px, cam.ox, cam.oy, ...[cam.lon, cam.lat, cam.d, cam.tilt, cam.bearing, cam.morph, cam.lift].map(v => v.toFixed(5)), ...taken.flat().map(Math.round)].join();
     if (now === last && !fading) return false;
     last = now;
     ctx.setTransform(px, 0, 0, px, 0, 0); ctx.clearRect(0, 0, w, h);
@@ -61,7 +61,7 @@ function createNames(canvas, countries) {
       if (!t) { ctx.font = `${weight} ${size}px ${FONT}`; widths.set(key, t = ctx.measureText(text).width); }
       return t;
     };
-    for (const l of lands) {
+    if (share) for (const l of lands) {
       const r = l.size / cam.d * focal; if (r < 90) break; if (r > 1500) continue;
       const xy = stage.toScreen(l.at[0] * D, l.at[1] * D); if (!xy) continue;
       const size = Math.round(Math.min(22, Math.max(14, r / 14))), t = measure(l.name, size, 700); if (t > r * 1.1) continue;
@@ -69,7 +69,7 @@ function createNames(canvas, countries) {
       if (fits(b)) { boxes.push(b); want.set('land ' + l.name, { text: l.name, x: xy[0], y: xy[1], size, land: true }); }
     }
     const reach = Math.cos(Math.min(1.5, cam.d * 1.6)), k = Math.cos(cam.lat), fx = k * Math.cos(cam.lon), fy = k * Math.sin(cam.lon), fz = Math.sin(cam.lat);
-    const least = 4000 * Math.pow(cam.d / 1.5, 1.6); let left = (small ? 18 : 42) / (clean ? 3 : 1);
+    const least = 4000 * Math.pow(cam.d / 1.5, 1.6); let left = Math.round((small ? 18 : 42) * share);
     for (let i = 0; i < n && left; i++) {
       const c = cities[i]; if (c.pop < least) break;
       if (cam.morph < 0.5 || cam.d < 0.8) if (xyz[i * 3] * fx + xyz[i * 3 + 1] * fy + xyz[i * 3 + 2] * fz < reach) continue;

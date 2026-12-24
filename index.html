@@ -12,7 +12,7 @@
 <aside id="panel" aria-label="Trip editor">
   <header>
     <h1>Travel animator</h1>
-    <button id="closePanel" class="quiet" type="button">Done</button>
+    <button id="closePanel" class="quiet" type="button">Hide <kbd>E</kbd></button>
   </header>
   <div class="tools">
     <div class="tabs" role="group" aria-label="Editor">
@@ -39,6 +39,7 @@
 <main id="stage">
   <canvas id="gl" aria-label="Animated map of the trip"></canvas>
   <canvas id="names" aria-hidden="true"></canvas>
+  <div id="here" aria-hidden="true" hidden><i></i><i></i></div>
   <div id="labels" aria-hidden="true"></div>
   <div id="now" class="hud">
     <h2 id="nowTitle">Loading the map…</h2>
@@ -46,9 +47,10 @@
   </div>
   <div id="views" class="hud">
     <div class="bar">
-      <button id="edit" type="button">Edit trip</button>
+      <button id="edit" type="button">Trips <kbd>E</kbd></button>
       <button id="timeButton" type="button">Time per city <kbd>T</kbd></button>
       <button id="viewButton" type="button" aria-expanded="false" aria-controls="choices">View</button>
+      <button id="optButton" type="button" aria-expanded="false" aria-controls="options">Options</button>
     </div>
     <div id="choices">
       <span>Shape</span>
@@ -73,6 +75,10 @@
         <button id="zoomOut" type="button" aria-label="Zoom out">−</button>
         <button id="zoomIn" type="button" aria-label="Zoom in">+</button>
       </div>
+    </div>
+    <div id="options" role="group" aria-label="Options" hidden>
+      <div id="optList"></div>
+      <button id="optReset" type="button">Reset to standard</button>
     </div>
   </div>
   <button id="follow" type="button" hidden>Follow the trip again</button>
@@ -118,6 +124,7 @@
 <script src="js/styles.js"></script>
 <script src="js/scene.js"></script>
 <script src="js/time.js"></script>
+<script src="js/options.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>

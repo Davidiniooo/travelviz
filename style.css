@@ -8,7 +8,10 @@
   --over: #bccbd5;   /* a button under the mouse */
   --ink: #16242f;
   --muted: #52677a;
-  --trip: #d5301c;
+  --route: #ff4a36;  /* set from the options */
+  --trip: #d5301c;   /* the same, dark enough for text on it */
+  --on-trip: #fff;
+  --label: 1;
   --panel: rgba(238, 243, 246, .94);
 }
 * { box-sizing: border-box; margin: 0; min-width: 0; }
@@ -33,7 +36,8 @@ kbd { min-width: 22px; margin-left: 5px; padding: 1px 5px; border: 1px solid cur
 #panel { display: flex; flex-direction: column; height: 100%; overflow-y: auto; background: var(--ice); z-index: 5; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
 #panel header { display: flex; justify-content: space-between; align-items: center; padding: 16px 16px 8px; }
 h1 { font-size: 24px; line-height: 1.1; }
-#closePanel { display: none; }
+body.wide { grid-template-columns: minmax(0, 1fr); }
+body.wide #panel { display: none; }
 .tools { display: flex; gap: 6px; align-items: center; padding: 4px 16px 12px; }
 .tools .tabs { flex: 0 0 116px; }
 .tools .tabs button { min-height: 36px; }
@@ -82,16 +86,42 @@ body.drop #stage::after { content: "Drop the CSV to import it"; position: absolu
 #gl:active { cursor: grabbing; }
 #names { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 #labels { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
-#labels span { position: absolute; left: 0; top: 0; padding: 2px 8px; border-radius: 4px; background: var(--ink); color: #fff; font-size: 14px; white-space: nowrap; will-change: transform; }
-#labels span.here { background: var(--trip); font-size: 16px; font-weight: 600; }
+#labels span { position: absolute; left: 0; top: 0; padding: 2px 8px; border-radius: 4px; background: var(--ink); color: #fff; font-size: calc(14px * var(--label)); white-space: nowrap; will-change: transform; }
+#labels span.next { font-size: calc(16px * var(--label)); font-weight: 600; }
+/* The city the traveller is in: large label in the trip's colour, and circles spreading from the dot */
+#labels span.here { z-index: 1; padding: 3px 12px 4px; border-radius: 6px; background: var(--trip); color: var(--on-trip); box-shadow: 0 0 0 3px #fff; font-size: calc(24px * var(--label)); font-weight: 600; animation: arrive .35s ease-out; }
+@keyframes arrive { from { scale: .6; } 60% { scale: 1.08; } }
+#here { position: absolute; left: 0; top: 0; pointer-events: none; }
+#here i { position: absolute; left: -15px; top: -15px; width: 30px; height: 30px; border: 4px solid var(--route); border-radius: 50%; }
+#here i + i { opacity: 0; }
+body.playing #here i + i { animation: spread 1.4s ease-out infinite; }
+@keyframes spread { from { scale: 1; opacity: .9; } to { scale: 3.2; opacity: 0; } }
 
-#now { left: 12px; top: 12px; max-width: calc(100% - 290px); pointer-events: none; }
+#now { left: 12px; top: 12px; min-width: 320px; max-width: calc(100% - 290px); pointer-events: none; }
 #now h2 { font-size: 30px; line-height: 1.05; }
 #now p { margin-top: 3px; color: var(--muted); font-size: 16px; }
 #views { right: 12px; top: 12px; display: grid; gap: 10px; }
 #views .bar { display: flex; gap: 6px; }
 #timeButton { flex: 1; font-size: 16px; }
 #edit, #viewButton { display: none; }
+body.wide #edit { display: block; }
+.tuning #choices { display: none; }
+#optButton[aria-expanded=true] { background: var(--ink); color: #fff; }
+#options { width: 324px; }
+#optList { max-height: calc(100vh - var(--player, 120px) - 150px); margin-right: -8px; padding: 0 12px 4px 0; overflow-y: auto; scrollbar-width: thin; scrollbar-color: #9fb1be transparent; display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 6px 12px; }
+#optList h3 { grid-column: 1 / -1; padding-top: 6px; border-top: 1px solid var(--line); font-size: 15px; font-weight: 600; }
+#optList h3:first-child { border: 0; padding: 0; }
+#optList > span { color: var(--muted); }
+#optList .tabs button { min-width: 0; padding: 4px 6px; }
+.slide { display: flex; align-items: center; gap: 8px; min-height: 28px; }
+.slide input { flex: 1; accent-color: var(--ink); }
+.slide output { flex: 0 0 62px; text-align: right; }
+.swatches { display: flex; gap: 4px; }
+.swatches button { flex: 1; min-height: 28px; padding: 0; }
+.swatches button:hover { opacity: .85; }
+.swatches button[aria-pressed=true] { box-shadow: 0 0 0 2px var(--ice), 0 0 0 4px var(--ink); }
+.swatches input { flex: 0 0 34px; height: 28px; padding: 0 0 0 4px; border: 0; background: none; cursor: pointer; }
+#optReset { width: 100%; margin-top: 10px; }
 #choices { display: grid; grid-template-columns: auto minmax(168px, 1fr); align-items: center; gap: 5px 12px; }
 #choices > span, #lineZoom span { color: var(--muted); }
 #zoomIn, #zoomOut { font-size: 19px; line-height: 1; }
@@ -129,6 +159,8 @@ body.drop #stage::after { content: "Drop the CSV to import it"; position: absolu
 .stays #segs div { position: absolute; top: 0; height: 100%; min-width: 2px; display: block; border-radius: 0; background: none; }
 .stays #segs b { position: absolute; inset: 0 1px; overflow: hidden; padding-left: 7px; border-radius: 3px; font-size: 14px; font-weight: 400; line-height: 30px; white-space: nowrap; }
 .stays #segs span { display: inline-block; }
+.stays #segs .on { z-index: 1; }
+.stays #segs .on b { box-shadow: 0 0 0 2px var(--ink); font-weight: 600; }
 #ticks i { position: absolute; top: 32px; height: 16px; padding-left: 4px; border-left: 1px solid #9fb1be; font-style: normal; font-size: 13px; line-height: 17px; color: var(--muted); white-space: nowrap; pointer-events: none; }
 #headMark { position: absolute; top: -4px; height: 38px; width: 4px; margin-left: -2px; border-radius: 2px; background: var(--trip); box-shadow: 0 0 0 1.5px var(--ice); pointer-events: none; }
 #stay { position: absolute; z-index: 3; bottom: calc(100% + 8px); transform: translateX(-50%); padding: 7px 12px; border-radius: 4px; background: var(--ink); color: #fff; white-space: nowrap; pointer-events: none; }
@@ -169,10 +201,11 @@ body.drop #stage::after { content: "Drop the CSV to import it"; position: absolu
   body { grid-template-columns: minmax(0, 1fr); }
   #panel { position: fixed; inset: 0; max-width: 460px; display: none; }
   body.editing #panel { display: flex; }
-  #closePanel, #edit { display: block; }
+  body.wide.editing #panel { display: flex; }
+  #edit { display: block; }
 }
 @media (max-width: 620px) {
-  #now { left: 8px; right: 8px; top: 8px; max-width: none; padding: 8px 12px; }
+  #now { left: 8px; right: 8px; top: 8px; min-width: 0; max-width: none; padding: 8px 12px; }
   #now h2 { font-size: 24px; }
   #now p { font-size: 15px; min-height: 1.35em; }
   #views { left: 8px; right: 8px; top: 84px; padding: 0; background: none; pointer-events: none; }
@@ -182,6 +215,9 @@ body.drop #stage::after { content: "Drop the CSV to import it"; position: absolu
   #views .bar button[aria-expanded=true] { background: var(--ink); color: #fff; }
   #choices { display: none; padding: 12px; border-radius: 6px; background: var(--panel); }
   .open #choices { display: grid; }
+  #optList { max-height: 27vh; }
+  #options { width: auto; padding: 12px; border-radius: 6px; background: var(--panel); }
+  #views .bar button { padding: 7px 11px; }
   .tabs button { min-height: 38px; }
   kbd { display: none; }
   #player { left: 8px; right: 8px; bottom: 8px; gap: 10px; padding: 8px; }
@@ -198,4 +234,4 @@ body.drop #stage::after { content: "Drop the CSV to import it"; position: absolu
   #pieBox { flex: none; }
   #timeTable { flex: none; max-height: none; }
 }
-@media (prefers-reduced-motion: reduce) { #pie path { transition: none; } }
+@media (prefers-reduced-motion: reduce) { #labels span.here, body.playing #here i + i { animation: none; } #pie path { transition: none; } }

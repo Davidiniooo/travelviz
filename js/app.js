@@ -41,10 +41,10 @@ Berlin > Vienna > Berlin by train on 2026-12-05`,
 // ---- Trip state
 let legs = [], history = [], trip = null;   // legs: {from, to, mode, date} exactly as typed; date is '' or yyyy-mm-dd
 let time = 0, playing = !still, speed = 1, follow = true, morph = 0, morphGoal = 0;
-const { findStays, colourPlaces, inkOn } = window.TimePage;
-const look = { map: false, whole: { globe: false, map: true }, style: 'drawn', year: false, clean: false, span: null };  // remembered between visits
+const { findStays, colourPlaces, inkOn, light } = window.TimePage, tuned = window.Options.values;
+const look = { map: false, whole: { globe: false, map: true }, style: 'drawn', year: false, clean: false, span: null, panel: true };  // remembered between visits
 let picked = 'relief';  // the style asked for; look.style is the one on screen
-try { const s = JSON.parse(localStorage.getItem('travelviz.view')); if (s) for (const k of ['map', 'year', 'clean']) look[k] = !!s[k]; if (typeof s?.span === 'number') look.span = s.span; if (STYLES[s?.style]) picked = s.style; if (s?.whole) look.whole = { globe: !!s.whole.globe, map: !!s.whole.map }; } catch { /* storage unavailable */ }
+try { const s = JSON.parse(localStorage.getItem('travelviz.view')); if (s) for (const k of ['map', 'year', 'clean']) look[k] = !!s[k]; if (s?.panel === false) look.panel = false; if (typeof s?.span === 'number') look.span = s.span; if (STYLES[s?.style]) picked = s.style; if (s?.whole) look.whole = { globe: !!s.whole.globe, map: !!s.whole.map }; } catch { /* storage unavailable */ }
 const keepLook = () => { try { localStorage.setItem('travelviz.view', JSON.stringify({ ...look, style: picked })); } catch { /* storage unavailable */ } };
 const wholeTrip = () => look.whole[look.map ? 'map' : 'globe'];
 try { const s = JSON.parse(localStorage.getItem('travelviz.trip')); if (Array.isArray(s) && s.length) { const isDay = v => /^\d{4}-\d\d-\d\d$/.test(v); legs = s.filter(l => l && MODES.includes(l.mode)).map(l => ({ from: String(l.from), to: String(l.to), mode: l.mode, date: isDay(l.date) ? l.date : '', ...(isDay(l.since) && { since: l.since }), ...(isDay(l.until) && { until: l.until }) })); } } catch { /* storage unavailable */ }
@@ -230,7 +230,7 @@ function frame(now) {
   const m = moment(time);
   const spinning = !playing && !still && follow && trip.over.wide && morph === 0 && !wholeTrip() && trip.total && time >= trip.total;
   spin = spinning ? spin + dt * 0.16 : 0; if (spinning) m.shot.lon += spin;
-  stage.setVisited(new Set(trip.stops.filter(s => Math.min(...s.times) <= m.head).map(s => s.country)));
+  stage.setVisited(new Set(!tuned.fill ? [] : trip.stops.filter(s => Math.min(...s.times) <= m.head).map(s => s.country)));
   const steered = steer(m.shot, dt); if (steered) lastMove = now;
   const moved = [stage.resize(), stage.fadeCountries(dt), steered].some(Boolean);
   if (!moved && !dirty) return;
@@ -239,25 +239,29 @@ function frame(now) {
   if (stage.render(cam, m.head, m.vehicle)) dirty = true;  // map pieces still arriving
   const taken = placeLabels(m), v = m.vehicle && stage.toScreen(m.vehicle.at[0], m.vehicle.at[1]);
   if (v) { const x = Math.round(v[0] / 16) * 16, y = Math.round(v[1] / 16) * 16; taken.push([x - 48, y - 40, x + 48, y + 24]); }  // no names on top of the vehicle
-  if (drawNames(STYLES[look.style], { ...cam, morph: smooth(morph) }, stage, taken, dt, look.clean)) dirty = true;
+  if (drawNames(STYLES[look.style], { ...cam, morph: smooth(morph) }, stage, taken, dt, tuned.names * (look.clean ? 0.33 : 1))) dirty = true;
   showStatus(m);
 }
 
 // ---- Labels: current places first, the rest where there is room
 let tags = [];
 function makeLabels() { $('labels').replaceChildren(...(tags = trip.stops.map(s => { const el = document.createElement('span'); el.textContent = s.p.name; return { s, el }; })).map(t => t.el)); for (const t of tags) { t.w = t.el.offsetWidth; t.h = t.el.offsetHeight; } }
+const placeNow = m => !m.seg || m.seg.type === 'leg' ? null : m.seg.hop && m.u > 0.5 ? m.seg.to : m.seg.at;  // the place the traveller is at; none on the way
 function placeLabels(m) {
   const leg = m.seg && trip.legs[m.seg.leg], kept = gaps.boxes.slice(), spots = gaps.boxes.slice();
-  const rank = t => !leg ? 0 : m.seg.type === 'intro' ? t.s.p === leg.a ? 2 : 0 : t.s.lat === leg.b.lat * DEG && t.s.lon === leg.b.lon * DEG ? 2 : t.s.lat === leg.a.lat * DEG && t.s.lon === leg.a.lon * DEG ? 1 : 0;
+  const here = placeNow(m), is = (t, p) => t.s.lat === p.lat * DEG && t.s.lon === p.lon * DEG, ring = $('here'); let spot = null;
+  const rank = t => !leg ? 0 : here ? is(t, here) ? 3 : 0 : is(t, leg.b) ? 2 : is(t, leg.a) ? 1 : 0;
   for (const t of tags.map(t => ({ t, r: rank(t) })).sort((a, b) => b.r - a.r)) {
     const { s, el } = t.t, xy = stage.toScreen(s.lon, s.lat);
-    el.className = t.r === 2 ? 'here' : '';
-    const { w, h } = t.t, box = xy && [xy[0] - w / 2, xy[1] + 14, xy[0] + w / 2, xy[1] + 14 + h];
-    const wanted = !look.clean || t.r === 2 || (t.r === 1 && m.seg.type === 'leg');
+    const kind = t.r === 3 ? 'here' : t.r === 2 ? 'next' : ''; if (el.className !== kind) { el.className = kind; t.t.w = el.offsetWidth; t.t.h = el.offsetHeight; }
+    if (t.r === 3) spot = xy;
+    const { w, h } = t.t, gap = t.r === 3 ? 20 : 14, box = xy && [xy[0] - w / 2, xy[1] + gap, xy[0] + w / 2, xy[1] + gap + h];
+    const wanted = !look.clean || t.r >= 2 || (t.r === 1 && m.seg.type === 'leg');
     const ok = wanted && box && kept.every(b => box[0] > b[2] + 4 || box[2] < b[0] - 4 || box[1] > b[3] + 2 || box[3] < b[1] - 2);
     el.style.visibility = ok ? '' : 'hidden';
     if (ok) { kept.push(box); el.style.transform = `translate(${box[0].toFixed(1)}px,${box[1].toFixed(1)}px)`; const dot = [xy[0] - 12, xy[1] - 12, xy[0] + 12, xy[1] + 14]; spots.push(box, dot); }
   }
+  ring.hidden = !spot || !tuned.ring; if (spot) ring.style.transform = `translate(${spot[0].toFixed(1)}px,${spot[1].toFixed(1)}px)`;
   return spots;
 }
 
@@ -271,9 +275,11 @@ function totals(distance = true) {
 function showStatus(m) {
   const { seg } = m;
   if (seg && trip.cal) {
-    const leg = trip.legs[seg.leg], day = mix(seg.day0, seg.day1, m.u), at = seg.hop && m.u > 0.5 ? seg.to : seg.at;
-    say('nowTitle', seg.type === 'outro' ? trip.cal.y0 === trip.cal.y1 ? `${trip.cal.y0}` : `${trip.cal.y0} to ${trip.cal.y1}` : showDay(day, trip.cal.y0 !== trip.cal.y1));
-    say('nowSub', seg.type === 'leg' ? `${leg.a.name} → ${leg.b.name}, ${km(leg.dist * m.p)} of ${km(leg.dist)} km by ${leg.mode}` : seg.type === 'outro' ? totals() : `In ${at.name}`);
+    const leg = trip.legs[seg.leg], day = mix(seg.day0, seg.day1, m.u), at = placeNow(m), several = trip.cal.y0 !== trip.cal.y1, end = seg.type === 'outro';
+    const k = at && !end ? trip.cal.stays.findIndex(s => day >= s.from && day < s.to) : -1, stay = trip.cal.stays[k], n = stay ? Math.round(stay.to - stay.from) : 0;
+    say('nowTitle', at && !end ? at.name : end ? several ? `${trip.cal.y0} to ${trip.cal.y1}` : `${trip.cal.y0}` : `${leg.a.name} → ${leg.b.name}`);
+    say('nowSub', end ? totals() : showDay(day, several) + (!at ? `, ${km(leg.dist * m.p)} of ${km(leg.dist)} km by ${leg.mode}` : n > 1 ? `, day ${Math.min(n, Math.floor(day - stay.from) + 1)} of ${n}` : ''));
+    if (k !== trip.cal.lit) { $('segs').children[trip.cal.lit]?.classList.remove('on'); $('segs').children[k]?.classList.add('on'); trip.cal.lit = k; }
   } else if (!seg) { say('nowTitle', 'Add a travel to begin'); say('nowSub', ''); }
   else {
     const leg = trip.legs[seg.leg];
@@ -315,6 +321,7 @@ function calendarStays() {
   return findStays(trip.legs, known.diary ? Math.max(start, known.start) : start, known.diary ? Math.min(end, known.end) : end);
 }
 function drawStays() {
+  trip.cal.lit = -1;
   const { start, end, y0, y1 } = trip.cal, list = trip.cal.stays ||= calendarStays(), share = day => (day - start) / (end - start) * 100;
   const zoom = reelZoom(), wide = $('strip').clientWidth * zoom, month = wide / ((y1 - y0 + 1) * 12), several = y1 > y0;
   $('reel').style.width = zoom * 100 + '%'; $('strip').classList.toggle('zoomed', zoom > 1);
@@ -381,7 +388,7 @@ new ResizeObserver(() => { if (trip) { if (trip.cal) trip.cal.fit = null; drawSt
 
 function seek(t) { spin = 0; time = clamp(t, 0, trip.total); follow = true; $('follow').hidden = true; dirty = true; setPlaying(playing && time < trip.total); }
 function setPlaying(v) {
-  playing = v; const ended = !v && trip.total && time >= trip.total;
+  playing = v; document.body.classList.toggle('playing', !!v); const ended = !v && trip.total && time >= trip.total;
   $('play').innerHTML = icon(v ? 'pause' : ended ? 'again' : 'play'); $('play').setAttribute('aria-label', v ? 'Pause' : ended ? 'Play again' : 'Play');
 }
 const toggle = () => { if (!playing && time >= trip.total) seek(0); setPlaying(!playing && trip.total > 0); };
@@ -415,10 +422,12 @@ $('overview').onpointermove = e => { if (grab) overTo(e); };
 $('overview').onpointerup = $('overview').onpointercancel = release;
 addEventListener('keydown', e => {
   if (e.key === 'Escape' && !$('time').hidden) return openTime(false);
+  if (e.key === 'Escape' && !$('options').hidden) { showOptions(false); return $('optButton').focus(); }
   if (e.target.closest('input,textarea,select') || e.ctrlKey || e.metaKey || e.altKey) return;
   if (e.key === ' ' && $('time').hidden && !e.target.closest('button')) { e.preventDefault(); toggle(); }
   if (e.key === 't' || e.key === 'T') return openTime($('time').hidden);
   if (!$('time').hidden) return;
+  if (e.key === 'e' || e.key === 'E') return showPanel(!panelOpen());
   if (e.key === 'ArrowRight') jump(1); if (e.key === 'ArrowLeft') jump(-1);
 });
 
@@ -432,6 +441,28 @@ function showLook() {
   if (cal) { $('spanOut').disabled = reelZoom() === 1; $('spanIn').disabled = reelSpan() <= NEAREST; }
   dirty = true;
 }
+// The list of travels: beside the map on wide screens (hiding it is remembered), over it on small ones
+const narrow = matchMedia('(max-width: 860px)'), panelOpen = () => narrow.matches ? document.body.classList.contains('editing') : look.panel;
+function showPanel(v) {
+  if (narrow.matches) document.body.classList.toggle('editing', v); else { look.panel = v; keepLook(); }
+  document.body.classList.toggle('wide', !look.panel); dirty = true;
+}
+function showOptions(v) {
+  $('options').hidden = !v; $('optButton').setAttribute('aria-expanded', v); $('views').classList.toggle('tuning', v);
+  if (v) { $('views').classList.remove('open'); $('viewButton').setAttribute('aria-expanded', false); }
+}
+$('optButton').onclick = () => showOptions($('options').hidden);
+// The trip's color, as a background that text stays readable on
+function labelColour(hex) {
+  let c = hex; if (light(c) < 0.5) while (light(c) > 0.18) c = '#' + [1, 3, 5].map(i => Math.round(parseInt(c.slice(i, i + 2), 16) * 0.95).toString(16).padStart(2, '0')).join('');
+  return c;
+}
+function tune(id) {
+  stage.tune({ ...tuned, land: tuned.land === window.Options.standard('land') ? null : tuned.land });
+  const c = labelColour(tuned.colour), root = document.documentElement.style; root.setProperty('--route', tuned.colour); root.setProperty('--trip', c); root.setProperty('--on-trip', inkOn(c));
+  if (!id || id === 'label') { root.setProperty('--label', tuned.label); makeLabels(); }
+  dirty = true;
+}
 // The page with the pie chart. It works from the dates alone, whichever timeline is chosen.
 function openTime(v) {
   if (v) {
@@ -441,7 +472,7 @@ function openTime(v) {
   $('time').hidden = !v; $(v ? 'timeClose' : 'timeButton').focus({ preventScroll: true });
 }
 $('timeButton').onclick = () => openTime(true); $('timeClose').onclick = () => openTime(false);
-$('viewButton').onclick = () => $('viewButton').setAttribute('aria-expanded', $('views').classList.toggle('open'));
+$('viewButton').onclick = () => { showOptions(false); $('viewButton').setAttribute('aria-expanded', $('views').classList.toggle('open')); };
 function backToTrip() { follow = true; Object.assign(user, { zoom: 1, tilt: 0, bearing: 0 }); $('follow').hidden = true; }
 const setView = v => { look.map = !!v; morphGoal = v; if (still) morph = v; backToTrip(); keepLook(); showLook(); };
 const setWhole = v => { look.whole[look.map ? 'map' : 'globe'] = v; backToTrip(); keepLook(); showLook(); };
@@ -543,7 +574,7 @@ async function importFile(file) {
   const r = parseDiary(text), trouble = r.errors.length ? ` ${r.errors.slice(0, 3).join('. ')}${r.errors.length > 3 ? `, and ${r.errors.length - 3} more problems` : ''}.` : '';
   if (!r.legs.length) return say2(`No travels in ${file.name}${r.days ? ': the place never changes' : ''}.${trouble}`);
   look.year = true; look.span = null; keepLook(); change(r.legs); showLook(); seek(0); setPlaying(!still);
-  document.body.classList.remove('editing');
+  if (narrow.matches) showPanel(false);
   say2(`${r.legs.length} ${r.legs.length === 1 ? 'travel' : 'travels'} from ${r.days} days.${trouble}`);
 }
 $('import').onclick = () => $('file').click();
@@ -558,8 +589,8 @@ const tab = text => { $('listView').hidden = text; $('textView').hidden = !text;
 $('tabList').onclick = () => tab(false); $('tabText').onclick = () => tab(true);
 let typing;
 $('text').oninput = () => { clearTimeout(typing); typing = setTimeout(() => { const r = parseTrip($('text').value); $('errors').textContent = r.errors.join('\n'); if (JSON.stringify(r.legs) !== JSON.stringify(legs)) change(r.legs); }, 450); };
-$('edit').onclick = () => { document.body.classList.add('editing'); $('closePanel').focus(); };
-$('closePanel').onclick = () => { document.body.classList.remove('editing'); $('edit').focus(); };
+$('edit').onclick = () => { showPanel(true); $('closePanel').focus(); };
+$('closePanel').onclick = () => { showPanel(false); $('edit').focus(); };
 
 // Place suggestions under the focused field
 function attachHints(input, commit) {
@@ -586,7 +617,8 @@ function attachHints(input, commit) {
 }
 
 morph = morphGoal = look.map ? 1 : 0;
-build(); drawLegs(); setPlaying(playing); showLook(); if (picked !== 'drawn') setStyle(picked, true);
+document.body.classList.toggle('wide', !look.panel);
+build(); window.Options.start(tune); drawLegs(); setPlaying(playing); showLook(); if (picked !== 'drawn') setStyle(picked, true);
 requestAnimationFrame(frame);
 window.travelviz = { seek, setView, setWhole, setStyle, setYear, look, stage, setPlaying, get trip() { return trip; }, get time() { return time; }, cam };
 }

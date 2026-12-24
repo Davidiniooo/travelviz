@@ -87,5 +87,5 @@ function draw() {
     a = b;
   }
 }
-window.TimePage = { findStays, knownDays, colourPlaces, inkOn, show };
+window.TimePage = { findStays, knownDays, colourPlaces, inkOn, light, show };
 }

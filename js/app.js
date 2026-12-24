@@ -73,7 +73,7 @@ function build(keepTime) {
   const good = legs.map((l, i) => ({ i, mode: l.mode, date: l.date, since: l.since, until: l.until, a: resolve(l.from), b: resolve(l.to) })).filter(l => l.a && l.b && distance(l.a, l.b) > 1e-5);
   const share = trip && trip.total ? time / trip.total : 0;
   const yearly = look.year && good.some(l => l.date);
-  if (yearly) byDate(good);
+  if (yearly) byDate(good); else if (good.some(l => l.date)) { let day = dayOf(good.find(l => l.date).date); for (const l of good) l.day = day = l.date ? dayOf(l.date) : day; }
   trip = { legs: good, segs: [], total: 0, stops: [], km: 0, cal: null };
   let done = 0;
   for (const l of good) {
@@ -97,7 +97,8 @@ function build(keepTime) {
   const key = p => `${p.lat.toFixed(2)},${p.lon.toFixed(2)}`, seen = new Map();
   good.forEach((l, k) => { for (const [p, t] of [[l.a, k - 0.001], [l.b, k + 1]]) { let s = seen.get(key(p)); if (!s) seen.set(key(p), s = { p, times: [], lon: p.lon * DEG, lat: p.lat * DEG, t, country: stage.countryAt(p.lon, p.lat) }); s.times.push(t); } });
   trip.stops = [...seen.values()];
-  stage.setRoute(good.map(l => l.pts), trip.stops);
+  trip.day0 = good.some(l => l.date) ? Math.min(...good.map(l => l.day)) : null; const days = trip.day0 === null ? [] : good.map(l => l.day - trip.day0);  // counted from the first travel
+  stage.setRoute(good.map(l => l.pts), trip.stops, days.length ? days : good.map(() => 0)); window.Options.suit(days);
   frameTrip(); makeLabels(); drawStrip();
   time = keepTime ? share * trip.total : 0;
   dirty = true;
@@ -240,9 +241,19 @@ function frame(now) {
   dirty = false; draw(m, dt);
 }
 const setVisited = m => stage.setVisited(new Set(!tuned.fill ? [] : trip.stops.filter(s => Math.min(...s.times) <= m.head).map(s => s.country)));
+// Clean mode: how much of a past travel still shows, as in the line shader
+const fadeDays = () => tuned.by === 'days' && trip.day0 !== null ? window.Options.days() : 0;
+function todayOf({ seg, u }) {
+  if (!seg || trip.day0 === null) return 0; if (trip.cal) return mix(seg.day0, seg.day1, u) - trip.day0;
+  const day = trip.legs[seg.leg].day; return (seg.type === 'stop' ? mix(day, trip.legs[seg.leg + 1].day, u) : day) - trip.day0;
+}
+function stillShows(k, m) {
+  const ago = m.head - k; if (ago <= 0) return false; if (ago <= 1.0001) return true;
+  const n = fadeDays(); return (n ? smooth((todayOf(m) - (trip.legs[k].day - trip.day0) - n / 2) / (n / 2)) : smooth((ago - 1) / tuned.keep)) < 0.9;
+}
 function draw(m, dt) {
   cam.morph = smooth(morph);
-  const waiting = stage.render(cam, m.head, m.vehicle); if (waiting) dirty = true;  // map pieces still arriving
+  const waiting = stage.render(cam, m.head, m.vehicle, todayOf(m), fadeDays()); if (waiting) dirty = true;  // map pieces still arriving
   const taken = placeLabels(m), v = m.vehicle && stage.toScreen(m.vehicle.at[0], m.vehicle.at[1]);
   if (v) { const x = Math.round(v[0] / 16) * 16, y = Math.round(v[1] / 16) * 16; taken.push([x - 48, y - 40, x + 48, y + 24]); }  // no names on top of the vehicle
   if (drawNames(STYLES[look.style], { ...cam, morph: smooth(morph) }, stage, taken, dt, tuned.names * (look.clean ? 0.33 : 1))) dirty = true;
@@ -266,7 +277,7 @@ function placeLabels(m) {
     const kind = t.r === 3 ? 'here' : t.r === 2 ? 'next' : ''; if (el.className !== kind) { el.className = kind; t.t.w = el.offsetWidth; t.t.h = el.offsetHeight; }
     if (t.r === 3) { spot = xy; const c = hereColour(here); if (c !== shownColour) { shownColour = c; $('stage').style.setProperty('--here', c); $('stage').style.setProperty('--on-here', inkOn(c)); } }
     const { w, h } = t.t, gap = t.r === 3 ? 17 : 14, box = xy && [xy[0] - w / 2, xy[1] + gap, xy[0] + w / 2, xy[1] + gap + h];
-    const wanted = !look.clean || t.r >= 2 || (t.r === 1 && m.seg.type === 'leg');
+    const wanted = !look.clean || t.r >= 1 || s.times.some(x => stillShows(Math.ceil(x) - (x % 1 ? 0 : 1), m));
     const ok = wanted && box && kept.every(b => box[0] > b[2] + 4 || box[2] < b[0] - 4 || box[1] > b[3] + 2 || box[3] < b[1] - 2);
     el.style.visibility = ok ? '' : 'hidden'; t.t.kind = kind; t.t.box = ok ? box : null;
     if (ok) { kept.push(box); el.style.transform = `translate(${box[0].toFixed(1)}px,${box[1].toFixed(1)}px)`; const dot = [xy[0] - 12, xy[1] - 12, xy[0] + 12, xy[1] + 14]; spots.push(box, dot); }

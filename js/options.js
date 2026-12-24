@@ -2,6 +2,8 @@
 {
 const $ = id => document.getElementById(id);
 const COLOURS = ['#ff4a36', '#f2a600', '#00a37f', '#257de0', '#6a4ce2', '#16242f'], yes = [[true, 'On'], [false, 'Off']];
+const DAYS = [0, 3, 5, 7, 10, 14, 21, 30, 45, 60, 90, 120, 180, 365];
+let auto = 0, refresh = () => {};  // the number of days that suits the trip
 const LIST = [
   ['Vehicle'],
   { id: 'vehicle', label: 'Size', type: 'range', min: 0.3, max: 3, step: 0.1, std: 1, show: v => v.toFixed(1) + '×' },
@@ -11,7 +13,9 @@ const LIST = [
   { id: 'line', label: 'Travelled', type: 'pick', of: [['solid', 'Solid'], ['dashes', 'Dashed'], ['dots', 'Dotted']], std: 'solid' },
   { id: 'edge', label: 'White edge', type: 'pick', of: yes, std: true },
   { id: 'ahead', label: 'Upcoming', type: 'pick', of: [['dashes', 'Dashed'], ['dots', 'Dotted'], ['none', 'Hidden']], std: 'dashes' },
-  { id: 'keep', label: 'Clean keeps', type: 'range', min: 1, max: 12, step: 1, std: 3, show: v => v === 1 ? '1 travel' : v + ' travels' },
+  { id: 'by', label: 'Clean hides', type: 'pick', of: [['days', 'By days'], ['travels', 'By travels']], std: 'days', title: 'When Clean hides a past route: some days after the travel, or after some more travels' },
+  { id: 'days', label: 'Hide after', type: 'range', min: 0, max: DAYS.length - 1, step: 1, std: 0, show: v => v ? DAYS[v] + ' days' : auto ? `Auto, ${auto} days` : 'No dates', when: v => v.by === 'days' },
+  { id: 'keep', label: 'Hide after', type: 'range', min: 1, max: 12, step: 1, std: 3, show: v => v === 1 ? '1 travel' : v + ' travels', when: v => v.by === 'travels' },
   ['Cities'],
   { id: 'ring', label: 'Pulse', type: 'pick', of: yes, std: true, title: 'Circles around the city you are in' },
   { id: 'label', label: 'Label size', type: 'range', min: 0.7, max: 1.8, step: 0.1, std: 1, show: v => v.toFixed(1) + '×' },
@@ -42,10 +46,16 @@ function start(changed) {
       }
       if (!o.of) { const own = make('input', { type: 'color', title: 'Your own color' }); own.setAttribute('aria-label', 'Your own color'); own.oninput = () => set(o, own.value); box.append(own); sync.push(() => { own.value = values[o.id]; }); }
     }
+    if (o.when) sync.push(() => { name.hidden = box.hidden = !o.when(values); });
     $('optList').append(name, box);
   }
   $('optReset').onclick = () => { for (const o of items) values[o.id] = o.std; try { localStorage.removeItem('travelviz.options'); } catch { /* storage unavailable */ } update(); changed(); };
-  update(); changed();
+  refresh = update; update(); changed();
 }
-window.Options = { values, start, standard: id => items.find(o => o.id === id).std };
+// Long enough that the last three travels usually still show
+function suit(days) {
+  const gaps = days.map((d, i) => d - days[Math.max(0, i - 3)]).slice(Math.min(3, days.length - 1)).sort((a, b) => a - b), mid = gaps[gaps.length >> 1] || 0;
+  auto = days.length ? DAYS.slice(1).reduce((a, b) => Math.abs(b - mid) < Math.abs(a - mid) ? b : a) : 0; refresh();
+}
+window.Options = { values, start, suit, days: () => auto && (DAYS[values.days] || auto), standard: id => items.find(o => o.id === id).std };
 }

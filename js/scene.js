@@ -165,17 +165,17 @@ function createScene(canvas) {
   }
   function lineMesh(order, o) {  // part: 1 = only travelled, -1 = only still ahead, 0 = all
     const mesh = new THREE.Mesh(lineGeometry([]), new THREE.ShaderMaterial({
-      uniforms: { ...shared, uColor: { value: rgb(o.color) }, uAlpha: { value: o.alpha ?? 1 }, uWidth: { value: o.width }, uPart: { value: o.part || 0 }, uHead: { value: 0 }, uKeep: { value: 0 }, uUpTo: { value: 1e9 }, uDash: { value: o.dash ? 1 : 0 }, uStep: { value: 1 }, uCore: { value: 0 }, uD: surfU.uD, uGround: { value: o.ground ? 0 : 1 } },
+      uniforms: { ...shared, uColor: { value: rgb(o.color) }, uAlpha: { value: o.alpha ?? 1 }, uWidth: { value: o.width }, uPart: { value: o.part || 0 }, uHead: { value: 0 }, uKeep: { value: 0 }, uDays: { value: 0 }, uToday: { value: 0 }, uUpTo: { value: 1e9 }, uDash: { value: o.dash ? 1 : 0 }, uStep: { value: 1 }, uCore: { value: 0 }, uD: surfU.uD, uGround: { value: o.ground ? 0 : 1 } },
       transparent: true, depthWrite: false,
       vertexShader: `${PROJ}
-        attribute vec4 iA,iB; attribute float iN; uniform vec2 uRes; uniform float uWidth,uPx,uGround,uD,uDash,uStep,uHead,uKeep; varying vec2 vQ; varying float vLen,vT,vN,vHw,vS,vPer;
+        attribute vec4 iA,iB; attribute float iN,iDay; uniform vec2 uRes; uniform float uWidth,uPx,uGround,uD,uDash,uStep,uHead,uKeep,uDays,uToday; varying vec2 vQ; varying float vLen,vT,vN,vHw,vS,vPer;
         void main(){
           float la=wrapPi(iA.x-uFocus.x), lb=la+wrapPi(iB.x-iA.x);
           vec4 a=viewMatrix*vec4(proj(la,iA.y,iA.z*uGround),1.0), b=viewMatrix*vec4(proj(lb,iB.y,iB.z*uGround),1.0);
           float ta=iA.w, tb=iB.w, nz=-uD*0.03;
           if(a.z>nz&&b.z>nz){ gl_Position=vec4(2.0,2.0,2.0,1.0); return; }
           if(a.z>nz){ float k=(nz-b.z)/(a.z-b.z); a=mix(b,a,k); ta=mix(tb,ta,k); } else if(b.z>nz){ float k=(nz-a.z)/(b.z-a.z); b=mix(a,b,k); tb=mix(ta,tb,k); }
-          float slim=uKeep>0.0?1.0-smoothstep(1.0,uKeep,uHead-iA.w):1.0; if(slim<0.05){ gl_Position=vec4(2.0,2.0,2.0,1.0); return; }  // older travels taper off
+          float ago=uHead-iA.w, slim=uKeep<0.5||ago<=1.0001?1.0:uDays>0.0?1.0-smoothstep(uDays*0.5,uDays,uToday-iDay):1.0-smoothstep(1.0,uKeep,ago); if(slim<0.05){ gl_Position=vec4(2.0,2.0,2.0,1.0); return; }  // older travels taper off
           float hw=uWidth*slim*uPx*0.5, bias=1.0-0.0012-hw/uRes.y*2.2; a.xyz*=bias; b.xyz*=bias;
           vec4 pa=projectionMatrix*a, pb=projectionMatrix*b;
           vec2 sa=pa.xy/pa.w*uRes*0.5, sb=pb.xy/pb.w*uRes*0.5, d=sb-sa; float len=length(d); d=len>1e-4?d/len:vec2(1.0,0.0);
@@ -375,17 +375,18 @@ function createScene(canvas) {
     landU.uSun.value = rgb(tuned.land || style?.visited || COLORS.visited); landDirty = true; setClean(clean);
   }
   const setQuality = q => { quality = q; };  // share of the full resolution, for moving pictures on slow machines
-  function setRoute(samples, stops) {  // samples: per leg [[lon,lat,alt], …] in radians; stops: {lon,lat,t}
-    const air = [], all = [], known = new Set(); fresh = [];
+  function setRoute(samples, stops, days) {  // samples: per leg [[lon,lat,alt], …] in radians; stops: {lon,lat,t}; days: per leg, for fading
+    const air = [], all = [], airDays = [], allDays = [], known = new Set(); fresh = [];
     samples.forEach((pts, li) => {
       const n = pts.length - 1, D = segLen(pts[0], pts[n]), key = [pts[0], pts[n]].map(p => p[0].toFixed(3) + p[1].toFixed(3)).sort().join(), first = !known.has(key); known.add(key);
       for (let k = 0; k < n; k++) {
         const s = [...pts[k], li + k / n, ...pts[k + 1], li + (k + 1) / n, D * 28];
-        all.push(...s); if (first) fresh.push(...s); if (pts[n >> 1][2] > 0) air.push(...s);
+        all.push(...s); allDays.push(days[li]); if (first) fresh.push(...s); if (pts[n >> 1][2] > 0) { air.push(...s); airDays.push(days[li]); }
       }
     });
     tripCountries = [...new Set(stops.map(s => s.country))].filter(i => i >= 0).sort((a, b) => a - b); outlineTrip();
     shadow.setSegments(air); for (const m of [doneEdge, done]) m.setSegments(all);
+    for (const [m, d] of [[shadow, airDays], [doneEdge, allDays], [done, allDays]]) m.geometry.setAttribute('iDay', new THREE.InstancedBufferAttribute(new Float32Array(d), 1));
     every = all; ahead.setSegments(clean ? every : fresh);
     const dots = stops.flatMap(s => [s.lon, s.lat, 0, s.t, s.lon, s.lat, 0, s.t, 1]);
     for (const m of [dotRing, dotFill, dotDone]) m.setSegments(dots);
@@ -417,7 +418,8 @@ function createScene(canvas) {
 
   // cam: {lon,lat (radians), d, tilt, bearing, morph, lift}; vehicle: {mode, at, next (lon,lat,alt), size} | null
   const P = new THREE.Vector3(), Q = new THREE.Vector3(), U = new THREE.Vector3(), L = new THREE.Vector3(), M = new THREE.Matrix4();
-  function render(cam, head, vehicle) {
+  function render(cam, head, vehicle, today = 0, days = 0) {  // days: how long a route stays in Clean mode, 0 to count travels instead
+    for (const m of [shadow, doneEdge, done]) { m.material.uniforms.uToday.value = today; m.material.uniforms.uDays.value = days; }
     shared.uFocus.value.set(cam.lon, cam.lat); shared.uMorph.value = cam.morph; surfU.uD.value = cam.d;
     for (const m of headed) m.material.uniforms.uHead.value = head;
     for (const m of [ahead, dotRing, dotFill]) m.material.uniforms.uUpTo.value = clean ? Math.ceil(Math.max(0, head)) : 1e9;

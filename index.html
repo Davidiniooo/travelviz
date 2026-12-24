@@ -54,7 +54,10 @@
       <button id="camFollow" type="button" aria-pressed="true">Follow</button>
       <button id="camWhole" type="button" aria-pressed="false">Whole trip</button>
     </div>
-    <select id="style" aria-label="Map style"></select>
+    <div class="pair">
+      <button id="clean" type="button" aria-pressed="false" title="Show only the current travel and the last few">Clean</button>
+      <select id="style" aria-label="Map style"></select>
+    </div>
     <div class="stack">
       <button id="zoomIn" type="button" aria-label="Zoom in">+</button>
       <button id="zoomOut" type="button" aria-label="Zoom out">−</button>
@@ -64,7 +67,8 @@
   <p id="notice" role="status" hidden></p>
   <div id="player">
     <button id="play" type="button" aria-label="Play"></button>
-    <div id="strip" role="slider" tabindex="0" aria-label="Position in the trip" aria-valuemin="0" aria-valuemax="100"><div id="segs"></div><div id="ticks"></div><i id="headMark"></i><span id="stay" hidden></span></div>
+    <div id="strip" role="slider" tabindex="0" aria-label="Position in the trip" aria-valuemin="0" aria-valuemax="100"><div id="film"><div id="reel"><div id="segs"></div><div id="ticks"></div><i id="headMark"></i></div></div><span id="stay" hidden></span></div>
+    <button id="span" type="button" hidden></button>
     <button id="year" type="button" aria-pressed="false" aria-label="Play as a calendar year">Year</button>
     <button id="speed" type="button" aria-label="Playback speed">1×</button>
   </div>

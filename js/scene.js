@@ -164,24 +164,25 @@ function createScene(canvas) {
   }
   function lineMesh(order, o) {  // part: 1 = only travelled, -1 = only still ahead, 0 = all
     const mesh = new THREE.Mesh(lineGeometry([]), new THREE.ShaderMaterial({
-      uniforms: { ...shared, uColor: { value: rgb(o.color) }, uAlpha: { value: o.alpha ?? 1 }, uWidth: { value: o.width }, uPart: { value: o.part || 0 }, uHead: { value: 0 }, uDash: { value: o.dash ? 1 : 0 }, uD: surfU.uD, uGround: { value: o.ground ? 0 : 1 } },
+      uniforms: { ...shared, uColor: { value: rgb(o.color) }, uAlpha: { value: o.alpha ?? 1 }, uWidth: { value: o.width }, uPart: { value: o.part || 0 }, uHead: { value: 0 }, uKeep: { value: 0 }, uUpTo: { value: 1e9 }, uDash: { value: o.dash ? 1 : 0 }, uD: surfU.uD, uGround: { value: o.ground ? 0 : 1 } },
       transparent: true, depthWrite: false,
       vertexShader: `${PROJ}
-        attribute vec4 iA,iB; attribute float iN; uniform vec2 uRes; uniform float uWidth,uPx,uGround,uD,uDash; varying vec2 vQ; varying float vLen,vT,vN,vHw;
+        attribute vec4 iA,iB; attribute float iN; uniform vec2 uRes; uniform float uWidth,uPx,uGround,uD,uDash,uHead,uKeep; varying vec2 vQ; varying float vLen,vT,vN,vHw;
         void main(){
           float la=wrapPi(iA.x-uFocus.x), lb=la+wrapPi(iB.x-iA.x);
           vec4 a=viewMatrix*vec4(proj(la,iA.y,iA.z*uGround),1.0), b=viewMatrix*vec4(proj(lb,iB.y,iB.z*uGround),1.0);
           float ta=iA.w, tb=iB.w, nz=-uD*0.03;
           if(a.z>nz&&b.z>nz){ gl_Position=vec4(2.0,2.0,2.0,1.0); return; }
           if(a.z>nz){ float k=(nz-b.z)/(a.z-b.z); a=mix(b,a,k); ta=mix(tb,ta,k); } else if(b.z>nz){ float k=(nz-a.z)/(b.z-a.z); b=mix(a,b,k); tb=mix(ta,tb,k); }
-          float hw=uWidth*uPx*0.5, bias=1.0-0.0012-hw/uRes.y*2.2; a.xyz*=bias; b.xyz*=bias;
+          float slim=uKeep>0.0?1.0-smoothstep(1.0,uKeep,uHead-iA.w):1.0; if(slim<0.05){ gl_Position=vec4(2.0,2.0,2.0,1.0); return; }  // older travels taper off
+          float hw=uWidth*slim*uPx*0.5, bias=1.0-0.0012-hw/uRes.y*2.2; a.xyz*=bias; b.xyz*=bias;
           vec4 pa=projectionMatrix*a, pb=projectionMatrix*b;
           vec2 sa=pa.xy/pa.w*uRes*0.5, sb=pb.xy/pb.w*uRes*0.5, d=sb-sa; float len=length(d); d=len>1e-4?d/len:vec2(1.0,0.0);
           float e=hw+1.0; vec2 q=vec2(position.x<0.5?-e:len+e, position.y*e), s=sa+d*q.x+vec2(-d.y,d.x)*q.y;
           vQ=q; vLen=len; vHw=hw; vT=mix(ta,tb,clamp(q.x/max(len,1e-4),0.0,1.0)); vN=max(1.0,exp2(floor(log2(iN/uD)+0.5)));
           gl_Position=vec4(s/uRes*2.0, position.x<0.5?pa.z/pa.w:pb.z/pb.w, 1.0); }`,
-      fragmentShader: `uniform vec3 uColor; uniform float uAlpha,uPart,uHead,uDash; varying vec2 vQ; varying float vLen,vT,vN,vHw;
-        void main(){ if(uPart*(vT-uHead)>0.0) discard; if(uDash>0.5&&fract(vT*vN)>0.5) discard;
+      fragmentShader: `uniform vec3 uColor; uniform float uAlpha,uPart,uHead,uDash,uUpTo; varying vec2 vQ; varying float vLen,vT,vN,vHw;
+        void main(){ if(uPart*(vT-uHead)>0.0||vT>uUpTo) discard; if(uDash>0.5&&fract(vT*vN)>0.5) discard;
           float r=length(vec2(max(max(-vQ.x,vQ.x-vLen),0.0),vQ.y)); float a=uAlpha*clamp(vHw+0.5-r,0.0,1.0)*min(1.0,vHw*2.0); if(a<0.01) discard; gl_FragColor=vec4(uColor,a); }`,
     }));
     mesh.frustumCulled = false; mesh.renderOrder = order; scene.add(mesh);
@@ -355,6 +356,11 @@ function createScene(canvas) {
     return true;
   }
 
+  let clean = false;
+  function setClean(v) {  // only the current travel and the last few, and small dots
+    clean = v; for (const m of [shadow, doneEdge, done]) m.material.uniforms.uKeep.value = v ? 4 : 0;
+    dotRing.material.uniforms.uWidth.value = v ? 9 : 13; for (const m of [dotFill, dotDone]) m.material.uniforms.uWidth.value = v ? 5.5 : 9;
+  }
   const setQuality = q => { quality = q; };  // share of the full resolution, for moving pictures on slow machines
   function setRoute(samples, stops) {  // samples: per leg [[lon,lat,alt], …] in radians; stops: {lon,lat,t}
     const air = [], all = [];
@@ -400,6 +406,7 @@ function createScene(canvas) {
   function render(cam, head, vehicle) {
     shared.uFocus.value.set(cam.lon, cam.lat); shared.uMorph.value = cam.morph; surfU.uD.value = cam.d;
     for (const m of headed) m.material.uniforms.uHead.value = head;
+    for (const m of [ahead, dotRing, dotFill]) m.material.uniforms.uUpTo.value = clean ? Math.ceil(Math.max(0, head)) : 1e9;
     const st = Math.sin(cam.tilt), sb = Math.sin(cam.bearing), cb = Math.cos(cam.bearing);
     camera.position.set(-sb * st * cam.d, -cb * st * cam.d, Math.cos(cam.tilt) * cam.d + cam.lift);
     camera.up.set(sb, cb, 0); camera.near = cam.d * 0.03; camera.far = cam.d + 9;
@@ -476,7 +483,7 @@ function createScene(canvas) {
     project(lon, lat, 0.01, Q).sub(p);
     return Q.dot(U.subVectors(camera.position, p)) < 0;
   }
-  return { render, resize, pieces: () => pieces?.shown() || [], setQuality, setStyle, countries: world.countries, setRoute, setVisited, fadeCountries, countryAt, countryName: i => world.countries[i].name, toScreen, view, fov: FOV * DEG };
+  return { render, resize, setClean, pieces: () => pieces?.shown() || [], setQuality, setStyle, countries: world.countries, setRoute, setVisited, fadeCountries, countryAt, countryName: i => world.countries[i].name, toScreen, view, fov: FOV * DEG };
 }
 
 function buildVehicles() {

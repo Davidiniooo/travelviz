@@ -72,6 +72,9 @@ body.drop #stage::after { content: "Drop the CSV to import it"; position: absolu
 #now h2 { font-size: clamp(24px, 3.4vw, 42px); line-height: 1.05; font-weight: 800; letter-spacing: -.015em; text-wrap: balance; }
 #now p { margin-top: 6px; font-size: 17px; font-weight: 600; font-variant-numeric: tabular-nums; }
 .corner { position: absolute; right: 16px; top: 16px; display: grid; gap: 10px; justify-items: end; }
+.corner .pair { display: flex; gap: 10px; }
+#clean { background: #fff; }
+#clean[aria-pressed=true] { background: var(--ink); color: #fff; }
 .corner .tabs { background: #fff; }
 .corner .tabs button { flex: 1 0 auto; padding: 4px 12px; white-space: nowrap; }
 #notice { position: absolute; z-index: 3; left: 50%; bottom: 104px; transform: translateX(-50%); width: max-content; max-width: calc(100% - 32px); padding: 12px 16px; border-radius: 8px; background: var(--sun); font-weight: 600; }
@@ -91,10 +94,16 @@ body.drop #stage::after { content: "Drop the CSV to import it"; position: absolu
 #segs div { position: relative; background: #dfeaee; border-radius: 5px; overflow: hidden; display: grid; place-items: center; }
 #segs div i { position: absolute; inset: 0; background: var(--sun); transform-origin: left; transform: scaleX(0); }
 #segs svg { position: relative; width: 22px; fill: var(--ink); }
+#film { position: absolute; inset: 0; clip-path: inset(-6px 0); }
+#reel { position: absolute; top: 0; bottom: 0; left: 0; width: 100%; }
+.zoomed { cursor: grab; }
+#span { flex: 0 0 92px; padding: 0; background: #dfeaee; white-space: nowrap; }
+#span[hidden] { display: none; }
 /* Year view: one block per stay above a scale of months */
 .stays #segs { inset: 0 0 auto; height: 29px; display: block; }
 .stays #segs div { position: absolute; top: 0; height: 100%; min-width: 3px; background: none; display: block; border-radius: 0; }
 .stays #segs b { position: absolute; inset: 0 1px; border-radius: 5px; padding-left: 7px; overflow: hidden; font-size: 13.5px; font-weight: 600; line-height: 29px; white-space: nowrap; color: var(--ink); }
+.stays #segs span { display: inline-block; }
 #ticks i { position: absolute; top: 32px; height: 16px; border-left: 1px solid #9fb0b7; padding-left: 4px; font: 500 12px/18px Overpass, system-ui, sans-serif; color: #4c626c; pointer-events: none; }
 .stays #headMark { bottom: auto; height: 38px; box-shadow: 0 0 0 1.5px #fff; }
 #stay { position: absolute; bottom: calc(100% + 14px); transform: translateX(-50%); padding: 5px 11px; border-radius: 6px; background: var(--ink); color: #fff; font-size: 14px; font-weight: 600; line-height: 20px; white-space: nowrap; pointer-events: none; z-index: 3; }
@@ -113,6 +122,8 @@ body.drop #stage::after { content: "Drop the CSV to import it"; position: absolu
   .corner .tabs button { padding: 4px 9px; font-size: 14px; }
   #year { padding: 4px 8px; }
   #ticks i { padding-left: 2px; }
+  .corner .pair { gap: 6px; }
+  #span { position: absolute; right: 0; bottom: calc(100% + 8px); width: 92px; background: #fff; }
   #now { left: 16px; top: 16px; right: 200px; }
   #now p { font-size: 15px; }
   #player { left: 8px; right: 8px; bottom: 8px; gap: 8px; padding: 8px; }

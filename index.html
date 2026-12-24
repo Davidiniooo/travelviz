@@ -85,6 +85,12 @@
   <button id="follow" type="button" hidden>Follow the trip again</button>
   <p id="notice" role="status" hidden></p>
   <div id="player" class="hud">
+    <form id="days" hidden>
+      <label>From <input id="daysFrom" type="date" required></label>
+      <label>To <input id="daysTo" type="date" required></label>
+      <button type="submit">Fit</button>
+      <button id="daysClear" type="button">Whole trip</button>
+    </form>
     <button id="play" type="button" aria-label="Play"></button>
     <div id="timeline">
       <div id="lineHead">
@@ -96,6 +102,7 @@
         <div id="lineZoom">
           <span>Timeline</span>
           <button id="fitYear" type="button" aria-pressed="false" title="Show one year at a time, January to December">Fit year</button>
+          <button id="fitDays" type="button" aria-pressed="false" aria-expanded="false" aria-controls="days" title="Show and play only the days from one date to another">Fit days</button>
           <button id="spanOut" type="button" aria-label="Show more time" title="Show more time">−</button>
           <button id="spanIn" type="button" aria-label="Show less time, with more detail" title="Show less time, with more detail">+</button>
         </div>
@@ -113,7 +120,7 @@
     <div id="filmBody">
       <div id="filmFrame"><canvas id="filmView" aria-label="Preview of the video"></canvas><div id="filmDone" hidden></div></div>
       <div id="filmSide">
-        <div id="filmChoices"></div>
+        <div id="filmChoices"><span id="filmDaysName" hidden></span><div id="filmDays" hidden><label>From <input id="filmFrom" type="date"></label><label>To <input id="filmTo" type="date"></label></div></div>
         <button id="filmStart" type="button">Make MP4</button>
         <progress id="filmBar" max="1" value="0" aria-label="Progress" hidden></progress>
         <p id="filmText"></p>

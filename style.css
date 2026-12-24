@@ -137,10 +137,17 @@ body.wide #edit { display: block; }
 #timeline { flex: 1; }
 #lineHead { display: flex; align-items: center; gap: 8px 14px; margin-bottom: 9px; }
 #range { flex: 1; font-size: 16px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#days { position: absolute; right: 0; bottom: calc(100% + 8px); display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding: 10px 12px; border-radius: 6px; background: var(--ice); box-shadow: 0 0 0 2px var(--ink); }
+#days label, #filmDays label { display: flex; align-items: center; gap: 8px; color: var(--muted); }
+#days input, #filmDays input { min-height: 34px; padding: 2px 8px; border: 1px solid #9fb1be; border-radius: 4px; background: #fff; color: var(--ink); }
+#days button[type=submit] { background: var(--ink); color: #fff; }
+#filmDays { display: grid; gap: 6px; }
+#filmDays label { justify-content: space-between; }
+#filmDays input { flex: 0 1 200px; }
 #lineZoom { display: flex; align-items: center; gap: 2px; }
 #lineZoom span { margin-right: 6px; }
 #lineZoom button { width: 36px; min-height: 32px; padding: 0; font-size: 19px; line-height: 1; }
-#lineZoom #fitYear { width: auto; margin-right: 6px; padding: 4px 11px; font-size: 15px; }
+#lineZoom #fitYear, #lineZoom #fitDays { width: auto; margin-right: 6px; padding: 4px 11px; font-size: 15px; }
 #speed { min-width: 92px; min-height: 32px; padding: 4px 10px; }
 #strip { position: relative; height: 30px; cursor: pointer; touch-action: none; }
 #strip.stays { height: 48px; }

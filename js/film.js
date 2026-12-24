@@ -4,7 +4,7 @@ const $ = id => document.getElementById(id), DAY = 86400000, { inkOn } = window.
 const FONT = 'Bahnschrift, "DIN Alternate", "Roboto Condensed", system-ui, sans-serif', INK = '#16242f', MUTED = '#52677a', PANEL = 'rgba(238,243,246,.94)', MONTHS = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ');
 const CHOICES = [
   { id: 'type', label: 'Format', of: [['mp4', 'MP4'], ['gif', 'GIF']] },
-  { id: 'part', label: 'Part', of: [['all', 'Everything'], ['shown', 'As in the timeline']] },
+  { id: 'part', label: 'Part', of: [['all', 'Everything'], ['shown', 'As in timeline'], ['days', 'Days']] },
   { id: 'shape', label: 'Shape', of: [['wide', 'Wide'], ['square', 'Square'], ['tall', 'Tall']] },
   { id: 'size', label: 'Size', of: [['small', ''], ['large', '']] },
   { id: 'speed', label: 'Speed', of: [[0.5, '½×'], [1, '1×'], [2, '2×'], [4, '4×'], [8, '8×']] },
@@ -26,7 +26,14 @@ function layout() {
   const px = short / (want.type === 'gif' ? { wide: 480, square: 440, tall: 400 } : { wide: 720, square: 640, tall: 500 })[want.shape];  // how large text and lines come out
   return { W, H, px, w: W / px, h: H / px, sharp: want.type === 'gif' ? 2 : 1 };
 }
-const part = () => { const all = [0, app.trip().total], s = want.part === 'shown' && app.shown(); return s ? [s.t0, s.t1] : all; };
+const days = { from: '', to: '' };  // as typed, for the part "Days"
+function section() {  // the days to save, or null for everything
+  if (want.part === 'shown') return app.shown();
+  if (want.part !== 'days' || !app.trip().cal) return null;
+  const [a, b] = [days.from, days.to].map(v => Date.parse(v + 'T00:00:00Z') / DAY).sort((a, b) => a - b); return Number.isFinite(a + b) ? app.between(a, b + 1) : null;
+}
+const missing = () => want.part === 'days' && !!app.trip().cal && !section();
+const part = () => { const s = section(); return s ? [s.t0, s.t1] : [0, app.trip().total]; };
 
 // ---- One picture: map, names, labels, headline and timeline, as on screen
 function compose(canvas, L, shot) {
@@ -81,22 +88,23 @@ function boxes(L) {  // where headline, credit and timeline go
 function draw() {  // a preview of the moment the animation is at
   if (job || $('film').hidden) return;
   clearTimeout(drawing); drawing = setTimeout(async () => {
-    const me = drawing, L = layout(), c = $('filmView'); clear(); c.width = L.W; c.height = L.H; app.begin(L, want, part(), boxes(L));
+    const me = drawing, L = layout(), c = $('filmView'); clear(); c.width = L.W; c.height = L.H; app.begin(L, { ...want, days: section()?.days }, part(), boxes(L));
     try { const [a, b] = part(), t = Math.min(b, Math.max(a, app.now())); app.jump(t); for (let i = 0; i < 400 && me === drawing && !job; i++) { const s = app.shot(t, 0.05, 0.3); compose(c, L, s); if (!s.waiting && i > 5) break; await new Promise(r => setTimeout(r, 15)); } }
     finally { if (me === drawing && !job) app.end(); }
   }, 60);
 }
 function clear() { if (url) URL.revokeObjectURL(url); url = ''; $('filmDone').replaceChildren(); $('filmDone').hidden = true; $('filmView').hidden = false; }
 function show() {
-  const [a, b] = part(), s = (b - a) / want.speed + HOLD, L = layout(), shown = app.shown();
-  for (const c of CHOICES) [...$('film-' + c.id).children].forEach((el, i) => { el.setAttribute('aria-pressed', c.of[i][0] === want[c.id]); el.disabled = !!job || (c.id === 'part' && i === 1 && !shown); });
+  const [a, b] = part(), s = (b - a) / want.speed + HOLD, L = layout(), shown = app.shown(), cal = !!app.trip().cal, chosen = section();
+  $('filmDays').hidden = $('filmDaysName').hidden = !(cal && want.part === 'days'); for (const i of $('filmDays').querySelectorAll('input')) i.disabled = !!job;
+  for (const c of CHOICES) [...$('film-' + c.id).children].forEach((el, i) => { el.setAttribute('aria-pressed', c.of[i][0] === want[c.id]); el.disabled = !!job || (c.id === 'part' && ((i === 1 && !shown) || (i === 2 && !cal))); });
   [...$('film-size').children].forEach((el, i) => { el.textContent = SIDES[want.type][i ? 'large' : 'small'] + 'p'; });
-  $('filmStart').textContent = job ? 'Cancel' : `Make ${want.type.toUpperCase()}`; $('filmStart').disabled = !app.trip().total;
-  if (!job) $('filmText').textContent = !app.trip().total ? 'Add a travel first.' : `${clock(s)} long, ${L.W} × ${L.H} pixels.${want.part === 'shown' && shown ? ` Shows ${shown.text}.` : ''}${want.type === 'gif' && s > 20 ? ' GIFs of this length get very large: choose a part, a higher speed, or MP4.' : ''}`;
+  $('filmStart').textContent = job ? 'Cancel' : `Make ${want.type.toUpperCase()}`; $('filmStart').disabled = !app.trip().total || (!job && missing());
+  if (!job) $('filmText').textContent = !app.trip().total ? 'Add a travel first.' : missing() ? 'Choose a first and a last day within the trip.' : `${clock(s)} long, ${L.W} × ${L.H} pixels.${chosen ? ` Shows ${chosen.text}.` : ''}${want.type === 'gif' && s > 20 ? ' GIFs of this length get very large: choose a part, a higher speed, or MP4.' : ''}`;
 }
 async function make() {
   const me = job = { stop: false }, L = layout(), fps = FPS[want.type], [a, b] = part(), frames = Math.max(1, Math.ceil((b - a) / want.speed * fps)), hold = Math.round(HOLD * fps), c = $('filmView'); let out = null;
-  clear(); c.width = L.W; c.height = L.H; show(); $('filmBar').hidden = false; $('filmBar').value = 0; $('filmText').textContent = 'Preparing…'; app.begin(L, want, [a, b], boxes(L));
+  clear(); c.width = L.W; c.height = L.H; show(); $('filmBar').hidden = false; $('filmBar').value = 0; $('filmText').textContent = 'Preparing…'; app.begin(L, { ...want, days: section()?.days }, [a, b], boxes(L));
   const still = async (t, dt, at) => {  // waits for the landscape to load, but not forever
     const end = performance.now() + 8000; let s = app.shot(t, dt, at);
     while (s.waiting && !me.stop && performance.now() < end) { await new Promise(r => setTimeout(r, 8)); s = app.shot(t, 0, at); }
@@ -117,7 +125,7 @@ async function make() {
       $('filmText').textContent = `Picture ${i + 1} of ${frames + hold + 1}, ${weight(out.bytes)}${spent > 3 ? `, about ${clock(spent / share * (1 - share))} left` : ''}`;
     }
     if (!me.stop) {
-      const blob = await out.finish(), trip = app.trip(), name = `trip${trip.cal ? '-' + (want.part === 'shown' && app.shown()?.file || [...new Set([trip.cal.y0, trip.cal.y1])].join('-')) : ''}.${out.name}`; url = URL.createObjectURL(blob);
+      const blob = await out.finish(), trip = app.trip(), name = `trip${trip.cal ? '-' + (section()?.file || [...new Set([trip.cal.y0, trip.cal.y1])].join('-')) : ''}.${out.name}`; url = URL.createObjectURL(blob);
       const view = document.createElement(out.name === 'gif' ? 'img' : 'video'); Object.assign(view, { src: url, controls: true, loop: true, muted: true, autoplay: true, playsInline: true, alt: 'The finished GIF' }); $('filmDone').append(view); $('filmDone').hidden = false; c.hidden = true;
       const link = Object.assign(document.createElement('a'), { href: url, download: name, textContent: 'Save it again' }); link.click();
       job = null; show(); $('filmText').textContent = `Saved ${name}, ${weight(blob.size)}. `; $('filmText').append(link);
@@ -128,7 +136,10 @@ async function make() {
 function open(v) {
   if (!v && job) job.stop = true;
   if (!v) { clearTimeout(drawing); drawing = null; if (!job) app.end(); clear(); }
-  $('film').hidden = !v; if (v) { show(); draw(); } $(v ? 'filmClose' : 'filmButton').focus({ preventScroll: true });
+  $('film').hidden = !v; if (v) {
+    const range = app.range(), now = app.asDates(); if (!app.trip().cal && want.part === 'days') want.part = 'all';
+    if (range) { for (const [k, i] of [['from', 0], ['to', 1]]) { const el = $(k === 'from' ? 'filmFrom' : 'filmTo'); [el.min, el.max] = range; if (!days[k] || days[k] < range[0] || days[k] > range[1]) days[k] = now[i]; el.value = days[k]; } }
+    show(); draw(); } $(v ? 'filmClose' : 'filmButton').focus({ preventScroll: true });
 }
 function start(hooks) {
   app = hooks;
@@ -136,7 +147,9 @@ function start(hooks) {
     const name = document.createElement('span'), row = document.createElement('div'); name.textContent = c.label; row.className = 'tabs'; row.id = 'film-' + c.id; row.setAttribute('role', 'group'); row.setAttribute('aria-label', c.label);
     for (const [v, text] of c.of) { const b = document.createElement('button'); b.type = 'button'; b.textContent = text; b.onclick = () => { want[c.id] = v; try { localStorage.setItem('travelviz.film', JSON.stringify(want)); } catch { /* storage unavailable */ } show(); draw(); }; row.append(b); }
     $('filmChoices').append(name, row);
+    if (c.id === 'part') $('filmChoices').append($('filmDaysName'), $('filmDays'));
   }
+  for (const [id, k] of [['filmFrom', 'from'], ['filmTo', 'to']]) $(id).onchange = () => { days[k] = $(id).value; show(); if (!missing()) draw(); };
   $('filmButton').onclick = () => { app.pause(); open(true); }; $('filmClose').onclick = () => open(false);
   $('filmStart').onclick = () => { if (job) job.stop = true; else make(); };
 }

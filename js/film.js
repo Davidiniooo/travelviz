@@ -38,8 +38,8 @@ function compose(canvas, L, shot) {
     const k = 1 + 1.6 * (1 - (1 - u) ** 2); g.globalAlpha = 0.9 * (1 - u); g.lineWidth = 3 * k; g.beginPath(); g.arc(x, y, 10 * k, 0, 7); g.stroke(); g.globalAlpha = 1;
   }
   for (const t of shot.labels) {  // the current city comes last, on top
-    const [x0, y0, x1, y1] = t.box, here = t.kind === 'here'; if (here) panel(x0 - 2, y0 - 2, x1 - x0 + 4, y1 - y0 + 4, 7, '#fff');
-    panel(x0, y0, x1 - x0, y1 - y0, here ? 5 : 4, here ? shot.colour : INK); font(t.size, t.kind ? 600 : 400); g.fillStyle = here ? inkOn(shot.colour) : '#fff'; g.textAlign = 'center'; g.fillText(t.text, (x0 + x1) / 2, (y0 + y1) / 2 + 1); g.textAlign = 'left';
+    const [x0, y0, x1, y1] = t.box, here = t.kind === 'here';
+    panel(x0, y0, x1 - x0, y1 - y0, 4, here ? shot.colour : INK); font(t.size, t.kind ? 600 : 400); g.fillStyle = here ? inkOn(shot.colour) : '#fff'; g.textAlign = 'center'; g.fillText(t.text, (x0 + x1) / 2, (y0 + y1) / 2 + 1); g.textAlign = 'left';
   }
   const [x, y, x1, y1] = shot.head, max = x1 - x - 24; let size = small ? 24 : 30; font(size, 600); while (size > 14 && g.measureText(shot.title).width > max) font(--size, 600);
   panel(x, y, x1 - x, y1 - y, 6, PANEL); g.fillStyle = INK; g.fillText(shot.title, x + 12, y + (small ? 20 : 25)); let under = small ? 14 : 16; font(under); while (under > 10 && g.measureText(shot.sub).width > max) font(--under); g.fillStyle = MUTED; g.fillText(shot.sub, x + 12, y1 - (small ? 14 : 16));

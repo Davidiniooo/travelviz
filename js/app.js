@@ -276,7 +276,7 @@ function placeLabels(m) {
     const { s, el } = t.t, xy = stage.toScreen(s.lon, s.lat);
     const kind = t.r === 3 ? 'here' : t.r === 2 ? 'next' : ''; if (el.className !== kind) { el.className = kind; t.t.w = el.offsetWidth; t.t.h = el.offsetHeight; }
     if (t.r === 3) { spot = xy; const c = hereColour(here); if (c !== shownColour) { shownColour = c; $('stage').style.setProperty('--here', c); $('stage').style.setProperty('--on-here', inkOn(c)); } }
-    const { w, h } = t.t, gap = t.r === 3 ? 17 : 14, box = xy && [xy[0] - w / 2, xy[1] + gap, xy[0] + w / 2, xy[1] + gap + h];
+    const { w, h } = t.t, gap = 14, box = xy && [xy[0] - w / 2, xy[1] + gap, xy[0] + w / 2, xy[1] + gap + h];
     const wanted = !look.clean || t.r >= 1 || s.times.some(x => stillShows(Math.ceil(x) - (x % 1 ? 0 : 1), m));
     const ok = wanted && box && kept.every(b => box[0] > b[2] + 4 || box[2] < b[0] - 4 || box[1] > b[3] + 2 || box[3] < b[1] - 2);
     el.style.visibility = ok ? '' : 'hidden'; t.t.kind = kind; t.t.box = ok ? box : null;
@@ -506,7 +506,7 @@ window.Film.start({
   shot(t, dt, clock) {
     time = t; const m = moment(t), { L } = kept; setVisited(m); stage.fadeCountries(dt); steer(m.shot, dt); const waiting = draw(m, dt);
     const day = trip.cal && dayAt(t), all = trip.cal && trip.cal.end - trip.cal.start, span = trip.cal && (reelZoom() === 1 ? all : Math.min(all, reelSpan() * L.w / $('strip').clientWidth)), from = trip.cal && clamp(day - span / 2, trip.cal.start, trip.cal.end - span), at = placeNow(m);
-    const labels = tags.filter(t => t.box).map(t => ({ text: t.s.p.name, kind: t.kind, box: t.box, size: ({ here: 18, next: 16 }[t.kind] || 14) * tuned.label })).sort((a, b) => (a.kind === 'here') - (b.kind === 'here'));
+    const labels = tags.filter(t => t.box).map(t => ({ text: t.s.p.name, kind: t.kind, box: t.box, size: (t.kind ? 16 : 14) * tuned.label })).sort((a, b) => (a.kind === 'here') - (b.kind === 'here'));
     return { waiting, clock, labels, ring: ringAt, colour: at ? hereColour(at) : tuned.colour, trip: labelColour(tuned.colour), title: $('nowTitle').textContent, sub: $('nowSub').textContent, head: L.head, line: L.line, credit: L.credit, done: m.head,
       days: trip.cal && (L.days ? { from: L.days[0], to: L.days[1], day } : { from, to: from + span, day }) };
   },

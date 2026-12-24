@@ -140,6 +140,7 @@ body.wide #edit { display: block; }
 #lineZoom { display: flex; align-items: center; gap: 2px; }
 #lineZoom span { margin-right: 6px; }
 #lineZoom button { width: 36px; min-height: 32px; padding: 0; font-size: 19px; line-height: 1; }
+#lineZoom #fitYear { width: auto; margin-right: 6px; padding: 4px 11px; font-size: 15px; }
 #speed { min-width: 92px; min-height: 32px; padding: 4px 10px; }
 #strip { position: relative; height: 30px; cursor: pointer; touch-action: none; }
 #strip.stays { height: 48px; }
@@ -235,11 +236,11 @@ body.wide #edit { display: block; }
   #player { left: 8px; right: 8px; bottom: 8px; gap: 10px; padding: 8px; }
   #play { flex-basis: 46px; }
   #lineHead { flex-wrap: wrap; }
-  #range { flex: 1 0 100%; order: -1; }
+  #range { flex: 1 0 calc(100% - 110px); order: -2; }
   #lineZoom { margin-left: auto; }
   #lineZoom span { display: none; }
   #lineZoom button { min-height: 38px; }
-  #speed { min-width: 0; min-height: 38px; }
+  #speed { order: -1; min-width: 0; min-height: 32px; margin-left: auto; }
   #ticks i { padding-left: 2px; }
   .screen { padding: 14px; }
   #filmBody { flex-direction: column; gap: 14px; }

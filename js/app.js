@@ -17,25 +17,24 @@ const PATHS = {
 };
 const icon = n => `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="${PATHS[n]}"/></svg>`;
 const MODES = ['plane', 'train', 'car', 'ship'];
+// Made-up diaries for 2026, read like an imported CSV: the first day in each place, and the last day of the year
+const diary2026 = days => 'date,place\n' + days.split(', ').map(d => `2026-${d.slice(0, 5)},${d.slice(6)}`).join('\n');
 const EXAMPLES = {
-  'Around the world': 'Berlin > Paris by train\nParis > New York by plane\nNew York > Miami by car\nMiami > Nassau by ship\nNassau > Lima by plane\nLima > Sydney by plane\nSydney > Tokyo by plane\nTokyo > Osaka by train\nOsaka > Berlin by plane',
-  'A year of trips': `Berlin > Innsbruck by train on 2026-01-17
-Innsbruck > Berlin by train on 2026-01-24
-Berlin > Lisbon by plane on 2026-03-12
-Lisbon > Porto by train on 2026-03-16
-Porto > Berlin by plane on 2026-03-20
-Berlin > Copenhagen by train on 2026-05-14
-Copenhagen > Oslo by ship on 2026-05-17
-Oslo > Berlin by plane on 2026-05-21
-Berlin > Athens by plane on 2026-07-18
-Athens > Heraklion by ship on 2026-07-22
-Heraklion > Berlin by plane on 2026-08-02
-Berlin > New York by plane on 2026-10-03
-New York > Boston by car on 2026-10-08
-Boston > Berlin by plane on 2026-10-14
-Berlin > Vienna > Berlin by train on 2026-12-05`,
-  'Europe by rail': 'Lisbon > Madrid > Barcelona > Lyon > Zürich > Milan > Venice > Vienna > Budapest by train',
-  'Nordic coast': 'Copenhagen > Oslo by ship\nOslo > Bergen by train\nBergen > Trondheim > Bodø by ship\nBodø > Tromsø by car\nTromsø > Reykjavik by plane',
+  'Paris, Cologne, Berlin': diary2026(
+    '01-01 Berlin, 01-12 Cologne, 01-16 Berlin, 01-26 Paris, 02-01 Cologne, 02-03 Berlin, 02-16 Cologne, 02-20 Paris, 02-26 Berlin, 03-09 Cologne, ' +
+    '03-12 Berlin, 03-20 Kraków, 03-24 Berlin, 04-07 Paris, 04-13 Berlin, 04-22 Cologne, 04-26 Paris, 05-03 Berlin, 05-18 Cologne, 05-22 Berlin, ' +
+    '06-02 Paris, 06-09 Cologne, 06-12 Berlin, 06-25 Cologne, 06-29 Paris, 07-06 Berlin, 07-20 Paris, 07-26 Berlin, 08-05 Cologne, 08-09 Berlin, ' +
+    '08-17 Prague, 08-19 Vienna, 08-22 Budapest, 08-25 Ljubljana, 08-27 Venice, 08-29 Florence, 08-31 Rome, 09-04 Milan, 09-06 Nice, 09-08 Barcelona, ' +
+    '09-12 Madrid, 09-15 Lisbon, 09-19 Porto, 09-21 Bordeaux, 09-23 Paris, 09-26 Cologne, 09-27 Berlin, 10-08 Cologne, 10-12 Berlin, 10-21 Paris, ' +
+    '10-27 Berlin, 11-06 Edinburgh, 11-11 Berlin, 11-19 Cologne, 11-23 Paris, 11-29 Berlin, 12-10 Cologne, 12-14 Berlin, 12-22 Cologne, 12-28 Berlin, ' +
+    '12-31 Berlin'),
+  'London, New York, Zürich': diary2026(
+    '01-01 London, 01-11 New York, 01-18 London, 01-26 Zürich, 01-30 London, 02-07 Bangkok, 02-11 Chiang Mai, 02-15 Luang Prabang, 02-18 Hanoi, ' +
+    '02-22 Da Nang, 02-26 Ho Chi Minh City, 03-01 London, 03-10 Zürich, 03-14 London, 03-23 New York, 04-01 London, 04-13 Zürich, 04-18 New York, ' +
+    '04-26 London, 05-11 Zürich, 05-15 London, 05-26 New York, 06-04 Zürich, 06-09 London, 06-22 New York, 07-01 London, 07-13 Zürich, 07-19 London, ' +
+    '08-03 New York, 08-14 London, 08-26 Zürich, 08-31 London, 09-13 New York, 09-22 Zürich, 09-26 London, 10-05 Zürich, 10-09 London, 10-18 New York, ' +
+    '10-26 London, 11-05 Singapore, 11-08 Kuala Lumpur, 11-11 Penang, 11-15 Yogyakarta, 11-18 Ubud, 11-25 London, 12-03 New York, 12-10 London, ' +
+    '12-15 Zürich, 12-19 London, 12-31 London'),
 };
 
 // ---- Trip state
@@ -48,7 +47,7 @@ try { const s = JSON.parse(localStorage.getItem('travelviz.view')); if (s) for (
 const keepLook = () => { try { localStorage.setItem('travelviz.view', JSON.stringify({ ...look, style: picked })); } catch { /* storage unavailable */ } };
 const wholeTrip = () => look.whole[look.map ? 'map' : 'globe'];
 try { const s = JSON.parse(localStorage.getItem('travelviz.trip')); if (Array.isArray(s) && s.length) { const isDay = v => /^\d{4}-\d\d-\d\d$/.test(v); legs = s.filter(l => l && MODES.includes(l.mode)).map(l => ({ from: String(l.from), to: String(l.to), mode: l.mode, date: isDay(l.date) ? l.date : '', ...(isDay(l.since) && { since: l.since }), ...(isDay(l.until) && { until: l.until }) })); } } catch { /* storage unavailable */ }
-if (!legs.length) legs = parseTrip(EXAMPLES['Around the world']).legs;
+if (!legs.length) { legs = parseTrip(Object.values(EXAMPLES)[0]).legs; look.year = true; }
 const stage = createScene($('gl')), drawNames = createNames($('names'), stage.countries);
 const TAN = Math.tan(stage.fov / 2);
 

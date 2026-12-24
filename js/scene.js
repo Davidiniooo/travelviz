@@ -4,7 +4,8 @@
 {
 const { DEG, distance } = window.Places;
 const PI = Math.PI, TAU = 2 * PI, FOV = 35, LAT_MAX = 84 * DEG;
-const COLORS = { bg: '#07384a', deep: '#0c5f7c', shallow: '#2c9fb5', land: ['#f6f3ea', '#efeadc', '#fbf9f2', '#e9e4d3'], visited: '#ffcf4a', border: '#b9ad8c', coast: '#ffffff', route: '#ff4a36', ahead: '#ffffff', ink: '#06303f' };
+// Everything is cool and pale; the warm colours belong to the trip
+const COLORS = { bg: '#d9e3ea', deep: '#9fb8c8', shallow: '#bfd1dc', land: ['#f3f6f8', '#e9eff3', '#f8fafb', '#e2eaef'], visited: '#ffcf4a', border: '#a5b7c3', coast: '#ffffff', route: '#ff4a36', ink: '#16242f' };
 const rgb = hex => { const n = parseInt(hex.slice(1), 16); return new THREE.Vector3((n >> 16) / 255, (n >> 8 & 255) / 255, (n & 255) / 255); };
 const wrap = x => x - TAU * Math.round(x / TAU);
 const merc = lat => Math.log(Math.tan(PI / 4 + lat / 2));
@@ -144,7 +145,7 @@ function createScene(canvas) {
   // ---- Atmosphere: glow by how closely the view ray passes the globe
   {
     const mesh = new THREE.Mesh(new THREE.SphereGeometry(1.5, 48, 32), new THREE.ShaderMaterial({
-      uniforms: { ...shared, uGlow: { value: rgb('#7fd8e6') } }, side: THREE.BackSide, transparent: true, depthWrite: false,
+      uniforms: { ...shared, uGlow: { value: rgb('#ffffff') } }, side: THREE.BackSide, transparent: true, depthWrite: false,
       vertexShader: `varying vec3 vW; void main(){ vW=(modelMatrix*vec4(position,1.0)).xyz; gl_Position=projectionMatrix*viewMatrix*vec4(vW,1.0); }`,
       fragmentShader: `uniform vec3 uGlow; uniform float uMorph; varying vec3 vW; void main(){ vec3 d=normalize(vW-cameraPosition); float b=length(cross(d,vec3(0.0,0.0,-1.0)-cameraPosition)); gl_FragColor=vec4(uGlow,0.6*exp(-max(0.0,b-1.0)*16.0)*pow(1.0-uMorph,3.0)); }`,
     }));
@@ -336,7 +337,7 @@ function createScene(canvas) {
   scene.add(new THREE.AmbientLight(0xffffff, 1.9));
   const sun = new THREE.DirectionalLight(0xffffff, 2.2); sun.position.set(-0.5, 0.4, 1); scene.add(sun);
   for (const l of scene.children) if (l.isLight) l.layers.enable(1);
-  const vehicles = buildVehicles(); for (const v of Object.values(vehicles)) { v.visible = false; v.traverse(o => o.layers.set(1)); scene.add(v); }
+  const vehicles = buildVehicles(); for (const v of Object.values(vehicles)) { v.visible = false; v.traverse(o => { o.layers.set(1); o.renderOrder = 1; }); scene.add(v); }  // after the landscape, which ignores depth
 
   // ---- Shared projection on the CPU
   function project(lon, lat, alt, out) {
@@ -356,23 +357,25 @@ function createScene(canvas) {
     return true;
   }
 
-  let clean = false;
+  let clean = false, every = [], fresh = [];  // upcoming routes are drawn once each: the dashes of repeated ones would pile up into solid lines
   function setClean(v) {  // only the current travel and the last few, and small dots
+    if (clean !== v) ahead.setSegments(v ? every : fresh);
     clean = v; for (const m of [shadow, doneEdge, done]) m.material.uniforms.uKeep.value = v ? 4 : 0;
     dotRing.material.uniforms.uWidth.value = v ? 9 : 13; for (const m of [dotFill, dotDone]) m.material.uniforms.uWidth.value = v ? 5.5 : 9;
   }
   const setQuality = q => { quality = q; };  // share of the full resolution, for moving pictures on slow machines
   function setRoute(samples, stops) {  // samples: per leg [[lon,lat,alt], …] in radians; stops: {lon,lat,t}
-    const air = [], all = [];
+    const air = [], all = [], known = new Set(); fresh = [];
     samples.forEach((pts, li) => {
-      const n = pts.length - 1, D = segLen(pts[0], pts[n]);
+      const n = pts.length - 1, D = segLen(pts[0], pts[n]), key = [pts[0], pts[n]].map(p => p[0].toFixed(3) + p[1].toFixed(3)).sort().join(), first = !known.has(key); known.add(key);
       for (let k = 0; k < n; k++) {
         const s = [...pts[k], li + k / n, ...pts[k + 1], li + (k + 1) / n, D * 28];
-        all.push(...s); if (pts[n >> 1][2] > 0) air.push(...s);
+        all.push(...s); if (first) fresh.push(...s); if (pts[n >> 1][2] > 0) air.push(...s);
       }
     });
     tripCountries = [...new Set(stops.map(s => s.country))].filter(i => i >= 0).sort((a, b) => a - b); outlineTrip();
-    shadow.setSegments(air); for (const m of [ahead, doneEdge, done]) m.setSegments(all);
+    shadow.setSegments(air); for (const m of [doneEdge, done]) m.setSegments(all);
+    every = all; ahead.setSegments(clean ? every : fresh);
     const dots = stops.flatMap(s => [s.lon, s.lat, 0, s.t, s.lon, s.lat, 0, s.t, 1]);
     for (const m of [dotRing, dotFill, dotDone]) m.setSegments(dots);
   }

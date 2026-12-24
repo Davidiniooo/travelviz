@@ -1,10 +1,11 @@
 // The map styles, and the loaders for what they need: line work (roads, rivers, borders) and the relief picture.
 {
+const FONT = 'Bahnschrift, "DIN Alternate", "Roboto Condensed", system-ui, sans-serif';
 const STYLES = {
   drawn: { label: 'Simple' },
   relief: {
     label: 'Relief', lines: true, picture: 'relief', visited: '#ffcf4a',
-    roads: [['#b23a2a', 1.4, 0.8], ['#9c5a3c', 0.9, 0.7], ['#8a6a52', 0.7, 0.55]], rivers: ['#4f8fb0', 1, 0.75], border: ['#5b4a5e', 1.2, 0.75], ink: '#1d2326', halo: '#ffffffe0', sea: '#7fa9c4',
+    roads: [['#b23a2a', 1.4, 0.8], ['#9c5a3c', 0.9, 0.7], ['#8a6a52', 0.7, 0.55]], rivers: ['#4f8fb0', 1, 0.75], border: ['#5b4a5e', 1.2, 0.75], ink: '#16242f', halo: '#f4f8fae6', sea: '#7fa9c4',
   },
 };
 
@@ -57,7 +58,7 @@ function createNames(canvas, countries) {
     const fits = b => b[0] > 4 && b[2] < w - 4 && b[1] > 4 && b[3] < h - 4 && boxes.every(o => b[0] > o[2] || b[2] < o[0] || b[1] > o[3] || b[3] < o[1]);
     const measure = (text, size, weight) => {
       const key = text + '|' + size + '|' + weight; let t = widths.get(key);
-      if (!t) { ctx.font = `${weight} ${size}px Overpass, system-ui, sans-serif`; widths.set(key, t = ctx.measureText(text).width); }
+      if (!t) { ctx.font = `${weight} ${size}px ${FONT}`; widths.set(key, t = ctx.measureText(text).width); }
       return t;
     };
     for (const l of lands) {
@@ -83,7 +84,7 @@ function createNames(canvas, countries) {
     for (const [key, o] of shown) {  // fade instead of popping
       const goal = want.has(key) ? 1 : 0; if (!goal) { shown.delete(key); continue; }
       if (o.a < 1) { o.a = Math.min(1, o.a + dt * 5); busy = true; }
-      ctx.globalAlpha = o.a * (o.land ? 0.75 : 1); ctx.font = `${o.land ? 700 : o.weight} ${o.size}px Overpass, system-ui, sans-serif`;
+      ctx.globalAlpha = o.a * (o.land ? 0.75 : 1); ctx.font = `${o.land ? 700 : o.weight} ${o.size}px ${FONT}`;
       ctx.strokeStyle = style.halo; ctx.fillStyle = style.ink; ctx.lineWidth = 3.5; ctx.textAlign = o.land ? 'center' : 'left';
       const x = o.land ? o.x : o.x + 7, y = o.y + 1;
       if (!o.land) { ctx.beginPath(); ctx.arc(o.x, o.y, 2.6, 0, 7); ctx.lineWidth = 2.5; ctx.stroke(); ctx.fill(); ctx.lineWidth = 3.5; }

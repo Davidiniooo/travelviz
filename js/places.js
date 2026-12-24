@@ -121,6 +121,7 @@ function parseDiary(text) {
     if (norm(from) !== norm(to)) legs.push({ from, to, mode: 'train', date: days[i].date });
   }
   for (const p of new Set(days.map(d => d.place))) if (!resolve(p)) errors.push(`Can’t find “${p}”`);
+  if (legs.length) { legs[0].since = days[0].date; legs.at(-1).until = days.at(-1).date; }  // the diary also knows the days before and after the travels
   return { legs, errors, days: days.length };
 }
 

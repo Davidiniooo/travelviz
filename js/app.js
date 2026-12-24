@@ -41,13 +41,13 @@ Berlin > Vienna > Berlin by train on 2026-12-05`,
 // ---- Trip state
 let legs = [], history = [], trip = null;   // legs: {from, to, mode, date} exactly as typed; date is '' or yyyy-mm-dd
 let time = 0, playing = !still, speed = 1, follow = true, morph = 0, morphGoal = 0;
-const SPANS = [[0, 'All'], [365, '1 year'], [120, '4 months'], [45, '6 weeks']];  // how much of the calendar the timeline shows
+const { findStays, colourPlaces, inkOn } = window.TimePage;
 const look = { map: false, whole: { globe: false, map: true }, style: 'drawn', year: false, clean: false, span: null };  // remembered between visits
 let picked = 'relief';  // the style asked for; look.style is the one on screen
-try { const s = JSON.parse(localStorage.getItem('travelviz.view')); if (s) for (const k of ['map', 'year', 'clean']) look[k] = !!s[k]; if (SPANS.some(([d]) => d === s?.span)) look.span = s.span; if (STYLES[s?.style]) picked = s.style; if (s?.whole) look.whole = { globe: !!s.whole.globe, map: !!s.whole.map }; } catch { /* storage unavailable */ }
+try { const s = JSON.parse(localStorage.getItem('travelviz.view')); if (s) for (const k of ['map', 'year', 'clean']) look[k] = !!s[k]; if (typeof s?.span === 'number') look.span = s.span; if (STYLES[s?.style]) picked = s.style; if (s?.whole) look.whole = { globe: !!s.whole.globe, map: !!s.whole.map }; } catch { /* storage unavailable */ }
 const keepLook = () => { try { localStorage.setItem('travelviz.view', JSON.stringify({ ...look, style: picked })); } catch { /* storage unavailable */ } };
 const wholeTrip = () => look.whole[look.map ? 'map' : 'globe'];
-try { const s = JSON.parse(localStorage.getItem('travelviz.trip')); if (Array.isArray(s) && s.length) legs = s.filter(l => l && MODES.includes(l.mode)).map(l => ({ from: String(l.from), to: String(l.to), mode: l.mode, date: /^\d{4}-\d\d-\d\d$/.test(l.date) ? l.date : '' })); } catch { /* storage unavailable */ }
+try { const s = JSON.parse(localStorage.getItem('travelviz.trip')); if (Array.isArray(s) && s.length) { const isDay = v => /^\d{4}-\d\d-\d\d$/.test(v); legs = s.filter(l => l && MODES.includes(l.mode)).map(l => ({ from: String(l.from), to: String(l.to), mode: l.mode, date: isDay(l.date) ? l.date : '', ...(isDay(l.since) && { since: l.since }), ...(isDay(l.until) && { until: l.until }) })); } } catch { /* storage unavailable */ }
 if (!legs.length) legs = parseTrip(EXAMPLES['Around the world']).legs;
 const stage = createScene($('gl')), drawNames = createNames($('names'), stage.countries);
 const TAN = Math.tan(stage.fov / 2);
@@ -70,7 +70,7 @@ function along(pts, p) {
 
 // ---- Build the timeline from the travels that resolve
 function build(keepTime) {
-  const good = legs.map((l, i) => ({ i, mode: l.mode, date: l.date, a: resolve(l.from), b: resolve(l.to) })).filter(l => l.a && l.b && distance(l.a, l.b) > 1e-5);
+  const good = legs.map((l, i) => ({ i, mode: l.mode, date: l.date, since: l.since, until: l.until, a: resolve(l.from), b: resolve(l.to) })).filter(l => l.a && l.b && distance(l.a, l.b) > 1e-5);
   const share = trip && trip.total ? time / trip.total : 0;
   const yearly = look.year && good.some(l => l.date);
   if (yearly) byDate(good);
@@ -82,7 +82,7 @@ function build(keepTime) {
     l.dur = yearly ? 1.6 + 2 * Math.sqrt(l.dist) : 2.6 + 3.6 * Math.sqrt(l.dist);
     l.wide = clamp(l.dist * 1.15, 0.07, 2.3); l.near = clamp(l.dist * 0.55, 0.055, 0.55);
   }
-  if (yearly) { const all = good.reduce((s, l) => s + l.dur, 0), quick = Math.min(1, 80 / all); for (const l of good) l.dur = Math.max(0.5, l.dur * quick); }
+  if (yearly) { const all = good.reduce((s, l) => s + l.dur, 0), quick = Math.min(1, 80 / all); for (const l of good) { l.dur = Math.max(0.9, l.dur * quick); if (good.length > 25) l.near = l.wide = clamp(l.wide, 0.12, 0.6); } }  // many short travels: keep the camera at one height instead of pumping
   trip.km = done;
   const push = s => { s.t0 = trip.total; trip.total += s.dur; trip.segs.push(s); };
   if (yearly) yearSegs(good, push);
@@ -143,8 +143,15 @@ function frameTrip() {
 }
 const portrait = () => Math.max(1, 1.05 / (stage.view.w / stage.view.h));
 // The part of the picture not covered by the headline, the buttons and the player
+const gaps = { top: 100, right: 200, bottom: 130, boxes: [] };  // what the panels cover
+function measure() {
+  const s = $('stage').getBoundingClientRect(), box = id => { const b = $(id).getBoundingClientRect(); return [b.left - s.left, b.top - s.top, b.right - s.left, b.bottom - s.top]; };
+  const now = box('now'), views = box('views'), player = box('player'), small = s.width < 620;
+  gaps.boxes = [now, views, player]; gaps.top = (small ? 140 : now[3]) + 24; gaps.right = small ? 36 : s.width - views[0] + 16; gaps.bottom = s.height - player[1] + 30;
+  $('stage').style.setProperty('--player', player[3] - player[1] + 'px'); dirty = true;
+}
 function freeArea() {
-  const { w, h } = stage.view, small = w < 560, top = small ? 150 : 100, bottom = 110, right = small ? 12 : 200, left = small ? 12 : 30;
+  const { w, h } = stage.view, { top, bottom, right } = gaps, left = w < 620 ? 36 : 40;
   return { w: Math.max(120, w - left - right), h: Math.max(120, h - top - bottom), x: (right - left) / 2, y: (bottom - top) / 2 };
 }
 function overview() {
@@ -240,14 +247,14 @@ function frame(now) {
 let tags = [];
 function makeLabels() { $('labels').replaceChildren(...(tags = trip.stops.map(s => { const el = document.createElement('span'); el.textContent = s.p.name; return { s, el }; })).map(t => t.el)); for (const t of tags) { t.w = t.el.offsetWidth; t.h = t.el.offsetHeight; } }
 function placeLabels(m) {
-  const leg = m.seg && trip.legs[m.seg.leg], kept = [], spots = [], H = stage.view.h;
+  const leg = m.seg && trip.legs[m.seg.leg], kept = gaps.boxes.slice(), spots = gaps.boxes.slice();
   const rank = t => !leg ? 0 : m.seg.type === 'intro' ? t.s.p === leg.a ? 2 : 0 : t.s.lat === leg.b.lat * DEG && t.s.lon === leg.b.lon * DEG ? 2 : t.s.lat === leg.a.lat * DEG && t.s.lon === leg.a.lon * DEG ? 1 : 0;
   for (const t of tags.map(t => ({ t, r: rank(t) })).sort((a, b) => b.r - a.r)) {
     const { s, el } = t.t, xy = stage.toScreen(s.lon, s.lat);
     el.className = t.r === 2 ? 'here' : '';
     const { w, h } = t.t, box = xy && [xy[0] - w / 2, xy[1] + 14, xy[0] + w / 2, xy[1] + 14 + h];
     const wanted = !look.clean || t.r === 2 || (t.r === 1 && m.seg.type === 'leg');
-    const ok = wanted && box && box[3] < H - 84 && kept.every(b => box[0] > b[2] + 4 || box[2] < b[0] - 4 || box[1] > b[3] + 2 || box[3] < b[1] - 2);
+    const ok = wanted && box && kept.every(b => box[0] > b[2] + 4 || box[2] < b[0] - 4 || box[1] > b[3] + 2 || box[3] < b[1] - 2);
     el.style.visibility = ok ? '' : 'hidden';
     if (ok) { kept.push(box); el.style.transform = `translate(${box[0].toFixed(1)}px,${box[1].toFixed(1)}px)`; const dot = [xy[0] - 12, xy[1] - 12, xy[0] + 12, xy[1] + 14]; spots.push(box, dot); }
   }
@@ -291,77 +298,86 @@ function blocks() {
   return trip.legs.map((_, k) => { const own = trip.segs.filter(s => s.leg === k); return { t0: own[0].t0, t1: own.at(-1).t0 + own.at(-1).dur }; });
 }
 const headShare = () => !trip.total ? 0 : trip.cal ? (dayAt(time) - trip.cal.start) / (trip.cal.end - trip.cal.start) : time / trip.total;
+const colourOf = p => (trip.colours ||= colourPlaces(trip.legs))(p);
 function drawStrip() {
   lit = -1; $('ticks').replaceChildren(); $('stay').hidden = true; $('strip').classList.toggle('stays', !!trip.cal);
-  if (trip.cal) return drawStays();
-  $('segs').innerHTML = blocks().map((b, k) => `<div style="flex:${(b.t1 - b.t0).toFixed(2)} 1 0"><i></i>${icon(trip.legs[k].mode)}</div>`).join('');
+  if (trip.cal) drawStays(); else {
+    $('reel').style.width = '100%'; $('strip').classList.remove('zoomed');
+    $('segs').classList.toggle('tight', $('strip').clientWidth / trip.legs.length < 24);
+    $('segs').innerHTML = blocks().map((b, k) => `<div style="flex:${(b.t1 - b.t0).toFixed(2)} 1 0"><i></i>${icon(trip.legs[k].mode)}</div>`).join('');
+  }
+  drawOverview();
 }
-// Year view: a block for each stay, coloured by place, over a scale of months (or years, when the travels span many)
-const STAY_COLOURS = ['#1d6a86', '#f4bd3a', '#7fb069', '#b9a2dc', '#eb9a6b', '#6cc0c4', '#dc8fb0', '#b5a642'], OTHER = '#c3ced3';
-function findStays() {
-  const { start, end } = trip.cal, list = [];
-  const add = (p, from, to) => {
-    const last = list.at(-1);
-    if (last && distance(last.p, p) < 0.0005) last.to = to; else if (to > from) list.push({ p, from, to });
-  };
-  add(trip.legs[0].a, start, trip.legs[0].day);
-  trip.legs.forEach((l, k) => {
-    const next = trip.legs[k + 1], to = next ? next.day : end, moved = next && distance(l.b, next.a) > 0.003, half = moved ? (l.day + to) / 2 : to;
-    add(l.b, l.day, half); if (moved) add(next.a, half, to);
-  });
-  const places = [];  // the places with the most days get their own colours, the rest share grey
-  for (const s of list) { let q = places.find(q => distance(q.p, s.p) < 0.0005); if (!q) places.push(q = { p: s.p, days: 0 }); q.days += s.to - s.from; s.place = q; }
-  places.sort((a, b) => b.days - a.days).forEach((q, i) => { q.colour = STAY_COLOURS[i] || OTHER; q.light = i === 0; });
-  return list;
+// Calendar: a block for each stay, coloured by place, over a scale of days, months or years
+const MONTHS = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ');
+function calendarStays() {
+  const { start, end } = trip.cal, known = window.TimePage.knownDays(trip.legs);  // a diary says nothing about the days around it
+  return findStays(trip.legs, known.diary ? Math.max(start, known.start) : start, known.diary ? Math.min(end, known.end) : end);
 }
 function drawStays() {
-  const { start, end, y0, y1 } = trip.cal, share = day => (day - start) / (end - start) * 100, zoom = reelZoom(), wide = $('strip').clientWidth * zoom, months = (y1 - y0 + 1) * 12, yearly = wide / months < 9, room = wide / months, many = y1 > y0;
+  const { start, end, y0, y1 } = trip.cal, list = trip.cal.stays ||= calendarStays(), share = day => (day - start) / (end - start) * 100;
+  const zoom = reelZoom(), wide = $('strip').clientWidth * zoom, month = wide / ((y1 - y0 + 1) * 12), several = y1 > y0;
   $('reel').style.width = zoom * 100 + '%'; $('strip').classList.toggle('zoomed', zoom > 1);
-  const list = trip.cal.stays = findStays();
-  $('segs').innerHTML = list.map(s => `<div style="left:${share(s.from)}%;width:${share(s.to) - share(s.from)}%"><b style="background:${s.place.colour}${s.place.light ? ';color:#fff' : ''}"><span></span></b></div>`).join('');
-  [...$('segs').children].forEach((el, i) => { const t = el.querySelector('span'); t.textContent = list[i].p.name; list[i].width = t.offsetWidth; if (list[i].width + 12 > el.clientWidth) t.textContent = ''; });
+  $('segs').innerHTML = list.map(s => { const c = colourOf(s.p); return `<div style="left:${share(s.from)}%;width:${share(s.to) - share(s.from)}%"><b style="background:${c};color:${inkOn(c)}"><span></span></b></div>`; }).join('');
+  const els = [...$('segs').children], names = els.map((el, i) => { const t = el.querySelector('span'); t.textContent = list[i].p.name; return t; }), sizes = names.map((t, i) => [t.offsetWidth, els[i].clientWidth]);
+  sizes.forEach(([w, room], i) => { list[i].width = w; list[i].by = 0; list[i].cut = false; if (w + 11 > room) names[i].textContent = ''; });
   const marks = [];
-  for (let y = y0; y <= y1; y++) for (let m = 0; m < (yearly ? 1 : 12); m++) marks.push([Date.UTC(y, m, 1) / DAY, yearly || (many && !m && room >= 30) ? (room > 60 ? `Jan ${y}` : y) : 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')[m].slice(0, room < 30 ? 1 : 3)]);
-  if (room > 250) for (const [d] of marks.slice()) for (const k of [7, 14, 21]) marks.push([d + k, k + 1]);  // close up, days of the month too
+  for (let y = y0; y <= y1; y++) for (let m = 0; m < 12; m++) {
+    const at = Date.UTC(y, m, 1) / DAY;
+    if (month < 9 ? m : month < 26 && several ? m % 3 : 0) continue;  // whole years, then quarters, then every month
+    marks.push([at, !m && several ? (month > 60 ? `Jan ${y}` : y) : MONTHS[m].slice(0, month < 26 && !several ? 1 : 3)]);
+    if (month > 200) for (const d of month > 700 ? [3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27] : [8, 15, 22]) marks.push([at + d - 1, d]);
+  }
   $('ticks').innerHTML = marks.map(([d, n]) => `<i style="left:${share(d)}%">${n}</i>`).join('');
 }
-// The timeline can be zoomed: the reel is then wider than the strip and rolls along with the marker
-// (left alone, it shows trips over several years as wide as most of the names still fit)
+// The timeline shows look.span days (0: all of them) and rolls along with the marker. Untouched, trips over several
+// years start as wide as most place names still fit.
+const NEAREST = 14;
 function fittingSpan() {
-  const { start, end, y0, y1 } = trip.cal, W = $('strip').clientWidth, stays = trip.cal.stays || findStays();
-  if (y0 === y1) return 0;
-  return SPANS.map(([d]) => d).find(d => stays.filter(s => (s.to - s.from) / (d || end - start) * W > s.p.name.length * 7.5 + 14).length > stays.length * 0.7) ?? SPANS.at(-1)[0];
+  const { start, end, y0, y1 } = trip.cal, stays = trip.cal.stays ||= calendarStays(), W = $('strip').clientWidth || 600; if (y0 === y1) return 0;
+  const need = stays.map(s => (s.p.name.length * 7.5 + 14) / (s.to - s.from)).sort((a, b) => a - b)[Math.floor(stays.length * 0.7)];  // px per day
+  return clamp(W / need, 30, end - start);
 }
-const reelSpan = () => { const { start, end } = trip.cal, d = look.span ?? (trip.cal.fit ??= fittingSpan()); return d && d < end - start - 1 ? d : 0; };
-const reelZoom = () => trip.cal && reelSpan() ? (trip.cal.end - trip.cal.start) / reelSpan() : 1;
+const reelSpan = () => { const all = trip.cal.end - trip.cal.start, d = look.span ?? (trip.cal.fit ??= fittingSpan()); return d && d < all * 0.98 ? Math.max(NEAREST, d) : all; };
+const reelZoom = () => trip.cal ? (trip.cal.end - trip.cal.start) / reelSpan() : 1;
 let rolled = 0;
 function rollReel(share) {
   const zoom = reelZoom(), W = $('strip').clientWidth; rolled = zoom === 1 ? 0 : clamp(share * W * zoom - W / 2, 0, W * zoom - W);
-  $('reel').style.transform = `translateX(${-rolled}px)`; if (!trip.cal) { $('reel').style.width = '100%'; return; }
-  const { start, end, stays } = trip.cal, px = day => (day - start) / (end - start) * W * zoom;
+  $('reel').style.transform = `translateX(${-rolled}px)`; if (!trip.cal) { say('range', `${trip.legs.length} ${trip.legs.length === 1 ? 'travel' : 'travels'}, one after another`); return; }
+  const { start, end, stays, y0, y1 } = trip.cal, px = day => (day - start) / (end - start) * W * zoom;
   stays.forEach((s, i) => {  // a name stays readable while its block is partly out of view
-    const t = $('segs').children[i].querySelector('span'), a = px(s.from), b = px(s.to), cut = zoom > 1 && a < rolled && b > rolled, by = cut ? clamp(rolled - a, 0, Math.max(0, b - a - (s.width || 0) - 16)) : 0;
-    if (s.by !== by) { s.by = by; t.style.transform = by ? `translateX(${by}px)` : ''; }
+    const a = px(s.from), b = px(s.to), by = a < rolled && b > rolled ? clamp(rolled - a, 0, Math.max(0, b - a - s.width - 12)) : 0;
+    const cut = a + by + 4 < rolled || a + s.width + 8 > rolled + W, name = (s.by !== by || s.cut !== cut) && $('segs').children[i].querySelector('span');
+    if (name) { s.by = by; s.cut = cut; name.style.transform = by ? `translateX(${by}px)` : ''; name.style.visibility = cut ? 'hidden' : ''; }  // rather no name than half of one
   });
+  const from = start + rolled / (W * zoom) * (end - start), to = from + reelSpan() - 0.01, short = (d, year) => new Date(Math.floor(d) * DAY).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', ...(year && { year: 'numeric' }), timeZone: 'UTC' });
+  say('range', zoom === 1 ? y0 === y1 ? `All of ${y0}` : `All of ${y0} to ${y1}` : `${short(from, new Date(from * DAY).getUTCFullYear() !== new Date(to * DAY).getUTCFullYear())} to ${short(to, true)}`);
+  $('overWindow').style.left = rolled / zoom / W * 100 + '%'; $('overWindow').style.width = 100 / zoom + '%'; $('overHead').style.left = share * 100 + '%';
 }
-function setSpan(step) {
-  const { start, end } = trip.cal, all = SPANS.filter(([d]) => d < end - start - 1), at = all.findIndex(([d]) => d === reelSpan());
-  const to = step ? clamp(at + step, 0, all.length - 1) : (at + 1) % all.length; if (to === at) return;
-  look.span = all[to][0]; keepLook(); drawStrip(); showLook();
+function drawOverview() {
+  const show = !!trip.cal && (trip.cal.y1 > trip.cal.y0 || reelZoom() > 1); $('overview').hidden = !show; if (!show) return;
+  const { start, end, stays, y0, y1 } = trip.cal, c = $('overBar'), px = Math.min(devicePixelRatio || 1, 2), W = c.width = Math.round(c.clientWidth * px), H = c.height = Math.round(10 * px), g = c.getContext('2d');
+  for (const s of stays) { g.fillStyle = colourOf(s.p); const a = (s.from - start) / (end - start) * W; g.fillRect(a, 0, (s.to - start) / (end - start) * W - a, H); }
+  $('overYears').innerHTML = Array.from({ length: y1 - y0 + 1 }, (_, i) => y0 + i).map(y => `<i style="left:${(Date.UTC(y, 0, 1) / DAY - start) / (end - start) * 100}%">${y}</i>`).join('');
 }
-$('span').onclick = () => setSpan();
-let rolledBy = 0;
-$('strip').addEventListener('wheel', e => { if (!trip.cal) return; e.preventDefault(); rolledBy += e.deltaY * (e.deltaMode ? 16 : 1); if (Math.abs(rolledBy) > 60) { setSpan(rolledBy < 0 ? 1 : -1); rolledBy = 0; } }, { passive: false });
+function zoomLine(f) {  // f > 1 shows more time
+  if (!trip.cal) return; const all = trip.cal.end - trip.cal.start, to = clamp(reelSpan() * f, NEAREST, all); look.span = to > all * 0.98 ? 0 : to;
+  keepLook(); drawStrip(); showLook();
+}
+$('spanIn').onclick = () => zoomLine(0.5); $('spanOut').onclick = () => zoomLine(2);
+$('strip').addEventListener('wheel', e => { if (!trip.cal) return; e.preventDefault(); zoomLine(Math.exp(clamp(e.deltaY * (e.deltaMode ? 16 : 1), -120, 120) * 0.002)); }, { passive: false });
 const dayAtX = x => { const { start, end } = trip.cal; return start + (x + rolled) / ($('strip').clientWidth * reelZoom()) * (end - start); };
 function showStay(e) {
   if (!trip.cal || !e) { $('stay').hidden = true; return; }
-  const r = $('strip').getBoundingClientRect(), x = clamp(e.clientX - r.left, 0, r.width), { start, end, y0, y1 } = trip.cal, day = dayAtX(x);
-  const s = trip.cal.stays.find(s => day < s.to) || trip.cal.stays.at(-1), last = s.to === end ? end - 1 : s.to, many = y0 !== y1;
-  say('stay', `${s.p.name}, ${showDay(s.from, many)} to ${showDay(last, many)}`); $('stay').hidden = false;
+  const r = $('strip').getBoundingClientRect(), x = clamp(e.clientX - r.left, 0, r.width), { start, end, y0, y1, stays } = trip.cal, day = dayAtX(x);
+  const s = stays.find(s => day >= s.from && day < s.to); $('stay').hidden = !s; if (!s) return;
+  const last = s === stays.at(-1) ? s.to - 1 : s.to, n = Math.round(s.to - s.from);
+  say('stay', `${s.p.name}, ${showDay(s.from, y0 !== y1)} to ${showDay(last, y0 !== y1)}, ${n} ${n === 1 ? 'day' : 'days'}`);
   const half = $('stay').offsetWidth / 2, box = $('stage').getBoundingClientRect(), edge = d => clamp((d - start) / (end - start) * r.width * reelZoom() - rolled, 0, r.width), mid = r.left + (edge(s.from) + edge(s.to)) / 2;
   $('stay').style.left = clamp(mid, box.left + half + 8, box.right - half - 8) - r.left + 'px';
 }
-new ResizeObserver(() => { if (trip?.cal) drawStrip(); }).observe($('strip'));
+new ResizeObserver(() => { if (trip) { if (trip.cal) trip.cal.fit = null; drawStrip(); dirty = true; } }).observe($('strip'));
+{ const o = new ResizeObserver(measure); for (const id of ['stage', 'now', 'views', 'player']) o.observe($(id)); }
 
 function seek(t) { spin = 0; time = clamp(t, 0, trip.total); follow = true; $('follow').hidden = true; dirty = true; setPlaying(playing && time < trip.total); }
 function setPlaying(v) {
@@ -371,33 +387,38 @@ function setPlaying(v) {
 const toggle = () => { if (!playing && time >= trip.total) seek(0); setPlaying(!playing && trip.total > 0); };
 const jump = dir => { const starts = trip.segs.filter(s => s.type === 'leg').map(s => s.t0); seek(dir > 0 ? starts.find(t => t > time + 0.05) ?? trip.total : starts.findLast(t => t < time - 1) ?? 0); };
 $('play').onclick = toggle;
-$('speed').onclick = () => { const all = [1, 2, 4, 0.5]; speed = all[(all.indexOf(speed) + 1) % all.length]; $('speed').textContent = (speed === 0.5 ? '½' : speed) + '×'; };
-const scrub = e => {
-  const r = $('strip').getBoundingClientRect(), x = clamp((e.clientX - r.left) / r.width, 0, 1);
-  if (!trip.cal) return seek(x * trip.total);
-  const day = dayAtX(x * r.width), width = r.width * reelZoom(), span = trip.cal.end - trip.cal.start;  // clicking near the start of a stay plays the travel there
-  const k = trip.legs.findIndex(l => Math.abs(l.day - day) / span * width < 6);
-  seek(k >= 0 ? trip.segs.find(s => s.type === 'leg' && s.leg === k).t0 : timeOfDay(day));
+$('speed').onclick = () => { const all = [1, 2, 4, 0.5]; speed = all[(all.indexOf(speed) + 1) % all.length]; showSpeed(); };
+const showSpeed = () => { $('speed').textContent = `Speed ${speed === 0.5 ? '½' : speed}×`; }; showSpeed();
+// Dragging holds the animation still until the pointer is let go
+let grab = null, bye;
+const goTo = day => seek(timeOfDay(clamp(day, trip.cal.start, trip.cal.end - 0.01)));
+const hold = (el, e) => { el.setPointerCapture(e.pointerId); clearTimeout(bye); grab = { x: e.clientX, day: trip.cal ? dayAt(time) : 0, moved: false, playing }; setPlaying(false); };
+const release = () => { if (grab?.playing && time < trip.total) setPlaying(true); grab = null; };
+const jumpTo = e => {
+  const r = $('strip').getBoundingClientRect(), x = clamp((e.clientX - r.left) / r.width, 0, 1); if (!trip.cal) return seek(x * trip.total);
+  const day = dayAtX(x * r.width), perDay = r.width / reelSpan(), k = trip.legs.findIndex(l => Math.abs(l.day - day) * perDay < 6);  // near the start of a stay: play the travel there
+  if (k >= 0) seek(trip.segs.find(s => s.type === 'leg' && s.leg === k).t0); else goTo(day);
 };
-let bye;
-let grab = null;  // zoomed in, dragging pulls the reel along; a plain click still jumps there
-$('strip').onpointerdown = e => {
-  $('strip').setPointerCapture(e.pointerId); clearTimeout(bye); showStay(e);
-  if (trip.cal && reelZoom() > 1) grab = { x: e.clientX, day: dayAt(time), moved: false }; else scrub(e);
-};
+$('strip').onpointerdown = e => { if (e.button) return; hold($('strip'), e); if (reelZoom() === 1) jumpTo(e); showStay(e); };
 $('strip').onpointermove = e => {
-  if (grab && e.buttons) {
-    const dx = e.clientX - grab.x; if (Math.abs(dx) > 4) grab.moved = true;
-    if (grab.moved) { seek(timeOfDay(clamp(grab.day - dx / ($('strip').clientWidth * reelZoom()) * (trip.cal.end - trip.cal.start), trip.cal.start, trip.cal.end - 0.01))); showStay(); return; }
-  } else if (e.buttons) scrub(e);
-  showStay(e);
+  if (!grab) return showStay(e);
+  if (reelZoom() === 1) { jumpTo(e); return showStay(e); }
+  const dx = e.clientX - grab.x; if (Math.abs(dx) > 4) grab.moved = true;  // zoomed in, the reel is pulled along
+  if (grab.moved) { showStay(); goTo(grab.day - dx / $('strip').clientWidth * reelSpan()); }
 };
-$('strip').onpointercancel = () => { grab = null; };
-$('strip').onpointerup = e => { if (grab && !grab.moved) scrub(e); grab = null; if (e.pointerType !== 'mouse') bye = setTimeout(showStay, 2500); };
-$('strip').onpointerleave = e => { if (e.pointerType === 'mouse') showStay(); };
+$('strip').onpointerup = e => { if (grab && !grab.moved && reelZoom() > 1) { jumpTo(e); showStay(); } release(); if (e.pointerType !== 'mouse') bye = setTimeout(showStay, 2500); };
+$('strip').onpointercancel = release;
+$('strip').onpointerleave = e => { if (e.pointerType === 'mouse' && !grab) showStay(); };
+const overTo = e => { const r = $('overview').getBoundingClientRect(); goTo(trip.cal.start + clamp((e.clientX - r.left) / r.width, 0, 1) * (trip.cal.end - trip.cal.start)); };
+$('overview').onpointerdown = e => { if (e.button) return; hold($('overview'), e); overTo(e); };
+$('overview').onpointermove = e => { if (grab) overTo(e); };
+$('overview').onpointerup = $('overview').onpointercancel = release;
 addEventListener('keydown', e => {
+  if (e.key === 'Escape' && !$('time').hidden) return openTime(false);
   if (e.target.closest('input,textarea,select') || e.ctrlKey || e.metaKey || e.altKey) return;
-  if (e.key === ' ' && !e.target.closest('button')) { e.preventDefault(); toggle(); }
+  if (e.key === ' ' && $('time').hidden && !e.target.closest('button')) { e.preventDefault(); toggle(); }
+  if (e.key === 't' || e.key === 'T') return openTime($('time').hidden);
+  if (!$('time').hidden) return;
   if (e.key === 'ArrowRight') jump(1); if (e.key === 'ArrowLeft') jump(-1);
 });
 
@@ -405,35 +426,47 @@ addEventListener('keydown', e => {
 const press = (id, v) => $(id).setAttribute('aria-pressed', !!v);
 function showLook() {
   press('asGlobe', !look.map); press('asMap', look.map); press('camFollow', !wholeTrip()); press('camWhole', wholeTrip());
-  $('style').value = look.style; press('year', !!trip?.cal); press('clean', look.clean); stage.setClean(look.clean);
-  $('span').hidden = !trip?.cal; if (trip?.cal) { const name = SPANS.find(([d]) => d === reelSpan())[1]; $('span').textContent = name; $('span').setAttribute('aria-label', `Timeline shows: ${name}. Change`); }
+  press('full', !look.clean); press('clean', look.clean); stage.setClean(look.clean);
+  for (const b of $('style').children) b.setAttribute('aria-pressed', b.value === look.style);
+  const cal = !!trip?.cal; press('byTravel', !cal); press('byDate', cal); $('lineZoom').hidden = !cal; $('byDate').disabled = !legs.some(l => l.date);
+  if (cal) { $('spanOut').disabled = reelZoom() === 1; $('spanIn').disabled = reelSpan() <= NEAREST; }
   dirty = true;
 }
+// The page with the pie chart. It works from the dates alone, whichever timeline is chosen.
+function openTime(v) {
+  if (v) {
+    setPlaying(false); const good = legs.map(l => ({ ...l, a: resolve(l.from), b: resolve(l.to) })).filter(l => l.a && l.b && distance(l.a, l.b) > 1e-5);
+    if (good.some(l => l.date)) byDate(good); window.TimePage.show(good.some(l => l.date) ? good : []);
+  }
+  $('time').hidden = !v; $(v ? 'timeClose' : 'timeButton').focus({ preventScroll: true });
+}
+$('timeButton').onclick = () => openTime(true); $('timeClose').onclick = () => openTime(false);
+$('viewButton').onclick = () => $('viewButton').setAttribute('aria-expanded', $('views').classList.toggle('open'));
 function backToTrip() { follow = true; Object.assign(user, { zoom: 1, tilt: 0, bearing: 0 }); $('follow').hidden = true; }
 const setView = v => { look.map = !!v; morphGoal = v; if (still) morph = v; backToTrip(); keepLook(); showLook(); };
 const setWhole = v => { look.whole[look.map ? 'map' : 'globe'] = v; backToTrip(); keepLook(); showLook(); };
-$('clean').onclick = () => { look.clean = !look.clean; keepLook(); showLook(); };
+const setClean = v => { look.clean = v; keepLook(); showLook(); };
+$('clean').onclick = () => setClean(true); $('full').onclick = () => setClean(false);
 $('camFollow').onclick = () => setWhole(false); $('camWhole').onclick = () => setWhole(true);
 function setYear(v) {
-  if (v && !legs.some(l => l.date)) { say2('Give at least one travel a date first, then press Year.'); return; }
+  if (v && !legs.some(l => l.date)) { say2('Give at least one travel a date first, then choose Calendar.'); return; }
   $('notice').hidden = true; look.year = v; keepLook(); build(); showLook(); setPlaying(!still);
 }
-$('year').onclick = () => setYear(!trip.cal);
+$('byTravel').onclick = () => setYear(false); $('byDate').onclick = () => setYear(true);
 let hush;
 function say2(text) { $('notice').textContent = text; $('notice').hidden = false; clearTimeout(hush); hush = setTimeout(() => { $('notice').hidden = true; }, 7000); }
 
 let styleRun = 0;
 async function setStyle(name, quiet) {
   const s = STYLES[name], run = ++styleRun;
-  picked = name; keepLook(); $('style').value = name; if (s.lines && !quiet) say2(`Loading the ${s.label.toLowerCase()} map…`);
+  picked = name; keepLook(); if (s.lines && !quiet) say2(`Loading the ${s.label.toLowerCase()} map…`);
   try { await stage.setStyle(s); if (run !== styleRun) return; look.style = name; $('notice').hidden = true; } catch {
     if (run !== styleRun) return;
     say2(location.protocol === 'file:' ? `The ${s.label} map needs the local server. Run ./start.sh and open the address it prints.` : `The files for the ${s.label} map aren’t here yet. Run ./get-maps.sh once, then reload.`);
   }
   settled = 0; showLook();
 }
-$('style').innerHTML = Object.entries(STYLES).map(([k, v]) => `<option value="${k}">${v.label}</option>`).join('');
-$('style').onchange = () => setStyle($('style').value);
+$('style').replaceChildren(...Object.entries(STYLES).map(([k, v]) => { const b = document.createElement('button'); b.type = 'button'; b.value = k; b.textContent = v.label; b.onclick = () => setStyle(k); return b; }));
 $('asGlobe').onclick = () => setView(0); $('asMap').onclick = () => setView(1);
 const zoomBy = f => { if (follow) user.zoom = clamp(user.zoom * f, 0.25, 6); else cam.d = clamp(cam.d * f, 0.035, maxD()); dirty = true; };
 $('zoomIn').onclick = () => zoomBy(0.7); $('zoomOut').onclick = () => zoomBy(1 / 0.7);
@@ -462,7 +495,7 @@ gl.onpointermove = e => {
 const save = () => { try { localStorage.setItem('travelviz.trip', JSON.stringify(legs)); } catch { /* storage unavailable */ } };
 function change(next, redraw = true) {
   history.push(JSON.stringify(legs)); if (history.length > 100) history.shift();
-  legs = next; $('undo').disabled = false; save(); build(true); press('year', trip.cal); if (redraw) drawLegs(); else drawNotes();
+  legs = next; $('undo').disabled = false; save(); build(true); showLook(); if (redraw) drawLegs(); else drawNotes();
 }
 function drawLegs() {
   $('legs').replaceChildren(...legs.map((l, i) => {
@@ -509,7 +542,7 @@ async function importFile(file) {
   if (text.includes('\uFFFD')) text = new TextDecoder('windows-1252').decode(bytes);  // Excel on Windows
   const r = parseDiary(text), trouble = r.errors.length ? ` ${r.errors.slice(0, 3).join('. ')}${r.errors.length > 3 ? `, and ${r.errors.length - 3} more problems` : ''}.` : '';
   if (!r.legs.length) return say2(`No travels in ${file.name}${r.days ? ': the place never changes' : ''}.${trouble}`);
-  look.year = true; keepLook(); change(r.legs); showLook(); seek(0); setPlaying(!still);
+  look.year = true; look.span = null; keepLook(); change(r.legs); showLook(); seek(0); setPlaying(!still);
   document.body.classList.remove('editing');
   say2(`${r.legs.length} ${r.legs.length === 1 ? 'travel' : 'travels'} from ${r.days} days.${trouble}`);
 }
@@ -518,9 +551,9 @@ $('file').onchange = () => { importFile($('file').files[0]); $('file').value = '
 addEventListener('dragover', e => { if (e.dataTransfer?.types.includes('Files')) { e.preventDefault(); document.body.classList.add('drop'); } });
 addEventListener('dragleave', e => { if (!e.relatedTarget) document.body.classList.remove('drop'); });
 addEventListener('drop', e => { document.body.classList.remove('drop'); if (e.dataTransfer?.files.length) { e.preventDefault(); importFile(e.dataTransfer.files[0]); } });
-$('undo').onclick = () => { if (!history.length) return; legs = JSON.parse(history.pop()); $('undo').disabled = !history.length; save(); build(true); press('year', trip.cal); drawLegs(); $('errors').textContent = ''; };
+$('undo').onclick = () => { if (!history.length) return; legs = JSON.parse(history.pop()); $('undo').disabled = !history.length; save(); build(true); showLook(); drawLegs(); $('errors').textContent = ''; };
 $('examples').innerHTML = '<option value="">Examples</option>' + Object.keys(EXAMPLES).map(n => `<option>${n}</option>`).join('');
-$('examples').onchange = e => { if (!e.target.value) return; const next = parseTrip(EXAMPLES[e.target.value]).legs; look.year = next.some(l => l.date); keepLook(); $('notice').hidden = true; change(next); showLook(); e.target.value = ''; $('errors').textContent = ''; seek(0); setPlaying(true); };
+$('examples').onchange = e => { if (!e.target.value) return; const next = parseTrip(EXAMPLES[e.target.value]).legs; look.year = next.some(l => l.date); look.span = null; keepLook(); $('notice').hidden = true; change(next); showLook(); e.target.value = ''; $('errors').textContent = ''; seek(0); setPlaying(true); };
 const tab = text => { $('listView').hidden = text; $('textView').hidden = !text; $('tabList').setAttribute('aria-pressed', !text); $('tabText').setAttribute('aria-pressed', text); if (text) $('text').value = formatTrip(legs); else drawLegs(); };
 $('tabList').onclick = () => tab(false); $('tabText').onclick = () => tab(true);
 let typing;

@@ -5,7 +5,7 @@
 <title>Travel animator</title>
 <meta name="description" content="Animate your trips on a 3D globe that unrolls into a flat map.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800&display=swap">
+<meta name="theme-color" content="#d9e3ea">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -32,7 +32,7 @@
   <div id="textView" hidden>
     <textarea id="text" spellcheck="false" aria-label="Trip as text"></textarea>
     <p id="errors" role="status"></p>
-    <p class="help">One travel per line, for example <b>Berlin &gt; Paris &gt; New York by train on 12 March</b>. Places can be cities (<b>Portland, ME</b>), airport codes (<b>MUC</b>) or coordinates (<b>Cabin @ 48.1, 11.5</b>). Travel by plane, train, car or ship. The date is optional; press <b>Year</b> to play dated travels through the calendar.</p>
+    <p class="help">One travel per line, for example <b>Berlin &gt; Paris &gt; New York by train on 12 March</b>. Places can be cities (<b>Portland, ME</b>), airport codes (<b>MUC</b>) or coordinates (<b>Cabin @ 48.1, 11.5</b>). Travel by plane, train, car or ship. The date is optional; choose <b>Calendar</b> at the bottom to play dated travels day by day.</p>
   </div>
   <footer>Map data by Natural Earth, cities by GeoNames (CC BY 4.0), airports by OurAirports. Elevation: Terrain Tiles by Mapzen, with data from EU-DEM (produced using Copernicus data and information funded by the European Union), SRTM, GMTED2010 and 3DEP (U.S. Geological Survey), ETOPO1 (NOAA) and <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" target="_blank" rel="noopener">others</a>.</footer>
 </aside>
@@ -40,38 +40,75 @@
   <canvas id="gl" aria-label="Animated map of the trip"></canvas>
   <canvas id="names" aria-hidden="true"></canvas>
   <div id="labels" aria-hidden="true"></div>
-  <div id="now">
+  <div id="now" class="hud">
     <h2 id="nowTitle">Loading the map…</h2>
     <p id="nowSub"></p>
   </div>
-  <div class="corner">
-    <button id="edit" type="button">Edit trip</button>
-    <div class="tabs" role="group" aria-label="View">
-      <button id="asGlobe" type="button" aria-pressed="true">Globe</button>
-      <button id="asMap" type="button" aria-pressed="false">Map</button>
+  <div id="views" class="hud">
+    <div class="bar">
+      <button id="edit" type="button">Edit trip</button>
+      <button id="timeButton" type="button">Time per city <kbd>T</kbd></button>
+      <button id="viewButton" type="button" aria-expanded="false" aria-controls="choices">View</button>
     </div>
-    <div class="tabs" role="group" aria-label="Camera">
-      <button id="camFollow" type="button" aria-pressed="true">Follow</button>
-      <button id="camWhole" type="button" aria-pressed="false">Whole trip</button>
-    </div>
-    <div class="pair">
-      <button id="clean" type="button" aria-pressed="false" title="Show only the current travel and the last few">Clean</button>
-      <select id="style" aria-label="Map style"></select>
-    </div>
-    <div class="stack">
-      <button id="zoomIn" type="button" aria-label="Zoom in">+</button>
-      <button id="zoomOut" type="button" aria-label="Zoom out">−</button>
+    <div id="choices">
+      <span>Shape</span>
+      <div class="tabs" role="group" aria-label="Shape">
+        <button id="asGlobe" type="button" aria-pressed="true">Globe</button>
+        <button id="asMap" type="button" aria-pressed="false">Map</button>
+      </div>
+      <span>Camera</span>
+      <div class="tabs" role="group" aria-label="Camera">
+        <button id="camFollow" type="button" aria-pressed="true">Follow</button>
+        <button id="camWhole" type="button" aria-pressed="false">Whole trip</button>
+      </div>
+      <span>Routes</span>
+      <div class="tabs" role="group" aria-label="Routes">
+        <button id="full" type="button" aria-pressed="true" title="Show all travels">All</button>
+        <button id="clean" type="button" aria-pressed="false" title="Show only the current travel and the last few">Clean</button>
+      </div>
+      <span>Ground</span>
+      <div class="tabs" id="style" role="group" aria-label="Ground"></div>
+      <span>Zoom</span>
+      <div class="tabs" role="group" aria-label="Zoom of the map">
+        <button id="zoomOut" type="button" aria-label="Zoom out">−</button>
+        <button id="zoomIn" type="button" aria-label="Zoom in">+</button>
+      </div>
     </div>
   </div>
   <button id="follow" type="button" hidden>Follow the trip again</button>
   <p id="notice" role="status" hidden></p>
-  <div id="player">
+  <div id="player" class="hud">
     <button id="play" type="button" aria-label="Play"></button>
-    <div id="strip" role="slider" tabindex="0" aria-label="Position in the trip" aria-valuemin="0" aria-valuemax="100"><div id="film"><div id="reel"><div id="segs"></div><div id="ticks"></div><i id="headMark"></i></div></div><span id="stay" hidden></span></div>
-    <button id="span" type="button" hidden></button>
-    <button id="year" type="button" aria-pressed="false" aria-label="Play as a calendar year">Year</button>
-    <button id="speed" type="button" aria-label="Playback speed">1×</button>
+    <div id="timeline">
+      <div id="lineHead">
+        <div class="tabs" role="group" aria-label="Timeline">
+          <button id="byTravel" type="button" title="One travel after another, without the days between them">Travels</button>
+          <button id="byDate" type="button" title="Every day takes equally long, so you see how long you stayed">Calendar</button>
+        </div>
+        <span id="range"></span>
+        <div id="lineZoom">
+          <span>Timeline</span>
+          <button id="spanOut" type="button" aria-label="Show more time" title="Show more time">−</button>
+          <button id="spanIn" type="button" aria-label="Show less time, with more detail" title="Show less time, with more detail">+</button>
+        </div>
+        <button id="speed" type="button" aria-label="Playback speed"></button>
+      </div>
+      <div id="strip" role="slider" tabindex="0" aria-label="Position in the trip" aria-valuemin="0" aria-valuemax="100"><div id="film"><div id="reel"><div id="segs"></div><div id="ticks"></div><i id="headMark"></i></div></div><span id="stay" hidden></span></div>
+      <div id="overview" title="The whole period. Click or drag to go there." hidden><canvas id="overBar"></canvas><i id="overWindow"></i><i id="overHead"></i><div id="overYears"></div></div>
+    </div>
   </div>
+  <section id="time" class="screen" aria-labelledby="timeTitle" hidden>
+    <header>
+      <h1 id="timeTitle">Time per city</h1>
+      <div id="ranges" role="group" aria-label="Period"></div>
+      <button class="close" id="timeClose" type="button">Close <kbd>Esc</kbd></button>
+    </header>
+    <p id="timeText"></p>
+    <div id="timeBody">
+      <div id="pieBox"><svg id="pie" viewBox="-190 -150 380 300" role="img" aria-label="Share of days per city, the table next to it has the numbers"></svg><div id="tip" hidden></div></div>
+      <div id="timeTable"><table><thead><tr><th scope="col">City</th><th scope="col">Days</th><th scope="col">Share</th><th scope="col">Stays</th></tr></thead><tbody id="timeRows"></tbody></table></div>
+    </div>
+  </section>
 </main>
 <script src="vendor/three-0.160.0.min.js"></script>
 <script src="data/world.js"></script>
@@ -80,6 +117,7 @@
 <script src="js/places.js"></script>
 <script src="js/styles.js"></script>
 <script src="js/scene.js"></script>
+<script src="js/time.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>

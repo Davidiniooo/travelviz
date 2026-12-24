@@ -118,7 +118,7 @@ function parseDiary(text) {
   days.sort((a, b) => a.date < b.date ? -1 : a.date > b.date ? 1 : 0);
   for (let i = 1; i < days.length; i++) {
     const from = days[i - 1].place, to = days[i].place;
-    if (norm(from) !== norm(to)) legs.push({ from, to, mode: 'train', date: days[i].date });
+    if (norm(from) !== norm(to)) legs.push({ from, to, mode: guessMode(from, to), date: days[i].date });
   }
   for (const p of new Set(days.map(d => d.place))) if (!resolve(p)) errors.push(`Can’t find “${p}”`);
   if (legs.length) { legs[0].since = days[0].date; legs.at(-1).until = days.at(-1).date; }  // the diary also knows the days before and after the travels
@@ -147,11 +147,48 @@ function parseTrip(text) {
   });
   return { legs, errors };
 }
+// ---- How one probably travelled when nothing is said about it: by train on land, by ship to a nearby island, else by plane
+const TRAIN_KM = 1000, SHIP_KM = 150;
+const LINKS = [  // islands with a railway or a road to the next land (tunnel, bridge or train ferry), as lat, lon of both sides
+  [51.5, -1, 48.8, 2.3], [55.5, 11.9, 55.5, 9.2], [55.3, 10.4, 55.5, 9.2], [54.4, 13.4, 53.9, 13.2], [37.5, 14.2, 41, 15],
+  [43.2, 142.5, 36, 138.5], [32.8, 131, 36, 138.5], [33.7, 133.5, 36, 138.5], [1.35, 103.8, 2, 103.2], [5.38, 100.27, 5.4, 100.7], [40.85, -72.8, 41, -75],
+];
+let landOf = null;  // place -> number of the island or continent it is on
+function landmasses() {
+  const { scale: [sx, sy], translate: [tx, ty] } = window.WORLD.transform, shapes = [], owner = new Map(), up = [];
+  const arcs = window.WORLD.arcs.map(arc => { let x = 0, y = 0; return arc.map(d => [(x += d[0]) * sx + tx, (y += d[1]) * sy + ty]); });
+  const root = i => up[i] === i ? i : up[i] = root(up[i]), join = (i, j) => { up[root(i)] = root(j); };
+  for (const g of window.WORLD.objects.countries.geometries) for (const [outer, ...holes] of g.type === 'Polygon' ? [g.arcs] : g.arcs || []) {
+    const id = shapes.length, pts = []; up.push(id);
+    let last = 0, turn = 0;  // outlines that cross the date line continue past ±180
+    for (const a of outer) for (const [x, y] of a < 0 ? arcs[~a].slice().reverse() : arcs[a]) { if (pts.length && Math.abs(x - last) > 180 && y > -89) turn -= 360 * Math.sign(x - last); last = x; pts.push([x + turn, y]); }
+    for (const a of [outer, ...holes].flat().map(a => a < 0 ? ~a : a)) if (owner.has(a)) join(id, owner.get(a)); else owner.set(a, id);  // a shared border: the same land
+    shapes.push({ pts, x0: Math.min(...pts.map(p => p[0])), x1: Math.max(...pts.map(p => p[0])), y0: Math.min(...pts.map(p => p[1])), y1: Math.max(...pts.map(p => p[1])) });
+  }
+  const at = p => {
+    let near = -1, best = 2; const { lat } = p;
+    for (let i = 0; i < shapes.length; i++) for (const lon of [p.lon, p.lon - 360, p.lon + 360]) {
+      const { pts, x0, x1, y0, y1 } = shapes[i]; if (lon < x0 - 2 || lon > x1 + 2 || lat < y0 - 2 || lat > y1 + 2) continue;
+      let inside = false;
+      for (let k = 0, j = pts.length - 1; k < pts.length; j = k++) {
+        const [ax, ay] = pts[k], [bx, by] = pts[j], d = Math.hypot((ax - lon) * Math.cos(lat * DEG), ay - lat);
+        if ((ay > lat) !== (by > lat) && lon < (bx - ax) * (lat - ay) / (by - ay) + ax) inside = !inside;
+        if (d < best) { best = d; near = i; }
+      }
+      if (inside) return i;
+    }
+    return near;  // harbours can sit just off the simplified shoreline
+  };
+  for (const [a, b, c, d] of LINKS) { const i = at({ lat: a, lon: b }), j = at({ lat: c, lon: d }); if (i >= 0 && j >= 0) join(i, j); }
+  const known = new Map();
+  return p => { const key = p.lat + ',' + p.lon; if (!known.has(key)) { const i = at(p); known.set(key, i < 0 ? -1 : root(i)); } return known.get(key); };
+}
 function guessMode(from, to) {
-  const a = resolve(from), b = resolve(to);
-  return a && b && distance(a, b) * EARTH_KM < 500 ? 'train' : 'plane';
+  const a = resolve(from), b = resolve(to); if (!a || !b) return 'plane';
+  const far = distance(a, b) * EARTH_KM; if (far > TRAIN_KM) return 'plane';
+  landOf ||= landmasses(); return landOf(a) === landOf(b) && landOf(a) >= 0 ? 'train' : far < SHIP_KM ? 'ship' : 'plane';
 }
 const formatTrip = legs => legs.map(l => `${l.from} > ${l.to} by ${l.mode}${l.date ? ` on ${l.date}` : ''}`).join('\n');
 
-window.Places = { cities, parseDiary, resolve, suggest, distance, parseTrip, formatTrip, guessMode, EARTH_KM, DEG };
+window.Places = { landmasses, cities, parseDiary, resolve, suggest, distance, parseTrip, formatTrip, guessMode, EARTH_KM, DEG };
 }

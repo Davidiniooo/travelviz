@@ -4,7 +4,7 @@
     python3 diary-to-csv.py diary.txt               writes diary.csv
     python3 diary-to-csv.py diary.txt other.csv     writes other.csv
 
-Each line of the diary is a date and a handle, such as "16.1.2022  NE". The script asks once what each
+Each line of the diary is a date and a handle, such as "1.1.2020  B". The script asks once what each
 handle stands for and remembers it in diary.handles.json, which you can also edit. Lines without a date
 or a handle are left out."""
 import collections, csv, datetime, json, pathlib, re, sys, unicodedata

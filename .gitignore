@@ -11,6 +11,12 @@ data/relief.js
 data/satellite/
 
 # personal diaries
-*.txt
-*.csv
+*.[tT][xX][tT]
+*.[cCtT][sS][vV]
+*.xlsx
+*.ods
 *.handles.json
+
+# saved videos
+*.mp4
+*.gif

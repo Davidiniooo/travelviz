@@ -32,13 +32,32 @@ async function mp4(w, h, fps) {
     stop() { if (encoder.state !== 'closed') encoder.close(); },
   };
 }
+// Firefox doubles the first byte of both parameter sets in the header (not in the stream itself). Players then read a
+// wrong picture size until the first picture is decoded, so the header is written again without the extra bytes.
+function h264Header(d) {
+  const sets = []; let at = 5, doubled = false;
+  for (const kind of [7, 8]) {
+    const list = [];
+    for (let n = d[at++] & 31; n > 0; n--) {
+      const size = d[at] << 8 | d[at + 1]; let set = d.subarray(at + 2, at + 2 + size); at += 2 + size;
+      if (set.length !== size || (set[0] & 31) !== kind) return d;  // not as expected: leave it alone
+      if (kind === 7) doubled = set[1] === set[0] && set[2] === d[1]; if (doubled && set[1] === set[0]) set = set.subarray(1);
+      list.push(set);
+    }
+    sets.push(list);
+  }
+  if (!doubled) return d;
+  const out = [...d.subarray(0, 4), d[4] | 252];
+  sets.forEach((list, k) => { out.push(k ? list.length : list.length | 224); for (const s of list) out.push(s.length >> 8, s.length & 255, ...s); });
+  return new Uint8Array([...out, ...d.subarray(at)]);
+}
 function pack(samples, info, codec, w, h, fps) {
   const n = samples.length, unit = 1000, scale = fps * unit, length = n * unit, matrix = [1, 0, 0, 0, 1, 0, 0, 0, 0x4000].flatMap((v, i) => u32(i === 8 ? 0x40000000 : v * 0x10000));
   const late = Math.max(0, ...samples.map((s, i) => i - s.at)), shifted = samples.some((s, i) => s.at !== i);  // encoders may hand pictures over in another order than they are shown
   const desc = info?.description ? new Uint8Array(info.description.buffer || info.description, info.description.byteOffset || 0, info.description.byteLength) : null, h264 = codec.startsWith('avc');
   const cs = info?.colorSpace || {}, nclx = [{ bt709: 1, bt470bg: 5, smpte170m: 6 }[cs.primaries] || 2, { bt709: 1, smpte170m: 6, 'iec61966-2-1': 13 }[cs.transfer] || 2, { rgb: 0, bt709: 1, bt470bg: 5, smpte170m: 6 }[cs.matrix] ?? 2];
   const entry = box(h264 ? 'avc1' : 'vp09', zeros(6), u16(1), zeros(16), u16(w), u16(h), u32(0x480000), u32(0x480000), u32(0), u16(1), zeros(32), u16(24), [255, 255],
-    h264 ? box('avcC', desc) : full('vpcC', 1, 0, [0, 40, 8 << 4 | 1 << 1 | (cs.fullRange ? 1 : 0), ...nclx, 0, 0]), box('colr', text('nclx'), ...nclx.map(u16), [cs.fullRange ? 128 : 0]));
+    h264 ? box('avcC', h264Header(desc)) : full('vpcC', 1, 0, [0, 40, 8 << 4 | 1 << 1 | (cs.fullRange ? 1 : 0), ...nclx, 0, 0]), box('colr', text('nclx'), ...nclx.map(u16), [cs.fullRange ? 128 : 0]));
   const flat = list => { const out = new Uint8Array(list.length * 4), v = new DataView(out.buffer); list.forEach((x, i) => v.setUint32(i * 4, x)); return out; };
   const keys = samples.flatMap((s, i) => s.key ? [i + 1] : []), size = samples.reduce((s, x) => s + x.data.length, 0);
   const moov = start => box('moov',

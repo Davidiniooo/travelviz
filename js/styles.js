@@ -47,7 +47,7 @@ function createNames(canvas, countries) {
   }).filter(l => l.at && l.name !== 'Antarctica').sort((a, b) => b.size - a.size);
 
   return function draw(style, cam, stage, taken, dt, share) {  // share: of the usual number of names
-    const { w, h } = stage.view, px = Math.min(window.devicePixelRatio || 1, 2);
+    const { w, h, film } = stage.view, px = film?.px || Math.min(window.devicePixelRatio || 1, 2);
     if (canvas.width !== Math.round(w * px) || canvas.height !== Math.round(h * px)) { canvas.width = Math.round(w * px); canvas.height = Math.round(h * px); }
     const now = [style?.label, share, w, h, px, cam.ox, cam.oy, ...[cam.lon, cam.lat, cam.d, cam.tilt, cam.bearing, cam.morph, cam.lift].map(v => v.toFixed(5)), ...taken.flat().map(Math.round)].join();
     if (now === last && !fading) return false;

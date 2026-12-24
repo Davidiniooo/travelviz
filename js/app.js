@@ -143,8 +143,10 @@ function frameTrip() {
 }
 const portrait = () => Math.max(1, 1.05 / (stage.view.w / stage.view.h));
 // The part of the picture not covered by the headline, the buttons and the player
+let filming = false;  // while a video is made, the picture has its own size and layout
 const gaps = { top: 100, right: 200, bottom: 130, boxes: [] };  // what the panels cover
 function measure() {
+  if (filming) return;
   const s = $('stage').getBoundingClientRect(), box = id => { const b = $(id).getBoundingClientRect(); return [b.left - s.left, b.top - s.top, b.right - s.left, b.bottom - s.top]; };
   const now = box('now'), views = box('views'), player = box('player'), small = s.width < 620;
   gaps.boxes = [now, views, player]; gaps.top = (small ? 140 : now[3]) + 24; gaps.right = small ? 36 : s.width - views[0] + 16; gaps.bottom = s.height - player[1] + 30;
@@ -221,6 +223,7 @@ let last = performance.now(), dirty = true, spin = 0, pace = 0.016, coarse = 1, 
 function frame(now) {
   requestAnimationFrame(frame);
   const dt = Math.min(0.25, (now - last) / 1000); last = now;
+  if (filming) return;
   // Machines that can't keep up get a slightly coarser picture, but only while the camera is moving
   const gliding = now - lastMove < 300; settled += dt;
   if (playing && gliding && settled > 3) { pace += (dt - pace) * 0.08; if (pace > 0.05 && coarse > 0.75) { coarse = Math.max(0.75, coarse - 0.125); pace = 0.03; settled = 1.5; } }
@@ -230,23 +233,30 @@ function frame(now) {
   const m = moment(time);
   const spinning = !playing && !still && follow && trip.over.wide && morph === 0 && !wholeTrip() && trip.total && time >= trip.total;
   spin = spinning ? spin + dt * 0.16 : 0; if (spinning) m.shot.lon += spin;
-  stage.setVisited(new Set(!tuned.fill ? [] : trip.stops.filter(s => Math.min(...s.times) <= m.head).map(s => s.country)));
+  setVisited(m);
   const steered = steer(m.shot, dt); if (steered) lastMove = now;
   const moved = [stage.resize(), stage.fadeCountries(dt), steered].some(Boolean);
   if (!moved && !dirty) return;
-  dirty = false;
+  dirty = false; draw(m, dt);
+}
+const setVisited = m => stage.setVisited(new Set(!tuned.fill ? [] : trip.stops.filter(s => Math.min(...s.times) <= m.head).map(s => s.country)));
+function draw(m, dt) {
   cam.morph = smooth(morph);
-  if (stage.render(cam, m.head, m.vehicle)) dirty = true;  // map pieces still arriving
+  const waiting = stage.render(cam, m.head, m.vehicle); if (waiting) dirty = true;  // map pieces still arriving
   const taken = placeLabels(m), v = m.vehicle && stage.toScreen(m.vehicle.at[0], m.vehicle.at[1]);
   if (v) { const x = Math.round(v[0] / 16) * 16, y = Math.round(v[1] / 16) * 16; taken.push([x - 48, y - 40, x + 48, y + 24]); }  // no names on top of the vehicle
   if (drawNames(STYLES[look.style], { ...cam, morph: smooth(morph) }, stage, taken, dt, tuned.names * (look.clean ? 0.33 : 1))) dirty = true;
   showStatus(m);
+  return waiting;
 }
 
 // ---- Labels: current places first, the rest where there is room
 let tags = [];
 function makeLabels() { $('labels').replaceChildren(...(tags = trip.stops.map(s => { const el = document.createElement('span'); el.textContent = s.p.name; return { s, el }; })).map(t => t.el)); for (const t of tags) { t.w = t.el.offsetWidth; t.h = t.el.offsetHeight; } }
 const placeNow = m => !m.seg || m.seg.type === 'leg' ? null : m.seg.hop && m.u > 0.5 ? m.seg.to : m.seg.at;  // the place the traveller is at; none on the way
+// The city the traveller is in has its color from the calendar; without a calendar, the color of the route
+const hereColour = p => trip.cal ? colourOf(p) : labelColour(tuned.colour);
+let shownColour = '', ringAt = null;
 function placeLabels(m) {
   const leg = m.seg && trip.legs[m.seg.leg], kept = gaps.boxes.slice(), spots = gaps.boxes.slice();
   const here = placeNow(m), is = (t, p) => t.s.lat === p.lat * DEG && t.s.lon === p.lon * DEG, ring = $('here'); let spot = null;
@@ -254,14 +264,14 @@ function placeLabels(m) {
   for (const t of tags.map(t => ({ t, r: rank(t) })).sort((a, b) => b.r - a.r)) {
     const { s, el } = t.t, xy = stage.toScreen(s.lon, s.lat);
     const kind = t.r === 3 ? 'here' : t.r === 2 ? 'next' : ''; if (el.className !== kind) { el.className = kind; t.t.w = el.offsetWidth; t.t.h = el.offsetHeight; }
-    if (t.r === 3) spot = xy;
-    const { w, h } = t.t, gap = t.r === 3 ? 20 : 14, box = xy && [xy[0] - w / 2, xy[1] + gap, xy[0] + w / 2, xy[1] + gap + h];
+    if (t.r === 3) { spot = xy; const c = hereColour(here); if (c !== shownColour) { shownColour = c; $('stage').style.setProperty('--here', c); $('stage').style.setProperty('--on-here', inkOn(c)); } }
+    const { w, h } = t.t, gap = t.r === 3 ? 17 : 14, box = xy && [xy[0] - w / 2, xy[1] + gap, xy[0] + w / 2, xy[1] + gap + h];
     const wanted = !look.clean || t.r >= 2 || (t.r === 1 && m.seg.type === 'leg');
     const ok = wanted && box && kept.every(b => box[0] > b[2] + 4 || box[2] < b[0] - 4 || box[1] > b[3] + 2 || box[3] < b[1] - 2);
-    el.style.visibility = ok ? '' : 'hidden';
+    el.style.visibility = ok ? '' : 'hidden'; t.t.kind = kind; t.t.box = ok ? box : null;
     if (ok) { kept.push(box); el.style.transform = `translate(${box[0].toFixed(1)}px,${box[1].toFixed(1)}px)`; const dot = [xy[0] - 12, xy[1] - 12, xy[0] + 12, xy[1] + 14]; spots.push(box, dot); }
   }
-  ring.hidden = !spot || !tuned.ring; if (spot) ring.style.transform = `translate(${spot[0].toFixed(1)}px,${spot[1].toFixed(1)}px)`;
+  ringAt = tuned.ring ? spot : null; ring.hidden = !ringAt; if (spot) ring.style.transform = `translate(${spot[0].toFixed(1)}px,${spot[1].toFixed(1)}px)`;
   return spots;
 }
 
@@ -421,6 +431,7 @@ $('overview').onpointerdown = e => { if (e.button) return; hold($('overview'), e
 $('overview').onpointermove = e => { if (grab) overTo(e); };
 $('overview').onpointerup = $('overview').onpointercancel = release;
 addEventListener('keydown', e => {
+  if (!$('film').hidden) { if (e.key === 'Escape' && !window.Film.busy) window.Film.open(false); return; }
   if (e.key === 'Escape' && !$('time').hidden) return openTime(false);
   if (e.key === 'Escape' && !$('options').hidden) { showOptions(false); return $('optButton').focus(); }
   if (e.target.closest('input,textarea,select') || e.ctrlKey || e.metaKey || e.altKey) return;
@@ -459,10 +470,37 @@ function labelColour(hex) {
 }
 function tune(id) {
   stage.tune({ ...tuned, land: tuned.land === window.Options.standard('land') ? null : tuned.land });
-  const c = labelColour(tuned.colour), root = document.documentElement.style; root.setProperty('--route', tuned.colour); root.setProperty('--trip', c); root.setProperty('--on-trip', inkOn(c));
+  const c = labelColour(tuned.colour), root = document.documentElement.style; root.setProperty('--route', tuned.colour); root.setProperty('--trip', c);
   if (!id || id === 'label') { root.setProperty('--label', tuned.label); makeLabels(); }
   dirty = true;
 }
+// What film.js needs to draw the animation into a video
+let kept = null;
+const shownDays = () => { const { start, end } = trip.cal, W = $('strip').clientWidth * reelZoom(), from = start + rolled / W * (end - start); return [from, from + reelSpan()]; };
+window.Film.start({
+  trip: () => trip, now: () => time, colourOf, pause: () => setPlaying(false),
+  colours: () => [tuned.colour, labelColour(tuned.colour), ...(trip.cal ? trip.cal.stays.map(s => colourOf(s.p)) : [])],
+  shown() {  // the part the timeline shows, when it is zoomed in
+    if (!trip.cal || reelZoom() === 1) return null;
+    const [from, to] = kept?.days || shownDays(), iso = d => new Date(Math.floor(d) * DAY).toISOString().slice(0, 10), last = Math.min(to, trip.cal.end) - 0.01;
+    return { t0: timeOfDay(from), t1: timeOfDay(last), text: `${showDay(from, true)} to ${showDay(last, true)}`, file: `${iso(from)}-to-${iso(last)}` };
+  },
+  begin(L, want, range, { head, line }) {
+    kept ||= { time, follow, speed, cam: { ...cam }, days: trip.cal && shownDays() }; filming = true; speed = want.speed; follow = true;
+    const small = L.w < 700, credit = [L.w - (small ? 262 : 330), 3, L.w, small ? 20 : 24]; stage.setQuality(1); stage.resize({ w: L.w, h: L.h, px: L.px * L.sharp });
+    Object.assign(gaps, { boxes: [head, credit, ...(line ? [line] : [])], top: head[3] + 20, right: small ? 30 : 50, bottom: (line ? L.h - line[1] : 12) + 34 });
+    kept.L = { ...L, head, line, days: want.part === 'shown' && kept.days, credit: look.style === 'relief' ? 'Natural Earth, GeoNames (CC BY), Mapzen Terrain Tiles' : 'Natural Earth, GeoNames (CC BY)' };
+  },
+  jump(t) { time = t; const m = moment(t); setVisited(m); stage.fadeCountries(9); for (let i = 0; i < 4; i++) steer(m.shot, 9); draw(m, 1); },  // names are there at once instead of fading in
+  shot(t, dt, clock) {
+    time = t; const m = moment(t), { L } = kept; setVisited(m); stage.fadeCountries(dt); steer(m.shot, dt); const waiting = draw(m, dt);
+    const day = trip.cal && dayAt(t), all = trip.cal && trip.cal.end - trip.cal.start, span = trip.cal && (reelZoom() === 1 ? all : Math.min(all, reelSpan() * L.w / $('strip').clientWidth)), from = trip.cal && clamp(day - span / 2, trip.cal.start, trip.cal.end - span), at = placeNow(m);
+    const labels = tags.filter(t => t.box).map(t => ({ text: t.s.p.name, kind: t.kind, box: t.box, size: ({ here: 18, next: 16 }[t.kind] || 14) * tuned.label })).sort((a, b) => (a.kind === 'here') - (b.kind === 'here'));
+    return { waiting, clock, labels, ring: ringAt, colour: at ? hereColour(at) : tuned.colour, trip: labelColour(tuned.colour), title: $('nowTitle').textContent, sub: $('nowSub').textContent, head: L.head, line: L.line, credit: L.credit, done: m.head,
+      days: trip.cal && (L.days ? { from: L.days[0], to: L.days[1], day } : { from, to: from + span, day }) };
+  },
+  end() { if (!kept) return; ({ time, follow, speed } = kept); Object.assign(cam, kept.cam); kept = null; filming = false; stage.resize(null); measure(); dirty = true; },
+});
 // The page with the pie chart. It works from the dates alone, whichever timeline is chosen.
 function openTime(v) {
   if (v) {

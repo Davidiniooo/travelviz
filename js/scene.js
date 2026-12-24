@@ -348,9 +348,10 @@ function createScene(canvas) {
     return out.set(gx + (dl * c0 - gx) * m, gy + (my - gy) * m, gz + (alt - gz) * m);
   }
 
-  const view = { w: 1, h: 1 }; let quality = 1, version = 0;
-  function resize() {
-    const w = canvas.clientWidth || 1, h = canvas.clientHeight || 1, px = Math.min(window.devicePixelRatio || 1, 2) * quality;
+  const view = { w: 1, h: 1, film: null }; let quality = 1, version = 0;
+  function resize(film) {  // film: {w, h, px} while a video is made, null afterwards
+    if (film !== undefined) view.film = film;
+    const w = view.film?.w || canvas.clientWidth || 1, h = view.film?.h || canvas.clientHeight || 1, px = view.film?.px || Math.min(window.devicePixelRatio || 1, 2) * quality;
     if (view.w === w && view.h === h && view.px === px) return false;
     Object.assign(view, { w, h, px });
     renderer.setPixelRatio(px); renderer.setSize(w, h, false);

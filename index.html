@@ -75,6 +75,7 @@
         <button id="zoomOut" type="button" aria-label="Zoom out">−</button>
         <button id="zoomIn" type="button" aria-label="Zoom in">+</button>
       </div>
+      <button id="filmButton" type="button">Save as video</button>
     </div>
     <div id="options" role="group" aria-label="Options" hidden>
       <div id="optList"></div>
@@ -99,10 +100,26 @@
         </div>
         <button id="speed" type="button" aria-label="Playback speed"></button>
       </div>
-      <div id="strip" role="slider" tabindex="0" aria-label="Position in the trip" aria-valuemin="0" aria-valuemax="100"><div id="film"><div id="reel"><div id="segs"></div><div id="ticks"></div><i id="headMark"></i></div></div><span id="stay" hidden></span></div>
+      <div id="strip" role="slider" tabindex="0" aria-label="Position in the trip" aria-valuemin="0" aria-valuemax="100"><div id="reelFrame"><div id="reel"><div id="segs"></div><div id="ticks"></div><i id="headMark"></i></div></div><span id="stay" hidden></span></div>
       <div id="overview" title="The whole period. Click or drag to go there." hidden><canvas id="overBar"></canvas><i id="overWindow"></i><i id="overHead"></i><div id="overYears"></div></div>
     </div>
   </div>
+  <section id="film" class="screen" aria-labelledby="filmTitle" hidden>
+    <header>
+      <h1 id="filmTitle">Save as video</h1>
+      <button class="close" id="filmClose" type="button">Close <kbd>Esc</kbd></button>
+    </header>
+    <div id="filmBody">
+      <div id="filmFrame"><canvas id="filmView" aria-label="Preview of the video"></canvas><div id="filmDone" hidden></div></div>
+      <div id="filmSide">
+        <div id="filmChoices"></div>
+        <button id="filmStart" type="button">Make MP4</button>
+        <progress id="filmBar" max="1" value="0" aria-label="Progress" hidden></progress>
+        <p id="filmText"></p>
+        <p class="help">Map or globe, camera, routes and options are taken from the map. Keep this page open until it is done.</p>
+      </div>
+    </div>
+  </section>
   <section id="time" class="screen" aria-labelledby="timeTitle" hidden>
     <header>
       <h1 id="timeTitle">Time per city</h1>
@@ -125,6 +142,8 @@
 <script src="js/scene.js"></script>
 <script src="js/time.js"></script>
 <script src="js/options.js"></script>
+<script src="js/encode.js"></script>
+<script src="js/film.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>

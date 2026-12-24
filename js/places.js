@@ -38,15 +38,15 @@ function lookup(q) {
   if (/^[A-Z]{3}$/.test(q) && airports.has(q)) return place(airports.get(q));
   const [head, ...rest] = q.split(',').map(norm);
   const quals = rest.filter(Boolean);
-  let best = null, score = -1;
+  let best = null, score = -1; const words = s => s.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(Boolean).length, count = words(q.split(',')[0]);
   for (const c of cities) {
     const exact = c.key === head;
     if (!exact && !c.alts.includes(head)) continue;
     if (!quals.every(k => k === c.cc.toLowerCase() || k === norm(c.adm) || k === norm(regionName(c.cc)))) continue;
-    const s = (c.pop + 1) * (exact ? 100 : 1);
+    const s = (c.pop + 1) * (!exact ? 1 : words(c.name) === count ? 100 : 25);  // George Town is not Georgetown
     if (s > score) { best = c; score = s; }
   }
-  if (!best) return null;
+  if (!best) { const long = /^st\.?\s/i.test(q) && ['Saint', 'Sankt'].map(s => lookup(q.replace(/^st\.?/i, s))).find(Boolean); return long ? { ...long, name: q.split(',')[0].trim() } : null; }
   const typed = q.split(',')[0].trim();  // keep the traveller's own name for it: Cologne, not Köln
   return place(best, best.key === head ? best.name : typed.length < 4 ? typed.toUpperCase() : typed.replace(/(^|[\s-])\p{Ll}/gu, m => m.toUpperCase()));
 }
@@ -70,7 +70,7 @@ function distance(a, b) {  // radians on the unit sphere
   return 2 * Math.asin(Math.min(1, Math.sqrt(s)));
 }
 
-const WORDS = { plane: 'plane', flight: 'plane', fly: 'plane', air: 'plane', train: 'train', rail: 'train', car: 'car', drive: 'car', road: 'car', bus: 'car', ship: 'ship', boat: 'ship', ferry: 'ship', sea: 'ship' };
+const WORDS = { plane: 'plane', flight: 'plane', fly: 'plane', air: 'plane', train: 'train', rail: 'train', car: 'car', drive: 'car', road: 'car', bus: 'car', ship: 'ship', boat: 'ship', ferry: 'ship', sea: 'ship', flug: 'plane', flugzeug: 'plane', zug: 'train', bahn: 'train', auto: 'car', schiff: 'ship', 'fähre': 'ship' };
 const MODE_RE = new RegExp(`(?:,|\\(|\\bby\\b)\\s*(${Object.keys(WORDS).join('|')})\\s*\\)?\\s*$`, 'i');
 
 const MONTHS = 'jan feb mar apr may jun jul aug sep oct nov dec'.split(' ');
@@ -90,7 +90,7 @@ function parseDate(text) {
 
 // A location diary: one row per day with a date and a place, columns in any order, separated by , ; or tab.
 // Every change of place becomes a travel on the day the new place first appears.
-const CSV_DATE = /^(date|day|datum|tag)$/i, CSV_PLACE = /^(place|city|location|town|ort|stadt|wo)$/i;
+const CSV_DATE = /^(date|day|datum|tag)$/i, CSV_PLACE = /^(place|city|location|town|ort|stadt|wo)$/i, CSV_MODE = /^(by|mode|transport|vehicle|verkehrsmittel|mit)$/i;
 function csvRows(text) {
   const lines = text.replace(/^\uFEFF/, '').split(/\r?\n/), head = lines.find(l => l.trim()) || '';
   const sep = [';', '\t', ','].find(s => head.includes(s)) || ',';
@@ -104,25 +104,31 @@ function csvRows(text) {
     return cells.map(c => c.trim());
   });
 }
-const csvColumns = rows => { const h = rows.find(r => r.some(Boolean)) || [], d = h.findIndex(c => CSV_DATE.test(c)), p = h.findIndex(c => CSV_PLACE.test(c)); return d >= 0 && p >= 0 ? { d, p, head: rows.indexOf(h) } : null; };
+const csvColumns = rows => { const h = rows.find(r => r.some(Boolean)) || [], d = h.findIndex(c => CSV_DATE.test(c)), p = h.findIndex(c => CSV_PLACE.test(c)); return d >= 0 && p >= 0 ? { d, p, by: h.findIndex(c => CSV_MODE.test(c)), head: rows.indexOf(h) } : null; };
 const isDiary = text => !!csvColumns(csvRows(text));
-function parseDiary(text) {
-  const rows = csvRows(text), col = csvColumns(rows), errors = [], days = [], legs = [];
-  if (!col) return { legs, errors: ['The file needs a header row with a date and a place column'], days: 0 };
+function readDays(text) {
+  const rows = csvRows(text), col = csvColumns(rows), errors = [], days = [];
+  if (!col) return { days, errors: ['The file needs a header row with a date and a place column'] };
   rows.forEach((r, i) => {
     if (i <= col.head || !r.some(Boolean)) return;
-    const raw = (r[col.d] || '').replace(/[T ]\d{1,2}:.*$/, ''), date = /^(\d{4}-\d{1,2}-\d{1,2}|\d{1,2}\.\d{1,2}\.\d{4})$/.test(raw) ? parseDate(raw) : '', place = r[col.p] || '';
+    const raw = (r[col.d] || '').replace(/[T ]\d{1,2}:.*$/, '').replace(/^(\d{4})\/(\d{1,2})\/(\d{1,2})$/, '$1-$2-$3'), date = /^(\d{4}-\d{1,2}-\d{1,2}|\d{1,2}\.\d{1,2}\.\d{4})$/.test(raw) ? parseDate(raw) : '', place = r[col.p] || '';
     if (!date) errors.push(`Row ${i + 1}: “${r[col.d] || ''}” isn’t a date I can read`);
-    else if (place) days.push({ date, place });
+    else if (place) days.push({ date, place, by: WORDS[(r[col.by] || '').toLowerCase()] });
   });
+  return { days, errors };
+}
+// One or more diaries. Where two of them know the same day, the later file counts.
+function parseDiary(...texts) {
+  const read = texts.map(readDays), errors = read.flatMap(r => r.errors), legs = [], taken = new Set(); let days = [], twice = 0;
+  for (const r of read.reverse()) { const own = new Set(r.days.map(d => d.date)); days = [...r.days.filter(d => !taken.has(d.date)), ...days]; for (const d of own) { if (taken.has(d)) twice++; taken.add(d); } }
   days.sort((a, b) => a.date < b.date ? -1 : a.date > b.date ? 1 : 0);
   for (let i = 1; i < days.length; i++) {
     const from = days[i - 1].place, to = days[i].place;
-    if (norm(from) !== norm(to)) legs.push({ from, to, mode: guessMode(from, to), date: days[i].date });
+    if (norm(from) !== norm(to)) legs.push({ from, to, mode: days[i].by || guessMode(from, to), date: days[i].date });
   }
   for (const p of new Set(days.map(d => d.place))) if (!resolve(p)) errors.push(`Can’t find “${p}”`);
   if (legs.length) { legs[0].since = days[0].date; legs.at(-1).until = days.at(-1).date; }  // the diary also knows the days before and after the travels
-  return { legs, errors, days: days.length };
+  return { legs, errors, days: days.length, twice };
 }
 
 // One travel per line: "Berlin > Paris > New York by train on 2026-03-12". Returns { legs, errors }.

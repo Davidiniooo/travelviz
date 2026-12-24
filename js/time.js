@@ -1,6 +1,6 @@
 // Where the days went: stays worked out from dated travels, their colours, and the "Time per city" page.
 {
-const DAY = 86400000, $ = id => document.getElementById(id), { distance } = window.Places;
+const DAY = 86400000, $ = id => document.getElementById(id), { distance, EARTH_KM } = window.Places;
 // Checked for colour vision deficiencies in this order; the ninth and later places share grey
 const PLACE_COLOURS = ['#257de0', '#f47230', '#00b894', '#f2a600', '#ee7fac', '#008a17', '#6a4ce2', '#ec4647'], OTHER = '#9fb1be';
 const dayOf = date => Date.parse(date + 'T00:00:00Z') / DAY;
@@ -56,9 +56,12 @@ function draw() {
   const known = travels.length ? knownDays(travels) : { start: 0, end: 0 };
   const start = year ? Math.max(known.start, Date.UTC(year, 0, 1) / DAY) : known.start, end = year ? Math.min(known.end, Date.UTC(year + 1, 0, 1) / DAY) : known.end;
   $('timeBody').hidden = !(end > start); $('pie').replaceChildren(); $('timeRows').replaceChildren(); $('tip').hidden = true;
-  if (!(end > start)) { $('timeText').textContent = 'This needs at least two travels with different dates, or a CSV with your days.'; return; }
+  if (!(end > start)) { $('timeWays').textContent = ''; $('timeText').textContent = 'This needs at least two travels with different dates, or a CSV with your days.'; return; }
   const total = end - start, colour = colourPlaces(travels), places = sumUp(findStays(travels, start, end)).map(q => ({ ...q, colour: colour(q.p) }));
   $('timeText').textContent = `${many(total, 'day', 'days')} from ${date(start)} to ${date(end - (known.diary || end < known.end ? 1 : 0))}. A travel day counts for the city you arrive in.`;
+  const made = travels.filter(l => l.day >= start && (l.day < end || (!year && l.day === end))), far = list => many(list.reduce((s, l) => s + distance(l.a, l.b), 0) * EARTH_KM, 'km', 'km');
+  const ways = ['train', 'plane', 'car', 'ship'].map(m => [m, made.filter(l => l.mode === m)]).filter(([, l]) => l.length).sort((a, b) => b[1].length - a[1].length);
+  $('timeWays').textContent = made.length ? `${many(made.length, 'travel', 'travels')}, ${far(made)}: ${ways.map(([m, l]) => `${num(l.length)} by ${m} (${far(l)})`).join(', ')}.` : '';
   const own = places.filter(q => q.colour !== OTHER), rest = places.filter(q => q.colour === OTHER), slices = own.map(q => ({ name: q.p.name, days: q.days, colour: q.colour, keys: [q] }));
   if (rest.length) slices.push({ name: rest.length === 1 ? rest[0].p.name : `${rest.length} other places`, days: rest.reduce((s, q) => s + q.days, 0), colour: OTHER, keys: rest });
   const NS = 'http://www.w3.org/2000/svg', el = (tag, at, text) => { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); if (text) e.textContent = text; return e; };

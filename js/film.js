@@ -52,10 +52,20 @@ function compose(canvas, L, shot) {
     const [x0, y0, x1, y1] = t.box, here = t.kind === 'here';
     panel(x0, y0, x1 - x0, y1 - y0, 4, here ? shot.colour : INK); font(t.size, t.kind ? 600 : 400); g.fillStyle = here ? inkOn(shot.colour) : '#fff'; g.textAlign = 'center'; g.fillText(t.text, (x0 + x1) / 2, (y0 + y1) / 2 + 1); g.textAlign = 'left';
   }
-  const [x, y, x1, y1] = shot.head, max = x1 - x - 24; let size = small ? 24 : 30; font(size, 600); while (size > 14 && g.measureText(shot.title).width > max) font(--size, 600);
-  panel(x, y, x1 - x, y1 - y, 6, PANEL); g.fillStyle = INK; g.fillText(shot.title, x + 12, y + (small ? 20 : 25)); let under = small ? 14 : 16; font(under); while (under > 10 && g.measureText(shot.sub).width > max) font(--under); g.fillStyle = MUTED; g.fillText(shot.sub, x + 12, y1 - (small ? 14 : 16));
+  const [x, top, x1, y1] = shot.head, y = top + (shot.year ? small ? 32 : 40 : 0), max = x1 - x - 24; let size = small ? 24 : 30; font(size, 600); while (size > 14 && g.measureText(shot.title).width > max) font(--size, 600);
+  panel(x, top, x1 - x, y1 - top, 6, PANEL); if (shot.year) yearLine(g, shot, x + 12, top + (small ? 8 : 10), x1 - x - 24, small, font); font(size, 600); g.fillStyle = INK; g.fillText(shot.title, x + 12, y + (small ? 20 : 25)); let under = small ? 14 : 16; font(under); while (under > 10 && g.measureText(shot.sub).width > max) font(--under); g.fillStyle = MUTED; g.fillText(shot.sub, x + 12, y1 - (small ? 14 : 16));
   font(small ? 9 : 11); g.textAlign = 'right'; g.lineJoin = 'round'; g.lineWidth = 3; g.strokeStyle = 'rgba(244,248,250,.8)'; g.strokeText(shot.credit, L.w - 10, 13); g.fillStyle = INK; g.fillText(shot.credit, L.w - 10, 13); g.textAlign = 'left';
   if (shot.line) timeline(g, shot.line, shot, font);
+}
+function yearLine(g, { year: y, trip }, x, top, w, small, font) {  // the year, and how far into it, as in the corner on screen
+  const size = small ? 26 : 34, high = small ? 6 : 8; font(size, 700); g.fillStyle = INK; g.fillText(y.year, x, top + size / 2 + 1);
+  const left = x + g.measureText(y.year).width + 12, one = (x + w - left) / 12; g.textAlign = 'center';
+  [...'JFMAMJJASOND'].forEach((c, i) => {
+    const a = left + i * one, on = i === y.month, part = i < y.month ? 1 : on ? Math.min(1, y.into) : 0;
+    g.fillStyle = '#cbd7df'; g.fillRect(a, top + 3, one - 2, high); g.fillStyle = trip; g.fillRect(a, top + 3, (one - 2) * part, high);
+    font(small ? 11 : 13, on ? 700 : 400); g.fillStyle = on ? INK : MUTED; g.fillText(c, a + one / 2 - 1, top + high + (small ? 12 : 15));
+  });
+  g.textAlign = 'left';
 }
 function timeline(g, [x, y, x1, y1], shot, font) {
   const w = x1 - x - 20, trip = app.trip(), left = x + 10, top = y + 9, H = 24;
@@ -81,7 +91,8 @@ function timeline(g, [x, y, x1, y1], shot, font) {
 }
 function boxes(L) {  // where headline, credit and timeline go
   const small = L.w < 700, line = want.line && [12, L.h - 12 - (app.trip().cal ? 58 : 42), L.w - 12, L.h - 12];
-  return { head: [12, small ? 22 : 12, 12 + Math.min(L.w - 24, small ? 270 : 340), small ? 80 : 76], line };
+  const more = app.dated() ? small ? 32 : 40 : 0;  // the year
+  return { head: [12, small ? 22 : 12, 12 + Math.min(L.w - 24, small ? 270 : 340), (small ? 80 : 76) + more], line };
 }
 
 // ---- The page

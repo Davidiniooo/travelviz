@@ -6,6 +6,7 @@
 <meta name="description" content="Animate your trips on a 3D globe that unrolls into a flat map.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#d9e3ea">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2316242f'/%3E%3Cpath d='M8 23 24 9' stroke='%23fff' stroke-width='2.500'/%3E%3Ccircle cx='8' cy='23' r='4' fill='%23ffcf4a'/%3E%3Ccircle cx='24' cy='9' r='4' fill='%23ff4a36'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -26,8 +27,8 @@
     <ol id="legs"></ol>
     <button id="add" type="button">Add travel</button>
     <button id="import" type="button">Import CSV</button>
-    <input id="file" type="file" accept=".csv,.tsv,.txt,text/csv" hidden>
-    <p class="help">A CSV with a <b>date</b> and a <b>place</b> column works too: each change of place becomes a travel. You can also drop the file anywhere on the page.</p>
+    <input id="file" type="file" accept=".csv,.tsv,.txt,text/csv" multiple hidden>
+    <p class="help">A CSV with a <b>date</b> and a <b>place</b> column works too: each change of place becomes a travel. A <b>by</b> column (train, car, plane, ship) is optional. You can choose several files at once, or drop them anywhere on the page.</p>
   </div>
   <div id="textView" hidden>
     <textarea id="text" spellcheck="false" aria-label="Trip as text"></textarea>
@@ -42,6 +43,7 @@
   <div id="here" aria-hidden="true" hidden><i></i><i></i></div>
   <div id="labels" aria-hidden="true"></div>
   <div id="now" class="hud">
+    <div id="when" hidden><b id="year"></b><div id="months" aria-hidden="true"></div></div>
     <h2 id="nowTitle">Loading the map…</h2>
     <p id="nowSub"></p>
   </div>
@@ -135,6 +137,7 @@
       <button class="close" id="timeClose" type="button">Close <kbd>Esc</kbd></button>
     </header>
     <p id="timeText"></p>
+    <p id="timeWays"></p>
     <div id="timeBody">
       <div id="pieBox"><svg id="pie" viewBox="-190 -150 380 300" role="img" aria-label="Share of days per city, the table next to it has the numbers"></svg><div id="tip" hidden></div></div>
       <div id="timeTable"><table><thead><tr><th scope="col">City</th><th scope="col">Days</th><th scope="col">Share</th><th scope="col">Stays</th></tr></thead><tbody id="timeRows"></tbody></table></div>

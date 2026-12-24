@@ -479,6 +479,7 @@ function createScene(canvas) {
     return waiting || !resting;  // one more frame lets the resting picture be kept
   }
   let lastView = '', keptView = '', kept = null;
+  canvas.addEventListener('webglcontextrestored', () => { landDirty = true; keptView = ''; version++; });  // the graphics card forgot everything that was drawn
   const copyScene = new THREE.Scene(), copy = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), new THREE.ShaderMaterial({
     uniforms: { uColor: { value: null }, uDepth: { value: null } }, depthFunc: THREE.AlwaysDepth,
     vertexShader: `varying vec2 vUv; void main(){ vUv=uv; gl_Position=vec4(position.xy,0.0,1.0); }`,

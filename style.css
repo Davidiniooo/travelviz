@@ -95,7 +95,15 @@ body.drop #stage::after { content: "Drop the CSV to import it"; position: absolu
 body.playing #here i + i { animation: spread 1.4s ease-out infinite; }
 @keyframes spread { from { scale: 1; opacity: .9; } to { scale: 2.6; opacity: 0; } }
 
-#now { left: 12px; top: 12px; min-width: 320px; max-width: calc(100% - 290px); pointer-events: none; }
+#now { left: 12px; top: 12px; min-width: min(320px, 100% - var(--views, 270px) - 36px); max-width: calc(100% - var(--views, 270px) - 36px); pointer-events: none; }
+/* The year, and how much of it has passed */
+#when { display: flex; align-items: center; gap: 14px; margin-bottom: 7px; }
+#year { font-size: 36px; font-weight: 700; line-height: 1; }
+#months { flex: 1; display: grid; grid-template-columns: repeat(12, 1fr); gap: 2px; }
+#months i { position: relative; padding-top: 10px; font-style: normal; font-size: 13px; line-height: 15px; text-align: center; color: var(--muted); }
+#months i::before, #months b { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 8px; background: var(--line); }
+#months b { background: var(--trip); transform: scaleX(0); transform-origin: left; }
+#months .on { color: var(--ink); font-weight: 700; }
 #now h2 { font-size: 30px; line-height: 1.05; }
 #now p { margin-top: 3px; color: var(--muted); font-size: 16px; }
 #views { right: 12px; top: 12px; display: grid; gap: 10px; }
@@ -184,16 +192,17 @@ body.wide #edit { display: block; }
 .screen h1 { font-size: 30px; }
 .screen .close { margin-left: auto; font-size: 17px; }
 #ranges { display: flex; flex-wrap: wrap; gap: 2px; }
-#timeText { color: var(--muted); font-size: 16px; }
+#timeText, #timeWays { color: var(--muted); font-size: 16px; }
+#timeWays { margin-top: -8px; }
 #timeBody { flex: 1; display: flex; gap: 32px; }
 #pieBox { position: relative; flex: 1 1 55%; }
-#pie { display: block; width: 100%; height: 100%; max-height: calc(100vh - 150px); }
+#pie { display: block; width: 100%; height: 100%; max-height: calc(100vh - 175px); }
 #pie path, #pie circle { stroke: var(--ice); stroke-width: 2; transition: opacity .15s; }
 #pie .dim { opacity: .35; }
 #pie text { fill: var(--ink); font-size: 13px; }
 #tip { position: absolute; display: flex; gap: 12px; padding: 8px 12px; border-radius: 4px; background: var(--ink); color: #c9d6df; white-space: nowrap; pointer-events: none; }
 #tip b { color: #fff; }
-#timeTable { flex: 0 1 420px; max-height: calc(100vh - 140px); overflow-y: auto; scrollbar-width: thin; scrollbar-color: #9fb1be transparent; }
+#timeTable { flex: 0 1 420px; max-height: calc(100vh - 165px); overflow-y: auto; scrollbar-width: thin; scrollbar-color: #9fb1be transparent; }
 #timeTable table { width: 100%; border-collapse: collapse; font-size: 16px; }
 #timeTable th { font-weight: 400; text-align: left; }
 #timeTable thead th { position: sticky; top: 0; background: var(--ice); color: var(--muted); font-size: 14px; }
@@ -228,7 +237,8 @@ body.wide #edit { display: block; }
   #now { left: 8px; right: 8px; top: 8px; min-width: 0; max-width: none; padding: 8px 12px; }
   #now h2 { font-size: 24px; }
   #now p { font-size: 15px; min-height: 1.35em; }
-  #views { left: 8px; right: 8px; top: 84px; padding: 0; background: none; pointer-events: none; }
+  #year { font-size: 28px; }
+  #views { left: 8px; right: 8px; top: calc(var(--now, 76px) + 8px); padding: 0; background: none; pointer-events: none; }
   #views > * { pointer-events: auto; }
   #viewButton { display: block; }
   #views .bar button { min-height: 40px; background: var(--panel); }

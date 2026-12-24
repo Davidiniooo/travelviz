@@ -244,21 +244,28 @@ const setVisited = m => stage.setVisited(new Set(!tuned.fill ? [] : trip.stops.f
 // Clean mode: how much of a past travel still shows, as in the line shader
 const fadeDays = () => tuned.by === 'days' && trip.day0 !== null ? window.Options.days() : 0;
 function todayOf({ seg, u }) {
-  if (!seg || trip.day0 === null) return 0; if (trip.cal) return mix(seg.day0, seg.day1, u) - trip.day0;
+  if (!seg || trip.day0 === null) return 0;
+  if (trip.cal) { const day = mix(seg.day0, seg.day1, u) - trip.day0, step = filming ? fadeDays() / 24 : 0; return step ? Math.floor(day / step) * step : day; }  // in videos routes get thinner in small steps, so that the pictures in between can be reused
   const day = trip.legs[seg.leg].day; return (seg.type === 'stop' ? mix(day, trip.legs[seg.leg + 1].day, u) : day) - trip.day0;
 }
 function stillShows(k, m) {
   const ago = m.head - k; if (ago <= 0) return false; if (ago <= 1.0001) return true;
   const n = fadeDays(); return (n ? smooth((todayOf(m) - (trip.legs[k].day - trip.day0) - n / 2) / (n / 2)) : smooth((ago - 1) / tuned.keep)) < 0.9;
 }
+let sameMap = false, lastMap = '', unsettled = false, moved = 0;  // for videos
 function draw(m, dt) {
   cam.morph = smooth(morph);
+  if (filming) {  // the same map as in the last picture need not be drawn again
+    const now = m.vehicle ? '' : [...Object.values(cam).map(v => v.toFixed(7)), m.head, look.clean && todayOf(m), placeNow(m)?.name, moved].join(); sameMap = !!now && now === lastMap && !unsettled; lastMap = now;
+    if (sameMap) { showStatus(m); return false; }
+  }
   const waiting = stage.render(cam, m.head, m.vehicle, todayOf(m), fadeDays()); if (waiting) dirty = true;  // map pieces still arriving
   const taken = placeLabels(m), v = m.vehicle && stage.toScreen(m.vehicle.at[0], m.vehicle.at[1]);
   if (v) { const x = Math.round(v[0] / 16) * 16, y = Math.round(v[1] / 16) * 16; taken.push([x - 48, y - 40, x + 48, y + 24]); }  // no names on top of the vehicle
-  if (drawNames(STYLES[look.style], { ...cam, morph: smooth(morph) }, stage, taken, dt, tuned.names * (look.clean ? 0.33 : 1))) dirty = true;
+  if (drawNames(STYLES[look.style], { ...cam, morph: smooth(morph) }, stage, taken, dt, tuned.names * (look.clean ? 0.33 : 1))) dirty = unsettled = true; else unsettled = false;
+  if (stage.view.loading) unsettled = true;
   showStatus(m);
-  return waiting;
+  return stage.view.loading;
 }
 
 // ---- Labels: current places first, the rest where there is room
@@ -507,14 +514,14 @@ window.Film.start({
     kept ||= { time, follow, speed, cam: { ...cam }, days: trip.cal && shownDays() }; filming = true; speed = want.speed; follow = true;
     const small = L.w < 700, credit = [L.w - (small ? 262 : 330), 3, L.w, small ? 20 : 24]; stage.setQuality(1); stage.resize({ w: L.w, h: L.h, px: L.px * L.sharp });
     Object.assign(gaps, { boxes: [head, credit, ...(line ? [line] : [])], top: head[3] + 20, right: small ? 30 : 50, bottom: (line ? L.h - line[1] : 12) + 34 });
-    kept.L = { ...L, head, line, days: want.part === 'shown' && kept.days, credit: look.style === 'relief' ? 'Natural Earth, GeoNames (CC BY), Mapzen Terrain Tiles' : 'Natural Earth, GeoNames (CC BY)' };
+    lastMap = ''; kept.L = { ...L, head, line, days: want.part === 'shown' && kept.days, credit: look.style === 'relief' ? 'Natural Earth, GeoNames (CC BY), Mapzen Terrain Tiles' : 'Natural Earth, GeoNames (CC BY)' };
   },
-  jump(t) { time = t; const m = moment(t); setVisited(m); stage.fadeCountries(9); for (let i = 0; i < 4; i++) steer(m.shot, 9); draw(m, 1); },  // names are there at once instead of fading in
+  jump(t) { time = t; const m = moment(t); setVisited(m); stage.fadeCountries(9); for (let i = 0; i < 4; i++) steer(m.shot, 9); draw(m, 1); lastMap = ''; },  // names are there at once instead of fading in
   shot(t, dt, clock) {
-    time = t; const m = moment(t), { L } = kept; setVisited(m); stage.fadeCountries(dt); steer(m.shot, dt); const waiting = draw(m, dt);
+    time = t; const m = moment(t), { L } = kept; setVisited(m); if (stage.fadeCountries(dt)) moved++; steer(m.shot, dt); const waiting = draw(m, dt);
     const day = trip.cal && dayAt(t), all = trip.cal && trip.cal.end - trip.cal.start, span = trip.cal && (byYear() ? reelSpan() : reelZoom() === 1 ? all : Math.min(all, reelSpan() * L.w / $('strip').clientWidth)), from = byYear() ? yearNow().from : trip.cal && clamp(day - span / 2, trip.cal.start, trip.cal.end - span), at = placeNow(m);
     const labels = tags.filter(t => t.box).map(t => ({ text: t.s.p.name, kind: t.kind, box: t.box, size: (t.kind ? 16 : 14) * tuned.label })).sort((a, b) => (a.kind === 'here') - (b.kind === 'here'));
-    return { waiting, clock, labels, ring: ringAt, colour: at ? hereColour(at) : tuned.colour, trip: labelColour(tuned.colour), title: $('nowTitle').textContent, sub: $('nowSub').textContent, head: L.head, line: L.line, credit: L.credit, done: m.head,
+    return { waiting, same: sameMap, clock, labels, ring: ringAt, colour: at ? hereColour(at) : tuned.colour, trip: labelColour(tuned.colour), title: $('nowTitle').textContent, sub: $('nowSub').textContent, head: L.head, line: L.line, credit: L.credit, done: m.head,
       days: trip.cal && (L.days ? { from: L.days[0], to: L.days[1], day } : { from, to: from + span, day }) };
   },
   end() { if (!kept) return; ({ time, follow, speed } = kept); Object.assign(cam, kept.cam); kept = null; filming = false; stage.resize(null); measure(); dirty = true; },

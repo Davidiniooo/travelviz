@@ -15,6 +15,7 @@ try { const s = JSON.parse(localStorage.getItem('travelviz.film')); if (s) for (
 want.part = 'all';
 const SIDES = { mp4: { small: 720, large: 1080 }, gif: { small: 360, large: 540 } }, FPS = { mp4: 30, gif: 12.5 };
 const HOLD = 1;  // seconds the last picture stays
+const ground = document.createElement('canvas');  // map and names, kept while they don't change
 let app = null, job = null, url = '', drawing = null;
 
 const rest = () => new Promise(r => { const c = new MessageChannel(); c.port1.onmessage = () => { c.port1.close(); r(); }; c.port2.postMessage(0); });  // unlike a timer, this isn't slowed down in a background tab
@@ -31,7 +32,10 @@ const part = () => { const all = [0, app.trip().total], s = want.part === 'shown
 function compose(canvas, L, shot) {
   const g = canvas.getContext('2d', { willReadFrequently: want.type === 'gif' }), small = L.w < 700, font = (size, weight = 400) => { g.font = `${weight} ${size}px ${FONT}`; };
   const panel = (x, y, w, h, r, fill) => { g.fillStyle = fill; g.beginPath(); g.roundRect(x, y, w, h, r); g.fill(); };
-  g.setTransform(1, 0, 0, 1, 0, 0); g.imageSmoothingQuality = 'high'; g.drawImage($('gl'), 0, 0, L.W, L.H); g.drawImage($('names'), 0, 0, L.W, L.H);
+  if (!shot.same || ground.width !== L.W || ground.height !== L.H) {
+    ground.width = L.W; ground.height = L.H; const b = ground.getContext('2d'); b.imageSmoothingQuality = 'high'; b.drawImage($('gl'), 0, 0, L.W, L.H); b.drawImage($('names'), 0, 0, L.W, L.H);
+  }
+  g.setTransform(1, 0, 0, 1, 0, 0); g.drawImage(ground, 0, 0);
   g.setTransform(L.px, 0, 0, L.px, 0, 0); g.textBaseline = 'middle'; g.textAlign = 'left';
   if (shot.ring) {
     const u = shot.clock / 1.4 % 1, [x, y] = shot.ring; g.strokeStyle = shot.colour; g.lineWidth = 3; g.beginPath(); g.arc(x, y, 10, 0, 7); g.stroke();
@@ -93,17 +97,22 @@ function show() {
 async function make() {
   const me = job = { stop: false }, L = layout(), fps = FPS[want.type], [a, b] = part(), frames = Math.max(1, Math.ceil((b - a) / want.speed * fps)), hold = Math.round(HOLD * fps), c = $('filmView'); let out = null;
   clear(); c.width = L.W; c.height = L.H; show(); $('filmBar').hidden = false; $('filmBar').value = 0; $('filmText').textContent = 'Preparing…'; app.begin(L, want, [a, b], boxes(L));
-  const still = async (t, dt, at) => { let s, i = 0; const end = performance.now() + 8000; do { s = app.shot(t, i++ ? 0 : dt, at); if (s.waiting) await new Promise(r => setTimeout(r, 8)); } while (s.waiting && !me.stop && performance.now() < end); compose(c, L, s); };  // waits for the landscape to load
+  const still = async (t, dt, at) => {  // waits for the landscape to load, but not forever
+    const end = performance.now() + 8000; let s = app.shot(t, dt, at);
+    while (s.waiting && !me.stop && performance.now() < end) { await new Promise(r => setTimeout(r, 8)); s = app.shot(t, 0, at); }
+    compose(c, L, s);  // right after drawing: the browser empties the map's canvas at the next pause
+  };
   try {
     if (want.type === 'gif') {
       const samples = [], g = c.getContext('2d', { willReadFrequently: true }), hex = v => [1, 3, 5].map(i => parseInt(v.slice(i, i + 2), 16));
       for (let i = 0; i < 14 && !me.stop; i++) { const t = a + (b - a) * (i + 0.5) / 14; app.jump(t); await still(t, 0.05, 0.3); samples.push(g.getImageData(0, 0, L.W, L.H).data); await rest(); }
       out = window.Encode.gif(L.W, L.H, fps, window.Encode.makePalette(samples, [...new Set([...app.colours(), INK, '#ffffff', '#eef3f6'])].map(hex)));
     } else out = await window.Encode.mp4(L.W, L.H, fps);
-    app.jump(a); const began = performance.now();
+    app.jump(a); const began = performance.now(); let shown = 0;
     for (let i = 0; i <= frames + hold && !me.stop; i++) {
       if (i <= frames) await still(Math.min(b, a + i / fps * want.speed), 1 / fps, i / fps);
-      await out.add(c); await rest();
+      await out.add(c); if (performance.now() - shown < 80 && i < frames + hold) continue;
+      await rest(); shown = performance.now();  // now and then, let the page show the progress and take clicks
       const share = (i + 1) / (frames + hold + 1), spent = (performance.now() - began) / 1000; $('filmBar').value = share;
       $('filmText').textContent = `Picture ${i + 1} of ${frames + hold + 1}, ${weight(out.bytes)}${spent > 3 ? `, about ${clock(spent / share * (1 - share))} left` : ''}`;
     }

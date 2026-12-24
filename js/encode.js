@@ -26,7 +26,7 @@ async function mp4(w, h, fps) {
     async add(canvas) {
       if (trouble) throw trouble;
       const f = new VideoFrame(canvas, { timestamp: Math.round(n * step), duration: Math.round(step) }); encoder.encode(f, { keyFrame: n % (fps * 2) === 0 }); f.close(); n++;
-      while (encoder.encodeQueueSize > 4 && !trouble) await new Promise(r => setTimeout(r, 2));
+      while (encoder.encodeQueueSize > 6 && !trouble) await new Promise(r => { const t = setTimeout(r, 500); encoder.addEventListener('dequeue', () => { clearTimeout(t); r(); }, { once: true }); });
     },
     async finish() { await encoder.flush(); encoder.close(); if (trouble) throw trouble; return new Blob(pack(samples, info, config.codec, w, h, fps), { type: 'video/mp4' }); },
     stop() { if (encoder.state !== 'closed') encoder.close(); },

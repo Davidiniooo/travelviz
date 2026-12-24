@@ -348,7 +348,7 @@ function createScene(canvas) {
     return out.set(gx + (dl * c0 - gx) * m, gy + (my - gy) * m, gz + (alt - gz) * m);
   }
 
-  const view = { w: 1, h: 1, film: null }; let quality = 1, version = 0;
+  const view = { w: 1, h: 1, film: null, loading: false }; let quality = 1, version = 0;
   function resize(film) {  // film: {w, h, px} while a video is made, null afterwards
     if (film !== undefined) view.film = film;
     const w = view.film?.w || canvas.clientWidth || 1, h = view.film?.h || canvas.clientHeight || 1, px = view.film?.px || Math.min(window.devicePixelRatio || 1, 2) * quality;
@@ -449,7 +449,7 @@ function createScene(canvas) {
     if (landDirty) version++;
     const now = [cam.lon, cam.lat, cam.d, cam.tilt, cam.bearing, cam.morph, cam.lift, cam.ox, cam.oy, view.w, view.h, view.px, version].join();
     const resting = now === lastView; lastView = now;
-    if (resting && now === keptView) { overlay(); return false; }
+    if (resting && now === keptView) { overlay(); view.loading = false; return false; }
     renderer.setClearColor(clear.copy(bg).lerp(sea, cam.morph), 1);
     let waiting = false;
     if (landDirty) { drawLand(baseRT, 0, 0, 180, 90); landDirty = false; }
@@ -475,6 +475,7 @@ function createScene(canvas) {
       camera.layers.set(0); renderer.setRenderTarget(kept); renderer.render(scene, camera); renderer.setRenderTarget(null);
       keptView = now; overlay();
     } else { camera.layers.enableAll(); renderer.render(scene, camera); }
+    view.loading = waiting;
     return waiting || !resting;  // one more frame lets the resting picture be kept
   }
   let lastView = '', keptView = '', kept = null;
